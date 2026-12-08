@@ -1,0 +1,156 @@
+{
+ "art": "323B",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "provide by law for tribunals to adjudicate disputes and offences on the listed matters within its legislative power",
+   "if": [
+    "the matter is within its legislative power"
+   ],
+   "q": "The appropriate Legislature may, by law, provide for the adjudication or trial by tribunals of any disputes, complaints, or offences with respect to all or any of the matters specified in clause (2) with respect to which such Legislature has power to make laws"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Tribunals",
+   "what": "provide by law for tribunals to adjudicate disputes and offences on the listed matters within its legislative power",
+   "if": [
+    "the matter is within its legislative power"
+   ],
+   "q": "The appropriate Legislature may, by law, provide for the adjudication or trial by tribunals of any disputes, complaints, or offences with respect to all or any of the matters specified in clause (2) with respect to which such Legislature has power to make laws"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals are those listed in clause (2)",
+   "q": "The matters referred to in clause (1) are the following, namely"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: tax levy, assessment, collection and enforcement",
+   "q": "levy, assessment, collection and enforcement of any tax"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: foreign exchange, import and export across customs frontiers",
+   "q": "foreign exchange, import and export across customs frontiers"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: industrial and labour disputes",
+   "q": "industrial and labour disputes"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: land reforms by acquisition of estates, ceilings or otherwise",
+   "q": "land reforms by way of acquisition by the State of any estate as defined in article 31A or of any rights therein or the extinguishment or modification of any such rights or by way of ceiling on agricultural land or in any other way"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: ceiling on urban property",
+   "q": "ceiling on urban property"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: elections to Parliament and State Legislatures",
+   "unless": [
+    "the matter is referred to in article 329 and article 329A"
+   ],
+   "q": "elections to either House of Parliament or the House or either House of the Legislature of a State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: essential goods the President declares by public notification, and price control",
+   "q": "production, procurement, supply and distribution of food-stuffs (including edible oilseeds and oils) and such other goods as the President may, by public notification, declare to be essential goods for the purpose of this article and control of prices of such goods"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: rent regulation, control and tenancy issues",
+   "q": "rent, its regulation and control and tenancy issues including the right, title and interest of landlords and tenants"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: offences against laws on sub-clauses (a) to (h), and fees",
+   "q": "offences against laws with respect to any of the matters specified in sub-clauses (a) to (h) and fees in respect of any of those matters"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "matters for tribunals: any matter incidental to sub-clauses (a) to (i)",
+   "q": "any matter incidental to any of the matters specified in sub- clauses (a) to (i)"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "make the tribunal law cover the matters listed in clause (3)",
+   "q": "A law made under clause (1) may"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "establish a hierarchy of tribunals",
+   "q": "provide for the establishment of a hierarchy of tribunals"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "specify the jurisdiction, powers (including contempt) and authority of each tribunal",
+   "q": "specify the jurisdiction, powers (including the power to punish for contempt) and authority which may be exercised by each of the said tribunals"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "provide the procedure, limitation and rules of evidence for the tribunals",
+   "q": "provide for the procedure (including provisions as to limitation and rules of evidence) to be followed by the said tribunals"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "exclude the jurisdiction of all courts except the Supreme Court under article 136",
+   "q": "exclude the jurisdiction of all courts, except the jurisdiction of the Supreme Court under article 136, with respect to all or any of the matters falling within the jurisdiction of the said tribunals"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "transfer pending cases from courts and authorities to the tribunal",
+   "q": "provide for the transfer to each such tribunal of any cases pending before any court or any other authority immediately before the establishment of such tribunal"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "make supplemental provisions, including fees, for the tribunals' effective functioning and speedy disposal",
+   "q": "contain such supplemental, incidental and consequential provisions (including provisions as to fees) as the appropriate Legislature may deem necessary for the effective functioning of, and for the speedy disposal of cases by, and the enforcement of the orders of, such tribunals"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "apply article 323B despite anything else in the Constitution or other law",
+   "q": "The provisions of this article shall have effect notwithstanding anything in any other provision of this Constitution or in any other law for the time being in force"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "appropriate Legislature means Parliament or the State Legislature competent to legislate on the matter under Part XI",
+   "q": "\"appropriate Legislature\", in relation to any matter, means Parliament or, as the case may be, a State Legislature competent to make laws with respect to such matter in accordance with the provisions of Part XI"
+  }
+ ],
+ "doubts": []
+}

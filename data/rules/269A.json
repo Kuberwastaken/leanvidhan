@@ -1,0 +1,55 @@
+{
+ "art": "269A",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "levy and collect goods and services tax on inter-State supplies",
+   "q": "Goods and services tax on supplies in the course of inter-State trade or commerce shall be levied and collected by the Government of India"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "to": "GST Council",
+   "what": "apportion the tax between Union and States as law provides on GST Council recommendation",
+   "q": "such tax shall be apportioned between the Union and the States in the manner as may be provided by Parliament by law on the recommendations of the Goods and Services Tax Council"
+  },
+  {
+   "k": "effect",
+   "who": "Everyone",
+   "what": "supply in the course of import is deemed inter-State supply",
+   "q": "supply of goods, or of services, or both in the course of import into the territory of India shall be deemed to be supply of goods, or of services, or both in the course of inter-State trade or commerce"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the amount apportioned to a State is not part of the Consolidated Fund of India",
+   "q": "The amount apportioned to a State under clause (1) shall not form part of the Consolidated Fund of India"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "central tax used to pay State tax under article 246A is not part of the Consolidated Fund of India",
+   "if": [
+    "the Union tax collected was used to pay State tax under article 246A"
+   ],
+   "q": "Where an amount collected as tax levied under clause (1) has been used for payment of the tax levied by a State under article 246A, such amount shall not form part of the Consolidated Fund of India"
+  },
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "State tax used to pay central tax is not part of the Consolidated Fund of the State",
+   "if": [
+    "the State tax collected was used to pay the Union tax under clause (1)"
+   ],
+   "q": "Where an amount collected as tax levied by a State under article 246A has been used for payment of the tax levied under clause (1), such amount shall not form part of the Consolidated Fund of the State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "formulate by law principles for the place of supply and when a supply is inter-State",
+   "q": "Parliament may, by law, formulate the principles for determining the place of supply, and when a supply of goods, or of services, or both takes place in the course of inter-State trade or commerce"
+  }
+ ],
+ "doubts": []
+}

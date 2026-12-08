@@ -1,0 +1,33 @@
+{
+ "art": "221",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "Judges",
+   "what": "pay High Court Judges the salaries Parliament determines by law",
+   "q": "There shall be paid to the Judges of each High Court such salaries as may be determined by Parliament by law"
+  },
+  {
+   "k": "saving",
+   "who": "Union Government",
+   "to": "Judges",
+   "what": "until Parliament provides, pay the salaries in the Second Schedule",
+   "q": "and, until provision in that behalf is so made, such salaries as are specified in the Second Schedule"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "allowances and leave and pension rights as Parliament determines by law, otherwise those in the Second Schedule",
+   "q": "Every Judge shall be entitled to such allowances and to such rights in respect of leave of absence and pension as may from time to time be determined by or under law made by Parliament and, until so determined, to such allowances and rights as are specified in the Second Schedule"
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "to": "Judges",
+   "what": "vary a Judge's allowances, leave or pension rights to his disadvantage after appointment",
+   "q": "neither the allowances of a Judge nor his rights in respect to leave of absence or pension shall be varied to his disadvantage after his appointment"
+  }
+ ],
+ "doubts": []
+}

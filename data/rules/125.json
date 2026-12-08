@@ -1,0 +1,40 @@
+{
+ "art": "125",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Judges",
+   "to": "Union Government",
+   "what": "be paid salaries fixed by Parliament by law (Supreme Court Judges)",
+   "q": "There shall be paid to the Judges of the Supreme Court such salaries as may be determined by Parliament by law"
+  },
+  {
+   "k": "saving",
+   "who": "Judges",
+   "what": "Second Schedule salaries apply until Parliament makes provision",
+   "when": "until Parliament makes provision",
+   "q": "until provision in that behalf is so made, such salaries as are specified in the Second Schedule"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "have privileges, allowances, leave and pension fixed by or under Parliament's law",
+   "q": "Every Judge shall be entitled to such privileges and allowances and to such rights in respect of leave of absence and pension as may from time to time be determined by or under law made by Parliament"
+  },
+  {
+   "k": "saving",
+   "who": "Judges",
+   "what": "Second Schedule privileges, allowances and rights apply until determined",
+   "when": "until determined by or under law",
+   "q": "until so determined, to such privileges, allowances and rights as are specified in the Second Schedule"
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "to": "Judges",
+   "what": "vary a Judge's privileges, allowances, leave or pension to his disadvantage after appointment",
+   "q": "neither the privileges nor the allowances of a Judge nor his rights in respect of leave of absence or pension shall be varied to his disadvantage after his appointment"
+  }
+ ],
+ "doubts": []
+}

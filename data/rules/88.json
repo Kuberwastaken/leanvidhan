@@ -1,0 +1,24 @@
+{
+ "art": "88",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Union Ministers",
+   "what": "speak in and take part in the proceedings of either House, joint sittings and committees of which named a member",
+   "q": "Every Minister and the Attorney-General of India shall have the right to speak in, and otherwise to take part in the proceedings of, either House, any joint sitting of the Houses, and any committee of Parliament of which he may be named a member"
+  },
+  {
+   "k": "right",
+   "who": "Attorney-General",
+   "what": "speak in and take part in the proceedings of either House, joint sittings and committees of which named a member",
+   "q": "Every Minister and the Attorney-General of India shall have the right to speak in, and otherwise to take part in the proceedings of, either House"
+  },
+  {
+   "k": "limit",
+   "who": "Union Ministers",
+   "what": "no right to vote by virtue of this article",
+   "q": "but shall not by virtue of this article be entitled to vote."
+  }
+ ],
+ "doubts": []
+}

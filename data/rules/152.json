@@ -1,0 +1,14 @@
+{
+ "art": "152",
+ "rules": [
+  {
+   "k": "definition",
+   "what": "State in this Part does not include the State of Jammu and Kashmir, unless the context requires",
+   "unless": [
+    "the context otherwise requires"
+   ],
+   "q": "In this Part, unless the context otherwise requires, the expression State does not include the State of Jammu and Kashmir"
+  }
+ ],
+ "doubts": []
+}

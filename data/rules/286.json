@@ -1,0 +1,33 @@
+{
+ "art": "286",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "impose or authorise a tax on supply of goods or services in the cases below",
+   "q": "No law of a State shall impose, or authorise the imposition of, a tax on the supply of goods or of services or both, where such supply takes place"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "tax a supply that takes place outside the State",
+   "q": "outside the State"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "impose a tax on supply in the course of import into or export out of India",
+   "if": [
+    "the supply takes place in the course of import or export"
+   ],
+   "q": "in the course of the import of the goods or services or both into, or export of the goods or services or both out of, the territory of India"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "formulate by law principles for determining when a supply falls in those cases",
+   "q": "Parliament may by law formulate principles for determining when a supply of goods or of services or both in any of the ways mentioned in clause (1)"
+  }
+ ],
+ "doubts": []
+}

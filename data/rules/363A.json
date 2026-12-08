@@ -1,0 +1,33 @@
+{
+ "art": "363A",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "end recognition of Rulers of Indian States and their successors",
+   "when": "from commencement of the Twenty-sixth Amendment Act, 1971",
+   "q": "shall, on and from such commencement, cease to be recognised as such Ruler or the successor of such Ruler"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "abolish privy purse and extinguish related rights, liabilities and obligations",
+   "when": "from commencement of the Twenty-sixth Amendment Act, 1971",
+   "q": "privy purse is abolished and all rights, liabilities and obligations in respect of privy purse are extinguished"
+  },
+  {
+   "k": "ban",
+   "who": "Union Government",
+   "to": "Other",
+   "what": "pay any sum as privy purse to a Ruler, successor or anyone",
+   "q": "shall not be paid any sum as privy purse"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "abolition applies notwithstanding the Constitution or any law",
+   "q": "Notwithstanding anything in this Constitution or in any law for the time being in force"
+  }
+ ],
+ "doubts": []
+}

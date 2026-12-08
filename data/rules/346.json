@@ -1,0 +1,22 @@
+{
+ "art": "346",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "State Government",
+   "to": "Union Government",
+   "what": "the language authorised for Union use is the official language between States and between a State and the Union",
+   "q": "The language for the time being authorised for use in the Union for official purposes shall be the official language for communication between one State and another State and between a State and the Union"
+  },
+  {
+   "k": "power",
+   "who": "State Government",
+   "what": "use Hindi for communication between States that agree on it",
+   "if": [
+    "two or more States agree on Hindi"
+   ],
+   "q": "if two or more States agree that the Hindi language should be the official language for communication between such States, that language may be used for such communication"
+  }
+ ],
+ "doubts": []
+}

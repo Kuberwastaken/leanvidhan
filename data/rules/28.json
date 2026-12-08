@@ -1,0 +1,27 @@
+{
+ "art": "28",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "The State",
+   "what": "provide religious instruction in an educational institution wholly maintained out of State funds",
+   "q": "No religious instruction shall be provided in any educational institution wholly maintained out of State funds."
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "the ban does not apply to a State-administered institution established under an endowment or trust requiring religious instruction",
+   "q": "Nothing in clause (1) shall apply to an educational institution which is administered by the State but has been established under any endowment or trust which requires that religious instruction shall be imparted in such institution."
+  },
+  {
+   "k": "immunity",
+   "who": "Everyone",
+   "what": "a person attending a recognised or aided institution cannot be required to take part in religious instruction or worship",
+   "unless": [
+    "the person or, for a minor, his guardian consents"
+   ],
+   "q": "No person attending any educational institution recognised by the State or receiving aid out of State funds shall be required to take part in any religious instruction that may be imparted in such institution or to attend any religious worship that may be conducted in such institution or in any premises attached thereto"
+  }
+ ],
+ "doubts": []
+}

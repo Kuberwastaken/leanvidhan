@@ -1,0 +1,34 @@
+{
+ "art": "151",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Comptroller and Auditor-General",
+   "to": "President",
+   "what": "submit reports on the Union's accounts to the President",
+   "q": "The reports of the Comptroller and Auditor- General of India relating to the accounts of the Union shall be submitted to the President"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "cause the Union accounts reports to be laid before each House of Parliament",
+   "q": "who shall cause them to be laid before each House of Parliament"
+  },
+  {
+   "k": "duty",
+   "who": "Comptroller and Auditor-General",
+   "to": "Governor",
+   "what": "submit reports on a State's accounts to the Governor",
+   "q": "The reports of the Comptroller and Auditor-General of India relating to the accounts of a State shall be submitted to the Governor of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "cause the State accounts reports to be laid before the State Legislature",
+   "q": "who shall cause them to be laid before the Legislature of the State"
+  }
+ ],
+ "doubts": []
+}

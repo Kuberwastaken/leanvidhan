@@ -1,0 +1,70 @@
+{
+ "art": "243T",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Municipality",
+   "to": "Scheduled Castes and Tribes",
+   "what": "reserve seats for the Scheduled Castes and Scheduled Tribes in proportion to their population",
+   "q": "Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes in every Municipality and the number of seats so reserved shall bear, as nearly as may be, the same proportion to the total number of seats to be filled by direct election in that Municipality as the population of the Scheduled Castes in the Municipal area or of the Scheduled Tribes in the Municipal area bears to the total population of that area"
+  },
+  {
+   "k": "power",
+   "who": "Municipality",
+   "what": "allot reserved seats by rotation to different constituencies",
+   "q": "such seats may be allotted by rotation to different constituencies in a Municipality"
+  },
+  {
+   "k": "limit",
+   "who": "Municipality",
+   "to": "Women and children",
+   "what": "reserve at least one-third of SC and ST seats for their women",
+   "num": [
+    0.3333,
+    "of seats reserved for SC and ST"
+   ],
+   "q": "Not less than one-third of the total number of seats reserved under clause (1) shall be reserved for women belonging to the Scheduled Castes or, as the case may be, the Scheduled Tribes"
+  },
+  {
+   "k": "limit",
+   "who": "Municipality",
+   "to": "Women and children",
+   "what": "reserve at least one-third of directly elected seats for women",
+   "num": [
+    0.3333,
+    "of directly elected seats"
+   ],
+   "q": "Not less than one-third (including the number of seats reserved for women belonging to the Scheduled Castes and the Scheduled Tribes) of the total number of seats to be filled by direct election in every Municipality shall be reserved for women"
+  },
+  {
+   "k": "power",
+   "who": "Municipality",
+   "what": "allot women's seats by rotation to different constituencies",
+   "q": "such seats may be allotted by rotation to different constituencies in a Municipality"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Scheduled Castes and Tribes",
+   "what": "reserve Chairperson offices for SC, ST and women as State law provides",
+   "q": "The offices of Chairpersons in the Municipalities shall be reserved for the Scheduled Castes, the Scheduled Tribes and women in such manner as the Legislature of a State may, by law, provide"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "SC and ST seat and Chairperson reservations lapse when article 334's period expires",
+   "unless": [
+    "reservation for women"
+   ],
+   "q": "The reservation of seats under clauses (1) and (2) and the reservation of offices of Chairpersons (other than the reservation for women) under clause (4) shall cease to have effect on the expiration of the period specified in article 334"
+  },
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "to": "Backward classes",
+   "what": "keep power to reserve seats and Chairperson offices for backward classes",
+   "q": "Nothing in this Part shall prevent the Legislature of a State from making any provision for reservation of seats in any Municipality or offices of Chairpersons in the Municipalities in favour of backward class of citizens"
+  }
+ ],
+ "doubts": []
+}

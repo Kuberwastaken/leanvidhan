@@ -1,0 +1,76 @@
+{
+ "art": "243S",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "constitute Wards Committees in a Municipality of three lakh population or more",
+   "if": [
+    "Municipality population three lakhs or more"
+   ],
+   "num": [
+    300000,
+    "population"
+   ],
+   "q": "There shall be constituted Wards Committees, consisting of one or more wards, within the territorial area of a Municipality having a population of three lakhs or more"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "make law on a Wards Committee's composition, area and filling of seats",
+   "q": "The Legislature of a State may, by law, make provision with respect"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "make provision on the composition and territorial area of a Wards Committee",
+   "q": "the composition and the territorial area of a Wards Committee"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "make provision on the manner of filling seats in a Wards Committee",
+   "q": "the manner in which the seats in a Wards Committee shall be filled"
+  },
+  {
+   "k": "effect",
+   "who": "Municipality",
+   "what": "a member representing a ward in the area of a Wards Committee is a member of it",
+   "q": "A member of a Municipality representing a ward within the territorial area of the Wards Committee shall be a member of that Committee"
+  },
+  {
+   "k": "procedure",
+   "who": "Municipality",
+   "what": "fix who chairs a Wards Committee, by number of wards",
+   "q": "Where a Wards Committee consists of"
+  },
+  {
+   "k": "procedure",
+   "who": "Municipality",
+   "what": "make the sole ward's member Chairperson of a one-ward Committee",
+   "q": "one ward, the member representing that ward in the Municipality"
+  },
+  {
+   "k": "procedure",
+   "who": "Municipality",
+   "what": "make one member elected by the Committee Chairperson of a multi-ward Committee",
+   "q": "two or more wards, one of the members representing such wards in the Municipality elected by the members of the Wards Committee"
+  },
+  {
+   "k": "effect",
+   "who": "Municipality",
+   "what": "those persons are the Chairperson of that Committee",
+   "q": "shall be the Chairperson of that Committee"
+  },
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "keep power to constitute Committees in addition to Wards Committees",
+   "q": "Nothing in this article shall be deemed to prevent the Legislature of a State from making any provision for the constitution of Committees in addition to the Wards Committees"
+  }
+ ],
+ "doubts": []
+}

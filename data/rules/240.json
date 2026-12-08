@@ -1,0 +1,67 @@
+{
+ "art": "240",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union territory administrator",
+   "what": "make regulations for the peace, progress and good government of listed Union territories",
+   "q": "The President may make regulations for the peace, progress and good government of the Union territory of"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "list the Andaman and Nicobar Islands as a territory",
+   "q": "the Andaman and Nicobar Islands"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "list Lakshadweep as a territory",
+   "q": "Lakshadweep"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "list Dadra and Nagar Haveli and Daman and Diu as a territory",
+   "q": "Dadra and Nagar Haveli and Daman and Diu"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "list Puducherry as a territory",
+   "q": "Puducherry"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "what": "make regulations for Puducherry once its Legislature has first met",
+   "if": [
+    "a body is created under article 239A as Legislature for Puducherry"
+   ],
+   "q": "the President shall not make any regulation for the peace, progress and good government of that Union territory with effect from the date appointed for the first meeting of the Legislature"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make regulations for Puducherry while its Legislature is dissolved or suspended",
+   "if": [
+    "Puducherry Legislature dissolved or its functioning suspended under a 239A(1) law"
+   ],
+   "q": "the President may, during the period of such dissolution or suspension, make regulations for the peace, progress and good government of that Union territory"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "repeal or amend Acts of Parliament or other laws applicable to the territory by regulation",
+   "q": "Any regulation so made may repeal or amend any Act made by Parliament or any other law, which is for the time being applicable to the Union territory"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "a promulgated regulation has the force of an Act of Parliament",
+   "q": "when promulgated by the President, shall have the same force and effect as an Act of Parliament which applies to that territory"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,46 @@
+{
+ "art": "183",
+ "rules": [
+  {
+   "k": "definition",
+   "what": "these rules cover a member holding office as Chairman or Deputy Chairman of a Legislative Council",
+   "q": "A member holding office as Chairman or Deputy Chairman of a Legislative Council"
+  },
+  {
+   "k": "duty",
+   "who": "Chairman",
+   "what": "vacate office on ceasing to be a member of the Council",
+   "if": [
+    "he ceases to be a member of the Council"
+   ],
+   "q": "shall vacate his office if he ceases to be a member of the Council"
+  },
+  {
+   "k": "power",
+   "who": "Chairman",
+   "what": "resign office by writing to the Deputy Chairman, or the Deputy Chairman to the Chairman",
+   "q": "may at any time by writing under his hand addressed, if such member is the Chairman, to the Deputy Chairman, and if such member is the Deputy Chairman, to the Chairman, resign his office"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Council",
+   "what": "remove the Chairman or Deputy Chairman by resolution of a majority of all members",
+   "num": [
+    0.5,
+    "of all the then members, more than"
+   ],
+   "q": "may be removed from his office by a resolution of the Council passed by a majority of all the then members of the Council"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Council",
+   "what": "give at least fourteen days' notice before moving a removal resolution",
+   "num": [
+    14,
+    "days' notice"
+   ],
+   "q": "no resolution for the purpose of clause (c) shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution"
+  }
+ ],
+ "doubts": []
+}

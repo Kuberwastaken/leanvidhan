@@ -1,0 +1,75 @@
+{
+ "art": "198",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Legislative Assembly",
+   "what": "introduce a Money Bill in a Legislative Council",
+   "q": "A Money Bill shall not be introduced in a Legislative Council"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "transmit a Money Bill it has passed to the Council for recommendations",
+   "q": "After a Money Bill has been passed by the Legislative Assembly of a State having a Legislative Council, it shall be transmitted to the Legislative Council for its recommendations"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Council",
+   "to": "Legislative Assembly",
+   "what": "return the Money Bill to the Assembly with recommendations within fourteen days",
+   "num": [
+    14,
+    "days"
+   ],
+   "q": "the Legislative Council shall within a period of fourteen days from the date of its receipt of the Bill return the Bill to the Legislative Assembly with its recommendations"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "accept or reject all or any of the Council's recommendations",
+   "q": "the Legislative Assembly may thereupon either accept or reject all or any of the recommendations of the Legislative Council"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "what": "if the Assembly accepts any recommendation, the Bill is deemed passed with those amendments",
+   "if": [
+    "the Assembly accepts any of the Council's recommendations"
+   ],
+   "q": "If the Legislative Assembly accepts any of the recommendations of the Legislative Council, the Money Bill shall be deemed to have been passed by both Houses with the amendments recommended by the Legislative Council and accepted by the Legislative Assembly"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: the Assembly accepts none of the Council's recommendations",
+   "q": "If the Legislative Assembly does not accept any of the recommendations of the Legislative Council"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "what": "the Bill is deemed passed in the form the Assembly passed it, without the Council's amendments",
+   "if": [
+    "the Assembly accepts none of the recommendations"
+   ],
+   "q": "recommendations of the Legislative Council, the Money Bill shall be deemed to have been passed by both Houses in the form in which it was passed by the Legislative Assembly without any of the amendments recommended by the Legislative Council"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "what": "a Money Bill not returned within fourteen days is deemed passed in the Assembly's form",
+   "if": [
+    "the Council does not return the Bill within fourteen days"
+   ],
+   "num": [
+    14,
+    "days"
+   ],
+   "q": "If a Money Bill passed by the Legislative Assembly and transmitted to the Legislative Council for its recommendations is not returned to the Legislative Assembly within the said period of fourteen days, it shall be deemed to have been passed by both Houses at the expiration of the said period in the form in which it was passed by the Legislative Assembly"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,25 @@
+{
+ "art": "4",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "to": "Parliament",
+   "what": "include amendments to First and Fourth Schedules in laws under articles 2 and 3",
+   "q": "shall contain such provisions for the amendment of the First Schedule and the Fourth Schedule as may be necessary to give effect to the provisions of the law"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "include supplemental, incidental and consequential provisions, including representation",
+   "q": "may also contain such supplemental, incidental and consequential provisions (including provisions as to representation in Parliament and in the Legislature or Legislatures of the State or States affected by such law) as Parliament may deem necessary."
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "such a law is not an amendment of the Constitution under article 368",
+   "q": "No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368."
+  }
+ ],
+ "doubts": []
+}

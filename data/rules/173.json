@@ -1,0 +1,46 @@
+{
+ "art": "173",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be a citizen of India to be chosen to a State Legislature seat",
+   "q": "A person shall not be qualified to be chosen to fill a seat in the Legislature of a State unless he"
+  },
+  {
+   "k": "duty",
+   "who": "Members of State Legislatures",
+   "to": "Election Commission",
+   "what": "make and subscribe the Third Schedule oath or affirmation before a person the Election Commission authorises",
+   "q": "makes and subscribes before some person authorised in that behalf by the Election Commission an oath or affirmation according to the form set out for the purpose in the Third Schedule"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be at least twenty-five years of age for a Legislative Assembly seat",
+   "num": [
+    25,
+    "years of age"
+   ],
+   "q": "is, in the case of a seat in the Legislative Assembly, not less than twenty-five years of age"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be at least thirty years of age for a Legislative Council seat",
+   "num": [
+    30,
+    "years of age"
+   ],
+   "q": "in the case of a seat in the Legislative Council, not less than thirty years of age"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "to": "Parliament",
+   "what": "hold other qualifications Parliament prescribes by law",
+   "q": "possesses such other qualifications as may be prescribed in that behalf by or under any law made by Parliament"
+  }
+ ],
+ "doubts": []
+}

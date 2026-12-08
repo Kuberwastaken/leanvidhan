@@ -1,0 +1,51 @@
+{
+ "art": "39",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "direct policy towards securing the objectives listed below",
+   "q": "The State shall, in particular, direct its policy towards securing-"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "secure an adequate means of livelihood to citizens, men and women equally",
+   "q": "that the citizens, men and women equally, have the right to an adequate means of livelihood;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "secure distribution of the community's material resources to best serve the common good",
+   "q": "that the ownership and control of the material resources of the community are so distributed as best to subserve the common good;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "prevent the economic system from concentrating wealth and means of production",
+   "q": "that the operation of the economic system does not result in the concentration of wealth and means of production to the common detriment;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Workers",
+   "what": "secure equal pay for equal work for men and women",
+   "q": "that there is equal pay for equal work for both men and women;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Workers",
+   "what": "secure that workers' health and children's tender age are not abused and citizens are not forced into unsuited avocations",
+   "q": "that the health and strength of workers, men and women, and the tender age of children are not abused and that citizens are not forced by economic necessity to enter avocations unsuited to their age or strength;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Women and children",
+   "what": "secure children's healthy development and protection from exploitation and abandonment",
+   "q": "that children are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity and that childhood and youth are protected against exploitation and against moral and material abandonment."
+  }
+ ],
+ "doubts": []
+}

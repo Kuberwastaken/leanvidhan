@@ -1,0 +1,84 @@
+{
+ "art": "243ZJ",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "provide by law the number of directors on a society's board",
+   "q": "The board shall consist of such number of directors as may be provided by the Legislature of a State, by law"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "keep the number of directors at no more than twenty-one",
+   "num": [
+    21,
+    "directors"
+   ],
+   "q": "the maximum number of directors of a co-operative society shall not exceed twenty-one"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "reserve one board seat for SC or ST and two for women in individual-member societies",
+   "num": [
+    1,
+    "seat for SC or ST and 2 seats for women"
+   ],
+   "q": "the Legislature of a State shall, by law, provide for the reservation of one seat for the Scheduled Castes or the Scheduled Tribes and two seats for women on board of every co-operative society consisting of individuals as members and having members from such class of category of persons"
+  },
+  {
+   "k": "limit",
+   "who": "Co-operative society",
+   "what": "fix elected members' and office bearers' term at five years from election, conterminous with the board",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "The term of office of elected members of the board and its office bearers shall be five years from the date of election and the term of office bearers shall be conterminous with the term of the board"
+  },
+  {
+   "k": "power",
+   "who": "Co-operative society",
+   "what": "fill a casual vacancy by nomination from the same class of members",
+   "if": [
+    "term of office of the board is less than half of its original term"
+   ],
+   "q": "the board may fill a casual vacancy on the board by nomination out of the same class of members in respect of which the casual vacancy has arisen"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "provide by law for co-opting persons with banking, management, finance or other experience to the board",
+   "q": "The Legislature of a State shall, by law, make provisions for co- option of persons to be members of the board having experience in the field of banking, management, finance or specialisation in any other field relating to the objects and activities undertaken by the co-operative society, as members of the board of such society"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "keep co-opted members to no more than two, additional to the twenty-one directors",
+   "num": [
+    2,
+    "co-opted members"
+   ],
+   "q": "the number of such co-opted members shall not exceed two in addition to twenty-one directors specified in the first proviso to clause (1)"
+  },
+  {
+   "k": "ban",
+   "who": "Co-operative society",
+   "what": "give co-opted members a vote in society elections or eligibility as office bearers",
+   "q": "such co-opted members shall not have the right to vote in any election of the co-operative society in their capacity as such member or to be eligible to be elected as office bearers of the board"
+  },
+  {
+   "k": "effect",
+   "who": "Co-operative society",
+   "what": "make functional directors board members, excluded from the count of directors",
+   "q": "the functional directors of a co-operative society shall also be the members of the board and such members shall be excluded for the purpose of counting the total number of directors specified in the first proviso to clause (1)"
+  }
+ ],
+ "doubts": []
+}

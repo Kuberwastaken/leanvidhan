@@ -1,0 +1,64 @@
+{
+ "art": "330",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "what": "reserve seats in the House of the People for the groups listed",
+   "q": "Seats shall be reserved in the House of the People for",
+   "to": "Scheduled Castes and Tribes"
+  },
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "to": "Scheduled Castes and Tribes",
+   "what": "seats reserved for the Scheduled Castes",
+   "q": "the Scheduled Castes"
+  },
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "to": "Scheduled Castes and Tribes",
+   "what": "seats reserved for Scheduled Tribes except those in the autonomous districts of Assam",
+   "q": "the Scheduled Tribes except the Scheduled Tribes in the autonomous districts of Assam"
+  },
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "to": "Scheduled Castes and Tribes",
+   "what": "seats reserved for Scheduled Tribes in the autonomous districts of Assam",
+   "q": "(c) the Scheduled Tribes in the autonomous districts of Assam"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "to": "Scheduled Castes and Tribes",
+   "what": "reserved seats in a State or Union territory match the Scheduled population's share as nearly as may be",
+   "q": "The number of seats reserved in any State or Union territory for the Scheduled Castes or the Scheduled Tribes under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats allotted to that State or Union territory in the House of the People as the population of the Scheduled Castes in the State or Union territory or of the Scheduled Tribes in the State or Union territory or part of the State or Union territory, as the case may be, in respect of which seats are so reserved, bears to the total population of the State or Union territory"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "to": "Scheduled Castes and Tribes",
+   "what": "Assam autonomous districts' Scheduled Tribe seats are at least in proportion to their population",
+   "unless": [
+    "clause (2) provides otherwise"
+   ],
+   "q": "the number of seats reserved in the House of the People for the Scheduled Tribes in the autonomous districts of Assam shall bear to the total number of seats allotted to that State a proportion not less than the population of the Scheduled Tribes in the said autonomous districts bears to the total population of the State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "population means population at the last preceding census whose relevant figures have been published",
+   "q": "the expression \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "until figures of the first census after 2026 are published, the last published census means the 2001 census",
+   "when": "until the first census after 2026 is published",
+   "q": "the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census"
+  }
+ ],
+ "doubts": []
+}

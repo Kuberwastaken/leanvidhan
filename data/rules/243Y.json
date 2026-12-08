@@ -1,0 +1,62 @@
+{
+ "art": "243Y",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "review Municipal finances and recommend to the Governor, as under article 243I",
+   "q": "The Finance Commission constituted under article 243I shall also review the financial position of the Municipalities and make recommendations to the Governor as to"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for sharing State tax proceeds between State and Municipalities",
+   "q": "the principles which should govern"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for dividing net tax proceeds between the State and Municipalities and among Municipal levels",
+   "q": "the distribution between the State and the Municipalities of the net proceeds of the taxes, duties, tolls and fees leviable by the State, which may be divided between them under this Part and the allocation between the Municipalities at all levels of their respective shares of such proceeds"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for deciding taxes assigned to or appropriated by Municipalities",
+   "q": "the determination of the taxes, duties, tolls and fees which may be assigned to, or appropriated by, the Municipalities"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for grants-in-aid to Municipalities from the Consolidated Fund",
+   "q": "the grants-in-aid to the Municipalities from the Consolidated Fund of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend measures to improve Municipal finances",
+   "q": "the measures needed to improve the financial position of the Municipalities"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend on other matters the Governor refers for sound Municipal finance",
+   "q": "any other matter referred to the Finance Commission by the Governor in the interests of sound finance of the Municipalities"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "lay every Commission recommendation with an action-taken memorandum before the Legislature",
+   "q": "The Governor shall cause every recommendation made by the Commission under this article together with an explanatory memorandum as to the action taken thereon to be laid before the Legislature of the State"
+  }
+ ],
+ "doubts": []
+}

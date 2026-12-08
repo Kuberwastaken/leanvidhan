@@ -1,0 +1,34 @@
+{
+ "art": "177",
+ "rules": [
+  {
+   "k": "right",
+   "who": "State Ministers",
+   "to": "State Legislature",
+   "what": "speak and take part in the proceedings of the Assembly and, where there is one, the Council",
+   "q": "Every Minister and the Advocate-General for a State shall have the right to speak in, and otherwise to take part in the proceedings of, the Legislative Assembly of the State or, in the case of a State having a Legislative Council, both Houses"
+  },
+  {
+   "k": "right",
+   "who": "Advocate-General",
+   "to": "State Legislature",
+   "what": "speak and take part in proceedings of the Legislature as State Ministers may",
+   "q": "and the Advocate-General for a State shall have the right to speak in"
+  },
+  {
+   "k": "right",
+   "who": "State Ministers",
+   "to": "State Legislature",
+   "what": "speak and take part in any committee of the Legislature of which named a member",
+   "q": "and to speak in, and otherwise to take part in the proceedings of, any committee of the Legislature of which he may be named a member"
+  },
+  {
+   "k": "ban",
+   "who": "State Ministers",
+   "to": "State Legislature",
+   "what": "vote by virtue of this article",
+   "q": "but shall not, by virtue of this article, be entitled to vote"
+  }
+ ],
+ "doubts": []
+}

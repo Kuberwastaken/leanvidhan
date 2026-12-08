@@ -1,0 +1,127 @@
+{
+ "art": "217",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Judges",
+   "what": "appoint each High Court Judge by warrant on the Commission's and Governor's recommendation",
+   "q": "Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and the Governor of the State"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Judges",
+   "what": "for a non-Chief Justice appointment, act also on the recommendation of the Chief Justice of the High Court",
+   "q": "and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court"
+  },
+  {
+   "k": "limit",
+   "who": "Judges",
+   "what": "a High Court Judge holds office until sixty-two, or as article 224 provides for additional or acting Judges",
+   "num": [
+    62,
+    "years of age"
+   ],
+   "q": "shall hold office, in the case of an additional or acting Judge, as provided in article 224, and in any other case, until he attains the age of sixty-two years"
+  },
+  {
+   "k": "override",
+   "who": "Judges",
+   "what": "the term of office is subject to the provisos on resignation, removal and vacation",
+   "q": "Provided that"
+  },
+  {
+   "k": "power",
+   "who": "Judges",
+   "to": "President",
+   "what": "resign office by writing addressed to the President",
+   "q": "a Judge may, by writing under his hand addressed to the President, resign his office"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Judges",
+   "what": "remove a Judge from office",
+   "q": "a Judge may be removed from his office by the President in the"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "to": "Judges",
+   "what": "removal follows the manner in article 124(4) for a Supreme Court Judge",
+   "q": "manner provided in clause (4) of article 124 for the removal of a Judge of the Supreme Court"
+  },
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "office is vacated on appointment as a Supreme Court Judge or transfer to another High Court by the President",
+   "q": "the office of a Judge shall be vacated by his being appointed by the President to be a Judge of the Supreme Court or by his being transferred by the President to any other High Court within the territory of India"
+  },
+  {
+   "k": "definition",
+   "what": "the periods of ten years are computed as the Explanation provides",
+   "q": "Explanation.-For the purposes of this clause"
+  },
+  {
+   "k": "qualification",
+   "who": "Judges",
+   "what": "be a citizen of India to be appointed a High Court Judge",
+   "q": "A person shall not be qualified for appointment as a Judge of a High Court unless he is a citizen of India"
+  },
+  {
+   "k": "qualification",
+   "who": "Judges",
+   "what": "have held judicial office in India for at least ten years",
+   "num": [
+    10,
+    "years"
+   ],
+   "q": "has for at least ten years held a judicial office in the territory of India"
+  },
+  {
+   "k": "qualification",
+   "who": "Judges",
+   "what": "or have been a High Court advocate for at least ten years",
+   "num": [
+    10,
+    "years"
+   ],
+   "q": "has for at least ten years been an advocate of a High Court or of two or more such Courts in succession"
+  },
+  {
+   "k": "definition",
+   "what": "judicial office service includes later years as advocate, tribunal member or a post needing legal knowledge",
+   "q": "in computing the period during which a person has held judicial office in the territory of India, there shall be included any period, after he has held any judicial office, during which the person has been an advocate of a High Court or has held the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law"
+  },
+  {
+   "k": "definition",
+   "what": "advocate service includes years as judicial officer, tribunal member or a post needing legal knowledge after enrolling",
+   "q": "in computing the period during which a person has been an advocate of a High Court, there shall be included any period during which the person has held judicial office or the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law after he became an advocate"
+  },
+  {
+   "k": "definition",
+   "what": "the periods count also time before the Constitution as judicial officer or advocate in pre-1947 India",
+   "q": "in computing the period during which a person has held judicial office in the territory of India or been an advocate of a High Court, there shall be included any period before the commencement of this"
+  },
+  {
+   "k": "definition",
+   "what": "the pre-commencement service counts in any area within India as defined by the Government of India Act, 1935 before 15 August 1947",
+   "q": "Constitution during which he has held judicial office in any area which was comprised before the fifteenth day of August, 1947, within India as defined by the Government of India Act, 1935, or has been an advocate of any High Court in any such area, as the case may be"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Chief Justice of India",
+   "what": "decide any question on a High Court Judge's age after consulting the Chief Justice of India",
+   "q": "If any question arises as to the age of a Judge of a High Court, the question shall be decided by the President after consultation with the Chief Justice of India"
+  },
+  {
+   "k": "immunity",
+   "who": "President",
+   "what": "his decision on the age question is final",
+   "q": "the decision of the President shall be final"
+  }
+ ],
+ "doubts": []
+}

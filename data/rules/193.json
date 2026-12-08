@@ -1,0 +1,26 @@
+{
+ "art": "193",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Members of State Legislatures",
+   "to": "The State",
+   "what": "pay a penalty of five hundred rupees for each day of sitting or voting while barred",
+   "if": [
+    "he sits or votes before taking the oath under article 188, or knowing he is unqualified, disqualified or prohibited by law"
+   ],
+   "num": [
+    500,
+    "rupees per day"
+   ],
+   "q": "he shall be liable in respect of each day on which he so sits or votes to a penalty of five hundred rupees to be recovered as a debt due to the State"
+  },
+  {
+   "k": "ban",
+   "who": "Members of State Legislatures",
+   "what": "sit or vote before complying with article 188, or knowing he is unqualified, disqualified or prohibited by law",
+   "q": "If a person sits or votes as a member of the Legislative Assembly or the Legislative Council of a State before he has complied with the requirements of article 188, or when he knows that he is not qualified or that he is disqualified for membership thereof, or that he is prohibited from so doing by the provisions of any law made by Parliament or the Legislature of the State"
+  }
+ ],
+ "doubts": []
+}

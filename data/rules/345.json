@@ -1,0 +1,19 @@
+{
+ "art": "345",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "adopt by law any State language or Hindi for the State's official purposes, subject to articles 346 and 347",
+   "q": "Subject to the provisions of articles 346 and 347, the Legislature of a State may by law adopt any one or more of the languages in use in the State or Hindi as the language or languages to be used for all or any of the official purposes of that State"
+  },
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "English continues for the State's official purposes until the State Legislature provides otherwise",
+   "when": "until the State Legislature provides otherwise by law",
+   "q": "until the Legislature of the State otherwise provides by law, the English language shall continue to be used for those official purposes within the State for which it was being used immediately before the commencement of this Constitution"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,62 @@
+{
+ "art": "371J",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Governor",
+   "what": "provide by order for special responsibility of the Governor of Karnataka",
+   "q": "The President may, by order made with respect to the State of Karnataka, provide for any special responsibility of the Governor for-"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "set up a separate development board for Hyderabad-Karnataka region with an annual report to the Assembly",
+   "when": "a report each year",
+   "q": "establishment of a separate development board for Hyderabad- Karnataka region with the provision that a report on the working of the board will be placed each year before the State Legislative Assembly"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Government",
+   "what": "allocate development funds equitably over the region, subject to State needs",
+   "q": "equitable allocation of funds for developmental expenditure over the said region, subject to the requirements of the State as a whole"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Government",
+   "what": "secure equitable opportunities in employment, education and training for the region's people",
+   "q": "equitable opportunities and facilities for the people belonging to the said region, in matters of public employment, education and vocational training, subject to the requirements of the State as a whole"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "provide by order for reservation of seats and posts for the region",
+   "q": "An order made under sub- clause (c) of clause (1) may provide for-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "reserve a proportion of seats in educational and vocational training institutions for students of the region by birth or domicile",
+   "q": "reservation of a proportion of seats educational and vocational training institutions in the Hyderabad-Karnataka region for students who belong to that region by birth or by domicile"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "identify posts and reserve a proportion for persons of the region by birth or domicile",
+   "q": "identification of posts or classes of posts under the State Government and in any body or organisation under the control of the State Government in the Hyderabad-Karnataka region and reservation of a proportion of such posts for persons who belong to that region by birth or by domicile and for appointment thereto by direct recruitment or by promotion or in any other manner as may be specified in the order"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "grammar",
+   "q": "reservation of a proportion of seats educational and vocational training institutions in the Hyderabad-Karnataka region",
+   "why": "The phrase has no preposition between 'seats' and 'educational and vocational training institutions', so it does not parse as written."
+  }
+ ]
+}

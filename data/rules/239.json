@@ -1,0 +1,37 @@
+{
+ "art": "239",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "administer every Union territory through an administrator he appoints",
+   "unless": [
+    "Parliament provides otherwise by law"
+   ],
+   "q": "every Union territory shall be administered by the President acting, to such extent as he thinks fit, through an administrator to be appointed by him with such designation as he may specify"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "provide otherwise by law for administration of Union territories",
+   "q": "Save as otherwise provided by Parliament by law"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union territory administrator",
+   "what": "appoint a State Governor as administrator of an adjoining Union territory",
+   "q": "Notwithstanding anything contained in Part VI, the President may appoint the Governor of a State as the administrator of an adjoining Union territory"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "act independently of his Council of Ministers as administrator",
+   "if": [
+    "appointed administrator of a Union territory"
+   ],
+   "q": "he shall exercise his functions as such administrator independently of his Council of Ministers"
+  }
+ ],
+ "doubts": []
+}

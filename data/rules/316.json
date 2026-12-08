@@ -1,0 +1,81 @@
+{
+ "art": "316",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "appoint the Chairman and members of the Union or a Joint Commission",
+   "q": "The Chairman and other members of a Public Service Commission shall be appointed, in the case of the Union Commission or a Joint Commission, by the President"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "appoint the Chairman and members of a State Commission",
+   "q": "and in the case of a State Commission, by the Governor of the State"
+  },
+  {
+   "k": "qualification",
+   "who": "Public Service Commission",
+   "what": "at least one-half of the members must have held office ten years under the Government of India or a State",
+   "if": [
+    "as nearly as may be one-half of the members"
+   ],
+   "num": [
+    10,
+    "years of office"
+   ],
+   "q": "as nearly as may be one-half of the members of every Public Service Commission shall be persons who at the dates of their respective appointments have held office for at least ten years either under the Government of India or under the Government of a State"
+  },
+  {
+   "k": "effect",
+   "who": "Public Service Commission",
+   "what": "service under the Crown in India or an Indian State before commencement counts towards the ten years",
+   "q": "in computing the said period of ten years any period before the commencement of this Constitution during which a person has held office under the Crown in India or under the Government of an Indian State shall be included"
+  },
+  {
+   "k": "duty",
+   "who": "Public Service Commission",
+   "what": "another member acts as Chairman during a vacancy or absence, as the President or Governor appoints",
+   "if": [
+    "the Chairman's office is vacant or he is unable to perform his duties"
+   ],
+   "q": "If the office of the Chairman of the Commission becomes vacant or if any such Chairman is by reason of absence or for any other reason unable to perform the duties of his office, those duties shall, until some person appointed under clause (1) to the vacant office has entered on the duties thereof or, as the case may be, until the Chairman has resumed his duties, be performed by such one of the other members of the Commission as the President, in the case of the Union Commission or a Joint Commission, and the Governor of the State in the case of a State Commission, may appoint for the purpose"
+  },
+  {
+   "k": "limit",
+   "who": "Public Service Commission",
+   "what": "a member's term is six years, or until age 65 (Union) or 62 (State or Joint), whichever is earlier",
+   "num": [
+    6,
+    "years, or age 65 (Union), 62 (State or Joint)"
+   ],
+   "q": "A member of a Public Service Commission shall hold office for a term of six years from the date on which he enters upon his office or until he attains, in the case of the Union Commission, the age of sixty-five years, and in the case of a State Commission or a Joint Commission, the age of sixty-two years, whichever is earlier"
+  },
+  {
+   "k": "effect",
+   "who": "Public Service Commission",
+   "what": "the following provisos limit the term clause",
+   "q": "Provided that- (a) a member of a Public Service Commission may, by writing"
+  },
+  {
+   "k": "power",
+   "who": "Public Service Commission",
+   "what": "a member may resign by writing to the President or Governor",
+   "q": "a member of a Public Service Commission may, by writing under his hand addressed, in the case of the Union Commission or a Joint Commission, to the President, and in the case of a State Commission, to the Governor of the State, resign his office"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "remove a member only in the manner of article 317(1) or (3)",
+   "q": "a member of a Public Service Commission may be removed from his office in the manner provided in clause (1) or clause (3) of article 317"
+  },
+  {
+   "k": "ban",
+   "who": "Public Service Commission",
+   "what": "a member whose term has expired is ineligible for re-appointment to that office",
+   "when": "on expiry of term",
+   "q": "A person who holds office as a member of a Public Service Commission shall, on the expiration of his term of office, be ineligible for re-appointment to that office"
+  }
+ ],
+ "doubts": []
+}

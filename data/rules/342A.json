@@ -1,0 +1,55 @@
+{
+ "art": "342A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make a public notification for any State or Union territory, after consulting the Governor for a State",
+   "if": [
+    "the notification is for a State, after consulting the Governor"
+   ],
+   "q": "The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Backward classes",
+   "what": "specify by public notification the backward classes in the Central List for a State or Union territory",
+   "q": "specify the socially and educationally backward classes in the Central List which shall for the purposes of the Central Government be deemed to be socially and educationally backward classes in relation to that State or Union territory, as the case may be"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Backward classes",
+   "what": "include in or exclude from the Central List of backward classes by law",
+   "q": "Parliament may by law include in or exclude from the Central List of socially and educationally backward classes specified in a notification issued under clause (1) any socially and educationally backward class"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "to": "Backward classes",
+   "what": "vary a backward classes notification by a later notification",
+   "q": "but save as aforesaid a notification issued under the said clause shall not be varied by any subsequent notification"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Central List means the list of backward classes prepared and maintained by and for the Central Government",
+   "q": "the expression \"Central List\" means the list of socially and educationally backward classes prepared and maintained by and for the Central Government"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Backward classes",
+   "what": "prepare and maintain by law its own list of backward classes, which may differ from the Central List",
+   "q": "every State or Union territory may, by law, prepare and maintain, for its own purposes, a list of socially and educationally backward classes, entries in which may be different from the Central List"
+  },
+  {
+   "k": "override",
+   "who": "State Legislature",
+   "what": "State lists apply notwithstanding clauses (1) and (2)",
+   "q": "Notwithstanding any contained in clauses (1) and (2)"
+  }
+ ],
+ "doubts": []
+}

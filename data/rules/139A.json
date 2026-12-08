@@ -1,0 +1,41 @@
+{
+ "art": "139A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "to": "High Court",
+   "what": "withdraw similar cases from High Courts and dispose of them itself",
+   "if": [
+    "cases with the same or substantially the same questions of law pending before the Supreme Court and High Courts, or before two or more High Courts",
+    "Supreme Court satisfied, on its own motion or on application by the Attorney-General or a party, that the questions are substantial and of general importance"
+   ],
+   "q": "Where cases involving the same or substantially the same questions of law are pending before the Supreme Court and one or more High Courts or before two or more High Courts and the Supreme Court is satisfied on its own motion or on an application made by the Attorney-General of India or by a party to any such case that such questions are substantial questions of general importance, the Supreme Court may withdraw the case or cases pending before the High Court or the High Courts and dispose of all the cases itself"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "to": "High Court",
+   "what": "return a withdrawn case to the High Court with a copy of its judgment on the questions",
+   "q": "the Supreme Court may after determining the said questions of law return any case so withdrawn together with a copy of its judgment on such questions to the High Court from which the case has been withdrawn"
+  },
+  {
+   "k": "duty",
+   "who": "High Court",
+   "to": "Supreme Court",
+   "what": "dispose of the returned case in conformity with the Supreme Court's judgment",
+   "q": "the High Court shall on receipt thereof, proceed to dispose of the case in conformity with such judgment"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "to": "High Court",
+   "what": "transfer any case, appeal or proceeding from one High Court to another",
+   "if": [
+    "the Supreme Court deems it expedient for the ends of justice"
+   ],
+   "q": "The Supreme Court may, if it deems it expedient so to do for the ends of justice, transfer any case, appeal or other proceedings pending before any High Court to any other High Court"
+  }
+ ],
+ "doubts": []
+}

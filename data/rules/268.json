@@ -1,0 +1,55 @@
+{
+ "art": "268",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "levy the stamp duties mentioned in the Union List",
+   "q": "Such stamp duties as are mentioned in the Union List shall be levied by the Government of India but shall be collected-"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "collect such duties itself where leviable within a Union territory",
+   "if": [
+    "the duty is leviable within a Union territory"
+   ],
+   "q": "in the case where such duties are leviable within any Union"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "collect such duties itself where leviable within a Union territory",
+   "if": [
+    "the duty is leviable within a Union territory"
+   ],
+   "q": "territory, by the Government of India, and"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "collect such duties in other cases within the States where they are leviable",
+   "q": "in other cases, by the States within which such duties are"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "collect such duties in other cases within the States where they are leviable",
+   "q": "respectively leviable"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the proceeds of such duty within a State are not part of the Consolidated Fund of India",
+   "q": "The proceeds in any financial year of any such duty leviable within any State shall not form part of the Consolidated Fund of India, but shall be"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "assign those proceeds to that State",
+   "q": "assigned to that State"
+  }
+ ],
+ "doubts": []
+}

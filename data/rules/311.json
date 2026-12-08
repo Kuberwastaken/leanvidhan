@@ -1,0 +1,71 @@
+{
+ "art": "311",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Public servants",
+   "what": "not to be dismissed or removed by an authority subordinate to the one that appointed him",
+   "q": "No person who is a member of a civil service of the Union or an all-India service or a civil service of a State or holds a civil post under the Union or a State shall be dismissed or removed by an authority subordinate to that by which he was appointed"
+  },
+  {
+   "k": "right",
+   "who": "Public servants",
+   "what": "not be dismissed, removed or reduced in rank without inquiry and hearing",
+   "unless": [
+    "conviction on a criminal charge",
+    "inquiry not reasonably practicable",
+    "security of the State"
+   ],
+   "q": "No such person as aforesaid shall be dismissed or removed or reduced in rank except after an inquiry in which he has been informed of the charges against him and given a reasonable opportunity of being heard in respect of those charges"
+  },
+  {
+   "k": "power",
+   "who": "Public servants",
+   "what": "penalty may be imposed on the inquiry evidence without hearing the person on the proposed penalty",
+   "q": "where it is proposed after such inquiry, to impose upon him any such penalty, such penalty may be imposed on the basis of the evidence adduced during such inquiry and it shall not be necessary to give such person any opportunity of making representation on the penalty proposed"
+  },
+  {
+   "k": "override",
+   "who": "Public servants",
+   "what": "the inquiry requirement of clause (2) does not apply in the three cases below",
+   "q": "this clause shall not apply"
+  },
+  {
+   "k": "override",
+   "who": "Public servants",
+   "what": "no inquiry where dismissal, removal or reduction is for conduct leading to a criminal conviction",
+   "if": [
+    "the ground is conduct that led to conviction on a criminal charge"
+   ],
+   "q": "where a person is dismissed or removed or reduced in rank on the ground of conduct which has led to his conviction on a criminal charge"
+  },
+  {
+   "k": "override",
+   "who": "Public servants",
+   "what": "no inquiry where the authority records in writing that it is not reasonably practicable to hold it",
+   "if": [
+    "the authority is satisfied and records in writing that an inquiry is not reasonably practicable"
+   ],
+   "q": "where the authority empowered to dismiss or remove a person or to reduce him in rank is satisfied that for some reason, to be recorded by that authority in writing, it is not reasonably practicable to hold such inquiry"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "no inquiry where the President or Governor is satisfied that, in the security of the State, it is not expedient",
+   "if": [
+    "the President or Governor is satisfied that holding it is not expedient in the interest of the security of the State"
+   ],
+   "q": "where the President or the Governor, as the case may be, is satisfied that in the interest of the security of the State it is not expedient to hold such inquiry"
+  },
+  {
+   "k": "power",
+   "who": "Public servants",
+   "what": "the dismissing authority's decision on whether an inquiry is reasonably practicable is final",
+   "if": [
+    "a question arises whether it is reasonably practicable to hold the inquiry"
+   ],
+   "q": "the decision thereon of the authority empowered to dismiss or remove such person or to reduce him in rank shall be final"
+  }
+ ],
+ "doubts": []
+}

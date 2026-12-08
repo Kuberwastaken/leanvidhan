@@ -1,0 +1,15 @@
+{
+ "art": "10",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "continue to be a citizen, subject to Parliament's law",
+   "unless": [
+    "Parliament makes a law otherwise"
+   ],
+   "q": "shall, subject to the provisions of any law that may be made by Parliament, continue to be such citizen."
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,55 @@
+{
+ "art": "179",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Speaker",
+   "what": "vacate office on ceasing to be a member of the Assembly",
+   "if": [
+    "he ceases to be a member of the Assembly"
+   ],
+   "q": "shall vacate his office if he ceases to be a member of the Assembly"
+  },
+  {
+   "k": "definition",
+   "what": "these rules cover a member holding office as Speaker or Deputy Speaker of an Assembly",
+   "q": "A member holding office as Speaker or Deputy Speaker of an Assembly"
+  },
+  {
+   "k": "power",
+   "who": "Speaker",
+   "what": "resign office by writing to the Deputy Speaker, or the Deputy Speaker to the Speaker",
+   "q": "may at any time by writing under his hand addressed, if such member is the Speaker, to the Deputy Speaker, and if such member is the Deputy Speaker, to the Speaker, resign his office"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Assembly",
+   "what": "remove the Speaker or Deputy Speaker by resolution of a majority of all members",
+   "num": [
+    0.5,
+    "of all the then members, more than"
+   ],
+   "q": "may be removed from his office by a resolution of the Assembly passed by a majority of all the then members of the Assembly"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "give at least fourteen days' notice before moving a removal resolution",
+   "num": [
+    14,
+    "days' notice"
+   ],
+   "q": "no resolution for the purpose of clause (c) shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution"
+  },
+  {
+   "k": "saving",
+   "who": "Speaker",
+   "what": "stay in office on dissolution until just before the Assembly's first meeting after it",
+   "if": [
+    "the Assembly is dissolved"
+   ],
+   "q": "whenever the Assembly is dissolved, the Speaker shall not vacate his office until immediately before the first meeting of the Assembly after the dissolution"
+  }
+ ],
+ "doubts": []
+}

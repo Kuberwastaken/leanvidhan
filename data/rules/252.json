@@ -1,0 +1,40 @@
+{
+ "art": "252",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Legislature",
+   "what": "regulate by law a State-list matter for the consenting States",
+   "if": [
+    "two or more State Legislatures find it desirable",
+    "resolutions to that effect are passed by all Houses of those Legislatures"
+   ],
+   "num": [
+    2,
+    "or more States"
+   ],
+   "q": "it shall be lawful for Parliament to pass an act for regulating that matter accordingly"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "to": "Parliament",
+   "what": "adopt the Act by resolution of the House or each House",
+   "q": "any Act so passed shall apply to such States and to any other State by which it is adopted afterwards by resolution passed in that behalf by the House or, where there are two Houses, by each of the Houses of the Legislature of that State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "amend or repeal the Act by an Act passed or adopted in like manner",
+   "q": "Any Act so passed by Parliament may be amended or repealed by an Act of Parliament passed or adopted in like manner"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "amend or repeal the Parliament Act for a State to which it applies",
+   "q": "shall not, as respects any State to which it applies, be amended or repealed by an Act of the Legislature of that State"
+  }
+ ],
+ "doubts": []
+}

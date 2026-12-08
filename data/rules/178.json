@@ -1,0 +1,22 @@
+{
+ "art": "178",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Legislative Assembly",
+   "what": "choose two members as Speaker and Deputy Speaker as soon as may be",
+   "when": "as soon as may be",
+   "q": "Every Legislative Assembly of a State shall, as soon as may be, choose two members of the Assembly to be respectively Speaker and Deputy Speaker thereof"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Assembly",
+   "what": "choose another member whenever the Speaker or Deputy Speaker office falls vacant",
+   "if": [
+    "the office of Speaker or Deputy Speaker becomes vacant"
+   ],
+   "q": "so often as the office of Speaker or Deputy Speaker becomes vacant, the Assembly shall choose another member to be Speaker or Deputy Speaker, as the case may be"
+  }
+ ],
+ "doubts": []
+}

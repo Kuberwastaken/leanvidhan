@@ -1,0 +1,54 @@
+{
+ "art": "133",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Everyone",
+   "to": "Supreme Court",
+   "what": "appeal to the Supreme Court from a High Court's civil judgment, decree or final order, if certified",
+   "q": "An appeal shall lie to the Supreme Court from any judgment, decree or final order in a civil proceeding of a High Court in the territory of India if the High Court certifies under article 134A"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "certify that the case involves a substantial question of law of general importance",
+   "q": "that the case involves a substantial question of law of general importance"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "certify that in its opinion the question needs to be decided by the Supreme Court",
+   "q": "that in the opinion of the High Court the said question needs to be decided by the Supreme Court"
+  },
+  {
+   "k": "override",
+   "who": "Everyone",
+   "what": "a party may raise a constitutional question as a ground notwithstanding article 132",
+   "q": "Notwithstanding anything in article 132"
+  },
+  {
+   "k": "power",
+   "who": "Everyone",
+   "to": "Supreme Court",
+   "what": "urge as a ground that a constitutional question was wrongly decided",
+   "q": "any party appealing to the Supreme Court under clause (1) may urge as one of the grounds in such appeal that a substantial question of law as to the interpretation of this Constitution has been wrongly decided"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "no appeal from the judgment of one High Court Judge, notwithstanding this article",
+   "q": "Notwithstanding anything in this article"
+  },
+  {
+   "k": "ban",
+   "who": "Everyone",
+   "to": "Supreme Court",
+   "what": "appeal to the Supreme Court from the judgment, decree or final order of one High Court Judge",
+   "unless": [
+    "Parliament by law otherwise provides"
+   ],
+   "q": "no appeal shall, unless Parliament by law otherwise provides, lie to the Supreme Court from the judgment, decree or final order of one Judge of a High Court"
+  }
+ ],
+ "doubts": []
+}

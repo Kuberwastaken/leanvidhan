@@ -1,0 +1,36 @@
+{
+ "art": "266",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Union Government",
+   "what": "one Consolidated Fund of India of its revenues, loans and loan repayments",
+   "unless": [
+    "article 267 or the Chapter's assignment of net proceeds to States provides otherwise"
+   ],
+   "q": "all revenues received by the Government of India, all loans raised by that Government by the issue of treasury bills, loans or ways and means advances and all moneys received by that Government in repayment of loans shall form one consolidated fund to be entitled \"the Consolidated Fund of India\""
+  },
+  {
+   "k": "creation",
+   "who": "State Government",
+   "what": "one Consolidated Fund of the State of its revenues, loans and loan repayments",
+   "unless": [
+    "article 267 or the Chapter's assignment of net proceeds to States provides otherwise"
+   ],
+   "q": "all revenues received by the Government of a State, all loans raised by that Government by the issue of treasury bills, loans or ways and means advances and all moneys received by that Government in repayment of loans shall form one consolidated fund to be entitled \"the Consolidated Fund of the State\""
+  },
+  {
+   "k": "creation",
+   "who": "Union Government",
+   "what": "credit other public moneys to the public account of India or of the State",
+   "q": "All other public moneys received by or on behalf of the Government of India or the Government of a State shall be credited to the public account of India or the public account of the State, as the case may be"
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "what": "appropriate Consolidated Fund moneys except in accordance with law and as this Constitution provides",
+   "q": "No moneys out of the Consolidated Fund of India or the Consolidated Fund of a State shall be appropriated except in accordance with law and for the purposes and in the manner provided in this Constitution"
+  }
+ ],
+ "doubts": []
+}

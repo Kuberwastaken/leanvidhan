@@ -1,0 +1,184 @@
+{
+ "art": "338A",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "set up the National Commission for the Scheduled Tribes",
+   "q": "There shall be a Commission for the Scheduled Tribes to be known as the National Commission for the Scheduled Tribes"
+  },
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "consist of a Chairperson, Vice-Chairperson and three other Members",
+   "unless": [
+    "Parliament makes a law on the matter"
+   ],
+   "num": [
+    3,
+    "other Members"
+   ],
+   "q": "Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Other",
+   "what": "determine by rule the service conditions and tenure of the Chairperson, Vice-Chairperson and Members",
+   "unless": [
+    "Parliament makes a law on the matter"
+   ],
+   "q": "the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Other",
+   "what": "appoint the Chairperson, Vice-Chairperson and other Members by warrant under his hand and seal",
+   "q": "The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "regulate its own procedure",
+   "q": "The Commission shall have the power to regulate its own procedure"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "perform the functions listed in clause (5)",
+   "q": "It shall be the duty of the Commission"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "investigate and monitor the safeguards and evaluate how they work",
+   "q": "to investigate and monitor all matters relating to the safeguards provided for the Scheduled Tribes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "inquire into specific complaints of deprivation of rights and safeguards",
+   "q": "to inquire into specific complaints with respect to the deprivation of rights and safeguards of the Scheduled Tribes"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "participate and advise on socio-economic development planning and evaluate its progress",
+   "q": "to participate and advise on the planning process of socio- economic development of the Scheduled Tribes and to evaluate the progress of their development under the Union and any State"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "present reports on the working of the safeguards to the President",
+   "when": "annually and at other times it deems fit",
+   "q": "to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "make recommendations on measures for implementation and for protection, welfare and development of the Scheduled Tribes",
+   "q": "to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the Scheduled Tribes"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "discharge other functions the President specifies by rule",
+   "unless": [
+    "Parliament makes a law on the matter"
+   ],
+   "q": "to discharge such other functions in relation to the protection, welfare and development and advancement of the Scheduled Tribes as the President may, subject to the provisions of any law made by Parliament, by rule specify"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay the reports before Parliament with a memorandum on action taken and non-acceptance",
+   "q": "The President shall cause all such reports to be laid before each House of Parliament along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Governor",
+   "what": "forward a copy of a report touching a State to the Governor",
+   "if": [
+    "the report relates to a matter with which a State Government is concerned"
+   ],
+   "q": "Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "lay the report before the State Legislature with a memorandum on action taken and non-acceptance",
+   "q": "who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "exercise all the powers of a civil court trying a suit while investigating or inquiring",
+   "if": [
+    "investigating a matter under clause (5)(a) or inquiring into a complaint under clause (5)(b)"
+   ],
+   "q": "The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "summon and enforce the attendance of any person from India and examine him on oath",
+   "q": "summoning and enforcing the attendance of any person from any part of India and examining him on oath"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "require discovery and production of any document",
+   "q": "requiring the discovery and production of any document"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "receive evidence on affidavits",
+   "q": "receiving evidence on affidavits"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "requisition any public record or copy from any court or office",
+   "q": "requisitioning any public record or copy thereof from any court or office"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "issue commissions for the examination of witnesses and documents",
+   "q": "issuing commissions for the examination of witnesses and documents"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Other",
+   "what": "determine by rule any other matter in which the Commission has civil court powers",
+   "q": "any other matter which the President may, by rule, determine"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "Other",
+   "what": "consult the Commission on all major policy matters",
+   "q": "The Union and every State Government shall consult the Commission on all major policy matters affecting Scheduled Tribes"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Other",
+   "what": "consult the Commission on all major policy matters",
+   "q": "The Union and every State Government shall consult the Commission on all major policy matters affecting Scheduled Tribes"
+  }
+ ],
+ "doubts": []
+}

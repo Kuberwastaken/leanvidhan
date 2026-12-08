@@ -1,0 +1,19 @@
+{
+ "art": "135",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "have the jurisdiction and powers the Federal Court had under existing law over matters outside articles 133 and 134",
+   "if": [
+    "the Federal Court could exercise that jurisdiction under an existing law at commencement"
+   ],
+   "unless": [
+    "Parliament by law otherwise provides"
+   ],
+   "when": "until Parliament by law otherwise provides",
+   "q": "the Supreme Court shall also have jurisdiction and powers with respect to any matter to which the provisions of article 133 or article 134 do not apply if jurisdiction and powers in relation to that matter were exercisable by the Federal Court immediately before the commencement of this Constitution under any existing law"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,17 @@
+{
+ "art": "45",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Women and children",
+   "what": "endeavour to provide early childhood care and education for all children until age six",
+   "num": [
+    6,
+    "years of age"
+   ],
+   "q": "The State shall endeavour to provide early childhood care and education for all children until they complete the age of six years."
+  }
+ ],
+ "doubts": []
+}

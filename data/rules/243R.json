@@ -1,0 +1,82 @@
+{
+ "art": "243R",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Municipality",
+   "what": "fill all seats by direct election from territorial constituencies in the Municipal area",
+   "unless": [
+    "clause (2) provides otherwise"
+   ],
+   "q": "all the seats in a Municipality shall be filled by persons chosen by direct election from the territorial constituencies in the Municipal area"
+  },
+  {
+   "k": "override",
+   "who": "State Legislature",
+   "what": "clause (2) representation is an exception to direct election",
+   "q": "Save as provided in clause (2)"
+  },
+  {
+   "k": "duty",
+   "who": "Municipality",
+   "what": "divide each Municipal area into territorial constituencies called wards",
+   "q": "each Municipal area shall be divided into territorial constituencies to be known as wards"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide by law for representation in a Municipality",
+   "q": "The Legislature of a State may, by law, provide"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide for representation in a Municipality",
+   "q": "for the representation in a Municipality of"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide for persons with special knowledge of Municipal administration to sit in a Municipality",
+   "q": "persons having special knowledge or experience in Municipal administration"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide for Lok Sabha and Assembly members for the Municipal area to sit in a Municipality",
+   "q": "the members of the House of the People and the members of the Legislative Assembly of the State representing constituencies which comprise wholly or partly the Municipal area"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide for Rajya Sabha and Council members registered in the Municipal area to sit in a Municipality",
+   "q": "the members of the Council of States and the members of the Legislative Council of the State registered as electors within the Municipal area"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide for Chairpersons of article 243S(5) Committees to sit in a Municipality",
+   "q": "the Chairpersons of the Committees constituted under clause (5) of article 243S"
+  },
+  {
+   "k": "ban",
+   "who": "Municipality",
+   "what": "give persons with special knowledge a vote in Municipality meetings",
+   "q": "the persons referred to in paragraph (i) shall not have the right to vote in the meetings of the Municipality"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "provide by law the manner of electing a Municipality's Chairperson",
+   "q": "the manner of election of the Chairperson of a Municipality"
+  }
+ ],
+ "doubts": []
+}

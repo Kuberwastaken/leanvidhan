@@ -1,0 +1,17 @@
+{
+ "art": "220",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Judges",
+   "what": "plead or act before any court or authority in India except the Supreme Court and High Courts",
+   "q": "No person who, after the commencement of this Constitution, has held office as a permanent Judge of a High Court shall plead or act in any court or before any authority in India except the Supreme Court and the other High Courts"
+  },
+  {
+   "k": "definition",
+   "what": "'High Court' here excludes a Part B State High Court as it existed before the Seventh Amendment Act, 1956",
+   "q": "In this article, the expression \"High Court\" does not include a High Court for a State specified in Part B of the First Schedule as it existed before the commencement of the Constitution (Seventh Amendment) Act, 1956"
+  }
+ ],
+ "doubts": []
+}

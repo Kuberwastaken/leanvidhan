@@ -1,0 +1,20 @@
+{
+ "art": "212",
+ "rules": [
+  {
+   "k": "immunity",
+   "who": "State Legislature",
+   "to": "All courts",
+   "what": "the validity of proceedings cannot be questioned for alleged irregularity of procedure",
+   "q": "The validity of any proceedings in the Legislature of a State shall not be called in question on the ground of any alleged irregularity of procedure"
+  },
+  {
+   "k": "immunity",
+   "who": "Members of State Legislatures",
+   "to": "All courts",
+   "what": "no officer or member holding procedural or order powers is subject to any court's jurisdiction for exercising them",
+   "q": "No officer or member of the Legislature of a State in whom powers are vested by or under this Constitution for regulating procedure or the conduct of business, or for maintaining order, in the Legislature shall be subject to the jurisdiction of any court in respect of the exercise by him of those powers"
+  }
+ ],
+ "doubts": []
+}

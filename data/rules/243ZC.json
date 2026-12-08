@@ -1,0 +1,30 @@
+{
+ "art": "243ZC",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude Scheduled Areas and tribal areas of article 244 from this Part",
+   "q": "Nothing in this Part shall apply to the Scheduled Areas referred to in clause (1), and the tribal areas referred to in clause (2) of article 244"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "keep the Darjeeling Gorkha Hill Council's functions and powers unaffected",
+   "q": "Nothing in this Part shall be construed to affect the functions and powers of the Darjeeling Gorkha Hill Council constituted under any law for the time being in force for the hill areas of the district of Darjeeling in the State of West Bengal"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "extend this Part to Scheduled Areas and tribal areas with exceptions and modifications",
+   "q": "Notwithstanding anything in this Constitution, Parliament may, by law, extend the provisions of this Part to the Scheduled Areas and the tribal areas referred to in clause (1) subject to such exceptions and modifications as may be specified in such law"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "such an extension law is not an amendment under article 368",
+   "q": "no such law shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+  }
+ ],
+ "doubts": []
+}

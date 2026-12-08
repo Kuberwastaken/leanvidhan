@@ -1,0 +1,21 @@
+{
+ "art": "308",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "in this Part \"State\" does not include Jammu and Kashmir, unless the context requires",
+   "unless": [
+    "the context otherwise requires"
+   ],
+   "q": "In this Part, unless the context otherwise requires, the expression \"State\" does not include the State of Jammu and Kashmir"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "does not include the State of Jammu and Kashmir",
+   "why": "The exclusion names 'the State of Jammu and Kashmir' as a State, but the provision as printed gives no way to tell whether such a State still exists to be excluded."
+  }
+ ]
+}

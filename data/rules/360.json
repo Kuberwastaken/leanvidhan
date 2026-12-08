@@ -1,0 +1,117 @@
+{
+ "art": "360",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union Government",
+   "what": "declare a financial emergency by Proclamation",
+   "if": [
+    "President is satisfied financial stability or credit of India or any part is threatened"
+   ],
+   "q": "he may by a Proclamation make a declaration to that effect"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "revoke or vary a financial emergency Proclamation by a later Proclamation",
+   "q": "may be revoked or varied by a subsequent Proclamation"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay a financial emergency Proclamation before each House of Parliament",
+   "q": "shall be laid before each House of Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "approve a financial emergency Proclamation within two months or it ceases",
+   "unless": [
+    "both Houses approve by resolution within the period"
+   ],
+   "num": [
+    2,
+    "months"
+   ],
+   "q": "shall cease to operate at the expiration of two months, unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Lok Sabha",
+   "what": "approve by Lok Sabha within thirty days of its first sitting after dissolution",
+   "if": [
+    "Lok Sabha dissolved and Rajya Sabha has approved"
+   ],
+   "unless": [
+    "Lok Sabha also approves within thirty days"
+   ],
+   "num": [
+    30,
+    "days"
+   ],
+   "q": "the Proclamation shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution unless before the expiration of the said period of thirty days a resolution approving the Proclamation has been also passed by the House of the People"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "give directions to any State to observe canons of financial propriety",
+   "when": "while the Proclamation is in operation",
+   "q": "the executive authority of the Union shall extend to the giving of directions to any State to observe such canons of financial propriety as may be specified in the directions"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "give other directions he deems necessary and adequate to a State",
+   "when": "while the Proclamation is in operation",
+   "q": "and to the giving of such other directions as the President may deem necessary and adequate for the purpose"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "direct reduction of salaries and allowances of persons serving a State",
+   "when": "while the Proclamation is in operation",
+   "q": "a provision requiring the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of a State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Legislature",
+   "what": "direct that Money Bills and Bills under article 207 be reserved for him",
+   "when": "while the Proclamation is in operation",
+   "q": "a provision requiring all Money Bills or other Bills to which the provisions of article 207 apply to be reserved for the consideration of the President after they are passed by the Legislature of the State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union Government",
+   "what": "direct reduction of salaries of persons serving the Union, including Judges",
+   "when": "while the Proclamation is in operation",
+   "q": "it shall be competent for the President during the period any Proclamation issued under this article is in operation to issue directions for the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of the Union including the Judges of the Supreme Court and the High Courts"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "subject the Proclamation to revocation, laying before Parliament and approval",
+   "q": "A Proclamation issued under clause (1)-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "include financial directions on salaries and Bills in directions to a State",
+   "q": "any such direction may include-"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "directions under this article apply notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution"
+  }
+ ],
+ "doubts": []
+}

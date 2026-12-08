@@ -1,0 +1,20 @@
+{
+ "art": "327",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Legislature",
+   "what": "make law on all matters connected with elections to Parliament and State Legislatures, including rolls and delimitation",
+   "when": "from time to time",
+   "q": "Parliament may from time to time by law make provision with respect to all matters relating to, or in connection with, elections to either House of Parliament or to the House or either House of the Legislature of a State including the preparation of electoral rolls, the delimitation of constituencies and all other matters necessary for securing the due constitution of such House or Houses"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "make election law subject to the provisions of the Constitution",
+   "q": "Subject to the provisions of this Constitution, Parliament may from time to time by law make provision"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,12 @@
+{
+ "art": "265",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "The State",
+   "what": "levy or collect any tax except by authority of law",
+   "q": "No tax shall be levied or collected except by authority of law"
+  }
+ ],
+ "doubts": []
+}

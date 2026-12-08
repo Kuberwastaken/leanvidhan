@@ -1,0 +1,92 @@
+{
+ "art": "81",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Lok Sabha",
+   "what": "the House of the People consists of directly elected State members and Union territory members, subject to article 331",
+   "q": "Subject to the provisions of article 331 , the House of the People shall consist of-"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States",
+   "num": [
+    530,
+    "members"
+   ],
+   "q": "not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States; and"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "not more than twenty members to represent Union territories, chosen as Parliament provides",
+   "num": [
+    20,
+    "members"
+   ],
+   "q": "not more than twenty members to represent the Union territories, chosen in such manner as Parliament may by law provide."
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "for article 81(1)(a), allot seats and divide constituencies as set out below",
+   "q": "For the purposes of sub-clause (a) of clause (1),-"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "allot seats so that the ratio of seats to population is as far as practicable the same for all States",
+   "q": "there shall be allotted to each State a number of seats in the House of the People in such manner that the ratio between that number and the population of the State is, so far as practicable, the same for all States; and"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "divide each State into constituencies so that the ratio of population to seats is as far as practicable the same",
+   "q": "each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it is, so far as practicable, the same throughout the State:"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "the seat-ratio rule does not apply to a State with a population not exceeding six millions",
+   "num": [
+    6000000,
+    "population"
+   ],
+   "q": "the provisions of sub-clause (a) of this clause shall not be applicable for the purpose of allotment of seats in the House of the People to any State so long as the population of that State does not exceed six millions."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"population\" means that at the last census whose figures have been published",
+   "q": "In this article, the expression \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published:"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "until figures of the first census after 2026 are published, the census reference is fixed as below",
+   "q": "the reference in this clause to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year 2026 have been published, be construed,-"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "for allotting seats among States, the census referred to is that of 1971",
+   "num": [
+    1971,
+    "census"
+   ],
+   "q": "for the purposes of sub-clause (a) of clause (2) and the proviso to that clause, as a reference to the 1971 census; and"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "for dividing States into constituencies, the census referred to is that of 2001",
+   "num": [
+    2001,
+    "census"
+   ],
+   "q": "for the purposes of sub-clause (b) of clause (2) as a reference to the 2001 census."
+  }
+ ],
+ "doubts": []
+}

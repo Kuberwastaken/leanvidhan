@@ -1,0 +1,83 @@
+{
+ "art": "226",
+ "rules": [
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Everyone",
+   "what": "issue directions, orders or writs to any person, authority or Government within its territories, for Part III rights and any other purpose",
+   "q": "every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases, any Government, within those territories directions, orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them, for the enforcement of any of the rights conferred by Part III and for any other purpose"
+  },
+  {
+   "k": "override",
+   "what": "the power applies notwithstanding article 32",
+   "q": "Notwithstanding anything in article 32"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "what": "exercise the writ power where the cause of action arises wholly or partly in its territories",
+   "q": "The power conferred by clause (1) to issue directions, orders or writs to any Government, authority or person may also be exercised by any High Court exercising jurisdiction in relation to the territories within which the cause of action, wholly or in part, arises for the exercise of such power"
+  },
+  {
+   "k": "override",
+   "who": "High Court",
+   "what": "this holds though the seat or residence of the respondent is outside its territories",
+   "q": "notwithstanding that the seat of such Government or authority or the residence of such person is not within those territories"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "to": "Everyone",
+   "what": "this governs an interim order made on a writ petition without the party being given copies and a hearing",
+   "q": "Where any party against whom an interim order, whether by way of injunction or stay or in any other manner, is made on, or in any proceedings relating to, a petition under clause (1), without"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "trigger: the party was not furnished copies of the petition and supporting documents",
+   "q": "furnishing to such party copies of such petition and all documents in support of the plea for such interim order"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "trigger: the party was not given an opportunity of being heard",
+   "q": "giving such party an opportunity of being heard, makes an application to the High Court for the vacation of such order and furnishes a copy of such application to the party in whose favour such order has been made or the counsel of such party"
+  },
+  {
+   "k": "duty",
+   "who": "High Court",
+   "what": "dispose of the application to vacate within two weeks of receipt or of the copy being furnished, whichever is later",
+   "when": "within two weeks of receipt or furnishing the copy, whichever is later",
+   "num": [
+    2,
+    "weeks"
+   ],
+   "q": "the High Court shall dispose of the application within a period of two weeks from the date on which it is received or from the date on which the copy of such application is so furnished, whichever is later"
+  },
+  {
+   "k": "limit",
+   "who": "High Court",
+   "what": "if the High Court is closed on the last day, the period runs to the next day it is open",
+   "num": [
+    1,
+    "day"
+   ],
+   "q": "or where the High Court is closed on the last day of that period, before the expiry of the next day afterwards on which the High Court is open"
+  },
+  {
+   "k": "effect",
+   "who": "High Court",
+   "what": "an application not disposed of in time leaves the interim order vacated",
+   "q": "if the application is not so disposed of, the interim order shall, on the expiry of that period, or, as the case may be, the expiry of the said next day, stand vacated"
+  },
+  {
+   "k": "limit",
+   "who": "High Court",
+   "to": "Supreme Court",
+   "what": "the High Court's writ power does not derogate from the Supreme Court's power under article 32(2)",
+   "q": "The power conferred on a High Court by this article shall not be in derogation of the power conferred on the Supreme Court by clause (2) of article 32"
+  }
+ ],
+ "doubts": []
+}

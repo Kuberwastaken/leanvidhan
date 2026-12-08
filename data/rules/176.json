@@ -1,0 +1,27 @@
+{
+ "art": "176",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "address the Assembly or both Houses at the first session after each general election and each year",
+   "when": "at the first session after each general election and each year",
+   "q": "At the commencement of the first session after each general election to the Legislative Assembly and at the commencement of the first session of each year, the Governor shall address the Legislative Assembly"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "inform the Legislature of the causes of its summons",
+   "q": "inform the Legislature of the causes of its summons"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "what": "make rules allotting time to discuss the matters in the Governor's address",
+   "q": "Provision shall be made by the rules regulating the procedure of the House or either House for the allotment of time for discussion of the matters referred to in such address"
+  }
+ ],
+ "doubts": []
+}

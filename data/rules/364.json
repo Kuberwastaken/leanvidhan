@@ -1,0 +1,48 @@
+{
+ "art": "364",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "direct by public notification that laws do not apply, or apply with modifications, to major ports or aerodromes",
+   "q": "the President may by public notification direct that as from such date as may be specified in the notification-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "direct that a law of Parliament or State Legislature not apply to a major port or aerodrome or apply with exceptions",
+   "q": "any law made by Parliament or by the Legislature of a State shall not apply to any major port or aerodrome or shall apply thereto subject to such exceptions or modifications as may be specified in the notification"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "direct that an existing law cease to have effect in a major port or aerodrome or apply with modifications",
+   "q": "any existing law shall cease to have effect in any major port or aerodrome except as respects things done or omitted to be done before the said date, or shall in its application to such port or aerodrome have effect subject to such exceptions or modifications as may be specified in the notification"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "power applies notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution, the President"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "fix the meaning of terms in this article",
+   "q": "In this article-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "major port means a port declared so by or under law of Parliament or existing law, with its limits",
+   "q": "\"major port\" means a port declared to be a major port by or under any law made by Parliament or any existing law and includes all areas for the time being included within the limits of such port"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "aerodrome means as defined in enactments on airways, aircraft and air navigation",
+   "q": "\"aerodrome\" means aerodrome as defined for the purposes of the enactments relating to airways, aircraft and air navigation"
+  }
+ ],
+ "doubts": []
+}

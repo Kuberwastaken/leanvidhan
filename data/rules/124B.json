@@ -1,0 +1,30 @@
+{
+ "art": "124B",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "perform the functions in (a) to (c) (the National Judicial Appointments Commission)",
+   "q": "It shall be the duty of the National Judicial Appointments Commission to"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "recommend persons for appointment as Chief Justice of India and Judges of the Supreme and High Courts",
+   "q": "recommend persons for appointment as Chief Justice of India, Judges of the Supreme Court, Chief Justices of High Courts and other Judges of High Courts"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "recommend transfer of High Court Chief Justices and Judges between High Courts",
+   "q": "recommend transfer of Chief Justices and other Judges of High Courts from one High Court to any other High Court"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "ensure that the person recommended is of ability and integrity",
+   "q": "ensure that the person recommended is of ability and integrity"
+  }
+ ],
+ "doubts": []
+}

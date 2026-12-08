@@ -1,0 +1,57 @@
+{
+ "art": "13",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "The State",
+   "what": "laws in force before commencement are void to the extent inconsistent with Part III",
+   "if": [
+    "inconsistent with Part III"
+   ],
+   "q": "All laws in force in the territory of India immediately before the commencement of this Constitution, in so far as they are inconsistent with the provisions of this Part, shall, to the extent of such inconsistency, be void."
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "what": "make any law taking away or abridging Part III rights",
+   "q": "The State shall not make any law which takes away or abridges the rights conferred by this Part"
+  },
+  {
+   "k": "effect",
+   "who": "The State",
+   "what": "a law made in contravention is void to the extent of the contravention",
+   "q": "any law made in contravention of this clause shall, to the extent of the contravention, be void."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "clause (3) definitions apply unless the context requires otherwise",
+   "q": "In this article, unless the context otherwise requires,-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"law\" includes Ordinance, order, bye-law, rule, regulation, notification, custom or usage",
+   "unless": [
+    "the context otherwise requires"
+   ],
+   "q": "\"law\" includes any Ordinance, order, bye-law, rule, regulation, notification, custom or usage having in the territory of India the force of law;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"laws in force\" includes laws made before commencement and not repealed, even if not in operation",
+   "unless": [
+    "the context otherwise requires"
+   ],
+   "q": "\"laws in force\" includes laws passed or made by a Legislature or other competent authority in the territory of India before the commencement of this Constitution and not previously repealed, notwithstanding that any such law or any part thereof may not be then in operation either at all or in particular areas."
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "article 13 does not apply to amendments under article 368",
+   "q": "Nothing in this article shall apply to any amendment of this Constitution made under article 368."
+  }
+ ],
+ "doubts": []
+}

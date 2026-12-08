@@ -1,0 +1,18 @@
+{
+ "art": "137",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Supreme Court",
+   "what": "review is subject to Parliament's laws and article 145 rules",
+   "q": "Subject to the provisions of any law made by Parliament or any rules made under article 145"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "review any judgment pronounced or order made by it",
+   "q": "the Supreme Court shall have power to review any judgment pronounced or order made by it"
+  }
+ ],
+ "doubts": []
+}

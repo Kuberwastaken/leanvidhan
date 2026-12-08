@@ -1,0 +1,63 @@
+{
+ "art": "191",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified for being chosen or being a member",
+   "q": "A person shall be disqualified for being chosen as, and for being, a member of the Legislative Assembly or Legislative Council of a State"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified if holding an office of profit under the Government of India or a State",
+   "unless": [
+    "the Legislature of the State by law declares the office not to disqualify"
+   ],
+   "q": "if he holds any office of profit under the Government of India or the Government of any State specified in the First Schedule"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "declare by law that an office does not disqualify its holder",
+   "q": "other than an office declared by the Legislature of the State by law not to disqualify its holder"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified if of unsound mind and so declared by a competent court",
+   "q": "if he is of unsound mind and stands so declared by a competent court"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified if an undischarged insolvent",
+   "q": "if he is an undischarged insolvent"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified if not a citizen, or having acquired foreign citizenship or allegiance",
+   "q": "if he is not a citizen of India, or has voluntarily acquired the citizenship of a foreign State, or is under any acknowledgment of allegiance or adherence to a foreign State"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified if so disqualified by or under a law made by Parliament",
+   "q": "if he is so disqualified by or under any law made by Parliament"
+  },
+  {
+   "k": "definition",
+   "who": "Union Ministers",
+   "what": "a Union or State Minister does not hold an office of profit by that reason alone",
+   "q": "a person shall not be deemed to hold an office of profit under the Government of India or the Government of any State specified in the First Schedule by reason only that he is a Minister either for the Union or for such State"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "be disqualified if disqualified under the Tenth Schedule",
+   "q": "A person shall be disqualified for being a member of the Legislative Assembly or Legislative Council of a State if he is so disqualified under the Tenth Schedule"
+  }
+ ],
+ "doubts": []
+}

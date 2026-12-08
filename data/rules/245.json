@@ -1,0 +1,25 @@
+{
+ "art": "245",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws for the whole or any part of the territory of India",
+   "q": "Subject to the provisions of this Constitution, Parliament may make laws for the whole or any part of the territory of India"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make laws for the whole or any part of the State",
+   "q": "the Legislature of a State may make laws for the whole or any part of the State"
+  },
+  {
+   "k": "immunity",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "no law of Parliament is invalid for extra-territorial operation",
+   "q": "No law made by Parliament shall be deemed to be invalid on the ground that it would have extra-territorial operation"
+  }
+ ],
+ "doubts": []
+}

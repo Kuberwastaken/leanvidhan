@@ -1,0 +1,64 @@
+{
+ "art": "334A",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "women's reservation provisions apply notwithstanding the foregoing provisions of Part XVI or Part VIII",
+   "q": "Notwithstanding anything in the foregoing provision of this Part or Part VIII"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "Women and children",
+   "what": "women's reservation takes effect after delimitation on the first census after the 106th Amendment",
+   "when": "after delimitation following publication of the first census figures after the 106th Amendment",
+   "q": "the provisions of the Constitution relating to the reservation of seats for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall come into effect after an exercise of delimitation is undertaken for this purpose after the relevant figures for the first census taken after commencement of the Constitution (One Hundred and Sixth Amendment) Act, 2023 have been published"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "to": "Women and children",
+   "what": "women's reservation provisions cease fifteen years after commencement",
+   "num": [
+    15,
+    "years from commencement"
+   ],
+   "q": "shall cease to have effect on the expiration of a period of fifteen years from such commencement"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "to": "Women and children",
+   "what": "reserved seats for women continue until a date Parliament fixes by law, subject to 239AA, 330A and 332A",
+   "when": "till the date Parliament determines by law",
+   "q": "Subject to the provisions of articles 239AA, 330A and 332A, seats reserved for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall continue till such date as the Parliament may by law determine"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Women and children",
+   "what": "determine by law the rotation of women's reserved seats after each later delimitation",
+   "when": "after each subsequent delimitation",
+   "q": "Rotation of seats reserved for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall take effect after each subsequent exercise of delimitation as the Parliament may by law determine"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "existing representation continues until the existing House or Assembly is dissolved",
+   "when": "until dissolution of the existing House or Assembly",
+   "q": "Nothing in this article shall affect any representation in the House of the People, the Legislative Assembly of a State or the Legislative Assembly of the National Capital Territory of Delhi until the dissolution of the then existing House of the People, Legislative Assembly of a State or the Legislative Assembly of the National Capital Territory of Delhi"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "overlap",
+   "q": "shall continue till such date as the Parliament may by law determine",
+   "other": {
+    "art": "334A",
+    "q": "shall cease to have effect on the expiration of a period of fifteen years from such commencement"
+   },
+   "why": "Clause (1) ends the women's reservation provisions after fifteen years, yet clause (2) lets the reserved seats continue until a date Parliament fixes, with no cap tying that date to the fifteen years."
+  }
+ ]
+}

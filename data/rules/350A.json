@@ -1,0 +1,27 @@
+{
+ "art": "350A",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "State Government",
+   "to": "Minorities",
+   "what": "endeavour to provide adequate mother-tongue instruction at primary stage to linguistic minority children",
+   "q": "It shall be the endeavour of every State and of every local authority within the State to provide adequate facilities for instruction in the mother-tongue at the primary stage of education to children belonging to linguistic minority groups"
+  },
+  {
+   "k": "goal",
+   "who": "Other",
+   "to": "Minorities",
+   "what": "local authorities endeavour to provide adequate mother-tongue instruction at primary stage to linguistic minority children",
+   "q": "It shall be the endeavour of every State and of every local authority within the State to provide adequate facilities for instruction in the mother-tongue at the primary stage of education to children belonging to linguistic minority groups"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "issue directions to a State to secure mother-tongue instruction facilities",
+   "q": "the President may issue such directions to any State as he considers necessary or proper for securing the provision of such facilities"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,54 @@
+{
+ "art": "91",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Rajya Sabha",
+   "what": "perform the duties of the Chairman's office (the Deputy Chairman)",
+   "if": [
+    "office of Chairman vacant, or Vice-President acting as or discharging functions of President"
+   ],
+   "q": "the duties of the office shall be performed by the Deputy Chairman"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Rajya Sabha",
+   "what": "appoint a member of the Rajya Sabha to perform the Chairman's duties",
+   "if": [
+    "offices of Chairman and Deputy Chairman both vacant"
+   ],
+   "q": "or, if the office of Deputy Chairman is also vacant, by such member of the Council of States as the President may appoint for the purpose"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Rajya Sabha",
+   "what": "act as Chairman (the Deputy Chairman)",
+   "if": [
+    "Chairman absent from a sitting"
+   ],
+   "q": "During the absence of the Chairman from any sitting of the Council of States the Deputy Chairman"
+  },
+  {
+   "k": "procedure",
+   "who": "Rajya Sabha",
+   "what": "act as Chairman through a person fixed by its rules of procedure",
+   "if": [
+    "Chairman and Deputy Chairman both absent"
+   ],
+   "q": "if he is also absent, such person as may be determined by the rules of procedure of the Council"
+  },
+  {
+   "k": "power",
+   "who": "Rajya Sabha",
+   "what": "determine another person to act as Chairman",
+   "if": [
+    "no person under its rules of procedure is present"
+   ],
+   "q": "or, if no such person is present, such other person as may be determined by the Council, shall act as Chairman"
+  }
+ ],
+ "doubts": []
+}

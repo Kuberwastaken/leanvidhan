@@ -1,0 +1,20 @@
+{
+ "art": "43",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Workers",
+   "what": "endeavour to secure work, a living wage and decent conditions of work to all workers",
+   "q": "The State shall endeavour to secure, by suitable legislation or economic organisation or in any other way, to all workers, agricultural, industrial or otherwise, work, a living wage, conditions of work ensuring a decent standard of life and full enjoyment of leisure and social and cultural opportunities"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Workers",
+   "what": "endeavour to promote cottage industries on an individual or co-operative basis in rural areas",
+   "q": "the State shall endeavour to promote cottage industries on an individual or co-operative basis in rural areas."
+  }
+ ],
+ "doubts": []
+}

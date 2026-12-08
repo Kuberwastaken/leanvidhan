@@ -1,0 +1,36 @@
+{
+ "art": "298",
+ "rules": [
+  {
+   "k": "power",
+   "who": "The State",
+   "what": "Union and each State may carry on trade or business, acquire, hold and dispose of property, and make contracts for any purpose",
+   "q": "The executive power of the Union and of each State shall extend to the carrying on of any trade or business and to the acquisition, holding and disposal of property and the making of contracts for any purpose"
+  },
+  {
+   "k": "override",
+   "who": "Union Government",
+   "what": "the power in this article is subject to the provisos",
+   "q": "Provided that"
+  },
+  {
+   "k": "override",
+   "who": "Union Government",
+   "what": "the Union's power is subject to State legislation where the matter is outside Parliament's lawmaking",
+   "if": [
+    "the trade, business or purpose is not one on which Parliament may make laws"
+   ],
+   "q": "the said executive power of the Union shall, in so far as such trade or business or such purpose is not one with respect to which Parliament may make laws, be subject in each State to legislation by the State"
+  },
+  {
+   "k": "override",
+   "who": "State Government",
+   "what": "a State's power is subject to Parliament's legislation where the matter is outside the State Legislature's lawmaking",
+   "if": [
+    "the trade, business or purpose is not one on which the State Legislature may make laws"
+   ],
+   "q": "the said executive power of each State shall, in so far as such trade or business or such purpose is not one with respect to which the State Legislature may make laws, be subject to legislation by Parliament"
+  }
+ ],
+ "doubts": []
+}

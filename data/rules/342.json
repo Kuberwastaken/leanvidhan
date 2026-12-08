@@ -1,0 +1,36 @@
+{
+ "art": "342",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make a public notification for any State or Union territory, after consulting the Governor for a State",
+   "if": [
+    "the notification is for a State, after consulting the Governor"
+   ],
+   "q": "The President may with respect to any State or Union territory, and where it is a State , after consultation with the Governor thereof, by public notification, specify"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Scheduled Castes and Tribes",
+   "what": "specify by public notification the tribes or tribal communities deemed Scheduled Tribes in a State or Union territory",
+   "q": "specify the tribes or tribal communities or parts of or groups within tribes or tribal communities which shall for the purposes of this Constitution be deemed to be Scheduled Tribes in relation to that State or Union territory, as the case may be"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Scheduled Castes and Tribes",
+   "what": "include in or exclude from the list of Scheduled Tribes by law",
+   "q": "Parliament may by law include in or exclude from the list of Scheduled Tribes specified in a notification issued under clause (1) any tribe or tribal community or part of or group within any tribe or tribal community"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "to": "Scheduled Castes and Tribes",
+   "what": "vary a Scheduled Tribes notification by a later notification",
+   "q": "but save as aforesaid a notification issued under the said clause shall not be varied by any subsequent notification"
+  }
+ ],
+ "doubts": []
+}

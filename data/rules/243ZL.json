@@ -1,0 +1,129 @@
+{
+ "art": "243ZL",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board for more than six months",
+   "unless": [
+    "a proviso case applies"
+   ],
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "no board shall be superseded or kept under suspension for a period exceeding six months"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "apply this ban notwithstanding any law in force",
+   "q": "Notwithstanding anything contained in any law for the time being in force"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board in the cases listed below",
+   "q": "the board may be superseded or kept under suspension in a case"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board for persistent default",
+   "if": [
+    "persistent default"
+   ],
+   "q": "of its persistent default"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board for negligence in its duties",
+   "if": [
+    "negligence in performing duties"
+   ],
+   "q": "of negligence in the performance of its duties"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board for an act prejudicial to the society or its members",
+   "if": [
+    "board committed a prejudicial act"
+   ],
+   "q": "the board has committed any act prejudicial to the interests of the co-operative society or its members"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board where its constitution or functioning is at a stalemate",
+   "if": [
+    "stalemate in board's constitution or functions"
+   ],
+   "q": "there is stalemate in the constitution or functions of the board"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board where the election authority failed to conduct elections under the State Act",
+   "if": [
+    "election authority failed to conduct elections"
+   ],
+   "q": "the authority or body as provided by the Legislature of a State, by law, under clause (2) of article 243ZK, has failed to conduct elections in accordance with the provisions of the State Act"
+  },
+  {
+   "k": "ban",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "supersede or suspend a board of a society with no Government shareholding, loan, assistance or guarantee",
+   "if": [
+    "no Government shareholding, loan, assistance or guarantee"
+   ],
+   "q": "the board of any such co-operative society shall not be superseded or kept under suspension where there is no Government shareholding or loan or financial assistance or any guarantee by the Government"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "apply the Banking Regulation Act, 1949 as well to banking societies",
+   "q": "in case of a co-operative society carrying on the business of banking, the provisions of the Banking Regulation Act, 1949 (10 of 1949) shall also apply"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "allow one year instead of six months for banking societies other than multi-State ones",
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "in case of a co-operative society, other than a multi-State co-operative society, carrying on the business of banking, the provisions of this clause shall have the effect as if for the words \"six months\", the words \"one year\" had been substituted"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "the administrator must arrange elections within the clause (1) period and hand over management",
+   "if": [
+    "board superseded"
+   ],
+   "q": "In case of supersession of a board, the administrator appointed to manage the affairs of such co-operative society shall arrange for conduct of elections within the period specified in clause (1) and handover the management to the elected board"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make law on the administrator's conditions of service",
+   "q": "The Legislature of a State may, by law, make provisions for the conditions of service of the administrator"
+  }
+ ],
+ "doubts": []
+}

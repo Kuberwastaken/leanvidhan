@@ -1,0 +1,106 @@
+{
+ "art": "171",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Legislative Council",
+   "what": "total members not above one-third of Assembly members",
+   "num": [
+    0.3333,
+    "of Assembly membership"
+   ],
+   "q": "The total number of members in the Legislative Council of a State having such a Council shall not exceed one-third of the total number of members in the Legislative Assembly of that State"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Council",
+   "what": "never fewer than forty members",
+   "num": [
+    40,
+    "members at least"
+   ],
+   "q": "the total number of members in the Legislative Council of a State shall in no case be less than forty"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "composition of the Council is as in clause (3) until Parliament provides otherwise",
+   "q": "Until Parliament by law otherwise provides, the composition of the Legislative Council of a State shall be as provided in clause (3)"
+  },
+  {
+   "k": "definition",
+   "who": "Legislative Council",
+   "what": "the Council's members are drawn in the shares set out in clause (3)",
+   "q": "Of the total number of members of the Legislative Council of a State"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Council",
+   "what": "one-third elected by municipalities, district boards and other local authorities",
+   "num": [
+    0.3333,
+    "of Council members"
+   ],
+   "q": "as nearly as may be, one-third shall be elected by electorates consisting of members of municipalities, district boards and such other local authorities in the State as Parliament may by law specify"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Council",
+   "what": "one-twelfth elected by graduates of three years' standing",
+   "num": [
+    0.0833,
+    "of Council members"
+   ],
+   "q": "as nearly as may be, one-twelfth shall be elected by electorates consisting of persons residing in the State who have been for at least three years graduates of any university in the territory of India"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Council",
+   "what": "one-twelfth elected by teachers of three years' standing",
+   "num": [
+    0.0833,
+    "of Council members"
+   ],
+   "q": "as nearly as may be, one-twelfth shall be elected by electorates consisting of persons who have been for at least three years engaged in teaching"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Council",
+   "what": "one-third elected by the Assembly from non-members",
+   "num": [
+    0.3333,
+    "of Council members"
+   ],
+   "q": "as nearly as may be, one-third shall be elected by the members of the Legislative Assembly of the State from amongst persons who are not members of the Assembly"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "nominate the remainder of the Council members",
+   "q": "the remainder shall be nominated by the Governor in accordance with the provisions of clause (5)"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "prescribe territorial constituencies for the elected Council members",
+   "q": "The members to be elected under sub-clauses (a), (b) and (c) of clause (3) shall be chosen in such territorial constituencies as may be prescribed"
+  },
+  {
+   "k": "procedure",
+   "what": "Council elections use proportional representation by single transferable vote",
+   "q": "the elections under the said sub-clauses and under sub-clause (d) of the said clause shall be held in accordance with the system of proportional representation by means of the single transferable vote"
+  },
+  {
+   "k": "qualification",
+   "who": "Governor",
+   "what": "nominate only persons with special knowledge or practical experience in listed fields",
+   "q": "The members to be nominated by the Governor under sub-clause (e) of clause (3) shall consist of persons having special knowledge or practical experience in respect of such matters as the following, namely"
+  },
+  {
+   "k": "definition",
+   "what": "the fields are literature, science, art, co-operative movement and social service",
+   "q": "Literature, science, art, co-operative movement and social service"
+  }
+ ],
+ "doubts": []
+}

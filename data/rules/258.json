@@ -1,0 +1,40 @@
+{
+ "art": "258",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "entrust Union executive functions to a State Government or its officers, with its consent",
+   "if": [
+    "the State Government consents"
+   ],
+   "q": "the President may, with the consent of the Government of a State, entrust either conditionally or unconditionally to that Government or to its officers functions in relation to any matter to which the executive power of the Union extends"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Government",
+   "what": "by law confer powers and impose duties on a State or its officers, even outside State legislative power",
+   "q": "A law made by Parliament which applies in any State may, notwithstanding that it relates to a matter with respect to which the Legislature of the State has no power to make laws, confer powers and impose duties, or authorise the conferring of powers and the imposition of duties, upon the State or officers and authorities thereof"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "pay a State the agreed or arbitrated sum for extra administration costs",
+   "if": [
+    "powers and duties were conferred or imposed under this article"
+   ],
+   "q": "there shall be paid by the Government of India to the State such sum as may be agreed, or, in default of agreement, as may be determined by an arbitrator appointed by the Chief Justice of India, in respect of any extra costs of administration incurred by the State"
+  },
+  {
+   "k": "power",
+   "who": "Chief Justice of India",
+   "what": "appoint the arbitrator who determines extra costs where there is no agreement",
+   "when": "in default of agreement",
+   "q": "as may be determined by an arbitrator appointed by the Chief Justice of India"
+  }
+ ],
+ "doubts": []
+}

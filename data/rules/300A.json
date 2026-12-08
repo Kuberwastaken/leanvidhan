@@ -1,0 +1,15 @@
+{
+ "art": "300A",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "not to be deprived of property except by authority of law",
+   "unless": [
+    "the deprivation is by authority of law"
+   ],
+   "q": "No person shall be deprived of his property save by authority of law"
+  }
+ ],
+ "doubts": []
+}

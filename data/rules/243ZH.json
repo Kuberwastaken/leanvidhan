@@ -1,0 +1,60 @@
+{
+ "art": "243ZH",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "apply these definitions to this Part unless context requires otherwise",
+   "q": "In this Part, unless the context otherwise requires,"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'authorised person' as one referred to in article 243ZQ",
+   "q": "\"authorised person\" means a person referred to as such in article 243ZQ"
+  },
+  {
+   "k": "definition",
+   "who": "Co-operative society",
+   "what": "define 'board' as the directors or governing body managing a society",
+   "q": "\"board\" means the board of directors or the governing body of a co-operative society, by whatever name called, to which the direction and control of the management of the affairs of a society is entrusted to"
+  },
+  {
+   "k": "definition",
+   "who": "Co-operative society",
+   "what": "define 'co-operative society' as one registered under a State co-operative law",
+   "q": "\"co-operative society\" means a society registered or deemed to be registered under any law relating to co-operative societies for the time being in force in any State"
+  },
+  {
+   "k": "definition",
+   "who": "Co-operative society",
+   "what": "define 'multi-State co-operative society' as one with objects beyond one State",
+   "q": "\"multi-State co-operative society\" means a society with objects not confined to one State and registered or deemed to be registered under any law for the time being in force relating to such co-operatives"
+  },
+  {
+   "k": "definition",
+   "who": "Co-operative society",
+   "what": "define 'office bearer' as a President, Chairperson, Secretary, Treasurer or other board-elected person",
+   "q": "\"office bearer\" means a President, Vice-President, Chairperson, Vice-Chairperson, Secretary or Treasurer, of a co-operative society and includes any other person to be elected by the board of any co-operative society"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'Registrar' as the Central Registrar for multi-State societies and the State Registrar otherwise",
+   "q": "\"Registrar\" means the Central Registrar appointed by the Central Government in relation to the multi-State co-operative societies and the Registrar for co-operative societies appointed by the State Government under the law made by the Legislature of a State in relation to co-operative societies"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'State Act' as any law made by a State Legislature",
+   "q": "\"State Act\" means any law made by the Legislature of a State"
+  },
+  {
+   "k": "definition",
+   "who": "Co-operative society",
+   "what": "define 'State level co-operative society' as one operating across the whole State",
+   "q": "\"State level co-operative society\" means a co-operative society having its area of operation extending to the whole of a State and defined as such in any law made by the Legislature of a State"
+  }
+ ],
+ "doubts": []
+}

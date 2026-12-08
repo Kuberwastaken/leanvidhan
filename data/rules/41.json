@@ -1,0 +1,16 @@
+{
+ "art": "41",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "make effective provision for the right to work, education and public assistance in unemployment, old age, sickness, disablement and undeserved want",
+   "if": [
+    "within the State's economic capacity and development"
+   ],
+   "q": "The State shall, within the limits of its economic capacity and development, make effective provision for securing the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement, and in other cases of undeserved want."
+  }
+ ],
+ "doubts": []
+}

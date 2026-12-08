@@ -1,0 +1,28 @@
+{
+ "art": "86",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "address either House or both Houses assembled together and require members' attendance",
+   "q": "The President may address either House of Parliament or both Houses assembled together, and for that purpose require the attendance of members."
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "send messages to either House on a pending Bill or otherwise",
+   "q": "The President may send messages to either House of Parliament, whether with respect to a Bill then pending in Parliament or otherwise"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "to": "President",
+   "what": "a House receiving a message considers the matter with all convenient despatch",
+   "when": "with all convenient despatch",
+   "q": "and a House to which any message is so sent shall with all convenient despatch consider any matter required by the message to be taken into consideration."
+  }
+ ],
+ "doubts": []
+}

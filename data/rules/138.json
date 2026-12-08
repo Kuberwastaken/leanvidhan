@@ -1,0 +1,23 @@
+{
+ "art": "138",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Supreme Court",
+   "what": "confer further jurisdiction and powers on the Supreme Court over Union List matters",
+   "q": "The Supreme Court shall have such further jurisdiction and powers with respect to any of the matters in the Union List as Parliament may by law confer"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "Supreme Court",
+   "what": "with a State Government, confer further jurisdiction on the Supreme Court by special agreement",
+   "if": [
+    "Parliament by law provides for the exercise of such jurisdiction by the Supreme Court"
+   ],
+   "q": "The Supreme Court shall have such further jurisdiction and powers with respect to any matter as the Government of India and the Government of any State may by special agreement confer"
+  }
+ ],
+ "doubts": []
+}

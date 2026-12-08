@@ -1,0 +1,42 @@
+{
+ "art": "73",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "what": "executive power of the Union extends to matters on which Parliament can make laws",
+   "q": "Subject to the provisions of this Constitution, the executive power of the Union shall extend-"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "what": "exercise executive power over matters Parliament may legislate on",
+   "q": "to the matters with respect to which Parliament has power to make laws; and"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "what": "exercise rights, authority and jurisdiction under any treaty or agreement",
+   "q": "to the exercise of such rights, authority and jurisdiction as are exercisable by the Government of India by virtue of any treaty or agreement:"
+  },
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "what": "Union executive power does not extend in a State to matters the State Legislature may also legislate on",
+   "unless": [
+    "the Constitution or a law of Parliament expressly provides otherwise"
+   ],
+   "q": "shall not, save as expressly provided in this Constitution or in any law made by Parliament, extend in any State to matters with respect to which the Legislature of the State has also power to make laws."
+  },
+  {
+   "k": "saving",
+   "who": "State Government",
+   "what": "a State and its officers may continue exercising pre-commencement executive power on Parliament's matters until Parliament provides otherwise",
+   "unless": [
+    "Parliament otherwise provides"
+   ],
+   "q": "Until otherwise provided by Parliament, a State and any officer or authority of a State may, notwithstanding anything in this article, continue to exercise in matters with respect to which Parliament has power to make laws for that State such executive power or functions as the State or officer or authority thereof could exercise immediately before the commencement of this Constitution."
+  }
+ ],
+ "doubts": []
+}

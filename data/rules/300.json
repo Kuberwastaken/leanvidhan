@@ -1,0 +1,43 @@
+{
+ "art": "300",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Union Government",
+   "what": "sue or be sued by the name of the Union of India",
+   "q": "The Government of India may sue or be sued by the name of the Union of India"
+  },
+  {
+   "k": "power",
+   "who": "State Government",
+   "what": "sue or be sued by the name of the State, as the Provinces or Indian States could, subject to law",
+   "q": "the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the following substitutions apply to proceedings pending at commencement",
+   "when": "at commencement of the Constitution",
+   "q": "If at the commencement of this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the Union of India is substituted for the Dominion in pending proceedings",
+   "if": [
+    "legal proceedings are pending to which the Dominion of India is a party"
+   ],
+   "q": "any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings"
+  },
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "the corresponding State is substituted for a Province or Indian State in pending proceedings",
+   "if": [
+    "legal proceedings are pending to which a Province or Indian State is a party"
+   ],
+   "q": "any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings"
+  }
+ ],
+ "doubts": []
+}

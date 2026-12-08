@@ -1,0 +1,39 @@
+{
+ "art": "350B",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "set up a Special Officer for linguistic minorities",
+   "q": "There shall be a Special Officer for linguistic minorities"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "appoint the Special Officer for linguistic minorities",
+   "q": "to be appointed by the President"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "investigate matters on safeguards for linguistic minorities and report to the President at intervals he directs",
+   "q": "It shall be the duty of the Special Officer to investigate all matters relating to the safeguards provided for linguistic minorities under this Constitution and report to the President upon those matters at such intervals as the President may direct"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay the Special Officer's reports before Parliament",
+   "q": "the President shall cause all such reports to be laid before each House of Parliament, and sent to the Governments of the States concerned"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "State Government",
+   "what": "send the Special Officer's reports to the State Governments concerned",
+   "q": "the President shall cause all such reports to be laid before each House of Parliament, and sent to the Governments of the States concerned"
+  }
+ ],
+ "doubts": []
+}

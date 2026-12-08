@@ -1,0 +1,128 @@
+{
+ "art": "368",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "amend any provision of the Constitution by addition, variation or repeal",
+   "q": "Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution in accordance with the procedure laid down in this article"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "amending power operates notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution, Parliament may"
+  },
+  {
+   "k": "procedure",
+   "who": "Members of Parliament",
+   "what": "initiate an amendment only by a Bill in either House",
+   "q": "An amendment of this Constitution may be initiated only by the introduction of a Bill for the purpose in either House of Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "pass an amendment Bill by a majority of total membership of each House",
+   "num": [
+    0.6667,
+    "of members present and voting, and a majority of total membership"
+   ],
+   "q": "when the Bill is passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "assent to an amendment Bill presented to him",
+   "q": "it shall be presented to the President who shall give his assent to the Bill and thereupon the Constitution shall stand amended in accordance with the terms of the Bill"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "to": "Parliament",
+   "what": "ratify specified amendments by at least half of the States before presentation to the President",
+   "num": [
+    0.5,
+    "of the State Legislatures"
+   ],
+   "q": "the amendment shall also require to be ratified by the Legislatures of not less than one-half of the States by resolutions to that effect passed by those Legislatures before the Bill making provision for such amendment is presented to the President for assent"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "trigger ratification when an amendment seeks to change the listed matters",
+   "q": "Provided that if such amendment seeks to make any change in-"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "ratification needed for change to article 54, 55, 73, 162, 241 or 279A",
+   "num": [
+    0.5,
+    "of the State Legislatures"
+   ],
+   "q": "article 54, article 55, article 73, article 162, article 241 or article 279A"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "ratification needed for change to Chapter IV of Part V, Chapter V of Part VI or Chapter I of Part XI",
+   "num": [
+    0.5,
+    "of the State Legislatures"
+   ],
+   "q": "Chapter IV of Part V, Chapter V of Part VI, or Chapter I of Part XI"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "ratification needed for change to any List in the Seventh Schedule",
+   "num": [
+    0.5,
+    "of the State Legislatures"
+   ],
+   "q": "any of the Lists in the Seventh Schedule"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "ratification needed for change to the representation of States in Parliament",
+   "num": [
+    0.5,
+    "of the State Legislatures"
+   ],
+   "q": "the representation of States in Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "ratification needed for change to article 368 itself",
+   "num": [
+    0.5,
+    "of the State Legislatures"
+   ],
+   "q": "the provisions of this article,"
+  },
+  {
+   "k": "immunity",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "article 13 does not apply to amendments under this article",
+   "q": "Nothing in article 13 shall apply to any amendment made under this article"
+  },
+  {
+   "k": "immunity",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "amendments cannot be called in question in any court on any ground",
+   "q": "No amendment of this Constitution (including the provisions of Part III) made or purporting to have been made under this article whether before or after the commencement of section 55 of the Constitution (Forty-second Amendment) Act, 1976 shall be called in question in any court on any ground"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "declare no limitation on Parliament's constituent power to amend",
+   "q": "there shall be no limitation whatever on the constituent power of Parliament to amend by way of addition, variation or repeal the provisions of this Constitution under this article"
+  }
+ ],
+ "doubts": []
+}

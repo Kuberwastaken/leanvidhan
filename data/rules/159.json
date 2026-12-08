@@ -1,0 +1,54 @@
+{
+ "art": "159",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "High Court",
+   "what": "take the oath or affirmation before entering office, before the High Court Chief Justice or senior-most available Judge",
+   "when": "before entering upon office",
+   "q": "Every Governor and every person discharging the functions of the Governor shall, before entering upon his office, make and subscribe in the presence of the Chief Justice of the High Court exercising jurisdiction in relation to the State, or, in his absence, the senior most Judge of that Court available, an oath or affirmation in the following form"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "what": "swear in the name of God that he will faithfully execute the office",
+   "q": "do swear in the name of God that I will faithfully execute the"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "what": "or solemnly affirm in place of swearing",
+   "q": "solemnly affirm"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "what": "execute the office of Governor, or discharge his functions",
+   "q": "office of Governor (or discharge the functions of the Governor)"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "preserve, protect and defend the Constitution and the law, to the best of his ability",
+   "q": "will to the best of my ability preserve, protect and defend the Constitution and the law"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "devote himself to the service and well-being of the people of the State",
+   "q": "I will devote myself to the service and well-being of the people of"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "grammar",
+   "q": "do swear in the name of God that I will faithfully execute the",
+   "other": {
+    "art": "159",
+    "q": "office of Governor (or discharge the functions of the Governor)"
+   },
+   "why": "The oath sentence breaks after 'execute the', then the alternative 'solemnly affirm' stands on its own line before 'office of Governor'. As printed, 'the' is never joined to 'office' by any words in between, so the oath does not parse."
+  }
+ ]
+}

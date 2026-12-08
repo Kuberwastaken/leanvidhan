@@ -1,0 +1,20 @@
+{
+ "art": "355",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "protect every State against external aggression and internal disturbance",
+   "q": "It shall be the duty of the Union to protect every State against external aggression and internal disturbance"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "ensure every State's Government is carried on in accordance with the Constitution",
+   "q": "and to ensure that the Government of every State is carried on in accordance with the provisions of this Constitution"
+  }
+ ],
+ "doubts": []
+}

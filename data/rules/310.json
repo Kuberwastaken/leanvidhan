@@ -1,0 +1,42 @@
+{
+ "art": "310",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Public servants",
+   "to": "President",
+   "what": "every Union defence or civil servant holds office at the pleasure of the President, except as expressly provided",
+   "unless": [
+    "this Constitution expressly provides otherwise"
+   ],
+   "q": "Except as expressly provided by this Constitution, every person who is a member of a defence service or of a civil service of the Union or of an all-India service or holds any post connected with defence or any civil post under the Union holds office during the pleasure of the President"
+  },
+  {
+   "k": "effect",
+   "who": "Public servants",
+   "to": "Governor",
+   "what": "every State civil servant holds office at the pleasure of the Governor",
+   "q": "and every person who is a member of a civil service of a State or holds any civil post under a State holds office during the pleasure of the Governor of the State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "contract to pay compensation if the post is abolished, to secure special qualifications",
+   "if": [
+    "the person is not in a defence, all-India or civil service",
+    "the President or Governor deems it necessary to secure special qualifications"
+   ],
+   "q": "any contract under which a person, not being a member of a defence service or of an all-India service or of a civil service of the Union or a State, is appointed under this Constitution to hold such a post may, if the President or the Governor , as the case may be, deems it"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "contract to pay compensation if the post is abolished, to secure special qualifications",
+   "if": [
+    "the post is abolished before the agreed period ends, or he must vacate for reasons not connected with misconduct"
+   ],
+   "q": "necessary in order to secure the services of a person having special qualifications, provide for the payment to him of compensation, if before the expiration of an agreed period that post is abolished or he is, for reasons not connected with any misconduct on his part, required to vacate that post"
+  }
+ ],
+ "doubts": []
+}

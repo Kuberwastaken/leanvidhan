@@ -1,0 +1,33 @@
+{
+ "art": "246A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws on goods and services tax imposed by the Union or a State",
+   "q": "Notwithstanding anything contained in articles 246 and 254, Parliament, and, subject to clause (2), the Legislature of every State, have power to make laws with respect to goods and services tax imposed by the Union or by such State"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make laws on goods and services tax imposed by the Union or the State, subject to clause (2)",
+   "q": "subject to clause (2), the Legislature of every State, have power to make laws with respect to goods and services tax imposed by the Union or by such State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws exclusively on goods and services tax on inter-State supply",
+   "if": [
+    "supply takes place in the course of inter-State trade or commerce"
+   ],
+   "q": "Parliament has exclusive power to make laws with respect to goods and services tax where the supply of goods, or of services, or both takes place in the course of inter-State trade or commerce"
+  },
+  {
+   "k": "effect",
+   "who": "GST Council",
+   "what": "this article takes effect, for tax under article 279A(5), from the date the GST Council recommends",
+   "q": "The provisions of this article, shall, in respect of goods and services tax referred to in clause (5) of article 279A, take effect from the date recommended by the Goods and Services Tax Council"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,51 @@
+{
+ "art": "184",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "Deputy Chairman performs the Chairman's duties while the office is vacant",
+   "if": [
+    "the office of Chairman is vacant"
+   ],
+   "q": "While the office of Chairman is vacant, the duties of the office shall be performed by the Deputy Chairman"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "appoint a member to perform the Chairman's duties when both offices are vacant",
+   "if": [
+    "the offices of Chairman and Deputy Chairman are both vacant"
+   ],
+   "q": "if the office of Deputy Chairman is also vacant, by such member of the Council as the Governor may appoint for the purpose"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "Deputy Chairman acts as Chairman when the Chairman is absent from a sitting",
+   "if": [
+    "the Chairman is absent from a sitting"
+   ],
+   "q": "During the absence of the Chairman from any sitting of the Council the Deputy Chairman"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Council",
+   "what": "a person set by the Council's rules acts as Chairman if the Deputy Chairman is also absent",
+   "if": [
+    "the Deputy Chairman is also absent"
+   ],
+   "q": "or, if he is also absent, such person as may be determined by the rules of procedure of the Council"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Council",
+   "what": "another person the Council determines acts as Chairman if no such person is present",
+   "if": [
+    "no such person is present"
+   ],
+   "q": "or, if no such person is present, such other person as may be determined by the Council, shall act as Chairman"
+  }
+ ],
+ "doubts": []
+}

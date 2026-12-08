@@ -1,0 +1,18 @@
+{
+ "art": "215",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "High Court",
+   "what": "every High Court is a court of record with all the powers of such a court",
+   "q": "Every High Court shall be a court of record and shall have all the powers of such a court"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "what": "punish for contempt of itself",
+   "q": "including the power to punish for contempt of itself"
+  }
+ ],
+ "doubts": []
+}

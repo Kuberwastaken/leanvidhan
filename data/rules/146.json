@@ -1,0 +1,52 @@
+{
+ "art": "146",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Chief Justice of India",
+   "to": "Supreme Court",
+   "what": "appoint the officers and servants of the Supreme Court, or direct another Judge or officer to",
+   "q": "Appointments of officers and servants of the Supreme Court shall be made by the Chief Justice of India or such other Judge or officer of the Court as he may direct"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Public Service Commission",
+   "what": "require by rule consultation with the Union Public Service Commission before outsiders are appointed to Court offices",
+   "q": "the President may by rule require that in such cases as may be specified in the rule, no person not already attached to the Court shall be appointed to any office connected with the Court, save after consultation with the Union Public Service Commission"
+  },
+  {
+   "k": "override",
+   "who": "Chief Justice of India",
+   "what": "service-condition rules are subject to Parliament's laws",
+   "q": "Subject to the provisions of any law made by Parliament"
+  },
+  {
+   "k": "power",
+   "who": "Chief Justice of India",
+   "to": "Supreme Court",
+   "what": "prescribe by rules the conditions of service of officers and servants of the Court, or authorise another Judge or officer to",
+   "q": "the conditions of service of officers and servants of the Supreme Court shall be such as may be prescribed by rules made by the Chief Justice of India or by some other Judge or officer of the Court authorised by the Chief Justice of India to make rules for the purpose"
+  },
+  {
+   "k": "duty",
+   "who": "Chief Justice of India",
+   "to": "President",
+   "what": "obtain the President's approval for rules on salaries, allowances, leave or pensions",
+   "q": "the rules made under this clause shall, so far as they relate to salaries, allowances, leave or pensions, require the approval of the President"
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "administrative expenses, including staff pay and pensions, are charged on the Consolidated Fund of India",
+   "q": "The administrative expenses of the Supreme Court, including all salaries, allowances and pensions payable to or in respect of the officers and servants of the Court, shall be charged upon the Consolidated Fund of India"
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "fees and other moneys taken by the Court form part of the Consolidated Fund",
+   "q": "any fees or other moneys taken by the Court shall form part of that Fund"
+  }
+ ],
+ "doubts": []
+}

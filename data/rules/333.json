@@ -1,0 +1,27 @@
+{
+ "art": "333",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "nominate one Anglo-Indian member to the Legislative Assembly",
+   "if": [
+    "the Governor thinks the Anglo-Indian community needs representation and is not adequately represented"
+   ],
+   "num": [
+    1,
+    "member"
+   ],
+   "q": "the Governor of a State may, if he is of opinion that the Anglo-Indian community needs representation in the Legislative Assembly of the State and is not adequately represented therein, nominate one member of that community to the Assembly"
+  },
+  {
+   "k": "override",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "nominate despite the limit on Assembly seats in article 170",
+   "q": "Notwithstanding anything in article 170"
+  }
+ ],
+ "doubts": []
+}

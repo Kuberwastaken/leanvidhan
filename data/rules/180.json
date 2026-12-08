@@ -1,0 +1,51 @@
+{
+ "art": "180",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "Deputy Speaker performs the Speaker's duties while the office is vacant",
+   "if": [
+    "the office of Speaker is vacant"
+   ],
+   "q": "While the office of Speaker is vacant, the duties of the office shall be performed by the Deputy Speaker"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "appoint a member to perform the Speaker's duties when both offices are vacant",
+   "if": [
+    "the offices of Speaker and Deputy Speaker are both vacant"
+   ],
+   "q": "if the office of Deputy Speaker is also vacant, by such member of the Assembly as the Governor may appoint for the purpose"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "Deputy Speaker acts as Speaker when the Speaker is absent from a sitting",
+   "if": [
+    "the Speaker is absent from a sitting"
+   ],
+   "q": "During the absence of the Speaker from any sitting of the Assembly the Deputy Speaker"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Assembly",
+   "what": "a person set by the Assembly's rules acts as Speaker if the Deputy Speaker is also absent",
+   "if": [
+    "the Deputy Speaker is also absent"
+   ],
+   "q": "or, if he is also absent, such person as may be determined by the rules of procedure of the Assembly"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Assembly",
+   "what": "another person the Assembly determines acts as Speaker if no such person is present",
+   "if": [
+    "no such person is present"
+   ],
+   "q": "or, if no such person is present, such other person as may be determined by the Assembly, shall act as Speaker"
+  }
+ ],
+ "doubts": []
+}

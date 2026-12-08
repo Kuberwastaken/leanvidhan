@@ -1,0 +1,29 @@
+{
+ "art": "349",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "introduce a Bill or move an amendment on the language of article 348(1) without the President's previous sanction",
+   "unless": [
+    "the President previously sanctions it"
+   ],
+   "when": "during fifteen years from commencement",
+   "num": [
+    15,
+    "years from commencement"
+   ],
+   "q": "During the period of fifteen years from the commencement of this Constitution, no Bill or amendment making provision for the language to be used for any of the purposes mentioned in clause (1) of article 348 shall be introduced or moved in either House of Parliament without the previous sanction of the President"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "what": "sanction such a Bill or amendment before considering the Commission's recommendations and the Committee's report",
+   "unless": [
+    "he has considered the Commission's recommendations and the Committee's report"
+   ],
+   "q": "the President shall not give his sanction to the introduction of any such Bill or the moving of any such amendment except after he has taken into consideration the recommendations of the Commission constituted under clause (1) of article 344 and the report of the Committee constituted under clause (4) of that article"
+  }
+ ],
+ "doubts": []
+}

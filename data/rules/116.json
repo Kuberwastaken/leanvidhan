@@ -1,0 +1,50 @@
+{
+ "art": "116",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Lok Sabha",
+   "what": "the powers below apply notwithstanding the foregoing provisions of the Chapter",
+   "q": "Notwithstanding anything in the foregoing provisions of this Chapter"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "make the grants listed in (a) to (c)",
+   "q": "the House of the People shall have power"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "make a grant in advance for part of a financial year pending the usual procedure",
+   "q": "to make any grant in advance in respect of the estimated expenditure for a part of any financial year pending the completion of the procedure prescribed in article 113 for the voting of such grant and the passing of the law in accordance with the provisions of article 114 in relation to that expenditure"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "make a grant for an unexpected demand that cannot be stated in the usual detail",
+   "if": [
+    "the demand cannot be stated with the usual details because of its magnitude or indefinite character"
+   ],
+   "q": "to make a grant for meeting an unexpected demand upon the resources of India when on account of the magnitude or the indefinite character of the service the demand cannot be stated with the details ordinarily given in an annual financial statement"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "make an exceptional grant outside the current service of any financial year",
+   "q": "to make an exceptional grant which forms no part of the current service of any financial year"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "authorise by law the withdrawal of money from the Consolidated Fund for those grants",
+   "q": "Parliament shall have power to authorise by law the withdrawal of moneys from the Consolidated Fund of India for the purposes for which the said grants are made"
+  },
+  {
+   "k": "effect",
+   "what": "articles 113 and 114 apply to these grants and laws as to ordinary grants",
+   "q": "The provisions of articles 113 and 114 shall have effect in relation to the making of any grant under clause (1) and to any law to be made under that clause"
+  }
+ ],
+ "doubts": []
+}

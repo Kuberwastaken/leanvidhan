@@ -1,0 +1,34 @@
+{
+ "art": "243G",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "endow Panchayats by law with powers needed to function as self-government",
+   "q": "Subject to the provisions of this Constitution, the Legislature of a State may, by law, endow the Panchayats with such powers and authority as may be necessary to enable them to function as institutions of self-government"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "devolve powers and responsibilities on Panchayats at the appropriate level, on conditions",
+   "q": "such law may contain provisions for the devolution of powers and responsibilities upon Panchayats at the appropriate level, subject to such conditions as may be specified therein, with respect to"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "devolve preparation of plans for economic development and social justice",
+   "q": "the preparation of plans for economic development and social justice"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "devolve implementation of schemes entrusted to Panchayats, including Eleventh Schedule matters",
+   "q": "the implementation of schemes for economic development and social justice as may be entrusted to them including those in relation to the matters listed in the Eleventh Schedule"
+  }
+ ],
+ "doubts": []
+}

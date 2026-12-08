@@ -1,0 +1,38 @@
+{
+ "art": "20",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "convict a person except for violation of a law in force at the time of the act",
+   "q": "No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the Act charged as an offence"
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "impose a penalty greater than the law at the time of the offence allowed",
+   "q": "nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence."
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "prosecute and punish a person for the same offence more than once",
+   "num": [
+    1,
+    "prosecution and punishment"
+   ],
+   "q": "No person shall be prosecuted and punished for the same offence more than once."
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "compel an accused person to be a witness against himself",
+   "q": "No person accused of any offence shall be compelled to be a witness against himself."
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,53 @@
+{
+ "art": "165",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Advocate-General",
+   "what": "appoint a person qualified to be a High Court Judge as Advocate-General",
+   "q": "The Governor of each State shall appoint a person who is qualified to be appointed a Judge of a High Court to be Advocate-General for the State"
+  },
+  {
+   "k": "qualification",
+   "who": "Advocate-General",
+   "what": "be a person qualified to be appointed a High Court Judge",
+   "q": "a person who is qualified to be appointed a Judge of a High Court"
+  },
+  {
+   "k": "duty",
+   "who": "Advocate-General",
+   "to": "State Government",
+   "what": "advise the State Government on legal matters referred by the Governor",
+   "q": "It shall be the duty of the Advocate-General to give advice to the Government of the State upon such legal matters"
+  },
+  {
+   "k": "duty",
+   "who": "Advocate-General",
+   "to": "Governor",
+   "what": "perform other legal duties assigned by the Governor",
+   "q": "and to perform such other duties of a legal character, as may from time to time be referred or assigned to him by the Governor"
+  },
+  {
+   "k": "duty",
+   "who": "Advocate-General",
+   "what": "discharge functions conferred by the Constitution or any other law",
+   "q": "and to discharge the functions conferred on him by or under this Constitution or any other law for the time being in force"
+  },
+  {
+   "k": "limit",
+   "who": "Governor",
+   "to": "Advocate-General",
+   "what": "keep the Advocate-General in office only during the Governor's pleasure",
+   "q": "The Advocate-General shall hold office during the pleasure of the Governor"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Advocate-General",
+   "what": "determine the remuneration of the Advocate-General",
+   "q": "shall receive such remuneration as the Governor may determine"
+  }
+ ],
+ "doubts": []
+}

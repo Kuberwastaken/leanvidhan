@@ -1,0 +1,63 @@
+{
+ "art": "110",
+ "rules": [
+  {
+   "k": "definition",
+   "what": "a Bill is a Money Bill if it contains only provisions on the listed matters",
+   "q": "For the purposes of this Chapter, a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters"
+  },
+  {
+   "k": "definition",
+   "what": "imposition, abolition, remission, alteration or regulation of any tax",
+   "q": "the imposition, abolition, remission, alteration or regulation of any tax"
+  },
+  {
+   "k": "definition",
+   "what": "regulating Government of India borrowing or guarantees, or its financial obligations",
+   "q": "the regulation of the borrowing of money or the giving of any guarantee by the Government of India, or the amendment of the law with respect to any financial obligations undertaken or to be undertaken by the Government of India"
+  },
+  {
+   "k": "definition",
+   "what": "custody of the Consolidated Fund or Contingency Fund, and payments into or out of them",
+   "q": "the custody of the Consolidated Fund or the Contingency Fund of India, the payment of moneys into or the withdrawal of moneys from any such Fund"
+  },
+  {
+   "k": "definition",
+   "what": "appropriation of moneys out of the Consolidated Fund of India",
+   "q": "the appropriation of moneys out of the Consolidated Fund of India"
+  },
+  {
+   "k": "definition",
+   "what": "declaring or increasing expenditure charged on the Consolidated Fund",
+   "q": "the declaring of any expenditure to be expenditure charged on the Consolidated Fund of India or the increasing of the amount of any such expenditure"
+  },
+  {
+   "k": "definition",
+   "what": "receipt, custody or issue of Consolidated Fund or public account money, or audit of Union and State accounts",
+   "q": "the receipt of money on account of the Consolidated Fund of India or the public account of India or the custody or issue of such money or the audit of the accounts of the Union or of a State"
+  },
+  {
+   "k": "definition",
+   "what": "any matter incidental to those in sub-clauses (a) to (f)",
+   "q": "any matter incidental to any of the matters specified in sub-clauses (a) to (f)"
+  },
+  {
+   "k": "definition",
+   "what": "fines, licence and service fees and local taxes alone do not make a Bill a Money Bill",
+   "q": "A Bill shall not be deemed to be a Money Bill by reason only that it provides for the imposition of fines or other pecuniary penalties, or for the demand or payment of fees for licences or fees for services rendered, or by reason that it provides for the imposition, abolition, remission, alteration or regulation of any tax by any local authority or body for local purposes"
+  },
+  {
+   "k": "power",
+   "who": "Speaker",
+   "what": "decide finally whether a Bill is a Money Bill",
+   "q": "If any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the House of the People thereon shall be final"
+  },
+  {
+   "k": "duty",
+   "who": "Speaker",
+   "what": "certify under his signature on every Money Bill that it is a Money Bill",
+   "q": "There shall be endorsed on every Money Bill when it is transmitted to the Council of States under article 109, and when it is presented to the President for assent under article 111, the certificate of the Speaker of the House of the People signed by him that it is a Money Bill"
+  }
+ ],
+ "doubts": []
+}

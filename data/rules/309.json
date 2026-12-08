@@ -1,0 +1,35 @@
+{
+ "art": "309",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "the appropriate Legislature may by Act regulate recruitment and conditions of service for Union and State public services",
+   "unless": [
+    "this Constitution provides otherwise"
+   ],
+   "q": "Acts of the appropriate Legislature may regulate the recruitment, and conditions of service of persons appointed, to public services and posts in connection with the affairs of the Union or of any State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make rules on recruitment and service conditions for Union services, or direct a person to, until an Act is made",
+   "when": "until provision is made by or under an Act of the appropriate Legislature",
+   "q": "it shall be competent for the President or such person as he may direct in the case of services and posts in connection with the affairs of the Union"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "make rules on recruitment and service conditions for State services, or direct a person to, until an Act is made",
+   "when": "until provision is made by or under an Act of the appropriate Legislature",
+   "q": "and for the Governor of a State or such person as he may direct in the case of services and posts in connection with the affairs of the State, to make rules regulating the recruitment, and the conditions of service of persons appointed, to such services and posts until provision in that behalf is made by or under an Act of the appropriate Legislature under this article"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "rules so made have effect subject to any such Act",
+   "q": "any rules so made shall have effect subject to the provisions of any such Act"
+  }
+ ],
+ "doubts": []
+}

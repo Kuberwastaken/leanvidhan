@@ -1,0 +1,89 @@
+{
+ "art": "243ZD",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "constitute a District Planning Committee in every district to consolidate local plans and draft a district plan",
+   "q": "There shall be constituted in every State at the district level a District Planning Committee to consolidate the plans prepared by the Panchayats and the Municipalities in the district and to prepare a draft development plan for the district as a whole"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make law on District Planning Committees as paragraphs (a) to (d) state",
+   "q": "The Legislature of a State may, by law, make provision with respect to"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make provision on the composition of District Planning Committees",
+   "q": "the composition of the District Planning Committees"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make provision on the manner of filling seats in District Planning Committees",
+   "q": "the manner in which the seats in such Committees shall be filled"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "have at least four-fifths of members elected from district Panchayat and Municipal members in rural-urban proportion",
+   "num": [
+    0.8,
+    "of members of the Committee"
+   ],
+   "q": "not less than four-fifths of the total number of members of such Committee shall be elected by, and from amongst, the elected members of the Panchayat at the district level and of the Municipalities in the district in proportion to the ratio between the population of the rural areas and of the urban areas in the district"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make provision on district planning functions assigned to the Committees",
+   "q": "the functions relating to district planning which may be assigned to such Committees"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make provision on how Committee Chairpersons are chosen",
+   "q": "the manner in which the Chairpersons of such Committees shall be chosen"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "a District Planning Committee must observe the following in drafting the plan",
+   "q": "Every District Planning Committee shall, in preparing the draft development plan"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "have regard to the following when drafting the plan",
+   "q": "have regard to"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "have regard to Panchayat and Municipal common interests such as spatial planning, water and the environment",
+   "q": "matters of common interest between the Panchayats and the Municipalities including spatial planning, sharing of water and other physical and natural resources, the integrated development of infrastructure and environmental conservation"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "have regard to the extent and type of available resources",
+   "q": "the extent and type of available resources whether financial or otherwise"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "consult institutions and organisations the Governor specifies by order",
+   "q": "consult such institutions and organisations as the Governor may, by order, specify"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "State Government",
+   "what": "forward the Committee's recommended plan to the State Government",
+   "q": "The Chairperson of every District Planning Committee shall forward the development plan, as recommended by such Committee, to the Government of the State"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,61 @@
+{
+ "art": "293",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Government",
+   "what": "borrow within India on the State Fund's security and give guarantees within limits its Legislature fixes by law",
+   "if": [
+    "limits are fixed by the State Legislature by law"
+   ],
+   "unless": [
+    "clauses (2) to (4) of this article restrict it"
+   ],
+   "q": "the executive power of a State extends to borrowing within the territory of India upon the security of the Consolidated Fund of the State within such limits, if any, as may from time to time be fixed by the Legislature of such State by law and to the giving of guarantees within such limits, if any, as may be so fixed"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "make loans to a State, subject to conditions laid down by or under Parliament's law, charged on the Consolidated Fund",
+   "q": "The Government of India may, subject to such conditions as may be laid down by or under any law made by Parliament, make loans to any State"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "give guarantees on State loans so long as article 292 limits are not exceeded",
+   "if": [
+    "limits fixed under article 292 are not exceeded"
+   ],
+   "q": "give guarantees in respect of loans raised by any State"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "sums needed for such loans are charged on the Consolidated Fund of India",
+   "q": "any sums required for the purpose of making such loans shall be charged on the Consolidated Fund of India"
+  },
+  {
+   "k": "ban",
+   "who": "State Government",
+   "to": "Union Government",
+   "what": "raise a loan without the Union's consent while a Union loan or guarantee is outstanding",
+   "if": [
+    "part of a Union loan, or a loan guaranteed by the Union, is still outstanding"
+   ],
+   "unless": [
+    "the Government of India consents"
+   ],
+   "q": "A State may not without the consent of the Government of India raise any loan if there is still outstanding any part of a loan which has been made to the State by the Government of India or by its predecessor Government, or in respect of which a guarantee has been given by the Government of India or by its predecessor Government"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "attach such conditions as it thinks fit to its consent",
+   "q": "A consent under clause (3) may be granted subject to such conditions, if any, as the Government of India may think fit to impose"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,48 @@
+{
+ "art": "243W",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "endow Municipalities and Committees by law with powers needed",
+   "q": "Subject to the provisions of this Constitution, the Legislature of a State may, by law, endow"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "endow Municipalities with powers needed to function as self-government",
+   "q": "the Municipalities with such powers and authority as may be necessary to enable them to function as institutions of self-government"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "devolve powers and responsibilities on Municipalities, on conditions",
+   "q": "such law may contain provisions for the devolution of powers and responsibilities upon Municipalities, subject to such conditions as may be specified therein, with respect to"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "devolve preparation of plans for economic development and social justice",
+   "q": "the preparation of plans for economic development and social justice"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "devolve functions and schemes entrusted to Municipalities, including Twelfth Schedule matters",
+   "q": "the performance of functions and the implementation of schemes as may be entrusted to them including those in relation to the matters listed in the Twelfth Schedule"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "endow Committees with powers to carry out responsibilities, including Twelfth Schedule matters",
+   "q": "the Committees with such powers and authority as may be necessary to enable them to carry out the responsibilities conferred upon them including those in relation to the matters listed in the Twelfth Schedule"
+  }
+ ],
+ "doubts": []
+}

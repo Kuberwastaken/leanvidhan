@@ -1,0 +1,33 @@
+{
+ "art": "284",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Public servants",
+   "what": "pay moneys received or deposited with them into the public account of India or the State",
+   "q": "All moneys received by or deposited with-"
+  },
+  {
+   "k": "duty",
+   "who": "Public servants",
+   "what": "pay in moneys received as an officer of the Union or State, other than its own revenues or public moneys",
+   "unless": [
+    "the money is revenue or public money raised or received by the Government"
+   ],
+   "q": "any officer employed in connection with the affairs of the Union or of a State in his capacity as such, other than revenues or public moneys raised or received by the Government of India or the Government of the State, as the case may be"
+  },
+  {
+   "k": "duty",
+   "who": "All courts",
+   "what": "pay in moneys deposited with a court to the credit of any cause, matter, account or persons",
+   "q": "any court within the territory of India to the credit of any cause, matter, account or persons"
+  },
+  {
+   "k": "duty",
+   "who": "Public servants",
+   "what": "pay the moneys into the public account of India or of the State, as the case may be",
+   "q": "shall be paid into the public account of India or the public account of State, as the case may be"
+  }
+ ],
+ "doubts": []
+}

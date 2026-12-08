@@ -1,0 +1,25 @@
+{
+ "art": "31B",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "Ninth Schedule Acts and Regulations are not void for inconsistency with Part III, and never became void",
+   "q": "none of the Acts and Regulations specified in the Ninth Schedule nor any of the provisions thereof shall be deemed to be void, or ever to have become void, on the ground that such Act, Regulation or provision is inconsistent with, or takes away or abridges any of the rights conferred by, any provisions of this Part"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "this holds despite any judgment, decree or order of any court or Tribunal",
+   "q": "notwithstanding any judgment, decree or order of any court or Tribunal to the contrary, each of the said Acts and Regulations shall, subject to the power of any competent Legislature to repeal or amend it, continue in force."
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "article 31B is without prejudice to the generality of article 31A",
+   "q": "Without prejudice to the generality of the provisions contained in article 31A"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,15 @@
+{
+ "art": "49",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "The State",
+   "what": "protect monuments, places and objects of national importance from spoliation, disfigurement, destruction, removal, disposal or export",
+   "if": [
+    "declared of national importance by or under a law of Parliament"
+   ],
+   "q": "It shall be the obligation of the State to protect every monument or place or object of artistic or historic interest, declared by or under law made by Parliament to be of national importance, from spoliation, disfigurement, destruction, removal, disposal or export, as the case may be."
+  }
+ ],
+ "doubts": []
+}

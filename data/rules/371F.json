@@ -1,0 +1,185 @@
+{
+ "art": "371F",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "special provisions for Sikkim apply notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution,-"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "Sikkim Assembly has not less than thirty members",
+   "num": [
+    30,
+    "members"
+   ],
+   "q": "the Legislative Assembly of the State of Sikkim shall consist of not less than thirty members"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "deem the Assembly formed after the April 1974 elections the Sikkim Legislative Assembly from the appointed day",
+   "q": "as from the date of commencement of the Constitution (Thirty- sixth Amendment) Act, 1975 (hereafter in this article referred to as the appointed day)-"
+  },
+  {
+   "k": "effect",
+   "who": "Legislative Assembly",
+   "what": "deem the thirty-two sitting members the duly constituted Sikkim Assembly",
+   "num": [
+    32,
+    "members"
+   ],
+   "q": "the Assembly for Sikkim formed as a result of the elections held in Sikkim in April, 1974 with thirty-two members elected in the said elections (hereinafter referred to as the sitting members) shall be deemed to be the Legislative Assembly of the State of Sikkim duly constituted under this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "Members of State Legislatures",
+   "what": "deem the sitting members duly elected members of the Sikkim Assembly",
+   "q": "the sitting members shall be deemed to be the members of the Legislative Assembly of the State of Sikkim duly elected under this Constitution"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Assembly",
+   "what": "exercise the powers and functions of a State Legislative Assembly",
+   "q": "the said Legislative Assembly of the State of Sikkim shall exercise the powers and perform the functions of the Legislative Assembly of a State under this Constitution"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "count the first Assembly's term as four years from the appointed day instead of five",
+   "num": [
+    4,
+    "years"
+   ],
+   "q": "in the case of the Assembly deemed to be the Legislative Assembly of the State of Sikkim under clause (b), the references to the period of five years, in clause (1) of article 172 shall be construed as references to a period of four years and the said period of four years shall be deemed to commence from the appointed day"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "allot one seat in the Lok Sabha to Sikkim, as one constituency, until Parliament provides otherwise",
+   "num": [
+    1,
+    "seat"
+   ],
+   "q": "until other provisions are made by Parliament by law, there shall be allotted to the State of Sikkim one seat in the House of the People and the State of Sikkim shall form one parliamentary constituency to be called the parliamentary constituency for Sikkim"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "what": "elect Sikkim's representative in the Lok Sabha by the Assembly members",
+   "q": "the representative of the State of Sikkim in the House of the People in existence on the appointed day shall be elected by the members of the Legislative Assembly"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "provide for Assembly seats and constituencies reserved for sections of Sikkim's population",
+   "q": "Parliament may, for the purpose of protecting the rights and interests of the different sections of the population of Sikkim make provision for the number of seats in the Legislative Assembly of the State of Sikkim which may be filled by candidates belonging to such sections and for the delimitation of the assembly constituencies from which candidates belonging to such sections alone may stand for election to the Legislative Assembly of the State of Sikkim"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "bear special responsibility for peace and equitable advancement of Sikkim's sections",
+   "q": "the Governor of Sikkim shall have special responsibility for peace and for an equitable arrangement for ensuring the social and economic advancement of different sections of the population of Sikkim"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "President",
+   "what": "act in his discretion, subject to President's directions, in discharging that responsibility",
+   "q": "in the discharge of his special responsibility under this clause, the Governor of Sikkim shall, subject to such directions as the President may, from time to time, deem fit to issue, act in his discretion"
+  },
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "vest in Sikkim's State Government property and assets of the former Government of Sikkim",
+   "when": "from the appointed day",
+   "q": "all property and assets (whether within or outside the territories comprised in the State of Sikkim) which immediately before the appointed day were vested in the Government of Sikkim or in any other authority or in any person for the purposes of the Government of Sikkim shall, as from the appointed day, vest in the Government of the State of Sikkim"
+  },
+  {
+   "k": "effect",
+   "who": "High Court",
+   "what": "deem the pre-existing Sikkim High Court the High Court for the State",
+   "q": "the High Court functioning as such immediately before the appointed day in the territories comprised in the State of Sikkim shall, on and from the appointed day, be deemed to be the High Court for the State of Sikkim"
+  },
+  {
+   "k": "saving",
+   "who": "Subordinate courts",
+   "what": "continue courts, authorities and officers in Sikkim to exercise their functions",
+   "q": "all courts of civil, criminal and revenue jurisdiction, all authorities and all officers, judicial, executive and ministerial, throughout the territory of the State of Sikkim shall continue on and from the appointed day to exercise their respective functions subject to the provisions of this Constitution"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "keep laws in force in Sikkim until amended or repealed by a competent Legislature or authority",
+   "q": "all laws in force immediately before the appointed day in the territories comprised in the State of Sikkim or any part thereof shall continue to be in force therein until amended or repealed by a competent Legislature or other competent authority"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "adapt and modify Sikkim's existing laws by order within two years of the appointed day",
+   "when": "within two years from the appointed day",
+   "num": [
+    2,
+    "years"
+   ],
+   "q": "the President may, within two years from the appointed day, by order, make such adaptations and modifications of the law, whether by way of repeal or amendment, as may be necessary or expedient"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "All courts",
+   "what": "give the adapted laws effect as modified, and bar questioning the adaptations in court",
+   "q": "every such law shall have effect subject to the adaptations and modifications so made, and any such adaptation or modification shall not be questioned in any court of law"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "what": "hear disputes arising from pre-appointed-day treaties relating to Sikkim",
+   "unless": [
+    "article 143 applies"
+   ],
+   "q": "neither the Supreme Court nor any other court shall have jurisdiction in respect of any dispute or other matter arising out of any treaty, agreement, engagement or other similar instrument relating to Sikkim which was entered into or executed before the appointed day and to which the Government of India or any of its predecessor Governments was a party"
+  },
+  {
+   "k": "saving",
+   "who": "Supreme Court",
+   "what": "keep article 143 unaffected by the bar on Sikkim treaty disputes",
+   "q": "nothing in this clause shall be construed to derogate from the provisions of article 143"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "extend with modifications to Sikkim any enactment in force in a State, by public notification",
+   "q": "the President may, by public notification, extend with such restrictions or modifications as he thinks fit to the State of Sikkim any enactment which is in force in a State in India at the date of the notification"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "remove difficulties in giving effect to the article by order, including adapting other articles",
+   "if": [
+    "a difficulty arises in giving effect to the article"
+   ],
+   "q": "if any difficulty arises in giving effect to any of the foregoing provisions of this article, the President may, by order, do anything (including any adaptation or modification of any other article) which appears to him to be necessary for the purpose of removing that difficulty"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "make no difficulty-removing order after two years from the appointed day",
+   "num": [
+    2,
+    "years"
+   ],
+   "q": "no such order shall be made after the expiry of two years from the appointed day"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "deem things done in Sikkim before the Amendment received assent valid if consistent with the amended Constitution",
+   "q": "all things done and all actions taken in or in relation to the State of Sikkim or the territories comprised therein during the period commencing on the appointed day and ending immediately before the date on which the Constitution (Thirty-sixth Amendment) Act, 1975, receives the assent of the President shall, in so far as they are in conformity with the provisions of this Constitution as amended by the Constitution (Thirty-sixth Amendment) Act, 1975, be deemed for all purposes to have been validly done or taken under this Constitution as so amended"
+  }
+ ],
+ "doubts": []
+}

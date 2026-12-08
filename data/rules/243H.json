@@ -1,0 +1,41 @@
+{
+ "art": "243H",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "make law on Panchayat finances as paragraphs (a) to (d) state",
+   "q": "The Legislature of a State may, by law"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "authorise a Panchayat to levy, collect and appropriate taxes, duties, tolls and fees",
+   "q": "authorise a Panchayat to levy, collect and appropriate such taxes, duties, tolls and fees in accordance with such procedure and subject to such limits"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "assign to a Panchayat State-levied taxes, duties, tolls and fees",
+   "q": "assign to a Panchayat such taxes, duties, tolls and fees levied and collected by the State Government for such purposes and subject to such conditions and limits"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "make grants-in-aid to Panchayats from the State Consolidated Fund",
+   "q": "provide for making such grants-in-aid to the Panchayats from the Consolidated Fund of the State"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for Funds crediting Panchayat receipts and their withdrawal",
+   "q": "provide for constitution of such Funds for crediting all moneys received, respectively, by or on behalf of the Panchayats and also for the withdrawal of such moneys therefrom, as may be specified in the law"
+  }
+ ],
+ "doubts": []
+}

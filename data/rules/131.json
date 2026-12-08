@@ -1,0 +1,45 @@
+{
+ "art": "131",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Supreme Court",
+   "what": "original jurisdiction is subject to the other provisions of the Constitution",
+   "q": "Subject to the provisions of this Constitution"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "hear to the exclusion of any other court disputes within original jurisdiction, as listed",
+   "q": "the Supreme Court shall, to the exclusion of any other court, have original jurisdiction in any dispute"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "decide disputes between the Government of India and one or more States",
+   "q": "between the Government of India and one or more States"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "decide disputes between the Government of India and States on one side and other States on the other",
+   "q": "between the Government of India and any State or States on one side and one or more other States on the other"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "decide disputes between two or more States involving a question on which a legal right depends",
+   "if": [
+    "the dispute involves a question of law or fact on which the existence or extent of a legal right depends"
+   ],
+   "q": "between two or more States, if and in so far as the dispute involves any question (whether of law or fact) on which the existence or extent of a legal right depends"
+  },
+  {
+   "k": "limit",
+   "who": "Supreme Court",
+   "what": "no original jurisdiction over disputes from pre-Constitution treaties and similar instruments still in operation, or that exclude it",
+   "q": "the said jurisdiction shall not extend to a dispute arising out of any treaty, agreement, covenant, engagement, sanad or other similar instrument which, having been entered into or executed before the commencement of this Constitution, continues in operation after such commencement, or which provides that the said jurisdiction shall not extend to such a dispute"
+  }
+ ],
+ "doubts": []
+}

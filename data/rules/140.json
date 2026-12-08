@@ -1,0 +1,13 @@
+{
+ "art": "140",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Supreme Court",
+   "what": "confer supplemental powers on the Supreme Court, consistent with the Constitution",
+   "q": "Parliament may by law make provision for conferring upon the Supreme Court such supplemental powers not inconsistent with any of the provisions of this Constitution as may appear to be necessary or desirable for the purpose of enabling the Court more effectively to exercise the jurisdiction conferred upon it by or under this Constitution"
+  }
+ ],
+ "doubts": []
+}

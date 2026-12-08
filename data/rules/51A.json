@@ -1,0 +1,93 @@
+{
+ "art": "51A",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "perform the duties listed below",
+   "q": "It shall be the duty of every citizen of India-"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "abide by the Constitution and respect its ideals, institutions, the National Flag and the National Anthem",
+   "q": "to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "cherish and follow the ideals of the national struggle for freedom",
+   "q": "to cherish and follow the noble ideals which inspired our national struggle for freedom;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "uphold and protect the sovereignty, unity and integrity of India",
+   "q": "to uphold and protect the sovereignty, unity and integrity of India;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "defend the country and render national service when called upon",
+   "q": "to defend the country and render national service when called upon to do so;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "promote harmony and common brotherhood among all the people of India",
+   "q": "to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "to": "Women and children",
+   "what": "renounce practices derogatory to the dignity of women",
+   "q": "to renounce practices derogatory to the dignity of women;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "value and preserve the rich heritage of our composite culture",
+   "q": "to value and preserve the rich heritage of our composite culture;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "protect and improve the natural environment and have compassion for living creatures",
+   "q": "to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "develop scientific temper, humanism and the spirit of inquiry and reform",
+   "q": "to develop the scientific temper, humanism and the spirit of inquiry and reform;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "safeguard public property and abjure violence",
+   "q": "to safeguard public property and to abjure violence;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "what": "strive towards excellence in all spheres of activity",
+   "q": "to strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement;"
+  },
+  {
+   "k": "duty",
+   "who": "Citizens",
+   "to": "Women and children",
+   "what": "provide a parent's or guardian's child or ward opportunities for education between age six and fourteen",
+   "if": [
+    "the citizen is a parent or guardian"
+   ],
+   "num": [
+    6,
+    "to fourteen years of age"
+   ],
+   "q": "who is a parent or guardian to provide opportunities for education to his child or, as the case may be, ward between the age of six and fourteen years."
+  }
+ ],
+ "doubts": []
+}

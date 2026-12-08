@@ -1,0 +1,34 @@
+{
+ "art": "321",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public Service Commission",
+   "what": "provide by law for additional functions of the Union Public Service Commission",
+   "q": "An Act made by Parliament or, as the case may be, the Legislature of a State may provide for the exercise of additional functions by the Union Public Service Commission or the State Public Service Commission as respects the services of the Union or the State"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Public Service Commission",
+   "what": "provide by law for additional functions of the State Public Service Commission",
+   "q": "An Act made by Parliament or, as the case may be, the Legislature of a State may provide for the exercise of additional functions by the Union Public Service Commission or the State Public Service Commission as respects the services of the Union or the State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public Service Commission",
+   "what": "extend Commission functions to services of local authorities, bodies corporate and public institutions",
+   "q": "and also as respects the services of any local authority or other body corporate constituted by law or of any public institution"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Public Service Commission",
+   "what": "extend Commission functions to services of local authorities, bodies corporate and public institutions",
+   "q": "and also as respects the services of any local authority or other body corporate constituted by law or of any public institution"
+  }
+ ],
+ "doubts": []
+}

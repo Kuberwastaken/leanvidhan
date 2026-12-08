@@ -1,0 +1,36 @@
+{
+ "art": "53",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "hold the executive power of the Union, directly or through subordinate officers",
+   "q": "The executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution."
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "hold supreme command of the Defence Forces, regulated by law",
+   "q": "the supreme command of the Defence Forces of the Union shall be vested in the President and the exercise thereof shall be regulated by law."
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "limits on article 53 are set out in clause (3)",
+   "q": "Nothing in this article shall-"
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "existing functions of State Governments and other authorities are not transferred to the President",
+   "q": "be deemed to transfer to the President any functions conferred by any existing law on the Government of any State or other authority; or"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "confer functions by law on authorities other than the President",
+   "q": "prevent Parliament from conferring by law functions on authorities other than the President."
+  }
+ ],
+ "doubts": []
+}

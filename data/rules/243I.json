@@ -1,0 +1,106 @@
+{
+ "art": "243I",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Finance Commission",
+   "what": "constitute a State Finance Commission within one year of the Seventy-third Amendment",
+   "when": "within one year of the Seventy-third Amendment",
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "The Governor of a State shall, as soon as may be within one year from the commencement of the Constitution (Seventy-third Amendment) Act, 1992"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Finance Commission",
+   "what": "constitute a Finance Commission at the end of every fifth year",
+   "when": "every fifth year",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "thereafter at the expiration of every fifth year, constitute a Finance Commission to review the financial position of the Panchayats"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend to the Governor on principles governing distribution and allocation of State taxes",
+   "q": "to make recommendations to the Governor as to"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for sharing State tax proceeds between State and Panchayats and among Panchayats",
+   "q": "the principles which should govern"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for dividing net tax proceeds between the State and Panchayats and among Panchayat levels",
+   "q": "the distribution between the State and the Panchayats of the net proceeds of the taxes, duties, tolls and fees leviable by the State, which may be divided between them under this Part and the allocation between the Panchayats at all levels of their respective shares of such proceeds"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for deciding taxes assigned to or appropriated by Panchayats",
+   "q": "the determination of the taxes, duties, tolls and fees which may be assigned to, or appropriated by, the Panchayats"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend principles for grants-in-aid to Panchayats from the Consolidated Fund",
+   "q": "the grants-in-aid to the Panchayats from the Consolidated Fund of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend measures to improve Panchayat finances",
+   "q": "the measures needed to improve the financial position of the Panchayats"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "Governor",
+   "what": "recommend on other matters the Governor refers for sound Panchayat finance",
+   "q": "any other matter referred to the Finance Commission by the Governor in the interests of sound finance of the Panchayats"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Finance Commission",
+   "what": "provide by law for the Commission's composition, member qualifications and selection",
+   "q": "The Legislature of a State may, by law, provide for the composition of the Commission, the qualifications which shall be requisite for appointment as members thereof and the manner in which they shall be selected"
+  },
+  {
+   "k": "power",
+   "who": "Finance Commission",
+   "what": "determine its own procedure",
+   "q": "The Commission shall determine their procedure"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Finance Commission",
+   "what": "confer powers on the Commission by law",
+   "q": "shall have such powers in the performance of their functions as the Legislature of the State may, by law, confer on them"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "lay every Commission recommendation with an action-taken memorandum before the Legislature",
+   "q": "The Governor shall cause every recommendation made by the Commission under this article together with an explanatory memorandum as to the action taken thereon to be laid before the Legislature of the State"
+  }
+ ],
+ "doubts": []
+}

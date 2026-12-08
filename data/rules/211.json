@@ -1,0 +1,13 @@
+{
+ "art": "211",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "to": "Judges",
+   "what": "discuss the conduct of a Supreme Court or High Court Judge in the discharge of his duties",
+   "q": "No discussion shall take place in the Legislature of a State with respect to the conduct of any Judge of the Supreme Court or of a High Court in the discharge of his duties"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,19 @@
+{
+ "art": "328",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make law on all matters connected with elections to the State Legislature, including electoral rolls",
+   "if": [
+    "Parliament has not made provision on the matter"
+   ],
+   "unless": [
+    "the Constitution provides otherwise"
+   ],
+   "when": "from time to time",
+   "q": "the Legislature of a State may from time to time by law make provision with respect to all matters relating to, or in connection with, the elections to the House or either House of the Legislature of the State including the preparation of electoral rolls and all other matters necessary for securing the due constitution of such House or Houses"
+  }
+ ],
+ "doubts": []
+}

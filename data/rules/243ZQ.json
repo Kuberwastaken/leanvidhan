@@ -1,0 +1,59 @@
+{
+ "art": "243ZQ",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make law on offences relating to co-operative societies and their penalties",
+   "q": "The Legislature of a State may, by law, make provisions for the offences relating to the co-operative societies and penalties for such offences"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "include the listed acts and omissions as offences",
+   "q": "A law made by the Legislature of a State under clause (1) shall include the commission of the following act or omission as offences"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make it an offence to wilfully file a false return, give false information or withhold required information",
+   "q": "a co-operative society or an officer or member thereof wilfully makes a false return or furnishes false information, or any person wilfully not furnishes any information required from him by a person authorised in this behalf under the provisions of the State Act"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make it an offence to disobey a summons, requisition or lawful written order wilfully or without reasonable excuse",
+   "q": "any person wilfully or without any reasonable excuse disobeys any summons, requisition or lawful written order issued under the provisions of the State Act"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make it an offence for an employer to withhold deducted amounts beyond fourteen days",
+   "num": [
+    14,
+    "days"
+   ],
+   "q": "any employer who, without sufficient cause, fails to pay to a co-operative society amount deducted by him from its employee within a period of fourteen days from the date on which such deduction is made"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make it an offence for an officer or custodian to wilfully fail to hand over society property to an authorised person",
+   "q": "any officer or custodian who wilfully fails to handover custody of books, accounts, documents, records, cash, security and other property belonging to a co-operative society of which he is an officer or custodian, to an authorised person"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make it an offence to adopt any corrupt practice at a board or office-bearer election",
+   "q": "whoever, before, during or after the election of members of the board or office bearers, adopts any corrupt practice"
+  }
+ ],
+ "doubts": []
+}

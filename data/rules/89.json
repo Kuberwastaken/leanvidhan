@@ -1,0 +1,28 @@
+{
+ "art": "89",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Vice-President",
+   "what": "the Vice-President is ex officio Chairman of the Council of States",
+   "q": "The Vice- President of India shall be ex officio Chairman of the Council of States."
+  },
+  {
+   "k": "duty",
+   "who": "Rajya Sabha",
+   "what": "choose a member as Deputy Chairman as soon as may be",
+   "when": "as soon as may be",
+   "q": "The Council of States shall, as soon as may be, choose a member of the Council to be Deputy Chairman thereof"
+  },
+  {
+   "k": "duty",
+   "who": "Rajya Sabha",
+   "what": "choose another member as Deputy Chairman whenever the office falls vacant",
+   "if": [
+    "the office of Deputy Chairman is vacant"
+   ],
+   "q": "so often as the office of Deputy Chairman becomes vacant, the Council shall choose another member to be Deputy Chairman thereof."
+  }
+ ],
+ "doubts": []
+}

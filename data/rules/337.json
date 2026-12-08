@@ -1,0 +1,67 @@
+{
+ "art": "337",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "Minorities",
+   "what": "make for Anglo-Indian education the same grants as in the year ending 31 March 1948",
+   "when": "first three financial years after commencement",
+   "num": [
+    3,
+    "financial years"
+   ],
+   "q": "During the first three financial years after the commencement of this Constitution, the same grants, if any, shall be made by the Union and by each State for the benefit of the Anglo-Indian community in respect of education as were made in the financial year ending on the thirty-first day of March, 1948"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Minorities",
+   "what": "make for Anglo-Indian education the same grants as in the year ending 31 March 1948",
+   "when": "first three financial years after commencement",
+   "num": [
+    3,
+    "financial years"
+   ],
+   "q": "During the first three financial years after the commencement of this Constitution, the same grants, if any, shall be made by the Union and by each State for the benefit of the Anglo-Indian community in respect of education as were made in the financial year ending on the thirty-first day of March, 1948"
+  },
+  {
+   "k": "limit",
+   "who": "The State",
+   "to": "Minorities",
+   "what": "cut Anglo-Indian education grants by up to ten per cent every three years",
+   "when": "every succeeding three years",
+   "num": [
+    10,
+    "per cent less each three years"
+   ],
+   "q": "During every succeeding period of three years the grants may be less by ten per cent. than those for the immediately preceding period of three years"
+  },
+  {
+   "k": "effect",
+   "who": "The State",
+   "to": "Minorities",
+   "what": "special-concession grants to the Anglo-Indian community cease ten years after commencement",
+   "num": [
+    10,
+    "years from commencement"
+   ],
+   "q": "Provided that at the end of ten years from the commencement of this Constitution such grants, to the extent to which they are a special concession to the Anglo-Indian community, shall cease"
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Minorities",
+   "what": "grant to an educational institution unless forty per cent of annual admissions go to other communities",
+   "unless": [
+    "at least forty per cent of annual admissions go to non-Anglo-Indians"
+   ],
+   "num": [
+    0.4,
+    "of annual admissions"
+   ],
+   "q": "no educational institution shall be entitled to receive any grant under this article unless at least forty per cent. of the annual admissions therein are made available to members of communities other than the Anglo- Indian community"
+  }
+ ],
+ "doubts": []
+}

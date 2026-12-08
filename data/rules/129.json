@@ -1,0 +1,18 @@
+{
+ "art": "129",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Supreme Court",
+   "what": "the Supreme Court is a court of record",
+   "q": "The Supreme Court shall be a court of record"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "exercise all powers of a court of record, including punishing contempt of itself",
+   "q": "shall have all the powers of such a court including the power to punish for contempt of itself"
+  }
+ ],
+ "doubts": []
+}

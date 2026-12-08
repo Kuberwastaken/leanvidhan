@@ -1,0 +1,78 @@
+{
+ "art": "75",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Prime Minister",
+   "what": "appoint the Prime Minister",
+   "q": "The Prime Minister shall be appointed by the President"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union Ministers",
+   "what": "appoint the other Ministers on the advice of the Prime Minister",
+   "q": "the other Ministers shall be appointed by the President on the advice of the Prime Minister."
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "to": "Union Ministers",
+   "what": "the Council of Ministers, including the Prime Minister, may not exceed fifteen per cent of the Lok Sabha's members",
+   "num": [
+    0.15,
+    "of total members of the Lok Sabha"
+   ],
+   "q": "The total number of Ministers, including the Prime Minister, in the Council of Ministers shall not exceed fifteen per cent. of the total number of members of the House of the People."
+  },
+  {
+   "k": "qualification",
+   "who": "Members of Parliament",
+   "what": "bar defecting members from being Minister until their term would end or they are re-elected",
+   "if": [
+    "disqualified under paragraph 2 of the Tenth Schedule"
+   ],
+   "q": "A member of either House of Parliament belonging to any political party who is disqualified for being a member of that House under paragraph 2 of the Tenth Schedule shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period commencing from the date of his disqualification till the date on which the term of his office as such member would expire or where he contests any election to either House of Parliament before the expiry of such period, till the date on which he is declared elected, whichever is earlier."
+  },
+  {
+   "k": "effect",
+   "who": "Union Ministers",
+   "what": "Ministers hold office during the pleasure of the President",
+   "q": "The Ministers shall hold office during the pleasure of the President."
+  },
+  {
+   "k": "duty",
+   "who": "Union Ministers",
+   "to": "Lok Sabha",
+   "what": "the Council of Ministers is collectively responsible to the Lok Sabha",
+   "q": "The Council of Ministers shall be collectively responsible to the House of the People."
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Union Ministers",
+   "what": "administer the oaths of office and of secrecy to a Minister before he enters office",
+   "when": "before the Minister enters office",
+   "q": "Before a Minister enters upon his office, the President shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the Third Schedule."
+  },
+  {
+   "k": "effect",
+   "who": "Union Ministers",
+   "what": "a Minister who is not a member of either House for six consecutive months ceases to be a Minister",
+   "num": [
+    6,
+    "consecutive months"
+   ],
+   "q": "A Minister who for any period of six consecutive months is not a member of either House of Parliament shall at the expiration of that period cease to be a Minister."
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Union Ministers",
+   "what": "determine Ministers' salaries and allowances by law, the Second Schedule applying until then",
+   "q": "The salaries and allowances of Ministers shall be such as Parliament may from time to time by law determine and, until Parliament so determines, shall be as specified in the Second Schedule."
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,26 @@
+{
+ "art": "244",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "apply the Fifth Schedule to Scheduled Areas and Scheduled Tribes outside Assam, Meghalaya, Tripura and Mizoram",
+   "q": "The provisions of the Fifth Schedule shall apply to the administration and control of the Scheduled Areas and Scheduled Tribes in any State other than the States of Assam, , Meghalaya, Tripura and Mizoram"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "Autonomous council",
+   "what": "apply the Sixth Schedule to tribal areas in Assam, Meghalaya, Tripura and Mizoram",
+   "q": "The provisions of the Sixth Schedule shall apply to the administration of the tribal areas in the States of Assam, , Meghalaya, Tripura and Mizoram"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "grammar",
+   "q": "any State other than the States of Assam, , Meghalaya, Tripura and Mizoram",
+   "why": "The list has an empty item between 'Assam' and 'Meghalaya' (a stray comma), so it names a State that is not there; the same gap is in clause (2)."
+  }
+ ]
+}

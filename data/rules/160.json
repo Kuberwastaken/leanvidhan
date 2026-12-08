@@ -1,0 +1,15 @@
+{
+ "art": "160",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make provision for the Governor's functions in any contingency not provided for in this Chapter",
+   "if": [
+    "a contingency not provided for in this Chapter"
+   ],
+   "q": "The President may make such provision as he thinks fit for the discharge of the functions of the Governor of a State in any contingency not provided for in this Chapter"
+  }
+ ],
+ "doubts": []
+}

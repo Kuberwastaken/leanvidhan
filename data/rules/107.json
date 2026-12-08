@@ -1,0 +1,48 @@
+{
+ "art": "107",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "origination of Bills is subject to articles 109 and 117 on Money and financial Bills",
+   "q": "Subject to the provisions of articles 109 and 117 with respect to Money Bills and other financial Bills"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "originate a Bill in either House",
+   "q": "a Bill may originate in either House of Parliament"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "passage of Bills is subject to articles 108 and 109",
+   "q": "Subject to the provisions of articles 108 and 109"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "pass a Bill only when both Houses agree to it, with no amendment or only agreed amendments",
+   "q": "a Bill shall not be deemed to have been passed by the Houses of Parliament unless it has been agreed to by both Houses, either without amendment or with such amendments only as are agreed to by both Houses"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "a pending Bill does not lapse on prorogation",
+   "q": "A Bill pending in Parliament shall not lapse by reason of the prorogation of the Houses"
+  },
+  {
+   "k": "effect",
+   "who": "Rajya Sabha",
+   "what": "a Bill pending in the Rajya Sabha but not passed by the Lok Sabha does not lapse on dissolution",
+   "q": "A Bill pending in the Council of States which has not been passed by the House of the People shall not lapse on a dissolution of the House of the People"
+  },
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "what": "a Bill pending in the Lok Sabha, or passed by it and pending in the Rajya Sabha, lapses on dissolution",
+   "q": "A Bill which is pending in the House of the People, or which having been passed by the House of the People is pending in the Council of States, shall, subject to the provisions of article 108, lapse on a dissolution of the House of the People"
+  }
+ ],
+ "doubts": []
+}

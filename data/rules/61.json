@@ -1,0 +1,60 @@
+{
+ "art": "61",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "either House prefers the charge when a President is to be impeached for violation of the Constitution",
+   "q": "When a President is to be impeached for violation of the Constitution, the charge shall be preferred by either House of Parliament."
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "prefer a charge unless proposed in a resolution moved after fourteen days' written notice signed by one-fourth of the House",
+   "q": "No such charge shall be preferred unless-"
+  },
+  {
+   "k": "limit",
+   "who": "Members of Parliament",
+   "what": "resolution moved after at least fourteen days' notice in writing signed by at least one-fourth of total members",
+   "num": [
+    14,
+    "days notice"
+   ],
+   "q": "the proposal to prefer such charge is contained in a resolution which has been moved after at least fourteen days' notice in writing signed by not less than one-fourth of the total number of members of the House has been given of their intention to move the resolution, and"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "resolution passed by not less than two-thirds of the total membership of the House",
+   "num": [
+    0.6667,
+    "of total membership of the House"
+   ],
+   "q": "such resolution has been passed by a majority of not less than two- thirds of the total membership of the House."
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "the other House investigates the charge or causes it to be investigated",
+   "q": "the other House shall investigate the charge or cause the charge to be investigated"
+  },
+  {
+   "k": "right",
+   "who": "President",
+   "what": "appear and be represented at the investigation",
+   "q": "the President shall have the right to appear and to be represented at such investigation."
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "a resolution passed by two-thirds of the total membership sustaining the charge removes the President from the date it is passed",
+   "num": [
+    0.6667,
+    "of total membership of the House"
+   ],
+   "q": "If as a result of the investigation a resolution is passed by a majority of not less than two-thirds of the total membership of the House by which the charge was investigated or caused to be investigated, declaring that the charge preferred against the President has been sustained, such resolution shall have the effect of removing the President from his office as from the date on which the resolution is so passed."
+  }
+ ],
+ "doubts": []
+}

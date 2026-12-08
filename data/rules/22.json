@@ -1,0 +1,150 @@
+{
+ "art": "22",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "be informed of the grounds of arrest as soon as may be",
+   "unless": [
+    "enemy alien or preventive detention applies"
+   ],
+   "q": "No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "consult and be defended by a legal practitioner of choice",
+   "unless": [
+    "enemy alien or preventive detention applies"
+   ],
+   "q": "nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice."
+  },
+  {
+   "k": "duty",
+   "who": "The State",
+   "what": "produce an arrested person before the nearest magistrate within twenty-four hours, excluding journey time",
+   "unless": [
+    "enemy alien or preventive detention applies"
+   ],
+   "num": [
+    24,
+    "hours"
+   ],
+   "q": "Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate"
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "what": "detain a person beyond that period without a magistrate's authority",
+   "unless": [
+    "a magistrate authorises it"
+   ],
+   "q": "no such person shall be detained in custody beyond the said period without the authority of a magistrate."
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "clauses (1) and (2) do not apply to enemy aliens or those under preventive detention",
+   "q": "Nothing in clauses (1) and (2) shall apply-"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "clauses (1) and (2) do not apply to an enemy alien",
+   "q": "to any person who for the time being is an enemy alien; or"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "clauses (1) and (2) do not apply to a person arrested or detained under a preventive detention law",
+   "q": "to any person who is arrested or detained under any law providing for preventive detention."
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "preventive detention cannot exceed three months unless an Advisory Board reports sufficient cause",
+   "unless": [
+    "Advisory Board reports sufficient cause before three months end",
+    "detained under a law of Parliament under clause (7)"
+   ],
+   "num": [
+    3,
+    "months"
+   ],
+   "q": "No law providing for preventive detention shall authorise the detention of a person for a longer period than three months unless-"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "Advisory Board of High Court-qualified persons reports sufficient cause before three months end",
+   "num": [
+    3,
+    "months"
+   ],
+   "q": "an Advisory Board consisting of persons who are, or have been, or are qualified to be appointed as, Judges of a High Court has reported before the expiration of the said period of three months that there is in its opinion sufficient cause for such detention:"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "no detention beyond the maximum period prescribed by Parliament's law under clause (7)(b)",
+   "q": "Provided that nothing in this sub-clause shall authorise the detention of any person beyond the maximum period prescribed by any law made by Parliament under sub-clause (b) of clause (7); or"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "detention is permitted if made under Parliament's law under clause (7)(a) and (b)",
+   "q": "such person is detained in accordance with the provisions of any law made by Parliament under sub-clauses (a) and (b) of clause (7)."
+  },
+  {
+   "k": "duty",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "communicate the grounds of a preventive detention order to the detainee as soon as may be",
+   "q": "the authority making the order shall, as soon as may be, communicate to such person the grounds on which the order has been made"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "earliest opportunity to make a representation against a preventive detention order",
+   "q": "and shall afford him the earliest opportunity of making a representation against the order."
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "the authority need not disclose facts it considers against the public interest to disclose",
+   "if": [
+    "the authority considers disclosure against the public interest"
+   ],
+   "q": "Nothing in clause (5) shall require the authority making any such order as is referred to in that clause to disclose facts which such authority considers to be against the public interest to disclose."
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "prescribe by law the matters listed in clause (7)",
+   "q": "Parliament may by law prescribe-"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "prescribe cases where detention beyond three months is allowed without an Advisory Board",
+   "num": [
+    3,
+    "months"
+   ],
+   "q": "the circumstances under which, and the class or classes of cases in which, a person may be detained for a period longer than three months under any law providing for preventive detention without obtaining the opinion of an Advisory Board in accordance with the provisions of sub-clause (a) of clause (4);"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "prescribe the maximum period of preventive detention in any class of cases",
+   "q": "the maximum period for which any person may in any class or classes of cases be detained under any law providing for preventive detention; and"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "prescribe the procedure of an Advisory Board in an inquiry",
+   "q": "the procedure to be followed by an Advisory Board in an inquiry under sub-clause (a) of clause (4)."
+  }
+ ],
+ "doubts": []
+}

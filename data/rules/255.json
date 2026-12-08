@@ -1,0 +1,39 @@
+{
+ "art": "255",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "an Act is not invalid only for want of a required recommendation or previous sanction, if assent was properly given",
+   "q": "shall be invalid by reason only that some recommendation or previous sanction required by this Constitution was not given, if assent to that Act was given-"
+  },
+  {
+   "k": "saving",
+   "who": "Governor",
+   "what": "cure a missing Governor's recommendation by assent of the Governor or the President",
+   "if": [
+    "the recommendation required was the Governor's"
+   ],
+   "q": "where the recommendation required was that of the Governor, either by the Governor or by the President"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "cure a missing Rajpramukh's recommendation by assent of the Rajpramukh or the President",
+   "if": [
+    "the recommendation required was the Rajpramukh's"
+   ],
+   "q": "where the recommendation required was that of the Rajpramukh, either by the Rajpramukh or by the President"
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "cure a missing President's recommendation or sanction by his assent",
+   "if": [
+    "the recommendation or sanction required was the President's"
+   ],
+   "q": "where the recommendation or previous sanction required was that of the President, by the President"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,44 @@
+{
+ "art": "90",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "Rajya Sabha",
+   "what": "a Deputy Chairman holds office on the terms below",
+   "q": "A member holding office as Deputy Chairman of the Council of States-"
+  },
+  {
+   "k": "effect",
+   "who": "Rajya Sabha",
+   "what": "the Deputy Chairman vacates office on ceasing to be a member",
+   "if": [
+    "he ceases to be a member of the Council"
+   ],
+   "q": "shall vacate his office if he ceases to be a member of the Council;"
+  },
+  {
+   "k": "power",
+   "who": "Rajya Sabha",
+   "to": "Chairman",
+   "what": "the Deputy Chairman may resign by writing addressed to the Chairman",
+   "q": "may at any time, by writing under his hand addressed to the Chairman, resign his office; and"
+  },
+  {
+   "k": "power",
+   "who": "Rajya Sabha",
+   "what": "remove the Deputy Chairman by a resolution passed by a majority of all then members",
+   "q": "may be removed from his office by a resolution of the Council passed by a majority of all the then members of the Council:"
+  },
+  {
+   "k": "limit",
+   "who": "Rajya Sabha",
+   "what": "no removal resolution may be moved without at least fourteen days' notice",
+   "num": [
+    14,
+    "days notice"
+   ],
+   "q": "no resolution for the purpose of clause (c) shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution."
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,86 @@
+{
+ "art": "124A",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "set up the National Judicial Appointments Commission with the members listed",
+   "q": "There shall be a Commission to be known as the National Judicial Appointments Commission consisting of the following"
+  },
+  {
+   "k": "creation",
+   "who": "Chief Justice of India",
+   "what": "sit on the Commission as Chairperson, ex officio",
+   "q": "the Chief Justice of India, Chairperson, ex officio"
+  },
+  {
+   "k": "creation",
+   "who": "Judges",
+   "what": "two other senior Supreme Court Judges next to the Chief Justice sit as Members, ex officio",
+   "num": [
+    2,
+    "other senior Judges"
+   ],
+   "q": "two other senior Judges of the Supreme Court next to the Chief Justice of India"
+  },
+  {
+   "k": "creation",
+   "who": "Union Ministers",
+   "what": "the Union Minister in charge of Law and Justice sits as Member, ex officio",
+   "q": "the Union Minister in charge of Law and Justice"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "the committee of the Prime Minister, Chief Justice and Leader of Opposition nominates two eminent persons as Members",
+   "num": [
+    2,
+    "eminent persons"
+   ],
+   "q": "two eminent persons to be nominated by the committee consisting of the Prime Minister, the Chief Justice of India and the Leader of Opposition in the House of the People"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "the leader of the single largest Opposition Party sits on the committee if there is no Leader of Opposition",
+   "if": [
+    "there is no Leader of Opposition in the House of the People"
+   ],
+   "q": "or where there is no such Leader of Opposition, then, the Leader of single largest Opposition Party in the House of the People"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "nominate one eminent person from the Scheduled Castes, Scheduled Tribes, Other Backward Classes, Minorities or Women",
+   "num": [
+    1,
+    "eminent person"
+   ],
+   "q": "one of the eminent person shall be nominated from amongst the persons belonging to the Scheduled Castes, the Scheduled Tribes, Other Backward Classes, Minorities or Women"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "nominate an eminent person for three years",
+   "num": [
+    3,
+    "years"
+   ],
+   "q": "an eminent person shall be nominated for a period of three years"
+  },
+  {
+   "k": "ban",
+   "who": "Other",
+   "what": "renominate an eminent person after his term",
+   "q": "shall not be eligible for renomination"
+  },
+  {
+   "k": "immunity",
+   "who": "Other",
+   "to": "All courts",
+   "what": "acts and proceedings of the Commission are not invalid for a vacancy or defect in its constitution",
+   "q": "No act or proceedings of the National Judicial Appointments Commission shall be questioned or be invalidated merely on the ground of the existence of any vacancy or defect in the constitution of the Commission"
+  }
+ ],
+ "doubts": []
+}

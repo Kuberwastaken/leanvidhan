@@ -1,0 +1,20 @@
+{
+ "art": "243ZA",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Election Commission",
+   "to": "Municipality",
+   "what": "vest superintendence of Municipal elections in the State Election Commission of article 243K",
+   "q": "The superintendence, direction and control of the preparation of electoral rolls for, and the conduct of, all elections to the Municipalities shall be vested in the State Election Commission referred to in article 243K"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "make law on all matters relating to Municipal elections",
+   "q": "the Legislature of a State may, by law, make provision with respect to all matters relating to, or in connection with, elections to the Municipalities"
+  }
+ ],
+ "doubts": []
+}

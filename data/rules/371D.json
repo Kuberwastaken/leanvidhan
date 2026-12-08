@@ -1,0 +1,243 @@
+{
+ "art": "371D",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "provide by order for equitable public employment and education opportunities across parts of Andhra Pradesh or Telangana",
+   "q": "The President may by order made with respect to the State of Andhra Pradesh or the State of Telangana, provide, having regard to the requirement of each State, for equitable opportunities and facilities for the people belonging to different parts of such State, in the matter of public employment and in the matter of education"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make different provisions for various parts of the States",
+   "q": "different provisions may be made for various parts of the States"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "make specific provisions in an order on local cadres, local areas and preference",
+   "q": "An order made under clause (1) may, in particular,-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "require the State Government to organise civil posts into local cadres and allot persons",
+   "q": "require the State Government to organise any class or classes of posts in a civil service of, or any class or classes of civil posts under, the State into different local cadres for different parts of the State and allot in accordance with such principles and procedure as may be specified in the order the persons holding such posts to the local cadres so organised"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "specify a local area for direct recruitment to State local cadres",
+   "q": "specify any part or parts of the State which shall be regarded as the local area-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "specify local area for direct recruitment to posts in State cadres",
+   "q": "for direct recruitment to posts in any local cadre (whether organised in pursuance of an order under this article or constituted otherwise) under the State Government"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Other",
+   "what": "specify local area for direct recruitment to posts under local authorities",
+   "q": "for direct recruitment to posts in any cadre under any local authority within the State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "specify local area for admission to universities and State-controlled educational institutions",
+   "q": "for the purposes of admission to any University within the State or to any other educational institution which is subject to the control of the State Government"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "specify extent, manner and conditions of preference or reservation by local residence or study",
+   "q": "specify the extent to which, the manner in which and the conditions subject to which, preference or reservation shall be given or made-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "provide for preference in direct recruitment to specified cadres",
+   "q": "in the matter of direct recruitment to posts in any such cadre referred to in sub-clause (b) as may be specified in this behalf in the order"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "provide for preference in admission for candidates who resided or studied in the local area",
+   "q": "in the matter of admission to any such University or other educational institution referred to in sub-clause (b) as may be specified in this behalf in the order, to or in favour of candidates who have resided or studied for any period specified in the order in the local area in respect of such cadre, University or other educational institution, as the case may be"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Tribunals",
+   "what": "constitute an Administrative Tribunal for Andhra Pradesh and Telangana by order",
+   "q": "The President may, by order, provide for the constitution of an Administrative Tribunal for the State of Andhra Pradesh and for the State of Telangana to exercise such jurisdiction, powers and authority including any jurisdiction, power and authority which immediately before the commencement of the Constitution (Thirty-second Amendment) Act, 1973, was exercisable by any court (other than the Supreme Court) or by any tribunal or other authority as may be specified in the order with respect to the following matters, namely:-"
+  },
+  {
+   "k": "power",
+   "who": "Tribunals",
+   "to": "State Government",
+   "what": "decide appointment, allotment or promotion to specified civil posts",
+   "q": "appointment, allotment or promotion to such class or classes of posts in any civil service of the State, or to such class or classes of civil posts under the State, or to such class or classes of posts under the control of any local authority within the State, as may be specified in the order"
+  },
+  {
+   "k": "power",
+   "who": "Tribunals",
+   "to": "State Government",
+   "what": "decide seniority of persons appointed, allotted or promoted to specified posts",
+   "q": "seniority of persons appointed, allotted or promoted to such class or classes of posts in any civil service of the State, or to such class or classes of civil posts under the State, or to such class or classes of posts under the control of any local authority within the State, as may be specified in the order"
+  },
+  {
+   "k": "power",
+   "who": "Tribunals",
+   "to": "State Government",
+   "what": "decide other conditions of service of persons in specified posts",
+   "q": "such other conditions of service of persons appointed, allotted or promoted to such class or classes of posts in any civil service of the State or to such class or classes of civil posts under the State or to such class or classes of posts under the control of any local authority within the State, as may be specified in the order."
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Tribunals",
+   "what": "authorise the Tribunal to receive representations for redress of grievances and make orders",
+   "q": "An order made under clause (3) may-"
+  },
+  {
+   "k": "power",
+   "who": "Tribunals",
+   "what": "receive representations for redress of grievances and make orders as it deems fit",
+   "q": "authorise the Administrative Tribunal to receive representations for the redress of grievances relating to any matter within its jurisdiction as the President may specify in the order and to make such orders thereon as the Administrative Tribunal deems fit"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Tribunals",
+   "what": "provide for the Tribunal's powers, authorities and procedure, including contempt",
+   "q": "contain such provisions with respect to the powers and authorities and procedure of the Administrative Tribunal (including provisions with respect to the powers of the Administrative Tribunal to punish for contempt of itself) as the President may deem necessary"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Tribunals",
+   "what": "transfer to the Tribunal pending proceedings from courts and other authorities",
+   "q": "provide for the transfer to the Administrative Tribunal of such classes of proceedings, being proceedings relating to matters within its jurisdiction and pending before any court (other than the Supreme Court) or tribunal or other authority immediately before the commencement of such order, as may be specified in the order"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Tribunals",
+   "what": "add supplemental, incidental and consequential provisions including fees, limitation and evidence",
+   "q": "contain such supplemental, incidental and consequential provisions (including provisions as to fees and as to limitation, evidence or for the application of any law for the time being in force subject to any exceptions or modifications) as the President may deem necessary"
+  },
+  {
+   "k": "limit",
+   "who": "Tribunals",
+   "to": "State Government",
+   "what": "Tribunal order disposing of a case takes effect on confirmation or after three months, whichever is earlier",
+   "num": [
+    3,
+    "months"
+   ],
+   "q": "The Order of the Administrative Tribunal finally disposing of any case shall become effective upon its confirmation by the State Government or on the expiry of three months from the date on which the order is made, whichever is earlier"
+  },
+  {
+   "k": "power",
+   "who": "State Government",
+   "to": "Tribunals",
+   "what": "modify or annul a Tribunal order before it takes effect by a written reasoned special order",
+   "q": "the State Government may, by special order made in writing and for reasons to be specified therein, modify or annul any order of the Administrative Tribunal before it becomes effective and in such a case, the order of the Administrative Tribunal shall have effect only in such modified form or be of no effect, as the case may be"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "State Legislature",
+   "what": "lay every special order before both Houses of the State Legislature",
+   "when": "as soon as may be after it is made",
+   "q": "shall be laid, as soon as may be after it is made, before both Houses of the State Legislature"
+  },
+  {
+   "k": "ban",
+   "who": "High Court",
+   "to": "Tribunals",
+   "what": "exercise superintendence over the Administrative Tribunal",
+   "q": "The High Court for the State shall not have any powers of superintendence over the Administrative Tribunal"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "to": "Tribunals",
+   "what": "exercise jurisdiction in matters within the Tribunal's jurisdiction, except the Supreme Court",
+   "unless": [
+    "the court is the Supreme Court"
+   ],
+   "q": "no court (other than the Supreme Court) or tribunal shall exercise any jurisdiction, power or authority in respect of any matter subject to the jurisdiction, power or authority of, or in relation to, the Administrative Tribunal"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Tribunals",
+   "what": "abolish the Tribunal by order if satisfied it is no longer necessary, and provide for pending cases",
+   "if": [
+    "President is satisfied the Tribunal is not necessary"
+   ],
+   "q": "If the President is satisfied that the continued existence of the Administrative Tribunal is not necessary, the President may by order abolish the Administrative Tribunal and make such provisions in such order as he may deem fit for the transfer and disposal of cases pending before the Tribunal immediately before such abolition"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "to": "All courts",
+   "what": "protect appointments and acts from being treated as illegal notwithstanding judgments",
+   "q": "Notwithstanding any judgment, decree or order of any court, tribunal or other authority,-"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "validate appointments, postings, promotions and transfers made before 1 November 1956 in Hyderabad State",
+   "unless": [
+    "made after the stated dates"
+   ],
+   "q": "no appointment, posting, promotion or transfer of any person-"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "validate such appointments made before 1 November 1956 under Hyderabad",
+   "q": "made before the 1st day of November, 1956, to any post under the Government of, or any local authority within, the State of Hyderabad as it existed before that date"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "validate such appointments made before the Thirty-second Amendment under Andhra Pradesh",
+   "q": "made before the commencement of the Constitution (Thirty-second Amendment) Act, 1973, to any post under the Government of, or any local or other authority within, the State of Andhra Pradesh"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "validate actions taken by or before such persons",
+   "q": "no action taken or thing done by or before any person referred to in sub-clause (a),"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "not treat them as illegal or void merely for breaching residence requirements",
+   "q": "shall be deemed to be illegal or void or ever to have become illegal or void merely on the ground that the appointment, posting, promotion or transfer of such person was not made in accordance with any law, then in force, providing for any requirement as to residence within the State of Hyderabad or, as the case may be, within any part of the State of Andhra Pradesh, in respect of such appointment, posting, promotion or transfer."
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "article and orders under it prevail over any other provision or law",
+   "q": "The provisions of this article and of any order made by the President thereunder shall have effect notwithstanding anything in any other provision of this Constitution or in any other law for the time being in force"
+  }
+ ],
+ "doubts": []
+}

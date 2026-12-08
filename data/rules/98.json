@@ -1,0 +1,40 @@
+{
+ "art": "98",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Parliament",
+   "what": "set up a separate secretarial staff for each House",
+   "q": "Each House of Parliament shall have a separate secretarial staff"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "create posts common to both Houses",
+   "q": "nothing in this clause shall be construed as preventing the creation of posts common to both Houses of Parliament"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "regulate by law recruitment and service conditions of secretarial staff",
+   "q": "Parliament may by law regulate the recruitment, and the conditions of service of persons appointed, to the secretarial staff of either House of Parliament"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make rules on recruitment and service conditions of secretarial staff",
+   "if": [
+    "after consultation with the Speaker or the Chairman, as the case may be"
+   ],
+   "when": "until Parliament makes a law under clause (2)",
+   "q": "the President may, after consultation with the Speaker of the House of the People or the Chairman of the Council of States, as the case may be, make rules regulating the recruitment, and the conditions of service of persons appointed, to the secretarial staff"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "rules yield to any law Parliament makes under clause (2)",
+   "q": "any rules so made shall have effect subject to the provisions of any law made under the said clause"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,74 @@
+{
+ "art": "312A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws on service conditions of former Crown civil servants, as below",
+   "q": "Parliament may by law"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "vary or revoke service conditions of former Secretary-of-State appointees still serving",
+   "if": [
+    "the person was appointed by the Secretary of State to a Crown civil service in India before commencement and still serves"
+   ],
+   "when": "prospectively or retrospectively",
+   "q": "vary or revoke, whether prospectively or retrospectively, the conditions of services as respects remuneration, leave and pension and the rights as respects disciplinary matters of persons who, having been appointed by the Secretary of State or Secretary of State in Council to a civil service of the Crown in India before the commencement of this Constitution, continue on and after the commencement of the Constitution (Twenty-eighth Amendment) Act, 1972, to serve under the Government of India or of a State in any service or post"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "vary or revoke pension conditions of such appointees who retired earlier",
+   "if": [
+    "the person retired or ceased service before the 28th Amendment Act, 1972"
+   ],
+   "when": "prospectively or retrospectively",
+   "q": "vary or revoke, whether prospectively or retrospectively, the conditions of service as respects pension of persons who, having been appointed by the Secretary of State or Secretary of State in Council to a civil service of the Crown in India before the commencement of this Constitution, retired or otherwise ceased to be in service at any time before the commencement of the Constitution (Twenty-eighth Amendment) Act, 1972"
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "vary to disadvantage the service conditions of Judges, CAG, PSC members, Chief Election Commissioner",
+   "unless": [
+    "the conditions apply to him only because he was appointed by the Secretary of State"
+   ],
+   "q": "in the case of any such person who is holding or has held the office of the Chief Justice or other Judge of the Supreme Court or a High Court, the Comptroller and Auditor-General of India, the Chairman or other member of the Union or a State Public Service Commission or the Chief Election Commissioner, nothing in sub-clause (a) or sub-clause (b) shall be construed as empowering Parliament to vary or revoke, after his appointment to such post, the conditions of his service to his disadvantage"
+  },
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "any Legislature or authority keeps its power to regulate such conditions, except as Parliament provides",
+   "unless": [
+    "Parliament has provided otherwise by law under this article"
+   ],
+   "q": "nothing in this article shall affect the power of any Legislature or other authority under any other provision of this Constitution to regulate the conditions of service of persons referred to in clause (1)"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "what": "exercise jurisdiction in the two classes of dispute below",
+   "q": "Neither the Supreme Court nor any other court shall have jurisdiction in"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "what": "exercise jurisdiction in disputes over covenants, agreements or letters on appointment",
+   "q": "any dispute arising out of any provision of, or any endorsement on, any covenant, agreement or other similar instrument which was entered into or executed by any person referred to in clause (1), or arising out of any letter issued to such person, in relation to his appointment to any civil service of the Crown in India or his continuance in service under the Government of the Dominion of India or a Province thereof"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "what": "exercise jurisdiction in disputes about rights, liabilities or obligations under article 314 as originally enacted",
+   "q": "any dispute in respect of any right, liability or obligation under article 314 as originally enacted"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "this article has effect despite article 314 as originally enacted or any other provision",
+   "q": "The provisions of this article shall have effect notwithstanding anything in article 314 as originally enacted or in any other provision of this Constitution"
+  }
+ ],
+ "doubts": []
+}

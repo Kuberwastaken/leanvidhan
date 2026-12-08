@@ -1,0 +1,94 @@
+{
+ "art": "170",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "each State Assembly has not more than 500 and not less than 60 directly elected members",
+   "unless": [
+    "article 333 provides otherwise"
+   ],
+   "num": [
+    500,
+    "members at most, 60 at least"
+   ],
+   "q": "the Legislative Assembly of each State shall consist of not more than five hundred, and not less than sixty, members chosen by direct election from territorial constituencies in the State"
+  },
+  {
+   "k": "override",
+   "what": "subject to article 333",
+   "q": "Subject to the provisions of article 333"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "divide each State into constituencies with equal population-to-seat ratio so far as practicable",
+   "q": "each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it shall, so far as practicable, be the same throughout the State"
+  },
+  {
+   "k": "definition",
+   "what": "population means the population at the last census whose figures are published",
+   "q": "the expression \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published"
+  },
+  {
+   "k": "saving",
+   "what": "until figures of the first census after 2026 are published, read it as the 2001 census",
+   "num": [
+    2001,
+    "census"
+   ],
+   "q": "shall, until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "readjust seats and constituencies after each census by authority and manner set by law",
+   "when": "upon completion of each census",
+   "q": "the total number of seats in the Legislative Assembly of each State and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "readjustment does not affect representation until the existing Assembly dissolves",
+   "q": "such readjustment shall not affect representation in the Legislative Assembly until the dissolution of the then existing Assembly"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "specify by order the date a readjustment takes effect",
+   "q": "such readjustment shall take effect from such date as the President may, by order, specify"
+  },
+  {
+   "k": "saving",
+   "what": "until readjustment takes effect, elections may use the old constituencies",
+   "q": "until such readjustment takes effect, any election to the Legislative Assembly may be held on the basis of the territorial constituencies existing before such readjustment"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "no need to readjust seat totals fixed on the 1971 census until first post-2026 census figures",
+   "num": [
+    1971,
+    "census"
+   ],
+   "q": "until the relevant figures for the first census taken after the year 2026 have been published, it shall not be necessary to readjust-"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "no need to readjust the total seats as readjusted on the 1971 census",
+   "q": "the total number of seats in the Legislative Assembly of each State as readjusted on the basis of the 1971 census"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "no need to readjust constituencies as readjusted on the 2001 census",
+   "num": [
+    2001,
+    "census"
+   ],
+   "q": "the division of such State into territorial constituencies as may be readjusted on the basis of the 2001 census, under this clause"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,37 @@
+{
+ "art": "254",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "to": "State Legislature",
+   "what": "prevail over a repugnant State law, which is void to the extent of repugnancy",
+   "if": [
+    "a State law is repugnant to a Parliament law or existing law on a Concurrent List matter"
+   ],
+   "unless": [
+    "clause (2) applies"
+   ],
+   "q": "the law made by Parliament, whether passed before or after the law made by the Legislature of such State, or, as the case may be, the existing law, shall prevail and the law made by the Legislature of the State shall, to the extent of the repugnancy, be void"
+  },
+  {
+   "k": "override",
+   "who": "State Legislature",
+   "what": "a State law on a Concurrent List matter repugnant to an earlier law prevails in that State",
+   "if": [
+    "the State law is reserved for the President's consideration",
+    "the President has given assent"
+   ],
+   "q": "the law so made by the Legislature of such State shall, if it has been reserved for the consideration of the President and has received his assent, prevail in that State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Legislature",
+   "what": "enact at any time a law on the same matter, even repealing the State law",
+   "when": "at any time",
+   "q": "Provided that nothing in this clause shall prevent Parliament from enacting at any time any law with respect to the same matter including a law adding to, amending, varying or repealing the law so made by the Legislature of the State"
+  }
+ ],
+ "doubts": []
+}

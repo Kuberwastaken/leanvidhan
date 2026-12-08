@@ -1,0 +1,20 @@
+{
+ "art": "216",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "High Court",
+   "what": "every High Court consists of a Chief Justice and such other Judges as the President deems necessary",
+   "q": "Every High Court shall consist of a Chief Justice and such other Judges as the President may from time to time deem it necessary to appoint"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "High Court",
+   "what": "appoint such other Judges to a High Court as he deems necessary, from time to time",
+   "when": "from time to time",
+   "q": "such other Judges as the President may from time to time deem it necessary to appoint"
+  }
+ ],
+ "doubts": []
+}

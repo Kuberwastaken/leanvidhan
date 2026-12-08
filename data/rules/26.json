@@ -1,0 +1,39 @@
+{
+ "art": "26",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "a denomination may establish and maintain religious and charitable institutions",
+   "unless": [
+    "public order, morality or health require otherwise"
+   ],
+   "q": "to establish and maintain institutions for religious and charitable purposes;"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "every religious denomination or section has the following rights, subject to public order, morality and health",
+   "q": "Subject to public order, morality and health, every religious denomination or any section thereof shall have the right-"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "a denomination may manage its own affairs in matters of religion",
+   "q": "to manage its own affairs in matters of religion;"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "a denomination may own and acquire movable and immovable property",
+   "q": "to own and acquire movable and immovable property; and"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "a denomination may administer its property in accordance with law",
+   "q": "to administer such property in accordance with law."
+  }
+ ],
+ "doubts": []
+}

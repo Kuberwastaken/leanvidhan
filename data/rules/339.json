@@ -1,0 +1,39 @@
+{
+ "art": "339",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Scheduled Castes and Tribes",
+   "what": "appoint a Commission by order at any time to report on Scheduled Areas and Scheduled Tribes welfare",
+   "when": "at any time",
+   "q": "The President may at any time and shall, at the expiration of ten years from the commencement of this Constitution by order appoint a Commission to report on the administration of the Scheduled Areas and the welfare of the Scheduled Tribes in the States"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Scheduled Castes and Tribes",
+   "what": "appoint such a Commission at the expiration of ten years from commencement",
+   "when": "at the expiration of ten years from commencement",
+   "num": [
+    10,
+    "years from commencement"
+   ],
+   "q": "The President may at any time and shall, at the expiration of ten years from the commencement of this Constitution by order appoint a Commission to report on the administration of the Scheduled Areas and the welfare of the Scheduled Tribes in the States"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "define the Commission's composition, powers and procedure and add incidental provisions",
+   "q": "The order may define the composition, powers and procedure of the Commission and may contain such incidental or ancillary provisions as the President may consider necessary or desirable"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "direct a State on drawing up and executing schemes essential for Scheduled Tribes welfare",
+   "q": "The executive power of the Union shall extend to the giving of directions to a State as to the drawing up and execution of schemes specified in the direction to be essential for the welfare of the Scheduled Tribes in the State"
+  }
+ ],
+ "doubts": []
+}

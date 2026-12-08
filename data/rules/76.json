@@ -1,0 +1,45 @@
+{
+ "art": "76",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Attorney-General",
+   "what": "appoint a person qualified to be a Supreme Court Judge as Attorney-General",
+   "q": "The President shall appoint a person who is qualified to be appointed a Judge of the Supreme Court to be Attorney-General for India."
+  },
+  {
+   "k": "duty",
+   "who": "Attorney-General",
+   "to": "Union Government",
+   "what": "advise the Government of India on legal matters and perform legal duties referred by the President",
+   "q": "It shall be the duty of the Attorney-General to give advice to the Government of India upon such legal matters, and to perform such other duties of a legal character, as may from time to time be referred or assigned to him by the President"
+  },
+  {
+   "k": "duty",
+   "who": "Attorney-General",
+   "what": "discharge functions conferred by the Constitution or any other law",
+   "q": "and to discharge the functions conferred on him by or under this Constitution or any other law for the time being in force."
+  },
+  {
+   "k": "right",
+   "who": "Attorney-General",
+   "to": "All courts",
+   "what": "right of audience in all courts in India",
+   "q": "In the performance of his duties the Attorney-General shall have right of audience in all courts in the territory of India."
+  },
+  {
+   "k": "effect",
+   "who": "Attorney-General",
+   "what": "holds office during the pleasure of the President",
+   "q": "The Attorney-General shall hold office during the pleasure of the President"
+  },
+  {
+   "k": "right",
+   "who": "Attorney-General",
+   "what": "receive remuneration the President determines",
+   "q": "and shall receive such remuneration as the President may determine."
+  }
+ ],
+ "doubts": []
+}

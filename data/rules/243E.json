@@ -1,0 +1,65 @@
+{
+ "art": "243E",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Panchayat",
+   "what": "continue five years from its first meeting, unless dissolved sooner",
+   "unless": [
+    "sooner dissolved under law"
+   ],
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "Every Panchayat, unless sooner dissolved under any law for the time being in force, shall continue for five years from the date appointed for its first meeting and no longer"
+  },
+  {
+   "k": "immunity",
+   "who": "Panchayat",
+   "what": "no law amendment dissolves a functioning Panchayat before its term ends",
+   "q": "No amendment of any law for the time being in force shall have the effect of causing dissolution of a Panchayat at any level, which is functioning immediately before such amendment, till the expiration of its duration specified in clause (1)"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "complete a Panchayat election before its term expires",
+   "q": "An election to constitute a Panchayat shall be completed"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "complete the election before its term expires",
+   "when": "before expiry of term",
+   "q": "before the expiry of its duration specified in clause (1)"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "complete the election within six months of dissolution",
+   "when": "within six months of dissolution",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "before the expiration of a period of six months from the date of its dissolution"
+  },
+  {
+   "k": "saving",
+   "who": "State Government",
+   "what": "no election needed where under six months of the term remain",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "where the remainder of the period for which the dissolved Panchayat would have continued is less than six months, it shall not be necessary to hold any election under this clause for constituting the Panchayat for such period"
+  },
+  {
+   "k": "limit",
+   "who": "Panchayat",
+   "what": "a Panchayat formed after dissolution lasts only for the remainder of the dissolved term",
+   "q": "A Panchayat constituted upon the dissolution of a Panchayat before the expiration of its duration shall continue only for the remainder of the period for which the dissolved Panchayat would have continued under clause (1) had it not been so dissolved"
+  }
+ ],
+ "doubts": []
+}

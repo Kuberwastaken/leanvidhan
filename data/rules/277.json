@@ -1,0 +1,16 @@
+{
+ "art": "277",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "State Government",
+   "what": "lawfully levied pre-Constitution taxes may continue to be levied and applied to the same purposes",
+   "unless": [
+    "Parliament makes provision to the contrary by law"
+   ],
+   "when": "until Parliament provides otherwise by law",
+   "q": "Any taxes, duties, cesses or fees which, immediately before the commencement of this Constitution, were being lawfully levied by the Government of any State or by any municipality or other local authority or body for the purposes of the State, municipality, district or other local area may, notwithstanding that those taxes, duties, cesses or fees are mentioned in the Union List, continue to be levied and to be applied to the same purposes"
+  }
+ ],
+ "doubts": []
+}

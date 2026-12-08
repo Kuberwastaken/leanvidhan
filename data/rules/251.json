@@ -1,0 +1,29 @@
+{
+ "art": "251",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "make any law it has power to make under this Constitution",
+   "q": "Nothing in articles 249 and 250 shall restrict the power of the Legislature of a State to make any law which under this Constitution it has power to make"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "to": "State Legislature",
+   "what": "prevail over a repugnant State law made under articles 249 and 250",
+   "if": [
+    "a State law is repugnant to a law Parliament may make under article 249 or 250"
+   ],
+   "q": "the law made by Parliament, whether passed before or after the law made by the Legislature of the State, shall prevail"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "what": "the repugnant State law is inoperative to the extent of the repugnancy",
+   "when": "only so long as the Parliament law continues to have effect",
+   "q": "the law made by the Legislature of the State shall to the extent of the repugnancy, but so long only as the law made by Parliament continues to have effect, be inoperative"
+  }
+ ],
+ "doubts": []
+}

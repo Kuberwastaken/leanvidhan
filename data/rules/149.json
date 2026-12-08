@@ -1,0 +1,19 @@
+{
+ "art": "149",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Comptroller and Auditor-General",
+   "what": "perform the duties and powers over Union, State and other accounts that Parliament's law prescribes",
+   "q": "The Comptroller and Auditor-General shall perform such duties and exercise such powers in relation to the accounts of the Union and of the States and of any other authority or body as may be prescribed by or under any law made by Parliament"
+  },
+  {
+   "k": "saving",
+   "who": "Comptroller and Auditor-General",
+   "what": "keep the pre-Constitution Auditor-General's duties and powers over Union and State accounts until Parliament provides",
+   "when": "until Parliament makes provision",
+   "q": "until provision in that behalf is so made, shall perform such duties and exercise such powers in relation to the accounts of the Union and of the States as were conferred on or exercisable by the Auditor-General of India immediately before the commencement of this Constitution in relation to the accounts of the Dominion of India and of the Provinces respectively"
+  }
+ ],
+ "doubts": []
+}

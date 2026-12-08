@@ -1,0 +1,60 @@
+{
+ "art": "243ZP",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "file returns within six months of each financial year's close to the State's designated authority",
+   "when": "within six months of the close of every financial year",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "Every co-operative society shall file returns, within six months of the close of every financial year, to the authority designated by the State Government including the following matters"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "include the annual report of its activities",
+   "q": "annual report of its activities"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "include its audited statement of accounts",
+   "q": "its audited statement of accounts"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "include the surplus disposal plan approved by the general body",
+   "q": "plan for surplus disposal as approved by the general body of the co-operative society"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "include the list of bye-law amendments, if any",
+   "q": "list of amendments to the bye-laws of the co-operative society, if any"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "include a declaration of the general body meeting date and elections when due",
+   "q": "declaration regarding date of holding of its general body meeting and conduct of elections when due"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "include any other information the Registrar requires under the State Act",
+   "q": "any other information required by the Registrar in pursuance of any of the provisions of the State Act"
+  }
+ ],
+ "doubts": []
+}

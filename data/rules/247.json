@@ -1,0 +1,13 @@
+{
+ "art": "247",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "establish additional courts for better administration of Union laws and existing Union List laws",
+   "q": "Notwithstanding anything in this Chapter, Parliament may by law provide for the establishment of any additional courts for the better administration of laws made by Parliament or of any existing laws with respect to a matter enumerated in the Union List"
+  }
+ ],
+ "doubts": []
+}

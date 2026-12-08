@@ -1,0 +1,36 @@
+{
+ "art": "296",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "property that would have escheated, lapsed or been bona vacantia to the Crown or Ruler vests in the State where situate there",
+   "if": [
+    "the property is situate in a State"
+   ],
+   "q": "any property in the territory of India which, if this Constitution had not come into operation, would have accrued to His Majesty or, as the case may be, to the Ruler of an Indian State by escheat or lapse, or as bona vacantia for want of a rightful owner, shall, if it is property situate in a State, vest in such State"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "such property in any other case vests in the Union",
+   "q": "and shall, in any other case, vest in the Union"
+  },
+  {
+   "k": "override",
+   "who": "Union Government",
+   "what": "property in Government possession or control vests in the Union or the State according to the purposes for which it was used",
+   "if": [
+    "the property was in the possession or control of a Government on the date it would have accrued"
+   ],
+   "q": "any property which at the date when it would have so accrued to His Majesty or to the Ruler of an Indian State was in the possession or under the control of the Government of India or the Government of a State shall, according as the purposes for which it was then used or held were purposes of the Union or of a State, vest in the Union or in that State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"Ruler\" and \"Indian State\" mean what they mean in article 363",
+   "q": "In this article, the expressions \"Ruler\" and \"Indian State\" have the same meanings as in article 363"
+  }
+ ],
+ "doubts": []
+}

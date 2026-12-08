@@ -1,0 +1,91 @@
+{
+ "art": "243M",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude Scheduled Areas and tribal areas of article 244 from this Part",
+   "q": "Nothing in this Part shall apply to the Scheduled Areas referred to in clause (1), and the tribal areas referred to in clause (2), of article 244"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude from this Part the following areas",
+   "q": "Nothing in this Part shall apply to-\n(a) the States of Nagaland, Meghalaya and Mizoram"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude Nagaland, Meghalaya and Mizoram",
+   "q": "the States of Nagaland, Meghalaya and Mizoram"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude Manipur hill areas with District Councils",
+   "q": "the hill areas in the State of Manipur for which District Councils exist under any law for the time being in force"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "limit the following exclusions",
+   "q": "Nothing in this Part-\n(a) relating to Panchayats at the district level"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude district-level Panchayat provisions from Darjeeling hill areas with a Hill Council",
+   "q": "relating to Panchayats at the district level shall apply to the hill areas of the District of Darjeeling in the State of West Bengal for which Darjeeling Gorkha Hill Council exists under any law for the time being in force"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "keep the Darjeeling Gorkha Hill Council's functions and powers unaffected",
+   "q": "shall be construed to affect the functions and powers of the Darjeeling Gorkha Hill Council constituted under such law"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "exclude article 243D's Scheduled Caste reservation from Arunachal Pradesh",
+   "q": "Nothing in article 243D, relating to reservation of seats for the Scheduled Castes, shall apply to the State of Arunachal Pradesh"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "apply the following extension powers notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "extend this Part to Nagaland, Meghalaya or Mizoram by law, except areas in clause (1)",
+   "if": [
+    "Legislative Assembly passes a resolution to that effect"
+   ],
+   "q": "the Legislature of a State referred to in sub-clause (a) of clause (2) may, by law, extend this Part to that State, except the areas, if any, referred to in clause (1)"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "pass the extension resolution by a majority of total membership and two-thirds of those present and voting",
+   "num": [
+    0.6667,
+    "of members present and voting"
+   ],
+   "q": "if the Legislative Assembly of that State passes a resolution to that effect by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "extend this Part to Scheduled Areas and tribal areas with exceptions and modifications",
+   "q": "Parliament may, by law, extend the provisions of this Part to the Scheduled Areas and the tribal areas referred to in clause (1) subject to such exceptions and modifications as may be specified in such law"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "such an extension law is not an amendment under article 368",
+   "q": "no such law shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,28 @@
+{
+ "art": "289",
+ "rules": [
+  {
+   "k": "immunity",
+   "who": "State Government",
+   "what": "the property and income of a State are exempt from Union taxation",
+   "q": "The property and income of a State shall be exempt from Union taxation"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Government",
+   "what": "tax a State's trade or business, its operations, property or income from them, as Parliament provides",
+   "q": "Nothing in clause (1) shall prevent the Union from imposing, or authorising the imposition of, any tax to such extent, if any, as Parliament may by law provide in respect of a trade or business of any kind carried on by, or on behalf of, the Government of a State, or any operations connected therewith, or any property used or occupied for the purposes of such trade or business, or any income accruing or arising in connection therewith"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "trade or business Parliament declares incidental to ordinary Government functions stays outside clause (2)",
+   "if": [
+    "Parliament by law declares the trade or business incidental to ordinary functions of Government"
+   ],
+   "q": "Nothing in clause (2) shall apply to any trade or business, or to any class of trade or business, which Parliament may by law declare to be incidental to the ordinary functions of Government"
+  }
+ ],
+ "doubts": []
+}

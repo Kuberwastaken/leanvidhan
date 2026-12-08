@@ -1,0 +1,41 @@
+{
+ "art": "74",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Prime Minister",
+   "to": "President",
+   "what": "a Council of Ministers headed by the Prime Minister to aid and advise the President",
+   "q": "There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Union Ministers",
+   "what": "act in accordance with the Council of Ministers' advice in exercising his functions",
+   "q": "who shall, in the exercise of his functions, act in accordance with such advice:"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union Ministers",
+   "what": "require the Council of Ministers to reconsider its advice",
+   "q": "the President may require the Council of Ministers to reconsider such advice, either generally or otherwise"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Union Ministers",
+   "what": "act in accordance with the advice tendered after reconsideration",
+   "q": "the President shall act in accordance with the advice tendered after such reconsideration."
+  },
+  {
+   "k": "immunity",
+   "who": "Union Ministers",
+   "to": "All courts",
+   "what": "the question what advice was tendered to the President cannot be inquired into in any court",
+   "q": "The question whether any, and if so what, advice was tendered by Ministers to the President shall not be inquired into in any court."
+  }
+ ],
+ "doubts": []
+}

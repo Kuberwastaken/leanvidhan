@@ -1,0 +1,104 @@
+{
+ "art": "275",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "charge on the Consolidated Fund each year grants-in-aid to needy States in sums set by Parliament",
+   "when": "each year",
+   "q": "Such sums as Parliament may by law provide shall be charged on the Consolidated Fund of India in each year as grants-in-aid of the revenues of such States as Parliament may determine to be in need of assistance"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Government",
+   "what": "fix different grant sums for different States",
+   "q": "different sums may be fixed for different States"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "pay capital and recurring sums for tribal welfare and Scheduled Area administration schemes of a State",
+   "if": [
+    "the scheme is undertaken by the State with the approval of the Government of India"
+   ],
+   "q": "there shall be paid out of the Consolidated Fund of India as grants-in-aid of the revenues of a State such capital and recurring sums as may be necessary to enable that State to meet the costs of such schemes of development as may be undertaken by the State with the approval of the Government of India for the purpose of promoting the welfare of the Scheduled Tribes in that State or raising the level of administration of the Scheduled Areas therein to that of the administration of the rest of the areas of that State"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "pay Assam sums equal to the sum of the two heads below",
+   "q": "there shall be paid out of the Consolidated Fund of India as grants-in-aid of the revenues of the State of Assam sums, capital and recurring, equivalent to-"
+  },
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "what": "the average annual excess of expenditure over revenue in the tribal areas, for the two years before commencement",
+   "num": [
+    2,
+    "years preceding commencement"
+   ],
+   "q": "the average excess of expenditure over the revenues during the two years immediately preceding the commencement of this Constitution in respect of the administration of the tribal areas specified in Part I of the table appended to paragraph 20 of the Sixth Schedule"
+  },
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "what": "the costs of Assam's approved schemes to raise administration of the tribal areas to the State's level",
+   "if": [
+    "the scheme is approved by the Government of India"
+   ],
+   "q": "the costs of such schemes of development as may be undertaken by that State with the approval of the Government of India for the purpose of raising the level of administration of the said areas to that of the administration of the rest of the areas of that State"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "from the formation of the autonomous State under article 244A, the following payments apply",
+   "when": "from formation of the autonomous State",
+   "q": "On and from the formation of the autonomous State under article 244A"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "pay the Assam tribal-area sum to the autonomous State, or apportion it as the President specifies",
+   "q": "any sums payable under clause (a) of the second proviso to clause (1) shall, if the autonomous State comprises all the tribal areas referred to therein, be paid to the autonomous State, and, if the autonomous State comprises only some of those tribal areas, be apportioned between the State of Assam and the autonomous State as the President may, by order, specify"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "pay the autonomous State sums equal to the cost of its approved development schemes",
+   "if": [
+    "the scheme is approved by the Government of India"
+   ],
+   "q": "there shall be paid out of the Consolidated Fund of India as grants-in-aid of the revenues of the autonomous State sums, capital and recurring, equivalent to the costs of such schemes of development as may be undertaken by the autonomous State with the approval of the Government of India for the purpose of raising the level of administration of that State to that of the administration of the rest of the State of Assam"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "exercise Parliament's power under clause (1) by order until Parliament makes provision",
+   "when": "until Parliament makes provision",
+   "q": "Until provision is made by Parliament under clause (1), the powers conferred on Parliament under that clause shall be exercisable by the President by order"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "orders made by the President are subject to later provision by Parliament",
+   "q": "any order made by the President under this clause shall have effect subject to any provision so made by Parliament"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "to": "Finance Commission",
+   "what": "after a Finance Commission is constituted, make no such order without considering its recommendations",
+   "if": [
+    "a Finance Commission has been constituted"
+   ],
+   "q": "after a Finance Commission has been constituted no order shall be made under this clause by the President except after considering the recommendations of the Finance Commission"
+  }
+ ],
+ "doubts": []
+}

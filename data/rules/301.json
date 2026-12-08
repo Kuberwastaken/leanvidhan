@@ -1,0 +1,15 @@
+{
+ "art": "301",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "trade, commerce and intercourse throughout India are free, subject to the other provisions of this Part",
+   "unless": [
+    "other provisions of this Part restrict it"
+   ],
+   "q": "Subject to the other provisions of this Part, trade, commerce and intercourse throughout the territory of India shall be free"
+  }
+ ],
+ "doubts": []
+}

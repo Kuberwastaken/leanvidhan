@@ -1,0 +1,33 @@
+{
+ "art": "97",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Chairman",
+   "to": "Union Government",
+   "what": "be paid salaries and allowances (Chairman and Deputy Chairman)",
+   "q": "There shall be paid to the Chairman and the Deputy Chairman of the Council of States"
+  },
+  {
+   "k": "right",
+   "who": "Speaker",
+   "to": "Union Government",
+   "what": "be paid salaries and allowances (Speaker and Deputy Speaker)",
+   "q": "and to the Speaker and the Deputy Speaker of the House of the People"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "fix those salaries and allowances by law",
+   "q": "such salaries and allowances as may be respectively fixed by Parliament by law"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "salaries and allowances in the Second Schedule apply until Parliament makes law",
+   "when": "until Parliament makes provision",
+   "q": "until provision in that behalf is so made, such salaries and allowances as are specified in the Second Schedule"
+  }
+ ],
+ "doubts": []
+}

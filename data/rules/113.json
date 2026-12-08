@@ -1,0 +1,38 @@
+{
+ "art": "113",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "submit expenditure charged on the Consolidated Fund to the vote of Parliament",
+   "q": "So much of the estimates as relates to expenditure charged upon the Consolidated Fund of India shall not be submitted to the vote of Parliament"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "discuss the charged estimates in either House",
+   "q": "nothing in this clause shall be construed as preventing the discussion in either House of Parliament of any of those estimates"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "Lok Sabha",
+   "what": "submit the other expenditure estimates to the Lok Sabha as demands for grants",
+   "q": "So much of the said estimates as relates to other expenditure shall be submitted in the form of demands for grants to the House of the People"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "assent, refuse assent, or assent subject to a reduction, to any demand",
+   "q": "the House of the People shall have power to assent, or to refuse to assent, to any demand, or to assent to any demand subject to a reduction of the amount specified therein"
+  },
+  {
+   "k": "ban",
+   "who": "Union Government",
+   "to": "Lok Sabha",
+   "what": "make a demand for a grant without the President's recommendation",
+   "q": "No demand for a grant shall be made except on the recommendation of the President"
+  }
+ ],
+ "doubts": []
+}

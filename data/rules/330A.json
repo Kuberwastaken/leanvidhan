@@ -1,0 +1,37 @@
+{
+ "art": "330A",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "to": "Women and children",
+   "what": "seats reserved for women",
+   "q": "Seats shall be reserved for women in the House of the People"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "to": "Women and children",
+   "what": "one-third of the Scheduled seats reserved for women of the Scheduled Castes or Tribes",
+   "when": "as nearly as may be",
+   "num": [
+    0.3333,
+    "of seats reserved under article 330(2)"
+   ],
+   "q": "one-third of the total number of seats reserved under clause (2) of article 330 shall be reserved for women belonging to the Scheduled Castes or the Scheduled Tribes"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "to": "Women and children",
+   "what": "one-third of directly elected seats reserved for women, including Scheduled women",
+   "when": "as nearly as may be",
+   "num": [
+    0.3333,
+    "of seats filled by direct election"
+   ],
+   "q": "one-third (including the number of seats reserved for women belonging to the Scheduled Castes and the Scheduled Tribes) of the total number of seats to be filled by direct election to the House of the People shall be reserved for women"
+  }
+ ],
+ "doubts": []
+}

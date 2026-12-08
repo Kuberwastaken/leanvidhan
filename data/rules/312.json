@@ -1,0 +1,60 @@
+{
+ "art": "312",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Government",
+   "what": "create all-India services common to Union and States, and regulate their service",
+   "if": [
+    "the Council of States has declared by resolution that it is necessary or expedient in the national interest"
+   ],
+   "num": [
+    0.6667,
+    "of members present and voting"
+   ],
+   "q": "Parliament may by law provide for the creation of one or more all India services (including an all- India judicial service) common to the Union and the States, and, subject to the other provisions of this Chapter, regulate the recruitment, and the conditions of service of persons appointed, to any such service"
+  },
+  {
+   "k": "limit",
+   "who": "Rajya Sabha",
+   "what": "the declaring resolution needs at least two-thirds of members present and voting",
+   "num": [
+    0.6667,
+    "of members present and voting"
+   ],
+   "q": "if the Council of States has declared by resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest so to do"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "this power operates despite Chapter VI of Part VI and Part XI",
+   "q": "Notwithstanding anything in Chapter VI of Part VI or Part XI"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "the Indian Administrative Service and the Indian Police Service are deemed all-India services created by Parliament",
+   "q": "The services known at the commencement of this Constitution as the Indian Administrative Service and the Indian Police Service shall be deemed to be services created by Parliament under this article"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "the all-India judicial service may include no post inferior to that of district judge",
+   "q": "The all-India judicial service referred to in clause (1) shall not include any post inferior to that of a district judge as defined in article 236"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "the law may amend Chapter VI of Part VI as needed, and is not an amendment under article 368",
+   "q": "The law providing for the creation of the all-India judicial service aforesaid may contain such provisions for the amendment of Chapter VI of Part VI as may be necessary for giving effect to the provisions of that law"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "such a law is not deemed an amendment of this Constitution for article 368",
+   "q": "no such law shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+  }
+ ],
+ "doubts": []
+}

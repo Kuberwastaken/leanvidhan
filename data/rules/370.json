@@ -1,0 +1,114 @@
+{
+ "art": "370",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "provisions apply to Jammu and Kashmir notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution,-"
+  },
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "not apply article 238 to the State of Jammu and Kashmir",
+   "q": "the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "State Legislature",
+   "what": "legislate for Jammu and Kashmir only on limited matters",
+   "q": "the power of Parliament to make laws for the said State shall be limited to-"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "declare, in consultation with the State Government, Union and Concurrent List matters matching the Instrument of Accession",
+   "if": [
+    "in consultation with the Government of the State"
+   ],
+   "q": "those matters in the Union List and the Concurrent List which, in consultation with the Government of the State, are declared by the President to correspond to matters specified in the Instrument of Accession governing the accession of the State to the Dominion of India as the matters with respect to which the Dominion Legislature may make laws for that State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "specify by order other List matters with the State Government's concurrence",
+   "if": [
+    "with the concurrence of the Government of the State"
+   ],
+   "q": "such other matters in the said Lists as, with the concurrence of the Government of the State, the President may by order specify"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "State Government means the Maharaja acting on advice of the Council of Ministers under the 1948 Proclamation",
+   "q": "Explanation.-For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja's Proclamation dated the fifth day of March, 1948"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "apply article 1 and article 370 to Jammu and Kashmir",
+   "q": "the provisions of article 1 and of this article shall apply in relation to that State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "apply other provisions of the Constitution to the State with exceptions and modifications by order",
+   "q": "such of the other provisions of this Constitution shall apply in relation to that State subject to such exceptions and modifications as the President may by order specify"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "to": "State Government",
+   "what": "issue orders on Instrument of Accession matters only in consultation with the State Government",
+   "if": [
+    "order relates to matters in the Instrument of Accession"
+   ],
+   "q": "Provided that no such order which relates to the matters specified in the Instrument of Accession of the State referred to in paragraph (i) of sub- clause (b) shall be issued except in consultation with the Government of the State"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "to": "State Government",
+   "what": "issue orders on other matters only with the State Government's concurrence",
+   "if": [
+    "order relates to other matters"
+   ],
+   "q": "Provided further that no such order which relates to matters other than those referred to in the last preceding proviso shall be issued except with the concurrence of that Government"
+  },
+  {
+   "k": "procedure",
+   "who": "State Government",
+   "to": "Other",
+   "what": "place concurrence given before the Constituent Assembly convenes before that Assembly for decision",
+   "if": [
+    "concurrence given before the Constituent Assembly of the State is convened"
+   ],
+   "q": "If the concurrence of the Government of the State referred to in paragraph (ii) of sub-clause (b) of clause (1) or in the second proviso to sub-clause (d) of that clause be given before the Constituent Assembly for the purpose of framing the Constitution of the State is convened, it shall be placed before such Assembly for such decision as it may take thereon"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "declare by public notification that article 370 ceases to operate or operates with modifications",
+   "q": "the President may, by public notification, declare that this article shall cease to be operative or shall be operative only with such exceptions and modifications and from such date as he may specify"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "power under clause (3) applies notwithstanding the foregoing provisions",
+   "q": "Notwithstanding anything in the foregoing provisions of this article, the President"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "President",
+   "what": "recommend before the President issues the notification",
+   "q": "the recommendation of the clause (2) of Legislative Assembly of the State shall be necessary before the President issues such a notification"
+  }
+ ],
+ "doubts": []
+}

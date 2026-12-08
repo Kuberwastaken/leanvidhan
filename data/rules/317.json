@@ -1,0 +1,78 @@
+{
+ "art": "317",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Supreme Court",
+   "what": "remove a Commission Chairman or member only for misbehaviour, after the Supreme Court reports on a reference",
+   "if": [
+    "misbehaviour",
+    "the Supreme Court has reported on inquiry that he ought to be removed"
+   ],
+   "unless": [
+    "clause (3) applies"
+   ],
+   "q": "the Chairman or any other member of a Public Service Commission shall only be removed from his office by order of the President on the ground of misbehaviour after the Supreme Court, on reference being made to it by the President, has, on inquiry held in accordance with the procedure prescribed in that behalf under article 145, reported that the Chairman or such other member, as the case may be, ought on any such ground to be removed"
+  },
+  {
+   "k": "duty",
+   "who": "Supreme Court",
+   "what": "inquire on the President's reference under the procedure under article 145 and report",
+   "q": "on reference being made to it by the President, has, on inquiry held in accordance with the procedure prescribed in that behalf under article 145, reported"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "suspend a State Commission member pending the Supreme Court report (President for Union or Joint Commission)",
+   "if": [
+    "a reference has been made to the Supreme Court under clause (1)"
+   ],
+   "when": "until the President passes orders on the Supreme Court's report",
+   "q": "The President, in the case of the Union Commission or a Joint Commission, and the Governor in the case of a State Commission, may suspend from office the Chairman or any other member of the Commission in respect of whom a reference has been made to the Supreme Court under clause (1) until the President has passed orders on receipt of the report of the Supreme Court on such reference"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "remove a member by order, without reference, in the cases below",
+   "q": "Notwithstanding anything in clause (1), the President may by order remove from office the Chairman or any other member of a Public Service Commission if the Chairman or such other member, as the case may be,"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "ground: the member is adjudged an insolvent",
+   "if": [
+    "the member is adjudged an insolvent"
+   ],
+   "q": "is adjudged an insolvent"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "ground: the member engages in paid employment outside the duties of his office during his term",
+   "if": [
+    "he engages in paid employment outside his office during his term"
+   ],
+   "q": "engages during his term of office in any paid employment outside the duties of his office"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "ground: in the President's opinion the member is unfit by infirmity of mind or body",
+   "if": [
+    "in the President's opinion he is unfit by infirmity of mind or body"
+   ],
+   "q": "is, in the opinion of the President, unfit to continue in office by reason of infirmity of mind or body"
+  },
+  {
+   "k": "effect",
+   "who": "Public Service Commission",
+   "what": "a member concerned or interested in a Government contract, or sharing its profit, is deemed guilty of misbehaviour",
+   "unless": [
+    "his interest is only as a member in common with other members of an incorporated company"
+   ],
+   "q": "If the Chairman or any other member of a Public Service Commission is or becomes in any way concerned or interested in any contract or agreement made by or on behalf of the Government of India or the Government of a State or participates in any way in the profit thereof or in any benefit or emolument arising therefrom otherwise than as a member and in common with the other members of an incorporated company, he shall, for the purposes of clause (1), be deemed to be guilty of misbehaviour"
+  }
+ ],
+ "doubts": []
+}

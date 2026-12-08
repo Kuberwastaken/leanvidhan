@@ -1,0 +1,37 @@
+{
+ "art": "142",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "pass any decree or order necessary for complete justice in a pending cause or matter",
+   "q": "The Supreme Court in the exercise of its jurisdiction may pass such decree or make such order as is necessary for doing complete justice in any cause or matter pending before it"
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "its decrees and orders are enforceable throughout India as Parliament's law prescribes",
+   "q": "any decree so passed or order so made shall be enforceable throughout the territory of India in such manner as may be prescribed by or under any law made by Parliament"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "prescribe by order how decrees and orders are enforced, until Parliament provides",
+   "when": "until Parliament makes provision",
+   "q": "until provision in that behalf is so made, in such manner as the President may by order prescribe"
+  },
+  {
+   "k": "override",
+   "who": "Supreme Court",
+   "what": "its powers over attendance, documents and contempt are subject to Parliament's law",
+   "q": "Subject to the provisions of any law made in this behalf by Parliament"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "make any order to secure attendance, discovery or production of documents, or punish contempt, across India",
+   "q": "the Supreme Court shall, as respects the whole of the territory of India, have all and every power to make any order for the purpose of securing the attendance of any person, the discovery or production of any documents, or the investigation or punishment of any contempt of itself"
+  }
+ ],
+ "doubts": []
+}

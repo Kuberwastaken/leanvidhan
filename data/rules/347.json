@@ -1,0 +1,17 @@
+{
+ "art": "347",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "direct official recognition of a language spoken by a substantial part of a State",
+   "if": [
+    "a demand is made",
+    "the President is satisfied that a substantial proportion of the State's population desire it"
+   ],
+   "q": "the President may, if he is satisfied that a substantial proportion of the population of a State desire the use of any language spoken by them to be recognised by that State, direct that such language shall also be officially recognised throughout that State or any part thereof for such purpose as he may specify"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,27 @@
+{
+ "art": "305",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "articles 301 and 303 do not affect existing law, unless the President directs otherwise",
+   "unless": [
+    "the President by order directs otherwise"
+   ],
+   "q": "Nothing in articles 301 and 303 shall affect the provisions of any existing law except in so far as the President may by order otherwise direct"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "direct by order that articles 301 and 303 affect an existing law",
+   "q": "except in so far as the President may by order otherwise direct"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "article 301 does not affect laws made before the Fourth Amendment Act 1955, nor bar new laws on matters in article 19(6)(ii)",
+   "q": "nothing in article 301 shall affect the operation of any law made before the commencement of the Constitution (Fourth Amendment) Act, 1955, in so far as it relates to, or prevent Parliament or the Legislature of a State from making any law relating to, any such matter as is referred to in sub-clause (ii) of clause (6) of article 19"
+  }
+ ],
+ "doubts": []
+}

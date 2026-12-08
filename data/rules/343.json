@@ -1,0 +1,59 @@
+{
+ "art": "343",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the official language of the Union is Hindi in Devanagari script",
+   "q": "The official language of the Union shall be Hindi in Devanagari script"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the numerals for the Union's official purposes are the international form of Indian numerals",
+   "q": "The form of numerals to be used for the official purposes of the Union shall be the international form of Indian numerals"
+  },
+  {
+   "k": "saving",
+   "who": "Union Government",
+   "what": "English continues for all Union official purposes for fifteen years from commencement",
+   "when": "for fifteen years from commencement",
+   "num": [
+    15,
+    "years from commencement"
+   ],
+   "q": "Notwithstanding anything in clause (1), for a period of fifteen years from the commencement of this Constitution, the English language shall continue to be used for all the official purposes of the Union for which it was being used immediately before such commencement"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "authorise by order Hindi and Devanagari numerals in addition to English and international numerals",
+   "when": "during the fifteen years",
+   "q": "the President may, during the said period, by order authorise the use of the Hindi language in addition to the English language and of the Devanagari form of numerals in addition to the international form of Indian numerals for any of the official purposes of the Union"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "provide by law for the use of English or Devanagari numerals after the fifteen years",
+   "when": "after the fifteen years",
+   "num": [
+    15,
+    "years from commencement"
+   ],
+   "q": "Notwithstanding anything in this article, Parliament may by law provide for the use, after the said period of fifteen years, of"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "provide by law for the use of the English language for specified purposes",
+   "q": "(a) the English language"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "provide by law for the use of Devanagari numerals for specified purposes",
+   "q": "(b) the Devanagari form of numerals, for such purposes as may be specified in the law"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,93 @@
+{
+ "art": "372",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "continue all law in force in India before the Constitution until altered, repealed or amended",
+   "unless": [
+    "altered, repealed or amended by a competent Legislature or authority"
+   ],
+   "q": "all the law in force in the territory of India immediately before the commencement of this Constitution shall continue in force therein until altered or repealed or amended by a competent Legislature or other competent authority"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "continuation applies despite repeal of enactments in article 395 but subject to the Constitution",
+   "q": "Notwithstanding the repeal by this Constitution of the enactments referred to in article 395 but subject to the other provisions of this Constitution"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "adapt and modify existing laws by order to bring them into accord with the Constitution",
+   "q": "the President may by order make such adaptations and modifications of such law, whether by way of repeal or amendment, as may be necessary or expedient"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "fix the date from which a law has effect as adapted",
+   "q": "provide that the law shall, as from such date as may be specified in the order, have effect subject to the adaptations and modifications so made"
+  },
+  {
+   "k": "immunity",
+   "who": "President",
+   "to": "All courts",
+   "what": "adaptations or modifications cannot be questioned in any court",
+   "q": "any such adaptation or modification shall not be questioned in any court of law"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "confine the adaptation power by clause (3)",
+   "q": "Nothing in clause (2) shall be deemed-"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "no adaptation or modification after three years from commencement",
+   "num": [
+    3,
+    "years"
+   ],
+   "q": "to empower the President to make any adaptation or modification of any law after the expiration of three years from the commencement of this Constitution"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "competent Legislature or authority may still repeal or amend a law adapted by the President",
+   "q": "to prevent any competent Legislature or other competent authority from repealing or amending any law adapted or modified by the President under the said clause"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "law in force includes pre-Constitution laws not repealed, even if not then in operation",
+   "q": "The expression \"law in force\" in this article shall include a law passed or made by a Legislature or other competent authority in the territory of India before the commencement of this Constitution and not previously repealed, notwithstanding that it or parts of it may not be then in operation either at all or in particular areas"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "continue extra-territorial effect of pre-Constitution laws, subject to adaptations",
+   "q": "Any law passed or made by a Legislature or other competent authority in the territory of India which immediately before the commencement of this Constitution had extra-territorial effect as well as effect in the territory of India shall, subject to any such adaptations and modifications as aforesaid, continue to have such extra-territorial effect"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "no continuation of temporary laws beyond their expiry date",
+   "q": "Nothing in this article shall be construed as continuing any temporary law in force beyond the date fixed for its expiration or the date on which it would have expired if this Constitution had not come into force"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "end pre-Constitution Provincial Ordinances six weeks after the first meeting of the State Assembly unless withdrawn earlier",
+   "unless": [
+    "withdrawn earlier by the Governor of the corresponding State"
+   ],
+   "num": [
+    6,
+    "weeks"
+   ],
+   "q": "An Ordinance promulgated by the Governor of a Province under section 88 of the Government of India Act, 1935, and in force immediately before the commencement of this Constitution shall, unless withdrawn by the Governor of the corresponding State earlier, cease to operate at the expiration of six weeks from the first meeting after such commencement of the Legislative Assembly of that State functioning under clause (1) of article 382, and nothing in this article shall be construed as continuing any such Ordinance in force beyond the said period"
+  }
+ ],
+ "doubts": []
+}

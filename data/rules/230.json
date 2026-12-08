@@ -1,0 +1,45 @@
+{
+ "art": "230",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "High Court",
+   "what": "extend a High Court's jurisdiction to, or exclude it from, a Union territory",
+   "q": "Parliament may by law extend the jurisdiction of a High Court to, or exclude the jurisdiction of a High Court from, any Union territory"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "to": "High Court",
+   "what": "increase, restrict or abolish a State High Court's jurisdiction in a Union territory",
+   "if": [
+    "the High Court of a State exercises jurisdiction in a Union territory"
+   ],
+   "q": "nothing in this Constitution shall be construed as empowering the Legislature of the State to increase, restrict or abolish that jurisdiction"
+  },
+  {
+   "k": "effect",
+   "who": "Governor",
+   "what": "in the territory, the reference in article 227 to the Governor means the President",
+   "q": "the reference in article 227 to the Governor shall, in relation to"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "the following applies where a State High Court exercises jurisdiction over a Union territory",
+   "q": "Where the High Court of a State exercises jurisdiction in relation to a Union territory"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "to": "Subordinate courts",
+   "what": "for rules, forms or tables for subordinate courts in that territory, article 227's Governor means the President",
+   "if": [
+    "the High Court of a State exercises jurisdiction in a Union territory"
+   ],
+   "q": "any rules, forms or tables for subordinate courts in that territory, be construed as a reference to the President"
+  }
+ ],
+ "doubts": []
+}

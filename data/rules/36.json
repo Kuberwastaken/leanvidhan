@@ -1,0 +1,15 @@
+{
+ "art": "36",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "The State",
+   "what": "\"the State\" in Part IV has the same meaning as in Part III",
+   "unless": [
+    "the context otherwise requires"
+   ],
+   "q": "In this Part, unless the context otherwise requires, \"the State\" has the same meaning as in Part III."
+  }
+ ],
+ "doubts": []
+}

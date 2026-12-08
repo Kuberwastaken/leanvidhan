@@ -1,0 +1,55 @@
+{
+ "art": "83",
+ "rules": [
+  {
+   "k": "immunity",
+   "who": "Rajya Sabha",
+   "what": "the Council of States is not subject to dissolution",
+   "q": "The Council of States shall not be subject to dissolution"
+  },
+  {
+   "k": "duty",
+   "who": "Rajya Sabha",
+   "what": "as nearly as possible one-third of members retire as soon as may be on expiry of every second year",
+   "when": "every second year",
+   "num": [
+    0.3333,
+    "of members retire every second year"
+   ],
+   "q": "but as nearly as possible one-third of the members thereof shall retire as soon as may be on the expiration of every second year in accordance with the provisions made in that behalf by Parliament by law."
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "the House of the People continues for five years from its first meeting, unless sooner dissolved",
+   "unless": [
+    "sooner dissolved"
+   ],
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "The House of the People, unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer"
+  },
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "what": "expiry of the five years operates as dissolution",
+   "q": "the expiration of the said period of five years shall operate as a dissolution of the House:"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "extend the Lok Sabha's term during Emergency, a year at a time",
+   "if": [
+    "a Proclamation of Emergency is in operation"
+   ],
+   "num": [
+    1,
+    "year at a time"
+   ],
+   "q": "the said period may, while a Proclamation of Emergency is in operation, be extended by Parliament by law for a period not exceeding one year at a time and not extending in any case beyond a period of six months after the Proclamation has ceased to operate."
+  }
+ ],
+ "doubts": []
+}

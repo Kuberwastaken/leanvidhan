@@ -1,0 +1,76 @@
+{
+ "art": "210",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "what": "transact business in the State's official language or languages, Hindi or English",
+   "q": "business in the Legislature of a State shall be transacted in the official language or languages of the State or in Hindi or in English"
+  },
+  {
+   "k": "override",
+   "what": "notwithstanding Part XVII but subject to article 348",
+   "q": "Notwithstanding anything in Part XVII, but subject to the provisions of article 348"
+  },
+  {
+   "k": "power",
+   "who": "Speaker",
+   "to": "Members of State Legislatures",
+   "what": "permit a member who cannot adequately express himself in those languages to speak in his mother-tongue",
+   "if": [
+    "the member cannot adequately express himself in the permitted languages"
+   ],
+   "q": "the Speaker of the Legislative Assembly or Chairman of the Legislative Council, or person acting as such, as the case may be, may permit any member who cannot adequately express himself in any of the languages aforesaid to address the House in his mother-tongue"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "English is dropped as a language of business fifteen years after the Constitution commenced, unless State law provides otherwise",
+   "unless": [
+    "the Legislature of the State by law otherwise provides"
+   ],
+   "num": [
+    15,
+    "years"
+   ],
+   "q": "Unless the Legislature of the State by law otherwise provides, this article shall, after the expiration of a period of fifteen years from the commencement of this Constitution, have effect as if the words \"or in English\" were omitted therefrom"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "the period is twenty-five years for Himachal Pradesh, Manipur, Meghalaya and Tripura",
+   "num": [
+    25,
+    "years"
+   ],
+   "q": "in relation to the Legislatures of the States of Himachal Pradesh, Manipur, Meghalaya and Tripura this clause shall have effect as if for the words \"fifteen years\" occurring therein, the words \"twenty-five years\" were substituted"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "the period is forty years for Arunachal Pradesh, Goa and Mizoram",
+   "num": [
+    40,
+    "years"
+   ],
+   "q": "in relation to the Legislatures of the States of Arunachal Pradesh, Goa and Mizoram, this clause shall have effect as if for the words \"fifteen years\" occurring therein, the words \"forty years\" were substituted"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "the substituted words are 'forty years' in place of 'fifteen years'",
+   "num": [
+    40,
+    "years"
+   ],
+   "q": "the words \"fifteen years\" occurring therein, the words \"forty years\" were substituted"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "after the expiration of a period of fifteen years from the commencement of this Constitution",
+   "why": "The fifteen-year period (and the twenty-five and forty-year periods in the provisos) ran out long ago, yet the clause still speaks of what is to happen after their expiry."
+  }
+ ]
+}

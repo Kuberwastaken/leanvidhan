@@ -1,0 +1,43 @@
+{
+ "art": "156",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Governor",
+   "to": "President",
+   "what": "the Governor holds office at the President's pleasure",
+   "q": "The Governor shall hold office during the pleasure of the President"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "President",
+   "what": "resign by a signed writing to the President",
+   "q": "The Governor may, by writing under his hand addressed to the President, resign his office"
+  },
+  {
+   "k": "override",
+   "who": "Governor",
+   "what": "the five-year term is subject to the foregoing clauses of this article",
+   "q": "Subject to the foregoing provisions of this article"
+  },
+  {
+   "k": "limit",
+   "who": "Governor",
+   "what": "hold office for a term of five years from entering office",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "a Governor shall hold office for a term of five years from the date on which he enters upon his office"
+  },
+  {
+   "k": "effect",
+   "who": "Governor",
+   "what": "continue in office after the term until the successor enters office",
+   "when": "until the successor enters upon his office",
+   "q": "a Governor shall, notwithstanding the expiration of his term, continue to hold office until his successor enters upon his office"
+  }
+ ],
+ "doubts": []
+}

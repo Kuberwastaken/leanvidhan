@@ -1,0 +1,47 @@
+{
+ "art": "33",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public servants",
+   "what": "restrict or abrogate Part III rights of the Armed Forces, police forces, intelligence staff and their telecommunications staff",
+   "q": "Parliament may, by law, determine to what extent any of the rights conferred by this Part shall, in their application to,-"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public servants",
+   "what": "restrict rights of members of the Armed Forces",
+   "q": "the members of the Armed Forces; or"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public servants",
+   "what": "restrict rights of members of the Forces charged with maintaining public order",
+   "q": "the members of the Forces charged with the maintenance of public order; or"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public servants",
+   "what": "restrict rights of persons in intelligence or counter intelligence organisations",
+   "q": "persons employed in any bureau or other organisation established by the State for purposes of intelligence or counter intelligence; or"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Public servants",
+   "what": "restrict rights of persons employed in telecommunication systems of those Forces and bureaux",
+   "q": "person employed in, or in connection with, the telecommunication systems set up for the purposes of any Force, bureau or organisation referred to in clauses (a) to (c),"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "restriction must serve proper discharge of duties and discipline",
+   "q": "be restricted or abrogated so as to ensure the proper discharge of their duties and the maintenance of discipline among them."
+  }
+ ],
+ "doubts": []
+}

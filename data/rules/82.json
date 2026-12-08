@@ -1,0 +1,68 @@
+{
+ "art": "82",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "readjust seat allocation to States and constituency division after each census by authority and manner set by law",
+   "when": "upon completion of each census",
+   "q": "Upon the completion of each census, the allocation of seats in the House of the People to the States and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine:"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "a readjustment does not affect representation until the existing House is dissolved",
+   "q": "such readjustment shall not affect representation in the House of the People until the dissolution of the then existing House:"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "specify by order the date from which a readjustment takes effect",
+   "q": "such readjustment shall take effect from such date as the President may, by order, specify"
+  },
+  {
+   "k": "power",
+   "who": "Election Commission",
+   "to": "Lok Sabha",
+   "what": "hold elections on the old constituencies until readjustment takes effect",
+   "q": "and until such readjustment takes effect, any election to the House may be held on the basis of the territorial constituencies existing before such readjustment:"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "until figures of the first census after 2026 are published, no readjustment is needed of the 1971-based allocation or 2001-based division",
+   "num": [
+    2026,
+    "year after which the census is taken"
+   ],
+   "q": "until the relevant figures for the first census taken after the year 2026 have been published, it shall not be necessary to readjust,-"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "no need to readjust the allocation of seats as readjusted on the 1971 census",
+   "num": [
+    1971,
+    "census"
+   ],
+   "q": "the allocation of seats in the House of the People to the States as readjusted on the basis of the 1971 census; and"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "no need to readjust the division into constituencies as readjusted on the 2001 census",
+   "num": [
+    2001,
+    "census"
+   ],
+   "q": "the division of each State into territorial constituencies as may be readjusted on the basis of the 2001 census,"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "the exemption applies to readjustment under this article",
+   "q": "under this article."
+  }
+ ],
+ "doubts": []
+}

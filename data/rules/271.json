@@ -1,0 +1,22 @@
+{
+ "art": "271",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "at any time increase duties or taxes in 269 and 270 by a Union surcharge, except GST",
+   "unless": [
+    "the tax is the goods and services tax under article 246A"
+   ],
+   "when": "at any time",
+   "q": "Parliament may at any time increase any of the duties or taxes referred to in those articles except the goods and services tax under article 246A, by a surcharge for purposes of the Union"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the whole proceeds of the surcharge form part of the Consolidated Fund of India",
+   "q": "the whole proceeds of any such surcharge shall form part of the Consolidated Fund of India"
+  }
+ ],
+ "doubts": []
+}

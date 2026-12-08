@@ -1,0 +1,18 @@
+{
+ "art": "124C",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "regulate by law the procedure for appointing the Chief Justice and Judges of the Supreme Court and High Courts",
+   "q": "Parliament may, by law, regulate the procedure for the appointment of Chief Justice of India and other Judges of the Supreme Court and Chief Justices and other Judges of High Courts"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "empower the Commission by law to make regulations on its procedure and selection of persons",
+   "q": "empower the Commission to lay down by regulations the procedure for the discharge of its functions, the manner of selection of persons for appointment and such other matters as may be considered necessary by it"
+  }
+ ],
+ "doubts": []
+}

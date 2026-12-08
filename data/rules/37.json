@@ -1,0 +1,25 @@
+{
+ "art": "37",
+ "rules": [
+  {
+   "k": "immunity",
+   "who": "The State",
+   "to": "All courts",
+   "what": "Part IV provisions are not enforceable by any court",
+   "q": "The provisions contained in this Part shall not be enforceable by any court"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "the principles in Part IV are fundamental in the governance of the country",
+   "q": "but the principles therein laid down are nevertheless fundamental in the governance of the country"
+  },
+  {
+   "k": "duty",
+   "who": "The State",
+   "what": "apply these principles in making laws",
+   "q": "it shall be the duty of the State to apply these principles in making laws."
+  }
+ ],
+ "doubts": []
+}

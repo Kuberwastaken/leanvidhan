@@ -1,0 +1,187 @@
+{
+ "art": "356",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "proclaim failure of constitutional machinery in a State and take the steps in clauses (a) to (c)",
+   "if": [
+    "the President is satisfied that the State's Government cannot be carried on in accordance with the Constitution"
+   ],
+   "q": "If the President, on receipt of a report from the Governor of a State or otherwise, is satisfied that a situation has arisen in which the Government of the State cannot be carried on in accordance with the provisions of this Constitution, the President may by Proclamation"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "assume the functions of the State Government and the powers of the Governor or any body other than the Legislature",
+   "q": "assume to himself all or any of the functions of the Government of the State and all or any of the powers vested in or exercisable by the Governor or any body or authority in the State other than the Legislature of the State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Legislature",
+   "what": "declare that the State Legislature's powers are exercisable by or under Parliament",
+   "q": "declare that the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "make incidental provisions, including suspending Constitution provisions on State bodies or authorities",
+   "q": "make such incidental and consequential provisions as appear to the President to be necessary or desirable for giving effect to the objects of the Proclamation, including provisions for suspending in whole or in part the operation of any provisions of this Constitution relating to any body or authority in the State"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "to": "High Court",
+   "what": "assume a High Court's powers or suspend Constitution provisions on High Courts",
+   "q": "nothing in this clause shall authorise the President to assume to himself any of the powers vested in or exercisable by a High Court, or to suspend in whole or in part the operation of any provision of this Constitution relating to High Courts"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "revoke or vary the Proclamation by a later Proclamation",
+   "q": "Any such Proclamation may be revoked or varied by a subsequent Proclamation"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay every Proclamation before each House of Parliament",
+   "q": "Every Proclamation under this article shall be laid before each House of Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "to": "Parliament",
+   "what": "a Proclamation ceases after two months unless both Houses approve it by resolution",
+   "unless": [
+    "both Houses approve it by resolution within two months",
+    "it is a Proclamation revoking a previous Proclamation"
+   ],
+   "num": [
+    2,
+    "months"
+   ],
+   "q": "shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "end the Proclamation thirty days after the Lok Sabha first sits, unless it approves",
+   "if": [
+    "the Lok Sabha is dissolved or dissolves during the two months",
+    "the Rajya Sabha has approved but the Lok Sabha has not"
+   ],
+   "unless": [
+    "the Lok Sabha also approves within thirty days"
+   ],
+   "num": [
+    30,
+    "days from the Lok Sabha's first sitting"
+   ],
+   "q": "if any such Proclamation (not being a Proclamation revoking a previous Proclamation) is issued at a time when the House of the People is dissolved or the dissolution of the House of the People takes place during the period of two months referred to in this clause, and if a resolution approving the Proclamation has been passed by the Council of States, but no resolution with respect to such Proclamation has been passed by the House of the People before the expiration of that period, the Proclamation shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution unless before the expiration of the said period of thirty days a resolution approving the Proclamation has been also passed by the House of the People"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "an approved Proclamation ceases after six months from its issue unless revoked",
+   "unless": [
+    "revoked earlier"
+   ],
+   "num": [
+    6,
+    "months from issue"
+   ],
+   "q": "A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of issue of the Proclamation"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "continue the Proclamation for a further six months each time, but never beyond three years",
+   "if": [
+    "both Houses pass a resolution approving continuance"
+   ],
+   "num": [
+    6,
+    "months each time"
+   ],
+   "q": "if and so often as a resolution approving the continuance in force of such a Proclamation is passed by both Houses of Parliament, the Proclamation shall, unless revoked, continue in force for a further period of six months from the date on which under this clause it would otherwise have ceased to operate"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "no Proclamation may remain in force more than three years",
+   "num": [
+    3,
+    "years"
+   ],
+   "q": "no such Proclamation shall in any case remain in force for more than three years"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "end the Proclamation thirty days after the Lok Sabha first sits, unless it approves",
+   "unless": [
+    "the Lok Sabha also approves within thirty days"
+   ],
+   "num": [
+    30,
+    "days from the Lok Sabha's first sitting"
+   ],
+   "q": "if the dissolution of the House of the People takes place during any such period of six months and a resolution approving the continuance in force of such Proclamation has been passed by the Council of States, but no resolution with respect to the continuance in force of such Proclamation has been passed by the House of the People during the said period, the Proclamation shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution unless before the expiration of the said period of thirty days a resolution approving the continuance in force of the Proclamation has been also passed by the House of the People"
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "the Punjab Proclamation of 11 May 1987 may run five years instead of three",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "in the case of the Proclamation issued under clause (1) on the 11th day of May, 1987 with respect to the State of Punjab, the reference in the first proviso to this clause to \"three years\" shall be construed as a reference to five years"
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "pass a resolution continuing a Proclamation beyond one year unless an Emergency is in operation and the Election Commission certifies necessity",
+   "unless": [
+    "a Proclamation of Emergency is in operation in the whole of India or the whole or part of the State",
+    "the Election Commission certifies that continuance is necessary"
+   ],
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "a resolution with respect to the continuance in force of a Proclamation approved under clause (3) for any period beyond the expiration of one year from the date of issue of such Proclamation shall not be passed by either House of Parliament unless"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "(a) a Proclamation of Emergency must be in operation in India or in the State when the resolution is passed",
+   "q": "(a) a Proclamation of Emergency is in operation, in the whole of India or, as the case may be, in the whole or any part of the State, at the time of the passing of such resolution"
+  },
+  {
+   "k": "procedure",
+   "who": "Election Commission",
+   "to": "Parliament",
+   "what": "certify that continuance is necessary because of difficulties in holding general elections to the State Assembly",
+   "q": "(b) the Election Commission certifies that the continuance in force of the Proclamation approved under clause (3) during the period specified in such resolution is necessary on account of difficulties in holding general elections to the Legislative Assembly of the State concerned"
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "have a Proclamation of Emergency in operation when the resolution passes",
+   "q": "nothing in this clause shall apply to the Proclamation issued under clause (1) on the 11th day of May, 1987 with respect to the State of Punjab"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "in the case of the Proclamation issued under clause (1) on the 11th day of May, 1987 with respect to the State of Punjab, the reference in the first proviso to this clause to \"three years\" shall be construed as a reference to five years",
+   "why": "The provision concerns one Proclamation of 1987 that long ago ceased to operate, yet it remains in the text in force; the later proviso in clause (5) repeats the point."
+  }
+ ]
+}

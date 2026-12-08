@@ -1,0 +1,37 @@
+{
+ "art": "239A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Union territory administrator",
+   "what": "create a Legislature, or a Council of Ministers, or both, for Puducherry",
+   "q": "Parliament may by law create for the Union territory of Puducherry"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "create an elected or partly nominated body as Legislature for Puducherry",
+   "q": "a body, whether elected or partly nominated and partly elected, to function as a Legislature for the Union territory"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "create a Council of Ministers for Puducherry",
+   "q": "a Council of Ministers"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "specify the constitution, powers and functions of the Puducherry bodies",
+   "q": "or both with such constitution, powers and functions, in each case, as may be specified in the law"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "a Puducherry law is not an amendment under article 368 even if it amends the Constitution",
+   "q": "shall not be deemed to be an amendment of this Constitution for the purposes of article 368 notwithstanding that it contains any provision which amends or has the effect of amending this Constitution"
+  }
+ ],
+ "doubts": []
+}

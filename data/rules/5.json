@@ -1,0 +1,54 @@
+{
+ "art": "5",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "Citizens",
+   "what": "have domicile in India to become a citizen at commencement",
+   "when": "at the commencement of the Constitution",
+   "q": "every person who has his domicile in the territory of India"
+  },
+  {
+   "k": "effect",
+   "who": "Citizens",
+   "what": "a person domiciled in India who was born in India is a citizen",
+   "if": [
+    "domiciled in the territory of India"
+   ],
+   "when": "at the commencement of the Constitution",
+   "q": "who was born in the territory of India; or"
+  },
+  {
+   "k": "effect",
+   "who": "Citizens",
+   "what": "a person domiciled in India, either of whose parents was born in India, is a citizen",
+   "if": [
+    "domiciled in the territory of India"
+   ],
+   "when": "at the commencement of the Constitution",
+   "q": "either of whose parents was born in the territory of India; or"
+  },
+  {
+   "k": "effect",
+   "who": "Citizens",
+   "what": "a person domiciled in India and resident there five years is a citizen",
+   "if": [
+    "domiciled in the territory of India"
+   ],
+   "when": "at the commencement of the Constitution",
+   "num": [
+    5,
+    "years of ordinary residence"
+   ],
+   "q": "who has been ordinarily resident in the territory of India for not less than five years immediately preceding such commencement,"
+  },
+  {
+   "k": "effect",
+   "who": "Citizens",
+   "what": "every such person is a citizen of India",
+   "when": "at the commencement of the Constitution",
+   "q": "shall be a citizen of India."
+  }
+ ],
+ "doubts": []
+}

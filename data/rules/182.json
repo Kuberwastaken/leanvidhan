@@ -1,0 +1,22 @@
+{
+ "art": "182",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Legislative Council",
+   "what": "choose two members as Chairman and Deputy Chairman as soon as may be",
+   "when": "as soon as may be",
+   "q": "The Legislative Council of every State having such Council shall, as soon as may be, choose two members of the Council to be respectively Chairman and Deputy Chairman thereof"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Council",
+   "what": "choose another member whenever the Chairman or Deputy Chairman office falls vacant",
+   "if": [
+    "the office of Chairman or Deputy Chairman becomes vacant"
+   ],
+   "q": "so often as the office of Chairman or Deputy Chairman becomes vacant, the Council shall choose another member to be Chairman or Deputy Chairman, as the case may be"
+  }
+ ],
+ "doubts": []
+}

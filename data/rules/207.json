@@ -1,0 +1,43 @@
+{
+ "art": "207",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "to": "Governor",
+   "what": "introduce or move a Bill or amendment on article 199(1)(a) to (f) matters without the Governor's recommendation",
+   "q": "A Bill or amendment making provision for any of the matters specified in sub-clauses (a) to (f) of clause (1) of article 199 shall not be introduced or moved except on the recommendation of the Governor"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "to": "Legislative Council",
+   "what": "introduce in a Legislative Council a Bill making such provision",
+   "q": "a Bill making such provision shall not be introduced in a Legislative Council"
+  },
+  {
+   "k": "immunity",
+   "who": "State Legislature",
+   "what": "no recommendation is needed to move an amendment reducing or abolishing a tax",
+   "q": "no recommendation shall be required under this clause for the moving of an amendment making provision for the reduction or abolition of any tax"
+  },
+  {
+   "k": "definition",
+   "what": "fines, licence fees, service fees and local taxes alone do not bring a Bill or amendment within the matters aforesaid",
+   "q": "A Bill or amendment shall not be deemed to make provision for any of the matters aforesaid by reason only that it provides for the imposition of fines or other pecuniary penalties, or for the demand or payment of fees for licences or fees for services rendered"
+  },
+  {
+   "k": "definition",
+   "what": "a tax by a local authority for local purposes does not by itself bring it within those matters",
+   "q": "or by reason that it provides for the imposition, abolition, remission, alteration or regulation of any tax by any local authority or body for local purposes"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "to": "Governor",
+   "what": "pass a Bill involving Consolidated Fund expenditure unless the Governor recommended it to that House",
+   "q": "A Bill which, if enacted and brought into operation, would involve expenditure from the Consolidated Fund of a State shall not be passed by a House of the Legislature of the State unless the Governor has recommended to that House the consideration of the Bill"
+  }
+ ],
+ "doubts": []
+}

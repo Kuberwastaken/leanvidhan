@@ -1,0 +1,28 @@
+{
+ "art": "162",
+ "rules": [
+  {
+   "k": "override",
+   "who": "State Government",
+   "what": "State executive power is subject to the Constitution",
+   "q": "Subject to the provisions of this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "State executive power extends to matters on which the State Legislature may make laws",
+   "q": "the executive power of a State shall extend to the matters with respect to which the Legislature of the State has power to make laws"
+  },
+  {
+   "k": "limit",
+   "who": "State Government",
+   "to": "Union Government",
+   "what": "in concurrent matters, State executive power is subject to and limited by the Union's expressly conferred executive power",
+   "if": [
+    "both the State Legislature and Parliament have power to make laws on the matter"
+   ],
+   "q": "in any matter with respect to which the Legislature of a State and Parliament have power to make laws, the executive power of the State shall be subject to, and limited by, the executive power expressly conferred by this Constitution or by any law made by Parliament upon the Union or authorities thereof"
+  }
+ ],
+ "doubts": []
+}

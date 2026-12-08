@@ -1,0 +1,55 @@
+{
+ "art": "PREAMBLE",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "constitute India into a sovereign socialist secular democratic republic",
+   "q": "having solemnly resolved to constitute India into a SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC and to secure to all its citizens:"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "secure social, economic and political justice",
+   "q": "JUSTICE, social, economic and political;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "secure liberty of thought, expression, belief, faith and worship",
+   "q": "LIBERTY of thought, expression, belief, faith and worship;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "secure equality of status and of opportunity",
+   "q": "EQUALITY of status and of opportunity;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "promote fraternity among all citizens",
+   "q": "and to promote among them all"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "promote fraternity assuring dignity and unity and integrity",
+   "q": "FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation;"
+  },
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "adopt, enact and give the Constitution to themselves",
+   "when": "26 November 1949, in the Constituent Assembly",
+   "q": "do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION."
+  }
+ ],
+ "doubts": []
+}

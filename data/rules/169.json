@@ -1,0 +1,43 @@
+{
+ "art": "169",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Legislative Council",
+   "what": "abolish or create a State Legislative Council by law",
+   "if": [
+    "the Legislative Assembly passes a resolution by a majority of total membership and two-thirds of members present and voting"
+   ],
+   "num": [
+    0.6667,
+    "of members of the Assembly present and voting"
+   ],
+   "q": "Parliament may by law provide for the abolition of the Legislative Council of a State having such a Council or for the creation of such a Council in a State having no such Council"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "acts notwithstanding article 168",
+   "q": "Notwithstanding anything in article 168"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "include in such a law the Constitution amendments needed to give it effect",
+   "q": "Any law referred to in clause (1) shall contain such provisions for the amendment of this Constitution as may be necessary to give effect to the provisions of the law"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "add supplemental, incidental and consequential provisions to such a law",
+   "q": "may also contain such supplemental, incidental and consequential provisions as Parliament may deem necessary"
+  },
+  {
+   "k": "effect",
+   "what": "such a law is not an amendment of the Constitution for article 368",
+   "q": "No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,102 @@
+{
+ "art": "101",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Everyone",
+   "what": "be a member of both Houses of Parliament",
+   "q": "No person shall be a member of both Houses of Parliament"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "provide by law for vacating the seat in one House when chosen to both",
+   "q": "provision shall be made by Parliament by law for the vacation by a person who is chosen a member of both Houses of his seat in one House or the other"
+  },
+  {
+   "k": "ban",
+   "who": "Everyone",
+   "what": "be a member both of Parliament and of a State Legislature House",
+   "q": "No person shall be a member both of Parliament and of a House of the Legislature of a State"
+  },
+  {
+   "k": "effect",
+   "who": "Members of Parliament",
+   "what": "Parliament seat falls vacant after the period set by President's rules, unless the State seat is resigned",
+   "unless": [
+    "he has previously resigned his seat in the State Legislature"
+   ],
+   "q": "if a person is chosen a member both of Parliament and of a House of the Legislature of a State, then, at the expiration of such period as may be specified in rules made by the President, that person's seat in Parliament shall become vacant"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "specify by rules the period after which the Parliament seat falls vacant",
+   "q": "such period as may be specified in rules made by the President"
+  },
+  {
+   "k": "effect",
+   "who": "Members of Parliament",
+   "what": "the seat falls vacant in the cases in (a) and (b)",
+   "q": "If a member of either House of Parliament"
+  },
+  {
+   "k": "effect",
+   "who": "Members of Parliament",
+   "what": "the seat is vacant on becoming subject to a disqualification under article 102(1) or (2)",
+   "q": "becomes subject to any of the disqualifications mentioned in clause (1) or clause (2) of article 102"
+  },
+  {
+   "k": "power",
+   "who": "Members of Parliament",
+   "to": "Chairman",
+   "what": "resign the seat by a signed writing to the Chairman or Speaker",
+   "q": "resigns his seat by writing under his hand addressed to the Chairman or the Speaker, as the case may be"
+  },
+  {
+   "k": "power",
+   "who": "Chairman",
+   "what": "accept the resignation (Chairman for Rajya Sabha, Speaker for Lok Sabha)",
+   "q": "and his resignation is accepted by the Chairman or the Speaker, as the case may be"
+  },
+  {
+   "k": "effect",
+   "who": "Members of Parliament",
+   "what": "the seat becomes vacant at once",
+   "q": "his seat shall thereupon become vacant"
+  },
+  {
+   "k": "ban",
+   "who": "Chairman",
+   "what": "accept a resignation found not voluntary or genuine (Chairman or Speaker)",
+   "if": [
+    "satisfied after inquiry that the resignation is not voluntary or genuine"
+   ],
+   "q": "if from information received or otherwise and after making such inquiry as he thinks fit, the Chairman or the Speaker, as the case may be, is satisfied that such resignation is not voluntary or genuine, he shall not accept such resignation"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "declare a member's seat vacant after long absence (either House)",
+   "if": [
+    "absent from all meetings without the House's permission for sixty days"
+   ],
+   "num": [
+    60,
+    "days"
+   ],
+   "q": "If for a period of sixty days a member of either House of Parliament is without permission of the House absent from all meetings thereof, the House may declare his seat vacant"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "leave out prorogation and adjournments over four consecutive days when counting the sixty days",
+   "num": [
+    4,
+    "consecutive days"
+   ],
+   "q": "in computing the said period of sixty days no account shall be taken of any period during which the House is prorogued or is adjourned for more than four consecutive days"
+  }
+ ],
+ "doubts": []
+}

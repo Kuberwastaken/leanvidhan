@@ -1,0 +1,62 @@
+{
+ "art": "376",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "make Provincial High Court Judges Judges of the corresponding State's High Court, unless they elected otherwise",
+   "unless": [
+    "they have elected otherwise"
+   ],
+   "q": "the Judges of a High Court in any Province holding office immediately before the commencement of this Constitution shall, unless they have elected otherwise, become on such commencement the Judges of the High Court in the corresponding State"
+  },
+  {
+   "k": "override",
+   "who": "Judges",
+   "what": "continuation applies notwithstanding article 217(2)",
+   "q": "Notwithstanding anything in clause (2) of article 217"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "to": "High Court",
+   "what": "receive the salaries, allowances, leave and pension rights under article 221",
+   "q": "shall thereupon be entitled to such salaries and allowances and to such rights in respect of leave of absence and pension as are provided for under article 221 in respect of the Judges of such High Court"
+  },
+  {
+   "k": "qualification",
+   "who": "Judges",
+   "what": "be eligible for appointment as Chief Justice or Judge of any High Court though not a citizen",
+   "q": "Any such Judge shall, notwithstanding that he is not a citizen of India, be eligible for appointment as Chief Justice of such High Court, or as Chief Justice or other Judge of any other High Court"
+  },
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "make Indian State High Court Judges Judges of the High Court of the corresponding Part B State, unless they elected otherwise",
+   "unless": [
+    "they have elected otherwise"
+   ],
+   "q": "The Judges of a High Court in any Indian State corresponding to any State specified in Part B of the First Schedule holding office immediately before the commencement of this Constitution shall, unless they have elected otherwise, become on such commencement the Judges of the High Court in the State so specified"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Judges",
+   "what": "determine by order how long such Judges continue in office",
+   "q": "continue to hold office until the expiration of such period as the President may by order determine"
+  },
+  {
+   "k": "override",
+   "who": "Judges",
+   "what": "continue notwithstanding article 217(1) and (2), subject to the proviso to 217(1)",
+   "q": "notwithstanding anything in clauses (1) and (2) of article 217 but subject to the proviso to clause (1) of that article"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Judge excludes an acting Judge or additional Judge",
+   "q": "In this article, the expression \"Judge\" does not include an acting Judge or an additional Judge"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,70 @@
+{
+ "art": "123",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "promulgate Ordinances only when both Houses are not in session",
+   "unless": [
+    "both Houses of Parliament are in session"
+   ],
+   "q": "If at any time, except when both Houses of Parliament are in session"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "promulgate Ordinances the circumstances require",
+   "if": [
+    "President is satisfied that circumstances make immediate action necessary"
+   ],
+   "q": "the President is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "an Ordinance has the same force and effect as an Act of Parliament",
+   "q": "An Ordinance promulgated under this article shall have the same force and effect as an Act of Parliament"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay every Ordinance before both Houses",
+   "q": "shall be laid before both Houses of Parliament"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "the Ordinance ceases six weeks after Parliament reassembles, or on the second disapproving resolution",
+   "num": [
+    6,
+    "weeks from reassembly"
+   ],
+   "q": "shall cease to operate at the expiration of six weeks from the reassembly of Parliament, or, if before the expiration of that period resolutions disapproving it are passed by both Houses, upon the passing of the second of those resolutions"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "withdraw an Ordinance at any time",
+   "when": "at any time",
+   "q": "may be withdrawn at any time by the President"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "count the six weeks from the later date when the Houses reassemble on different dates",
+   "num": [
+    6,
+    "weeks"
+   ],
+   "q": "Where the Houses of Parliament are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "an Ordinance is void so far as it makes a provision Parliament could not enact",
+   "q": "If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitution be competent to enact, it shall be void"
+  }
+ ],
+ "doubts": []
+}

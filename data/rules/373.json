@@ -1,0 +1,24 @@
+{
+ "art": "373",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "act in place of Parliament under article 22 clauses (4) and (7) until Parliament legislates or one year passes",
+   "when": "until Parliament provides under 22(7) or one year from commencement, whichever is earlier",
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "Until provision is made by Parliament under clause (7) of article 22, or until the expiration of one year from the commencement of this Constitution, whichever is earlier"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "read references to Parliament as President and to Parliament's law as the President's order in article 22(4) and (7)",
+   "q": "the said article shall have effect as if for any reference to Parliament in clauses (4) and (7) thereof there were substituted a reference to the President and for any reference to any law made by Parliament in those clauses there were substituted a reference to an order made by the President"
+  }
+ ],
+ "doubts": []
+}

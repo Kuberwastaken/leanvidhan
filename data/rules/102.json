@@ -1,0 +1,76 @@
+{
+ "art": "102",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified from being chosen or being a member of either House",
+   "q": "A person shall be disqualified for being chosen as, and for being, a member of either House of Parliament"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified for holding an office of profit under the Union or a State Government",
+   "unless": [
+    "an office declared by Parliament by law not to disqualify its holder",
+    "being a Minister for the Union or the State"
+   ],
+   "q": "if he holds any office of profit under the Government of India or the Government of any State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "declare by law that an office of profit does not disqualify its holder",
+   "q": "other than an office declared by Parliament by law not to disqualify its holder"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified for unsoundness of mind declared by a competent court",
+   "q": "if he is of unsound mind and stands so declared by a competent court"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified as an undischarged insolvent",
+   "q": "if he is an undischarged insolvent"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified for not being a citizen of India",
+   "q": "if he is not a citizen of India"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified for voluntarily acquiring foreign citizenship",
+   "q": "has voluntarily acquired the citizenship of a foreign State"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified for acknowledging allegiance or adherence to a foreign State",
+   "q": "or is under any acknowledgment of allegiance or adherence to a foreign State"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified by or under a law made by Parliament",
+   "q": "if he is so disqualified by or under any law made by Parliament"
+  },
+  {
+   "k": "definition",
+   "who": "Everyone",
+   "what": "a Minister of the Union or a State does not by that alone hold an office of profit",
+   "q": "For the purposes of this clause a person shall not be deemed to hold an office of profit under the Government of India or the Government of any State by reason only that he is a Minister either for the Union or for such State"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be disqualified for membership if so disqualified under the Tenth Schedule",
+   "q": "A person shall be disqualified for being a member of either House of Parliament if he is so disqualified under the Tenth Schedule"
+  }
+ ],
+ "doubts": []
+}

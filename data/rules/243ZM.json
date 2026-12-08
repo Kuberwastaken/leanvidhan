@@ -1,0 +1,55 @@
+{
+ "art": "243ZM",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make law on societies' accounts and their audit at least once each financial year",
+   "num": [
+    1,
+    "audit in each financial year"
+   ],
+   "q": "The Legislature of a State may, by law, make provisions with respect to the maintenance of accounts by the co-operative societies and the auditing of such accounts at least once in each financial year"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "lay down by law minimum qualifications and experience of eligible auditors and audit firms",
+   "q": "The Legislature of a State shall, by law, lay down the minimum qualifications and experience of auditors and auditing firms that shall be eligible for auditing accounts of the co-operative societies"
+  },
+  {
+   "k": "duty",
+   "who": "Co-operative society",
+   "what": "have accounts audited by an auditor appointed by the general body",
+   "q": "Every co-operative society shall cause to be audited by an auditor or auditing firms referred to in clause (2) appointed by the general body of the co-operative society"
+  },
+  {
+   "k": "limit",
+   "who": "Co-operative society",
+   "to": "State Government",
+   "what": "appoint auditors only from a panel approved by the State Government or its authority",
+   "q": "such auditors or auditing firms shall be appointed from a panel approved by a State Government or an authority authorised by the State Government in this behalf"
+  },
+  {
+   "k": "limit",
+   "who": "Co-operative society",
+   "what": "have accounts audited within six months of the financial year's close",
+   "when": "within six months of the close of the financial year",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "The accounts of every co-operative society shall be audited within six months of the close of the financial year to which such accounts relate"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "lay the apex society's audit report before the State Legislature as that Legislature provides",
+   "q": "The audit report of the accounts of an apex co-operative society, as may be defined by the State Act, shall be laid before the State Legislature in the manner, as may be provided by the State Legislature, by law"
+  }
+ ],
+ "doubts": []
+}

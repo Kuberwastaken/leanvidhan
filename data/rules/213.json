@@ -1,0 +1,105 @@
+{
+ "art": "213",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "promulgate Ordinances the circumstances require, when immediate action is necessary",
+   "if": [
+    "the Governor is satisfied that circumstances make immediate action necessary"
+   ],
+   "unless": [
+    "the Legislative Assembly, or both Houses where there are two, are in session"
+   ],
+   "q": "the Governor is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require"
+  },
+  {
+   "k": "limit",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "act only while the Assembly, or both Houses, are not in session",
+   "q": "If at any time, except when the Legislative Assembly of a State is in session, or where there is a Legislative Council in a State, except when both Houses of the Legislature are in session"
+  },
+  {
+   "k": "ban",
+   "who": "Governor",
+   "to": "President",
+   "what": "promulgate an Ordinance without the President's instructions where a Bill would have needed his previous sanction",
+   "if": [
+    "a Bill with the same provisions would have needed the President's previous sanction for introduction"
+   ],
+   "q": "the Governor shall not, without instructions from the President, promulgate any such Ordinance if"
+  },
+  {
+   "k": "ban",
+   "who": "Governor",
+   "to": "President",
+   "what": "promulgate an Ordinance without the President's instructions if a Bill would have needed his previous sanction",
+   "q": "a Bill containing the same provisions would under this Constitution have required the previous sanction of the President for the introduction thereof into the Legislature"
+  },
+  {
+   "k": "ban",
+   "who": "Governor",
+   "to": "President",
+   "what": "promulgate an Ordinance without the President's instructions if he would have reserved such a Bill for the President",
+   "q": "he would have deemed it necessary to reserve a Bill containing the same provisions for the consideration of the President"
+  },
+  {
+   "k": "ban",
+   "who": "Governor",
+   "to": "President",
+   "what": "promulgate an Ordinance without the President's instructions if an Act would be invalid without his assent",
+   "q": "an Act of the Legislature of the State containing the same provisions would under this Constitution have been invalid unless, having been reserved for the consideration of the President, it had received the assent of the President"
+  },
+  {
+   "k": "effect",
+   "who": "Governor",
+   "what": "an Ordinance has the same force and effect as an Act assented to by the Governor",
+   "q": "An Ordinance promulgated under this article shall have the same force and effect as an Act of the Legislature of the State assented to by the Governor"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "lay every Ordinance before the Assembly, or both Houses",
+   "q": "shall be laid before the Legislative Assembly of the State, or where there is a Legislative Council in the State, before both the Houses"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "an Ordinance ceases six weeks after the Legislature reassembles, or earlier on a disapproving resolution",
+   "num": [
+    6,
+    "weeks"
+   ],
+   "q": "shall cease to operate at the expiration of six weeks from the reassembly of the Legislature, or if before the expiration of that period a resolution disapproving it is passed by the Legislative Assembly and agreed to by the Legislative Council, if any, upon the passing of the resolution or, as the case may be, on the resolution being agreed to by the Council"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "withdraw an Ordinance at any time",
+   "q": "may be withdrawn at any time by the Governor"
+  },
+  {
+   "k": "definition",
+   "what": "where Houses reassemble on different dates, the six weeks run from the later date",
+   "num": [
+    6,
+    "weeks"
+   ],
+   "q": "Where the Houses of the Legislature of a State having a Legislative Council are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause"
+  },
+  {
+   "k": "effect",
+   "what": "an Ordinance provision that an Act could not validly make is void",
+   "q": "If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the State assented to by the Governor, it shall be void"
+  },
+  {
+   "k": "effect",
+   "what": "on Concurrent List repugnancy, a Presidentially instructed Ordinance counts as an Act he assented to",
+   "q": "an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,25 @@
+{
+ "art": "354",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Union Government",
+   "what": "modify the revenue-distribution articles 268 to 279 by order during an Emergency",
+   "if": [
+    "a Proclamation of Emergency is in operation"
+   ],
+   "when": "for a period ending no later than the financial year in which the Proclamation ceases",
+   "q": "The President may, while a Proclamation of Emergency is in operation, by order direct that all or any of the provisions of articles 268 to 279 shall for such period, not extending in any case beyond the expiration of the financial year in which such Proclamation ceases to operate, as may be specified in the order, have effect subject to such exceptions or modifications as he thinks fit"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay every such order before each House of Parliament as soon as may be",
+   "when": "as soon as may be",
+   "q": "Every order made under clause (1) shall, as soon as may be after it is made, be laid before each House of Parliament"
+  }
+ ],
+ "doubts": []
+}

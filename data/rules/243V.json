@@ -1,0 +1,45 @@
+{
+ "art": "243V",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "to": "Municipality",
+   "what": "be disqualified as a Municipality member under the State's election-disqualification law",
+   "q": "A person shall be disqualified for being chosen as, and for being, a member of a Municipality"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "to": "Municipality",
+   "what": "be disqualified as a Municipality member if disqualified for State Legislature elections",
+   "q": "if he is so disqualified by or under any law for the time being in force for the purposes of elections to the Legislature of the State concerned"
+  },
+  {
+   "k": "saving",
+   "who": "Everyone",
+   "to": "Municipality",
+   "what": "no disqualification for being under twenty-five if twenty-one or older",
+   "num": [
+    21,
+    "years of age"
+   ],
+   "q": "no person shall be disqualified on the ground that he is less than twenty-five years of age, if he has attained the age of twenty-one years"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "to": "Municipality",
+   "what": "be disqualified as a Municipality member under any State law",
+   "q": "if he is so disqualified by or under any law made by the Legislature of the State"
+  },
+  {
+   "k": "procedure",
+   "who": "State Legislature",
+   "to": "Municipality",
+   "what": "decide disqualification questions through the authority and manner State law provides",
+   "q": "If any question arises as to whether a member of a Municipality has become subject to any of the disqualifications mentioned in clause (1), the question shall be referred for the decision of such authority and in such manner as the Legislature of a State may, by law, provide"
+  }
+ ],
+ "doubts": []
+}

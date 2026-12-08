@@ -1,0 +1,78 @@
+{
+ "art": "371G",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "special provisions for Mizoram apply notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution,-"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on Mizo practices, law, justice or land applies to Mizoram unless the Assembly resolves",
+   "unless": [
+    "Legislative Assembly of Mizoram resolves so"
+   ],
+   "q": "no Act of Parliament in respect of-"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on Mizo religious or social practices applies to Mizoram",
+   "unless": [
+    "Legislative Assembly of Mizoram resolves so"
+   ],
+   "q": "religious or social practices of the Mizos"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on Mizo customary law and procedure applies to Mizoram",
+   "unless": [
+    "Legislative Assembly of Mizoram resolves so"
+   ],
+   "q": "Mizo customary law and procedure"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on civil and criminal justice by Mizo customary law applies to Mizoram",
+   "unless": [
+    "Legislative Assembly of Mizoram resolves so"
+   ],
+   "q": "administration of civil and criminal justice involving decisions according to Mizo customary law"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on ownership and transfer of land applies to Mizoram",
+   "unless": [
+    "Legislative Assembly of Mizoram resolves so"
+   ],
+   "q": "ownership and transfer of land; shall apply to the State of Mizoram unless the Legislative Assembly of the State of Mizoram by a resolution so decides:"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "exempt Central Acts in force in the Union territory of Mizoram before the Fifty-third Amendment",
+   "q": "nothing in this clause shall apply to any Central Act in force in the Union territory of Mizoram immediately before the commencement of the Constitution (Fifty-third Amendment) Act, 1986"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "Mizoram Assembly has not less than forty members",
+   "num": [
+    40,
+    "members"
+   ],
+   "q": "the Legislative Assembly of the State of Mizoram shall consist of not less than forty members"
+  }
+ ],
+ "doubts": []
+}

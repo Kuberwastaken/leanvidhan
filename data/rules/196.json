@@ -1,0 +1,52 @@
+{
+ "art": "196",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "a Bill may originate in either House of a two-House Legislature",
+   "unless": [
+    "articles 198 and 207 on Money Bills and other financial Bills provide otherwise"
+   ],
+   "q": "a Bill may originate in either House of the Legislature of a State which has a Legislative Council"
+  },
+  {
+   "k": "override",
+   "what": "subject to articles 198 and 207 on Money Bills and other financial Bills",
+   "q": "Subject to the provisions of articles 198 and 207 with respect to Money Bills and other financial Bills"
+  },
+  {
+   "k": "procedure",
+   "who": "State Legislature",
+   "what": "a Bill is passed only if both Houses agree to it, with or without amendments both Houses agree",
+   "unless": [
+    "articles 197 and 198 provide otherwise"
+   ],
+   "q": "a Bill shall not be deemed to have been passed by the Houses of the Legislature of a State having a Legislative Council unless it has been agreed to by both Houses, either without amendment or with such amendments only as are agreed to by both Houses"
+  },
+  {
+   "k": "override",
+   "what": "subject to articles 197 and 198",
+   "q": "Subject to the provisions of articles 197 and 198"
+  },
+  {
+   "k": "immunity",
+   "who": "State Legislature",
+   "what": "a pending Bill does not lapse on prorogation",
+   "q": "A Bill pending in the Legislature of a State shall not lapse by reason of the prorogation of the House or Houses thereof"
+  },
+  {
+   "k": "immunity",
+   "who": "Legislative Council",
+   "what": "a Bill pending in the Council and not passed by the Assembly does not lapse on dissolution of the Assembly",
+   "q": "A Bill pending in the Legislative Council of a State which has not been passed by the Legislative Assembly shall not lapse on a dissolution of the Assembly"
+  },
+  {
+   "k": "effect",
+   "who": "Legislative Assembly",
+   "what": "a Bill pending in the Assembly, or passed by it and pending in the Council, lapses on dissolution",
+   "q": "A Bill which is pending in the Legislative Assembly of a State, or which having been passed by the Legislative Assembly is pending in the Legislative Council, shall lapse on a dissolution of the Assembly"
+  }
+ ],
+ "doubts": []
+}

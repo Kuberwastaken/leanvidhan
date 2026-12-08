@@ -1,0 +1,23 @@
+{
+ "art": "322",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "Public Service Commission",
+   "what": "charge the Union Commission's expenses, salaries, allowances and pensions on the Consolidated Fund of India",
+   "q": "The expenses of the Union or a State Public Service Commission, including any salaries, allowances and pensions payable to or in respect of the members or staff of the Commission, shall be charged on the Consolidated Fund of India"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Public Service Commission",
+   "what": "charge the State Commission's expenses, salaries, allowances and pensions on the Consolidated Fund of the State",
+   "if": [
+    "the Commission is a State Commission"
+   ],
+   "q": "or, as the case may be, the Consolidated Fund of the State"
+  }
+ ],
+ "doubts": []
+}

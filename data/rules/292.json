@@ -1,0 +1,15 @@
+{
+ "art": "292",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Union Government",
+   "what": "borrow on the Consolidated Fund's security and give guarantees within limits Parliament fixes by law",
+   "if": [
+    "limits are fixed by Parliament by law"
+   ],
+   "q": "The executive power of the Union extends to borrowing upon the security of the Consolidated Fund of India within such limits, if any, as may from time to time be fixed by Parliament by law and to the giving of guarantees within such limits, if any, as may be so fixed"
+  }
+ ],
+ "doubts": []
+}

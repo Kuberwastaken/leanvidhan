@@ -1,0 +1,131 @@
+{
+ "art": "108",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "the joint-sitting route opens only for a Bill passed by one House and sent to the other",
+   "q": "If after a Bill has been passed by one House and transmitted to the other House"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "joint sitting may be called if the other House rejects the Bill",
+   "q": "the Bill is rejected by the other House"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "joint sitting may be called if the Houses finally disagree on amendments",
+   "q": "the Houses have finally disagreed as to the amendments to be made in the Bill"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "joint sitting may be called if over six months pass without the other House passing the Bill",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "more than six months elapse from the date of the reception of the Bill by the other House without the Bill being passed by it"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "notify the Houses of his intention to summon a joint sitting on the Bill",
+   "unless": [
+    "the Bill has lapsed by reason of a dissolution of the House of the People"
+   ],
+   "q": "the President may, unless the Bill has elapsed by reason of a dissolution of the House of the People, notify to the Houses by message if they are sitting or by public notification if they are not sitting, his intention to summon them to meet in a joint sitting for the purpose of deliberating and voting on the Bill"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "the joint-sitting clause does not apply to a Money Bill",
+   "q": "nothing in this clause shall apply to a Money Bill"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "leave out prorogation and adjournments over four consecutive days when counting the six months",
+   "num": [
+    4,
+    "consecutive days"
+   ],
+   "q": "In reckoning any such period of six months as is referred to in clause (1), no account shall be taken of any period during which the House referred to in sub-clause (c) of that clause is prorogued or adjourned for more than four consecutive days"
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "proceed further with the Bill once the joint sitting is notified",
+   "if": [
+    "President has notified his intention to summon a joint sitting"
+   ],
+   "q": "neither House shall proceed further with the Bill"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "summon the Houses to a joint sitting at any time after the notification",
+   "q": "but the President may at any time after the date of his notification summon the Houses to meet in a joint sitting for the purpose specified in the notification"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "meet in the joint sitting when summoned",
+   "if": [
+    "President summons a joint sitting"
+   ],
+   "q": "if he does so, the Houses shall meet accordingly"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "the Bill is deemed passed by both Houses if a majority of members of both Houses present and voting pass it",
+   "num": [
+    0.5,
+    "of the total number of members of both Houses present and voting (majority)"
+   ],
+   "q": "If at the joint sitting of the two Houses the Bill, with such amendments, if any, as are agreed to in joint sitting, is passed by a majority of the total number of members of both Houses present and voting, it shall be deemed for the purposes of this Constitution to have been passed by both Houses"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "amendments at a joint sitting are restricted as set out in (a) and (b)",
+   "q": "Provided that at a joint sitting"
+  },
+  {
+   "k": "ban",
+   "who": "Members of Parliament",
+   "what": "propose any amendment other than those made necessary by the delay",
+   "if": [
+    "Bill passed by one House and not passed by the other with amendments and returned"
+   ],
+   "q": "no amendment shall be proposed to the Bill other than such amendments (if any) as are made necessary by the delay in the passage of the Bill"
+  },
+  {
+   "k": "limit",
+   "who": "Members of Parliament",
+   "what": "propose only delay amendments and those relevant to the matters of disagreement",
+   "if": [
+    "Bill passed by the other House with amendments and returned"
+   ],
+   "q": "only such amendments as aforesaid shall be proposed to the Bill and such other amendments as are relevant to the matters with respect to which the Houses have not agreed"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "what": "decide which amendments are admissible, finally (the person presiding)",
+   "q": "the decision of the person presiding as to the amendments which are admissible under this clause shall be final"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "a joint sitting may be held and a Bill passed despite an intervening dissolution of the Lok Sabha",
+   "q": "A joint sitting may be held under this article and a Bill passed thereat, notwithstanding that a dissolution of the House of the People has intervened since the President notified his intention to summon the Houses to meet therein"
+  }
+ ],
+ "doubts": []
+}

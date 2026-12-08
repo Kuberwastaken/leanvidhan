@@ -1,0 +1,32 @@
+{
+ "art": "23",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Everyone",
+   "to": "Everyone",
+   "what": "traffic in human beings and begar and similar forced labour",
+   "q": "Traffic in human beings and begar and other similar forms of forced labour are prohibited"
+  },
+  {
+   "k": "effect",
+   "who": "Everyone",
+   "what": "contravention is an offence punishable in accordance with law",
+   "q": "any contravention of this provision shall be an offence punishable in accordance with law."
+  },
+  {
+   "k": "power",
+   "who": "The State",
+   "what": "impose compulsory service for public purposes",
+   "q": "Nothing in this article shall prevent the State from imposing compulsory service for public purposes"
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "discriminate on grounds only of religion, race, caste or class in imposing such service",
+   "q": "in imposing such service the State shall not make any discrimination on grounds only of religion, race, caste or class or any of them."
+  }
+ ],
+ "doubts": []
+}

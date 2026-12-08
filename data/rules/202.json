@@ -1,0 +1,78 @@
+{
+ "art": "202",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "cause the annual financial statement of estimated receipts and expenditure to be laid before the Legislature every financial year",
+   "when": "every financial year",
+   "q": "The Governor shall in respect of every financial year cause to be laid before the House or Houses of the Legislature of the State a statement of the estimated receipts and expenditure of the State for that year"
+  },
+  {
+   "k": "definition",
+   "what": "the statement is called the annual financial statement",
+   "q": "in this Part referred to as the \"annual financial statement\""
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "show separately the sums for expenditure charged upon the Consolidated Fund",
+   "q": "The estimates of expenditure embodied in the annual financial statement shall show separately"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "show separately the sums needed for charged expenditure",
+   "q": "the sums required to meet expenditure described by this Constitution as expenditure charged upon the Consolidated Fund of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "show separately the sums needed for other proposed expenditure from the Consolidated Fund",
+   "q": "the sums required to meet other expenditure proposed to be made from the Consolidated Fund of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "distinguish expenditure on revenue account from other expenditure",
+   "q": "and shall distinguish expenditure on revenue account from other expenditure"
+  },
+  {
+   "k": "definition",
+   "what": "charged on the Consolidated Fund of each State is the expenditure listed in this clause",
+   "q": "The following expenditure shall be expenditure charged on the Consolidated Fund of each State"
+  },
+  {
+   "k": "definition",
+   "what": "charged: emoluments and allowances of the Governor and other expenditure on his office",
+   "q": "the emoluments and allowances of the Governor and other expenditure relating to his office"
+  },
+  {
+   "k": "definition",
+   "what": "charged: salaries and allowances of the Speaker, Deputy Speaker, Chairman and Deputy Chairman",
+   "q": "the salaries and allowances of the Speaker and the Deputy Speaker of the Legislative Assembly and, in the case of a State having a Legislative Council, also of the Chairman and the Deputy Chairman of the Legislative Council"
+  },
+  {
+   "k": "definition",
+   "what": "charged: State debt charges, interest, sinking fund, redemption and loan costs",
+   "q": "debt charges for which the State is liable including interest, sinking fund charges and redemption charges, and other expenditure relating to the raising of loans and the service and redemption of debt"
+  },
+  {
+   "k": "definition",
+   "what": "charged: salaries and allowances of High Court Judges",
+   "q": "expenditure in respect of the salaries and allowances of Judges of any High Court"
+  },
+  {
+   "k": "definition",
+   "what": "charged: sums to satisfy any judgment, decree or award of a court or arbitral tribunal",
+   "q": "any sums required to satisfy any judgment, decree or award of any court or arbitral tribunal"
+  },
+  {
+   "k": "definition",
+   "what": "charged: other expenditure so declared by the Constitution or State law",
+   "q": "any other expenditure declared by this Constitution, or by the Legislature of the State by law, to be so charged"
+  }
+ ],
+ "doubts": []
+}

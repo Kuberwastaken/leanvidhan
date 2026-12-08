@@ -1,0 +1,24 @@
+{
+ "art": "38",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "strive to promote the people's welfare by securing a social order informed by justice",
+   "q": "The State shall strive to promote the welfare of the people by securing and protecting as effectively as it may a social order in which justice, social, economic and political, shall inform all the institutions of the national life."
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "strive to minimise inequalities in income",
+   "q": "The State shall, in particular, strive to minimise the inequalities in income"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "endeavour to eliminate inequalities in status, facilities and opportunities among individuals and groups",
+   "q": "and endeavour to eliminate inequalities in status, facilities and opportunities, not only amongst individuals but also amongst groups of people residing in different areas or engaged in different vocations."
+  }
+ ],
+ "doubts": []
+}

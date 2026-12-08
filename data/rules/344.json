@@ -1,0 +1,103 @@
+{
+ "art": "344",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "constitute by order a Language Commission at five years and again at ten years from commencement",
+   "when": "at five years and again at ten years from commencement",
+   "num": [
+    5,
+    "years from commencement, and again at 10 years"
+   ],
+   "q": "The President shall, at the expiration of five years from the commencement of this Constitution and thereafter at the expiration of ten years from such commencement, by order constitute a Commission which shall consist of a Chairman and such other members representing the different languages specified in the Eighth Schedule as the President may appoint"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "define the procedure of the Commission in the order",
+   "q": "the order shall define the procedure to be followed by the Commission"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "make recommendations to the President on the matters listed in clause (2)",
+   "q": "It shall be the duty of the Commission to make recommendations to the President as to"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "recommend the progressive use of Hindi for the Union's official purposes",
+   "q": "the progressive use of the Hindi language for the official purposes of the Union"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "recommend restrictions on the use of English for Union official purposes",
+   "q": "restrictions on the use of the English language for all or any of the official purposes of the Union"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "recommend the language for the purposes in article 348",
+   "q": "the language to be used for all or any of the purposes mentioned in article 348"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "recommend the form of numerals for specified Union purposes",
+   "q": "the form of numerals to be used for any one or more specified purposes of the Union"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "recommend on any other matter of official language the President refers",
+   "q": "any other matter referred to the Commission by the President as regards the official language of the Union and the language for communication between the Union and a State or between one State and another and their use"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "what": "have due regard to industrial, cultural and scientific advancement and the claims of non-Hindi areas in public services",
+   "q": "In making their recommendations under clause (2), the Commission shall have due regard to the industrial, cultural and scientific advancement of India, and the just claims and the interests of persons belonging to the non- Hindi speaking areas in regard to the public services"
+  },
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "constitute a Committee of thirty members, twenty from the Lok Sabha and ten from the Rajya Sabha",
+   "num": [
+    30,
+    "members (20 and 10)"
+   ],
+   "q": "There shall be constituted a Committee consisting of thirty members, of whom twenty shall be members of the House of the People and ten shall be members of the Council of States"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "elect the Committee's members by the single transferable vote",
+   "q": "to be elected respectively by the members of the House of the People and the members of the Council of States in accordance with the system of proportional representation by means of the single transferable vote"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "examine the Commission's recommendations and report the Committee's opinion to the President",
+   "q": "It shall be the duty of the Committee to examine the recommendations of the Commission constituted under clause (1) and to report to the President their opinion thereon"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "issue directions in accordance with the Committee's report, notwithstanding article 343",
+   "if": [
+    "after considering the Committee's report"
+   ],
+   "q": "Notwithstanding anything in article 343, the President may, after consideration of the report referred to in clause (5), issue directions in accordance with the whole or any part of that report"
+  }
+ ],
+ "doubts": []
+}

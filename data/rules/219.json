@@ -1,0 +1,14 @@
+{
+ "art": "219",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Judges",
+   "to": "Governor",
+   "what": "make and subscribe the Third Schedule oath or affirmation before the Governor or his appointee before entering office",
+   "when": "before he enters upon his office",
+   "q": "Every person appointed to be a Judge of a High Court shall, before he enters upon his office, make and subscribe before the Governor of the State, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule"
+  }
+ ],
+ "doubts": []
+}

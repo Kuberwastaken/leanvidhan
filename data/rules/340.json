@@ -1,0 +1,33 @@
+{
+ "art": "340",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Backward classes",
+   "what": "appoint by order a Commission to investigate conditions of backward classes and recommend remedies and grants",
+   "q": "The President may by order appoint a Commission consisting of such persons as he thinks fit to investigate the conditions of socially and educationally backward classes within the territory of India and the difficulties under which they labour and to make recommendations as to the steps that should be taken by the Union or any State to remove such difficulties and to improve their condition and as to the grants that should be made for the purpose by the Union or any State and the conditions subject to which such grants should be made"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "define in the appointing order the Commission's procedure",
+   "q": "the order appointing such Commission shall define the procedure to be followed by the Commission"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "President",
+   "what": "investigate the matters referred and present a report of facts and recommendations to the President",
+   "q": "A Commission so appointed shall investigate the matters referred to them and present to the President a report setting out the facts as found by them and making such recommendations as they think proper"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay a copy of the report with a memorandum on action taken before Parliament",
+   "q": "The President shall cause a copy of the report so presented together with a memorandum explaining the action taken thereon to be laid before each House of Parliament"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,54 @@
+{
+ "art": "243",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "apply these definitions to this Part unless context requires otherwise",
+   "q": "In this Part, unless the context otherwise requires,"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'district' as a district in a State",
+   "q": "\"district\" means a district in a State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'Gram Sabha' as persons registered in a village's electoral rolls",
+   "q": "\"Gram Sabha\" means a body consisting of persons registered in the electoral rolls relating to a village comprised within the area of Panchayat at the village level"
+  },
+  {
+   "k": "definition",
+   "who": "Governor",
+   "what": "define 'intermediate level' as one the Governor notifies between village and district",
+   "q": "\"intermediate level\" means a level between the village and district levels specified by the Governor of a State by public notification to be the intermediate level for the purposes of this Part"
+  },
+  {
+   "k": "definition",
+   "who": "Panchayat",
+   "what": "define 'Panchayat' as a rural self-government institution under article 243B",
+   "q": "\"Panchayat\" means an institution (by whatever name called) of self-government constituted under article 243B, for the rural areas"
+  },
+  {
+   "k": "definition",
+   "who": "Panchayat",
+   "what": "define 'Panchayat area' as the Panchayat's territorial area",
+   "q": "\"Panchayat area\" means the territorial area of a Panchayat"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'Population' as that at the last census with published figures",
+   "q": "\"Population\" means the population as ascertained at the last preceding census of which the relevant figures have been published"
+  },
+  {
+   "k": "definition",
+   "who": "Governor",
+   "what": "define 'village' as one the Governor notifies, including a group of villages",
+   "q": "\"village\" means a village specified by the Governor by public notification to be a village for the purposes of this Part and includes a group of villages so specified"
+  }
+ ],
+ "doubts": []
+}

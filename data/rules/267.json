@@ -1,0 +1,44 @@
+{
+ "art": "267",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "establish by law a Contingency Fund of India, an imprest",
+   "q": "Parliament may by law establish a Contingency Fund in the nature of an imprest to be entitled \"the Contingency Fund of India\" into which shall be paid from time to time such sums as may be determined by such law"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make advances from the Contingency Fund for unforeseen expenditure pending Parliament's authorisation",
+   "if": [
+    "the expenditure is unforeseen",
+    "Parliament has not yet authorised it under article 115 or 116"
+   ],
+   "q": "the said Fund shall be placed at the disposal of the President to enable advances to be made by him out of such Fund for the purposes of meeting unforeseen expenditure pending authorisation of such expenditure by Parliament by law under article 115 or article 116"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "establish by law a Contingency Fund of the State, an imprest",
+   "q": "The Legislature of a State may by law establish a Contingency Fund in the nature of an imprest to be entitled \"the Contingency Fund of the State\" into"
+  },
+  {
+   "k": "procedure",
+   "who": "State Legislature",
+   "what": "sums are paid into the State fund from time to time as the law determines",
+   "q": "which shall be paid from time to time such sums as may be determined by such law, and the said Fund shall be placed at the disposal of the Governor"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "make advances from the State Contingency Fund for unforeseen expenditure pending the Legislature's authorisation",
+   "if": [
+    "the expenditure is unforeseen",
+    "the Legislature has not yet authorised it under article 205 or 206"
+   ],
+   "q": "law, and the said Fund shall be placed at the disposal of the Governor of the State to enable advances to be made by him out of such Fund for the purposes of meeting unforeseen expenditure pending authorisation of such expenditure by the Legislature of the State by law under article 205 or article 206"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,52 @@
+{
+ "art": "371H",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "special provisions for Arunachal Pradesh apply notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution,-"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "bear special responsibility for law and order in Arunachal Pradesh",
+   "q": "the Governor of Arunachal Pradesh shall have special responsibility with respect to law and order in the State of Arunachal Pradesh"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Ministers",
+   "what": "exercise individual judgment after consulting the Council of Ministers on law and order",
+   "q": "the Governor shall, after consulting the Council of Ministers, exercise his individual judgment as to the action to be taken"
+  },
+  {
+   "k": "immunity",
+   "who": "Governor",
+   "to": "All courts",
+   "what": "his discretion on whether a matter needs individual judgment is final and cannot be questioned",
+   "q": "if any question arises whether any matter is or is not a matter as respects which the Governor is under this clause required to act in the exercise of his individual judgment, the decision of the Governor in his discretion shall be final, and the validity of anything done by the Governor shall not be called in question on the ground that he ought or ought not to have acted in the exercise of his individual judgment"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Governor",
+   "what": "end the Governor's special responsibility for law and order by order once no longer necessary",
+   "if": [
+    "President is satisfied it is no longer necessary"
+   ],
+   "q": "if the President on receipt of a report from the Governor or otherwise is satisfied that it is no longer necessary for the Governor to have special responsibility with respect to law and order in the State of Arunachal Pradesh, he may by order direct that the Governor shall cease to have such responsibility with effect from such date as may be specified in the order"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "Arunachal Pradesh Assembly has not less than thirty members",
+   "num": [
+    30,
+    "members"
+   ],
+   "q": "the Legislative Assembly of the State of Arunachal Pradesh shall consist of not less than thirty members"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,46 @@
+{
+ "art": "231",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "High Court",
+   "what": "establish a common High Court for two or more States, or for States and a Union territory",
+   "q": "Parliament may by law establish a common High Court for two or more States or for two or more States and a Union territory"
+  },
+  {
+   "k": "override",
+   "what": "this applies notwithstanding the preceding provisions of the Chapter",
+   "q": "Notwithstanding anything contained in the preceding provisions of this Chapter"
+  },
+  {
+   "k": "effect",
+   "who": "Governor",
+   "to": "Subordinate courts",
+   "what": "article 227's Governor means the Governor of the State in which the subordinate courts sit",
+   "q": "the reference in article 227 to the Governor shall, in relation to any rules, forms or tables for subordinate courts, be construed as a reference to the Governor of the State in which the subordinate courts are situate"
+  },
+  {
+   "k": "effect",
+   "who": "High Court",
+   "what": "references in articles 219 and 229 to the State mean the State of the principal seat",
+   "q": "the references in articles 219 and 229 to the State shall be construed as a reference to the State in which the High Court has its principal seat"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "for a Union territory seat, read President, UPSC, Parliament and Consolidated Fund of India",
+   "if": [
+    "the principal seat is in a Union territory"
+   ],
+   "q": "if such principal seat is in a Union territory, the references in articles 219 and 229 to the Governor, Public Service Commission, Legislature and Consolidated Fund of the State shall be construed respectively as references to the President, Union Public Service Commission, Parliament and Consolidated Fund of India"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "these modifications apply to any common High Court",
+   "q": "In relation to any such High Court"
+  }
+ ],
+ "doubts": []
+}

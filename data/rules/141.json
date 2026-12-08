@@ -1,0 +1,13 @@
+{
+ "art": "141",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "All courts",
+   "to": "Supreme Court",
+   "what": "follow the law declared by the Supreme Court",
+   "q": "The law declared by the Supreme Court shall be binding on all courts within the territory of India"
+  }
+ ],
+ "doubts": []
+}

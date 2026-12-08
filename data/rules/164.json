@@ -1,0 +1,130 @@
+{
+ "art": "164",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Chief Minister",
+   "what": "appoint the Chief Minister",
+   "q": "The Chief Minister shall be appointed by the Governor"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Ministers",
+   "what": "appoint the other Ministers on the Chief Minister's advice",
+   "if": [
+    "on the advice of the Chief Minister"
+   ],
+   "q": "the other Ministers shall be appointed by the Governor on the advice of the Chief Minister"
+  },
+  {
+   "k": "effect",
+   "who": "State Ministers",
+   "to": "Governor",
+   "what": "Ministers hold office during the Governor's pleasure",
+   "q": "the Ministers shall hold office during the pleasure of the Governor"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "have a Minister in charge of tribal welfare in Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha",
+   "q": "in the States of Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha there shall be a Minister in charge of tribal welfare who may in addition be in charge of the welfare of the Scheduled Castes and backward classes or any other work"
+  },
+  {
+   "k": "limit",
+   "who": "State Ministers",
+   "what": "the Council of Ministers, with the Chief Minister, may not exceed fifteen per cent of the Assembly's members",
+   "num": [
+    0.15,
+    "of the total number of members of the Legislative Assembly"
+   ],
+   "q": "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed fifteen per cent. of the total number of members of the Legislative Assembly of that State"
+  },
+  {
+   "k": "limit",
+   "who": "State Ministers",
+   "what": "a State must have at least twelve Ministers, including the Chief Minister",
+   "num": [
+    12,
+    "Ministers"
+   ],
+   "q": "the number of Ministers, including the Chief Minister in a State shall not be less than twelve"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "bring the number of Ministers into conformity within six months of the date the President notifies",
+   "if": [
+    "number of Ministers at commencement of the 91st Amendment Act exceeds fifteen per cent or the minimum"
+   ],
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "where the total number of Ministers including the Chief Minister in the Council of Ministers in any State at the commencement of the Constitution (Ninety-first Amendment) Act, 2003 exceeds the said fifteen per cent. or the number specified in the first proviso, as the case may be, then the total number of Ministers in that State shall be brought in conformity with the provisions of this clause within six months"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "appoint by public notification the date from which the six months run",
+   "q": "from such date as the President may by public notification appoint"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of State Legislatures",
+   "what": "a member disqualified under paragraph 2 of the Tenth Schedule is also disqualified from appointment as Minister for the period stated",
+   "when": "from the date of disqualification until his term as member would expire",
+   "q": "A member of the Legislative Assembly of a State or either House of the Legislature of a State having Legislative Council belonging to any political party who is disqualified for being a member of that House under paragraph 2 of the Tenth Schedule shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period commencing from the date of his disqualification till the date on which the term of his office as such member would expire"
+  },
+  {
+   "k": "limit",
+   "who": "Members of State Legislatures",
+   "what": "the disqualification ends earlier on the date he is declared elected in an election contested before the period ends",
+   "if": [
+    "he contests an election to the Legislative Assembly or a House of the Legislature before the period expires"
+   ],
+   "q": "or where he contests any election to the Legislative Assembly of a State or either House of the Legislature of a State having Legislative Council, as the case may be, before the expiry of such period, till the date on which he is declared elected, whichever is earlier"
+  },
+  {
+   "k": "duty",
+   "who": "State Ministers",
+   "to": "Legislative Assembly",
+   "what": "the Council of Ministers is collectively responsible to the Legislative Assembly",
+   "q": "The Council of Ministers shall be collectively responsible to the Legislative Assembly of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Ministers",
+   "what": "administer the Third Schedule oaths of office and secrecy to a Minister before he enters office",
+   "when": "before the Minister enters upon his office",
+   "q": "Before a Minister enters upon his office, the Governor shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the Third Schedule"
+  },
+  {
+   "k": "effect",
+   "who": "State Ministers",
+   "what": "a Minister who is not a Legislature member for six consecutive months ceases to be a Minister",
+   "num": [
+    6,
+    "consecutive months"
+   ],
+   "q": "A Minister who for any period of six consecutive months is not a member of the Legislature of the State shall at the expiration of that period cease to be a Minister"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "determine Ministers' salaries and allowances by law",
+   "q": "The salaries and allowances of Ministers shall be such as the Legislature of the State may from time to time by law determine"
+  },
+  {
+   "k": "saving",
+   "who": "State Ministers",
+   "what": "Second Schedule salaries and allowances apply until the State Legislature determines",
+   "when": "until the State Legislature determines",
+   "q": "until the Legislature of the State so determines, shall be as specified in the Second Schedule"
+  }
+ ],
+ "doubts": []
+}

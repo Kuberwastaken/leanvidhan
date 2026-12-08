@@ -1,0 +1,54 @@
+{
+ "art": "95",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Lok Sabha",
+   "what": "perform the duties of the Speaker's office (the Deputy Speaker)",
+   "if": [
+    "office of Speaker vacant"
+   ],
+   "q": "the duties of the office shall be performed by the Deputy Speaker"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Lok Sabha",
+   "what": "appoint a member of the Lok Sabha to perform the Speaker's duties",
+   "if": [
+    "offices of Speaker and Deputy Speaker both vacant"
+   ],
+   "q": "or, if the office of Deputy Speaker is also vacant, by such member of the House of the People as the President may appoint for the purpose"
+  },
+  {
+   "k": "duty",
+   "who": "Other",
+   "to": "Lok Sabha",
+   "what": "act as Speaker (the Deputy Speaker)",
+   "if": [
+    "Speaker absent from a sitting"
+   ],
+   "q": "During the absence of the Speaker from any sitting of the House of the People the Deputy Speaker"
+  },
+  {
+   "k": "procedure",
+   "who": "Lok Sabha",
+   "what": "act as Speaker through a person fixed by its rules of procedure",
+   "if": [
+    "Speaker and Deputy Speaker both absent"
+   ],
+   "q": "if he is also absent, such person as may be determined by the rules of procedure of the House"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "determine another person to act as Speaker",
+   "if": [
+    "no person under its rules of procedure is present"
+   ],
+   "q": "or, if no such person is present, such other person as may be determined by the House, shall act as Speaker"
+  }
+ ],
+ "doubts": []
+}

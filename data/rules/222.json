@@ -1,0 +1,35 @@
+{
+ "art": "222",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Judges",
+   "what": "transfer a Judge from one High Court to another on the Commission's recommendation",
+   "q": "The President may, on the recommendation of the National Judicial Appointments Commission referred to in article 124A, transfer a Judge from one High Court to any other High Court"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "a transferred Judge receives a compensatory allowance in addition to salary while serving in the other High Court",
+   "if": [
+    "a Judge has been or is transferred to another High Court"
+   ],
+   "q": "he shall, during the period he serves, after the commencement of the Constitution (Fifteenth Amendment) Act, 1963, as a Judge of the other High Court, be entitled to receive in addition to his salary such compensatory allowance as may be determined by Parliament by law"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Judges",
+   "what": "fix the compensatory allowance by order until Parliament determines it",
+   "q": "until so determined, such compensatory allowance as the President may by order fix"
+  },
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "this applies when a Judge has been or is so transferred",
+   "q": "When a Judge has been or is so transferred"
+  }
+ ],
+ "doubts": []
+}

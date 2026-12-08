@@ -1,0 +1,50 @@
+{
+ "art": "185",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Chairman",
+   "to": "Legislative Council",
+   "what": "preside at a sitting while a resolution for his removal is under consideration, though present",
+   "if": [
+    "a resolution for his removal is under consideration"
+   ],
+   "q": "At any sitting of the Legislative Council, while any resolution for the removal of the Chairman from his office is under consideration, the Chairman, or while any resolution for the removal of the Deputy Chairman from his office is under consideration, the Deputy Chairman, shall not, though he is present, preside"
+  },
+  {
+   "k": "ban",
+   "who": "Other",
+   "to": "Legislative Council",
+   "what": "Deputy Chairman may not preside while a resolution for his removal is under consideration",
+   "if": [
+    "a resolution for his removal is under consideration"
+   ],
+   "q": "while any resolution for the removal of the Deputy Chairman from his office is under consideration, the Deputy Chairman, shall not, though he is present, preside"
+  },
+  {
+   "k": "effect",
+   "what": "clause (2) of article 184 applies to such sittings as to sittings from which the Chairman or Deputy Chairman is absent",
+   "q": "the provisions of clause (2) of article 184 shall apply in relation to every such sitting as they apply in relation to a sitting from which the Chairman or, as the case may be, the Deputy Chairman is absent"
+  },
+  {
+   "k": "right",
+   "who": "Chairman",
+   "to": "Legislative Council",
+   "what": "speak and take part in Council proceedings while a resolution for his removal is under consideration",
+   "q": "The Chairman shall have the right to speak in, and otherwise to take part in the proceedings of, the Legislative Council while any resolution for his removal from office is under consideration in the Council"
+  },
+  {
+   "k": "right",
+   "who": "Chairman",
+   "to": "Legislative Council",
+   "what": "vote only in the first instance, never on an equality of votes, during such proceedings",
+   "q": "shall, notwithstanding anything in article 189, be entitled to vote only in the first instance on such resolution or on any other matter during such proceedings but not in the case of an equality of votes"
+  },
+  {
+   "k": "override",
+   "what": "the Chairman's limited vote applies notwithstanding article 189",
+   "q": "notwithstanding anything in article 189"
+  }
+ ],
+ "doubts": []
+}

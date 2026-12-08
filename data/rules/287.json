@@ -1,0 +1,39 @@
+{
+ "art": "287",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "tax consumption or sale of electricity consumed by or sold to the Government of India, unless Parliament provides otherwise",
+   "unless": [
+    "Parliament by law provides otherwise"
+   ],
+   "q": "Save in so far as Parliament may by law otherwise provide, no law of a State shall impose, or authorise the imposition of, a tax on the consumption or sale of electricity"
+  },
+  {
+   "k": "definition",
+   "who": "State Legislature",
+   "what": "the electricity may be produced by a Government or other persons",
+   "q": "(whether produced by a Government or other persons) which is"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "tax electricity consumed by, or sold for consumption to, the Government of India",
+   "q": "consumed by the Government of India, or sold to the Government of India for consumption by that Government"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "tax electricity consumed in railway construction, maintenance or operation by the Government of India or a railway company",
+   "q": "consumed in the construction, maintenance or operation of any railway by the Government of India or a railway company operating that railway, or sold to that Government or any such railway company for consumption in the construction, maintenance or operation of any railway"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "what": "a tax on sale to the Government or railway must lower its price by the tax below other large consumers' price",
+   "q": "any such law imposing, or authorising the imposition of, a tax on the sale of electricity shall secure that the price of electricity sold to the Government of India for consumption by that Government, or to any such railway company as aforesaid for consumption in the construction, maintenance or operation of any railway, shall be less by the amount of the tax than the price charged to other consumers of a substantial quantity of electricity"
+  }
+ ],
+ "doubts": []
+}

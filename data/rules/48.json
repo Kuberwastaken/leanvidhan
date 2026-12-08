@@ -1,0 +1,18 @@
+{
+ "art": "48",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "endeavour to organise agriculture and animal husbandry on modern and scientific lines",
+   "q": "The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "take steps to preserve and improve breeds and prohibit slaughter of cows, calves and other milch and draught cattle",
+   "q": "shall, in particular, take steps for preserving and improving the breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle."
+  }
+ ],
+ "doubts": []
+}

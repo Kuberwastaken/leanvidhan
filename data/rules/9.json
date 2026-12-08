@@ -1,0 +1,15 @@
+{
+ "art": "9",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Citizens",
+   "what": "be a citizen under article 5, 6 or 8 after voluntarily acquiring foreign citizenship",
+   "if": [
+    "voluntarily acquired the citizenship of a foreign State"
+   ],
+   "q": "No person shall be a citizen of India by virtue of article 5, or be deemed to be a citizen of India by virtue of article 6 or article 8, if he has voluntarily acquired the citizenship of any foreign State."
+  }
+ ],
+ "doubts": []
+}

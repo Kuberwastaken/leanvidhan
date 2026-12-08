@@ -1,0 +1,39 @@
+{
+ "art": "163",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "State Ministers",
+   "to": "Governor",
+   "what": "set up a Council of Ministers headed by the Chief Minister to aid and advise the Governor",
+   "q": "There shall be a Council of Ministers with the Chief Minister at the head to aid and advise the Governor in the exercise of his functions"
+  },
+  {
+   "k": "override",
+   "who": "Governor",
+   "what": "the Council aids and advises except where the Governor must act in his discretion",
+   "q": "except in so far as he is by or under this Constitution required to exercise his functions or any of them in his discretion"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "decide in his discretion whether a matter is one for his discretion, finally",
+   "q": "If any question arises whether any matter is or is not a matter as respects which the Governor is by or under this Constitution required to act in his discretion, the decision of the Governor in his discretion shall be final"
+  },
+  {
+   "k": "immunity",
+   "who": "Governor",
+   "to": "All courts",
+   "what": "have the validity of his acts unquestionable on grounds of discretion",
+   "q": "the validity of anything done by the Governor shall not be called in question on the ground that he ought or ought not to have acted in his discretion"
+  },
+  {
+   "k": "immunity",
+   "who": "State Ministers",
+   "to": "All courts",
+   "what": "whether, and what, advice was tendered to the Governor cannot be inquired into in any court",
+   "q": "The question whether any, and if so what, advice was tendered by Ministers to the Governor shall not be inquired into in any court"
+  }
+ ],
+ "doubts": []
+}

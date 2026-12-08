@@ -1,0 +1,57 @@
+{
+ "art": "336",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "Minorities",
+   "what": "make Anglo-Indian appointments to railway, customs, postal and telegraph posts on the pre-1947 basis",
+   "when": "first two years after commencement",
+   "num": [
+    2,
+    "years"
+   ],
+   "q": "During the first two years after the commencement of this Constitution, appointments of members of the Anglo-Indian community to posts in the railway, customs, postal and telegraph services of the Union shall be made on the same basis as immediately before the fifteenth day of August, 1947"
+  },
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "to": "Minorities",
+   "what": "reduce posts reserved for Anglo-Indians by ten per cent every two years",
+   "when": "every succeeding two years",
+   "num": [
+    10,
+    "per cent less each two years"
+   ],
+   "q": "During every succeeding period of two years, the number of posts reserved for the members of the said community in the said services shall, as nearly as possible, be less by ten per cent. than the numbers so reserved during the immediately preceding period of two years"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "to": "Minorities",
+   "what": "all Anglo-Indian reservations cease ten years after commencement",
+   "num": [
+    10,
+    "years from commencement"
+   ],
+   "q": "Provided that at the end of ten years from the commencement of this Constitution all such reservations shall cease"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "Minorities",
+   "what": "appoint Anglo-Indians to other or additional posts if qualified on merit",
+   "if": [
+    "found qualified on merit compared with other communities"
+   ],
+   "q": "Nothing in clause (1) shall bar the appointment of members of the Anglo-Indian community to posts other than, or in addition to, those reserved for the community under that clause if such members are found qualified for appointment on merit as compared with the members of other communities"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "During the first two years after the commencement of this Constitution, appointments of members of the Anglo-Indian community to posts in the railway, customs, postal and telegraph services of the Union shall be made on the same basis as immediately before the fifteenth day of August, 1947",
+   "why": "The periods and the ten-year end of reservations ran out in 1960, yet the text remains in the Constitution as in force."
+  }
+ ]
+}

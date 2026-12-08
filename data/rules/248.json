@@ -1,0 +1,18 @@
+{
+ "art": "248",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws exclusively on any matter not in the Concurrent or State List",
+   "q": "Subject to article 246A, Parliament has exclusive power to make any law with respect to any matter not enumerated in the Concurrent List or State List"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws imposing a tax not mentioned in either List",
+   "q": "Such power shall include the power of making any law imposing a tax not mentioned in either of those Lists"
+  }
+ ],
+ "doubts": []
+}

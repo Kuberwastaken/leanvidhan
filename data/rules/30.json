@@ -1,0 +1,26 @@
+{
+ "art": "30",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Minorities",
+   "what": "establish and administer educational institutions of their choice",
+   "q": "All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice."
+  },
+  {
+   "k": "duty",
+   "who": "The State",
+   "to": "Minorities",
+   "what": "ensure compensation for acquiring a minority institution's property does not restrict or abrogate the right",
+   "q": "In making any law providing for the compulsory acquisition of any property of an educational institution established and administered by a minority, referred to in clause (1), the State shall ensure that the amount fixed by or determined under such law for the acquisition of such property is such as would not restrict or abrogate the right guaranteed under that clause."
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Minorities",
+   "what": "discriminate in granting aid because an institution is under minority management",
+   "q": "The State shall not, in granting aid to educational institutions, discriminate against any educational institution on the ground that it is under the management of a minority, whether based on religion or language."
+  }
+ ],
+ "doubts": []
+}

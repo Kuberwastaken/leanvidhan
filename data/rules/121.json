@@ -1,0 +1,15 @@
+{
+ "art": "121",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "what": "discuss the conduct of a Supreme Court or High Court Judge in his duties, save on a removal-address motion",
+   "unless": [
+    "a motion for presenting an address to the President praying for the Judge's removal"
+   ],
+   "q": "No discussion shall take place in Parliament with respect to the conduct of any Judge of the Supreme Court or of a High Court in the discharge of his duties except upon a motion for presenting an address to the President praying for the removal of the Judge as hereinafter provided"
+  }
+ ],
+ "doubts": []
+}

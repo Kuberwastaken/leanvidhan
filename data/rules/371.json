@@ -1,0 +1,41 @@
+{
+ "art": "371",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Governor",
+   "what": "provide by order for special responsibility of the Governor of Maharashtra or Gujarat",
+   "q": "the President may by order made with respect to the State of Maharashtra or Gujarat, provide for any special responsibility of the Governor for-"
+  },
+  {
+   "k": "override",
+   "who": "President",
+   "what": "power applies notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution, the President may by order made"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "set up separate development boards for Vidarbha, Marathwada, Saurashtra and Kutch with an annual report to the Assembly",
+   "when": "a report each year",
+   "q": "the establishment of separate development boards for Vidarbha, Marathwada, and the rest of Maharashtra or, as the case may be, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Government",
+   "what": "allocate development funds equitably over the areas",
+   "q": "the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Government",
+   "what": "arrange equitable technical education, vocational training and State employment opportunities in all the areas",
+   "q": "an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole"
+  }
+ ],
+ "doubts": []
+}

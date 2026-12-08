@@ -1,0 +1,38 @@
+{
+ "art": "203",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Legislative Assembly",
+   "what": "vote on estimates for expenditure charged on the Consolidated Fund",
+   "q": "So much of the estimates as relates to expenditure charged upon the Consolidated Fund of a State shall not be submitted to the vote of the Legislative Assembly"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "discuss any of the charged estimates",
+   "q": "but nothing in this clause shall be construed as preventing the discussion in the Legislature of any of those estimates"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "submit the other estimates to the Assembly as demands for grants",
+   "q": "So much of the said estimates as relates to other expenditure shall be submitted in the form of demands for grants to the Legislative Assembly"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Assembly",
+   "what": "assent, refuse, or assent subject to a reduction, to any demand for a grant",
+   "q": "the Legislative Assembly shall have power to assent, or to refuse to assent, to any demand, or to assent to any demand subject to a reduction of the amount specified therein"
+  },
+  {
+   "k": "ban",
+   "who": "State Government",
+   "to": "Governor",
+   "what": "make a demand for a grant except on the Governor's recommendation",
+   "q": "No demand for a grant shall be made except on the recommendation of the Governor"
+  }
+ ],
+ "doubts": []
+}

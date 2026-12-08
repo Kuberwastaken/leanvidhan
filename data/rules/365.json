@@ -1,0 +1,16 @@
+{
+ "art": "365",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "State Government",
+   "what": "hold that State Government cannot be carried on per the Constitution after failure to comply with Union directions",
+   "if": [
+    "State failed to comply with directions given in exercise of Union executive power"
+   ],
+   "q": "it shall be lawful for the President to hold that a situation has arisen in which the Government of the State cannot be carried on in accordance with the provisions of this Constitution"
+  }
+ ],
+ "doubts": []
+}

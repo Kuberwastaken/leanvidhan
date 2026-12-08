@@ -1,0 +1,42 @@
+{
+ "art": "128",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "the Commission may act notwithstanding anything in the Chapter",
+   "q": "Notwithstanding anything in this Chapter"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Judges",
+   "what": "request a retired Supreme Court, Federal Court or High Court Judge to sit as a Supreme Court Judge",
+   "if": [
+    "previous consent of the President",
+    "person duly qualified for appointment as a Supreme Court Judge"
+   ],
+   "when": "at any time",
+   "q": "the National Judicial Appointments Commission may at any time, with the previous consent of the President, request any person who has held the office of a Judge of the Supreme Court or of the Federal Court or who has held the office of a Judge of a High Court and is duly qualified for appointment as a Judge of the Supreme Court to sit and act as a Judge of the Supreme Court"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "receive allowances the President fixes by order while sitting",
+   "q": "every such person so requested shall, while so sitting and acting, be entitled to such allowances as the President may by order determine"
+  },
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "have all the jurisdiction, powers and privileges of a Supreme Court Judge but not otherwise be deemed one",
+   "q": "have all the jurisdiction, powers and privileges of, but shall not otherwise be deemed to be, a Judge of that Court"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "not be required to sit and act unless he consents",
+   "q": "nothing in this article shall be deemed to require any such person as aforesaid to sit and act as a Judge of that Court unless he consents so to do"
+  }
+ ],
+ "doubts": []
+}

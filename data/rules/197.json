@@ -1,0 +1,94 @@
+{
+ "art": "197",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "a Bill passed by the Assembly and sent to the Council is dealt with under this article",
+   "q": "If after a Bill has been passed by the Legislative Assembly of a State having a Legislative Council and transmitted to the Legislative Council"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: the Council rejects the Bill",
+   "q": "the Bill is rejected by the Council"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: more than three months pass without the Council passing the Bill",
+   "num": [
+    3,
+    "months"
+   ],
+   "q": "more than three months elapse from the date on which the Bill is laid before the Council without the Bill being passed by it"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: the Council passes the Bill with amendments the Assembly rejects",
+   "q": "the Bill is passed by the Council with amendments to which the Legislative Assembly does not agree"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "pass the Bill again, in the same or a later session, and send it to the Council",
+   "if": [
+    "the Council rejects the Bill, or three months pass, or it makes amendments the Assembly rejects"
+   ],
+   "q": "the Legislative Assembly may, subject to the rules regulating its procedure, pass the Bill again in the same or in any subsequent session with or without such amendments, if any, as have been made, suggested or agreed to by the Legislative Council and then transmit the Bill as so passed to the Legislative Council"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "second passage: the Bill is sent again to the Council",
+   "q": "If after a Bill has been so passed for the second time by the Legislative Assembly and transmitted to the Legislative Council"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: the Council rejects the Bill the second time",
+   "q": "the Bill is rejected by the Council; or (b) more than one month elapses"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: more than one month passes without the Council passing the Bill",
+   "num": [
+    1,
+    "month"
+   ],
+   "q": "more than one month elapses from the date on which the Bill is laid before the Council without the Bill being passed by it"
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "to": "Legislative Council",
+   "what": "trigger: the Council passes it with amendments the Assembly rejects",
+   "q": "the Bill is passed by the Council with amendments to which the Legislative Assembly does not agree; the Bill shall be deemed"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "what": "the Bill is deemed passed by both Houses in the form the Assembly passed it the second time",
+   "if": [
+    "the Council rejects the Bill, or one month passes, or it makes amendments the Assembly rejects"
+   ],
+   "q": "the Bill shall be deemed to have been passed by the Houses of the Legislature of the State in the form in which it was passed by the Legislative Assembly for the second time with such amendments, if any, as have been made or suggested by the Legislative Council and agreed to by the Legislative Assembly"
+  },
+  {
+   "k": "override",
+   "what": "this article does not apply to a Money Bill",
+   "q": "Nothing in this article shall apply to a Money Bill"
+  }
+ ],
+ "doubts": []
+}

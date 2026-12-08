@@ -1,0 +1,26 @@
+{
+ "art": "243O",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "apply the following bars notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution"
+  },
+  {
+   "k": "immunity",
+   "who": "State Legislature",
+   "to": "All courts",
+   "what": "no court may question laws on constituency delimitation or seat allotment under article 243K",
+   "q": "the validity of any law relating to the delimitation of constituencies or the allotment of seats to such constituencies, made or purporting to be made under article 243K, shall not be called in question in any court"
+  },
+  {
+   "k": "immunity",
+   "who": "Panchayat",
+   "to": "All courts",
+   "what": "no Panchayat election may be questioned except by an election petition",
+   "q": "no election to any Panchayat shall be called in question except by an election petition presented to such authority and in such manner as is provided for by or under any law made by the Legislature of a State"
+  }
+ ],
+ "doubts": []
+}

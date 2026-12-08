@@ -1,0 +1,216 @@
+{
+ "art": "279A",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "GST Council",
+   "what": "constitute the Goods and Services Tax Council by order within sixty days of the 101st Amendment Act",
+   "when": "within sixty days of commencement of the 101st Amendment Act, 2016",
+   "num": [
+    60,
+    "days"
+   ],
+   "q": "The President shall, within sixty days from the date of commencement of the Constitution (One Hundred and First Amendment) Act, 2016, by order, constitute a Council to be called the Goods and Services Tax Council"
+  },
+  {
+   "k": "creation",
+   "who": "GST Council",
+   "what": "the Council consists of the following members",
+   "q": "The Goods and Services Tax Council shall consist of the following members"
+  },
+  {
+   "k": "qualification",
+   "who": "Union Ministers",
+   "what": "the Union Finance Minister is Chairperson",
+   "q": "the Union Finance Minister - Chairperson"
+  },
+  {
+   "k": "qualification",
+   "who": "Union Ministers",
+   "what": "the Union Minister of State in charge of Revenue or Finance is a Member",
+   "q": "the Union Minister of State in charge of Revenue or Finance - Member"
+  },
+  {
+   "k": "qualification",
+   "who": "State Ministers",
+   "what": "each State Government's Minister in charge of Finance or Taxation, or another nominated Minister, is a Member",
+   "q": "the Minister in charge of Finance or Taxation or any other Minister nominated by each State Government - Members"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "its State members choose one of themselves as Vice-Chairperson for a period they decide",
+   "when": "as soon as may be",
+   "q": "The Members of the Goods and Services Tax Council referred to in sub-clause (c) of clause (2) shall, as soon as may be, choose one amongst themselves to be the Vice-Chairperson of the Council for such period as they may decide"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "to": "Union Government",
+   "what": "make recommendations to the Union and the States on the matters below",
+   "q": "The Goods and Services Tax Council shall make recommendations to the Union and the States on"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend which taxes, cesses and surcharges may be subsumed in GST",
+   "q": "the taxes, cesses and surcharges levied by the Union, the States and the local bodies which may be subsumed in the goods and services tax"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend which goods and services may be subjected to or exempted from GST",
+   "q": "the goods and services that may be subjected to, or exempted from, the goods and services tax"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend model GST laws, principles of levy and apportionment, and place of supply",
+   "q": "model Goods and Services Tax Laws, principles of levy, apportionment of Goods and Services Tax levied on supplies in the course of inter-State trade or commerce under article 269A and the principles that govern the place of supply"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend the turnover threshold below which goods and services may be exempted",
+   "q": "the threshold limit of turnover below which goods and services may be exempted from goods and services tax"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend the rates of GST, including floor rates with bands",
+   "q": "the rates including floor rates with bands of goods and services tax"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend any special rate for a specified period to raise resources in a calamity",
+   "q": "any special rate or rates for a specified period, to raise additional resources during any natural calamity or disaster"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend special provision for the named States",
+   "q": "special provision with respect to the States of Arunachal Pradesh, Assam, Jammu and Kashmir, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura, Himachal Pradesh and Uttarakhand"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend on any other GST matter the Council decides",
+   "q": "any other matter relating to the goods and services tax, as the Council may decide"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "recommend the date on which GST is levied on petroleum crude, diesel, petrol, natural gas and aviation fuel",
+   "q": "The Goods and Services Tax Council shall recommend the date on which the goods and services tax be levied on petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas and aviation turbine fuel"
+  },
+  {
+   "k": "goal",
+   "who": "GST Council",
+   "what": "be guided by the need for a harmonised GST structure and national market",
+   "q": "While discharging the functions conferred by this article, the Goods and Services Tax Council shall be guided by the need for a harmonised structure of goods and services tax and for the development of a harmonised national market for goods and services"
+  },
+  {
+   "k": "limit",
+   "who": "GST Council",
+   "what": "quorum is one-half of the total number of Members",
+   "num": [
+    0.5,
+    "of total Members, quorum"
+   ],
+   "q": "One-half of the total number of Members of the Goods and Services Tax Council shall constitute the quorum at its meetings"
+  },
+  {
+   "k": "procedure",
+   "who": "GST Council",
+   "what": "determine its own procedure",
+   "q": "The Goods and Services Tax Council shall determine the procedure in the performance of its functions"
+  },
+  {
+   "k": "limit",
+   "who": "GST Council",
+   "what": "every decision taken at a meeting by at least three-fourths of the weighted votes present and voting",
+   "num": [
+    0.75,
+    "of weighted votes of members present and voting"
+   ],
+   "q": "Every decision of the Goods and Services Tax Council shall be taken at a meeting, by a majority of not less than three-fourths of the weighted votes of the members present and voting, in accordance with the following principles"
+  },
+  {
+   "k": "limit",
+   "who": "Union Government",
+   "what": "the Central Government's vote weighs one-third of total votes cast",
+   "num": [
+    0.3333,
+    "of total votes cast"
+   ],
+   "q": "the vote of the Central Government shall have a weightage of one-third of the total votes cast"
+  },
+  {
+   "k": "limit",
+   "who": "State Government",
+   "what": "all State Governments' votes together weigh two-thirds of total votes cast",
+   "num": [
+    0.6667,
+    "of total votes cast"
+   ],
+   "q": "the votes of all the State Governments taken together shall have a weightage of two-thirds of the total votes cast, in that meeting"
+  },
+  {
+   "k": "immunity",
+   "who": "GST Council",
+   "what": "no act or proceeding is invalid merely because of the defects below",
+   "q": "No act or proceedings of the Goods and Services Tax Council shall be invalid merely by reason of"
+  },
+  {
+   "k": "immunity",
+   "who": "GST Council",
+   "what": "a vacancy or defect in the Council's constitution",
+   "q": "any vacancy in, or any defect in, the constitution of the Council"
+  },
+  {
+   "k": "immunity",
+   "who": "GST Council",
+   "what": "a defect in the appointment of a Member",
+   "q": "any defect in the appointment of a person as a Member of the Council"
+  },
+  {
+   "k": "immunity",
+   "who": "GST Council",
+   "what": "a procedural irregularity not affecting the merits",
+   "unless": [
+    "the irregularity affects the merits of the case"
+   ],
+   "q": "any procedural irregularity of the Council not affecting the merits of the case"
+  },
+  {
+   "k": "duty",
+   "who": "GST Council",
+   "what": "establish a mechanism to adjudicate disputes arising from its recommendations or their implementation",
+   "if": [
+    "the dispute arises out of the recommendations of the Council or implementation thereof"
+   ],
+   "q": "The Goods and Services Tax Council shall establish a mechanism to adjudicate any dispute"
+  },
+  {
+   "k": "procedure",
+   "who": "Union Government",
+   "what": "disputes between the Government of India and one or more States",
+   "q": "between the Government of India and one or more States"
+  },
+  {
+   "k": "procedure",
+   "who": "Union Government",
+   "what": "disputes between the Government of India and some States on one side and other States on the other",
+   "q": "between the Government of India and any State or States on one side and one or more other States on the other side"
+  },
+  {
+   "k": "procedure",
+   "who": "State Government",
+   "what": "disputes between two or more States",
+   "q": "between two or more States, arising out of the recommendations of the Council or implementation thereof"
+  }
+ ],
+ "doubts": []
+}

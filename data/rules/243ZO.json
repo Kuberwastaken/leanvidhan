@@ -1,0 +1,27 @@
+{
+ "art": "243ZO",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "provide for every member's access to the society's books, information and accounts about his dealings",
+   "q": "The Legislature of a State may, by law, provide for access to every member of a co-operative society to the books, information and accounts of the co-operative society kept in regular transaction of its business with such member"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "make law ensuring members' participation, with minimum meeting attendance and service use",
+   "q": "The Legislature of a State may, by law, make provisions to ensure the participation of members in the management of the co-operative society providing minimum requirement of attending meetings by the members and utilising the minimum level of services as may be provided in such law"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "provide for co-operative education and training for members",
+   "q": "The Legislature of a State may, by law, provide for co-operative education and training for its members"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,36 @@
+{
+ "art": "319",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Public Service Commission",
+   "what": "on ceasing to hold office, the following bars and eligibilities apply",
+   "q": "On ceasing to hold office"
+  },
+  {
+   "k": "ban",
+   "who": "Public Service Commission",
+   "what": "the Chairman of the Union Commission is ineligible for further Government employment",
+   "q": "the Chairman of the Union Public Service Commission shall be ineligible for further employment either under the Government of India or under the Government of a State"
+  },
+  {
+   "k": "right",
+   "who": "Public Service Commission",
+   "what": "a State Commission Chairman may join the Union Commission or chair another State one, with no other Government employment",
+   "q": "the Chairman of a State Public Service Commission shall be eligible for appointment as the Chairman or any other member of the Union Public Service Commission or as the Chairman of any other State Public Service Commission, but not for any other employment either under the Government of India or under the Government of a State"
+  },
+  {
+   "k": "right",
+   "who": "Public Service Commission",
+   "what": "a Union Commission member may chair the Union or a State Commission, but hold no other Government employment",
+   "q": "a member other than the Chairman of the Union Public Service Commission shall be eligible for appointment as the Chairman of the Union Public Service Commission or as the Chairman of a State Public Service Commission, but not for any other employment either under the Government of India or under the Government of a State"
+  },
+  {
+   "k": "right",
+   "who": "Public Service Commission",
+   "what": "a State Commission member may join the Union Commission or chair a State one, but hold no other Government employment",
+   "q": "a member other than the Chairman of a State Public Service Commission shall be eligible for appointment as the Chairman or any other member of the Union Public Service Commission or as the Chairman of that or any other State Public Service Commission, but not for any other employment either under the Government of India or under the Government of a State"
+  }
+ ],
+ "doubts": []
+}

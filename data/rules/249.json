@@ -1,0 +1,66 @@
+{
+ "art": "249",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Rajya Sabha",
+   "to": "Parliament",
+   "what": "declare by resolution that Parliament should legislate on a State List matter or GST in the national interest",
+   "num": [
+    0.6667,
+    "of members present and voting"
+   ],
+   "q": "if the Council of States has declared by resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest that Parliament should make laws with respect to goods and services tax provided under article 246A or any matter enumerated in the State List specified in the resolution"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws for the whole or any part of India on that matter while the resolution is in force",
+   "if": [
+    "Council of States resolution supported by two-thirds present and voting"
+   ],
+   "when": "while the resolution remains in force",
+   "q": "it shall be lawful for Parliament to make laws for the whole or any part of the territory of India with respect to that matter while the resolution remains in force"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "apply this power notwithstanding the foregoing provisions of the Chapter",
+   "q": "Notwithstanding anything in the foregoing provisions of this Chapter"
+  },
+  {
+   "k": "limit",
+   "who": "Rajya Sabha",
+   "what": "limit a resolution to a period not exceeding one year",
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "A resolution passed under clause (1) shall remain in force for such period not exceeding one year as may be specified therein"
+  },
+  {
+   "k": "power",
+   "who": "Rajya Sabha",
+   "what": "continue a resolution for a further year, each time one is passed as in clause (1)",
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "if and so often as a resolution approving the continuance in force of any such resolution is passed in the manner provided in clause (1), such resolution shall continue in force for a further period of one year from the date on which under this clause it would otherwise have ceased to be in force"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "a law beyond Parliament's ordinary competence ceases six months after the resolution lapses, except things done",
+   "unless": [
+    "things done or omitted before the six months end"
+   ],
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "A law made by Parliament which Parliament would not but for the passing of a resolution under clause (1) have been competent to make shall, to the extent of the incompetency, cease to have effect on the expiration of a period of six months after the resolution has ceased to be in force, except as respects things done or omitted to be done before the expiration of the said period"
+  }
+ ],
+ "doubts": []
+}

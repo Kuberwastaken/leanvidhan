@@ -1,0 +1,59 @@
+{
+ "art": "353",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "while an Emergency Proclamation operates, Union executive power extends to directing States on how they exercise executive power",
+   "q": "While a Proclamation of Emergency is in operation, then"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "give directions to any State on how its executive power is exercised",
+   "when": "while a Proclamation of Emergency is in operation",
+   "q": "notwithstanding anything in this Constitution, the executive power of the Union shall extend to the giving of directions to any State as to the manner in which the executive power thereof is to be exercised"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws on any matter, even outside the Union List, conferring powers and duties on the Union and its officers",
+   "when": "while a Proclamation of Emergency is in operation",
+   "q": "the power of Parliament to make laws with respect to any matter shall include power to make laws conferring powers and imposing duties, or authorising the conferring of powers and the imposition of duties, upon the Union or officers and authorities of the Union as respects that matter, notwithstanding that it is one which is not enumerated in the Union List"
+  },
+  {
+   "k": "override",
+   "who": "Union Government",
+   "what": "when the Emergency operates in only part of India, the powers also reach other States threatened by activities there",
+   "if": [
+    "the Emergency is in operation only in part of India"
+   ],
+   "q": "Provided that where a Proclamation of Emergency is in operation only in any part of the territory of India"
+  },
+  {
+   "k": "power",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "give directions to a State under clause (a)",
+   "q": "(i) the executive power of the Union to give directions under clause (a)"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws under clause (b)",
+   "q": "(ii) the power of Parliament to make laws under clause (b)"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "these powers extend to a State outside the Emergency area if its security is threatened by activities in the Emergency area",
+   "if": [
+    "the security of India or a part is threatened by activities in the Emergency area"
+   ],
+   "q": "shall also extend to any State other than a State in which or in any part of which the Proclamation of Emergency is in operation if and in so far as the security of India or any part of the territory thereof is threatened by activities in or in relation to the part of the territory of India in which the Proclamation of Emergency is in operation"
+  }
+ ],
+ "doubts": []
+}

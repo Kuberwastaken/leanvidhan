@@ -1,0 +1,37 @@
+{
+ "art": "233",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "High Court",
+   "what": "appoint district judges",
+   "q": "Appointments of persons to be, and the posting and promotion of, district judges in any State shall be made by the Governor of the State in consultation with the High Court exercising jurisdiction in relation to such State"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "High Court",
+   "what": "post and promote district judges",
+   "q": "be, and the posting and promotion of, district judges in any State shall be made by the Governor of the State in consultation with the High Court exercising jurisdiction in relation to such State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "High Court",
+   "what": "consult the High Court on appointing, posting and promoting district judges",
+   "q": "in consultation with the High Court exercising jurisdiction in relation to such State"
+  },
+  {
+   "k": "qualification",
+   "who": "Subordinate courts",
+   "what": "an outsider must be a seven-year advocate or pleader recommended by the High Court",
+   "num": [
+    7,
+    "years as advocate or pleader"
+   ],
+   "q": "A person not already in the service of the Union or of the State shall only be eligible to be appointed a district judge if he has been for not less than seven years an advocate or a pleader and is recommended by the High Court for appointment"
+  }
+ ],
+ "doubts": []
+}

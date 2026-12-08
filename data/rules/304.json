@@ -1,0 +1,42 @@
+{
+ "art": "304",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "act by law despite articles 301 and 303, as below",
+   "q": "Notwithstanding anything in article 301 or article 303, the Legislature of a State may by law"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "impose on goods imported from other States or Union territories any tax that similar local goods bear",
+   "q": "impose on goods imported from other States or the Union territories any tax to which similar goods manufactured or produced in that State are subject"
+  },
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "discriminate between imported goods and goods made or produced in the State",
+   "q": "so, however, as not to discriminate between goods so imported and goods so manufactured or produced"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "impose reasonable restrictions on trade, commerce or intercourse with or within the State as the public interest requires",
+   "if": [
+    "the restriction is reasonable and required in the public interest"
+   ],
+   "q": "impose such reasonable restrictions on the freedom of trade, commerce or intercourse with or within that State as may be required in the public interest"
+  },
+  {
+   "k": "ban",
+   "who": "Members of State Legislatures",
+   "what": "introduce or move a Bill for such restrictions without the President's previous sanction",
+   "unless": [
+    "the President has given previous sanction"
+   ],
+   "q": "no Bill or amendment for the purposes of clause (b) shall be introduced or moved in the Legislature of a State without the previous sanction of the President"
+  }
+ ],
+ "doubts": []
+}

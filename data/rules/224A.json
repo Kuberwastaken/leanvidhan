@@ -1,0 +1,40 @@
+{
+ "art": "224A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Judges",
+   "what": "a Chief Justice may refer to the Commission, which may with the President's consent request a former Judge to sit and act",
+   "if": [
+    "the Chief Justice of the High Court refers the matter and the President consents"
+   ],
+   "q": "the National Judicial Appointments Commission on a reference made to it by the Chief Justice of a High Court for any State, may with the previous consent of the President, request any person who has held the office of a Judge of that Court or of any other High Court to sit and act as a Judge of the High Court for that State"
+  },
+  {
+   "k": "override",
+   "what": "this applies notwithstanding anything in the Chapter",
+   "q": "Notwithstanding anything in this Chapter"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "to": "President",
+   "what": "such a person gets allowances the President determines by order while sitting and acting",
+   "q": "every such person so requested shall, while so sitting and acting, be entitled to such allowances as the President may by order determine"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "such a person has all the jurisdiction, powers and privileges of a High Court Judge but is not otherwise one",
+   "q": "and have all the jurisdiction, powers and privileges of, but shall not otherwise be deemed to be, a Judge of that High Court"
+  },
+  {
+   "k": "immunity",
+   "who": "Judges",
+   "what": "a former Judge need not sit and act unless he consents",
+   "q": "nothing in this article shall be deemed to require any such person as aforesaid to sit and act as a Judge of that High Court unless he consents so to do"
+  }
+ ],
+ "doubts": []
+}

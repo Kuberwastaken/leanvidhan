@@ -1,0 +1,52 @@
+{
+ "art": "334",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "reservation and Anglo-Indian nomination provisions lapse notwithstanding the foregoing provisions of Part XVI",
+   "q": "Notwithstanding anything in the foregoing provisions of this Part, the provisions of this Constitution relating to"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "Scheduled Castes and Tribes",
+   "what": "the provisions reserving seats for the Scheduled Castes and Tribes in Parliament and Assemblies",
+   "num": [
+    80,
+    "years from commencement"
+   ],
+   "q": "the reservation of seats for the Scheduled Castes and the Scheduled Tribes in the House of the People and in the Legislative Assemblies of the States"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "Minorities",
+   "what": "the provisions on nominating Anglo-Indian members to the House of the People and Assemblies",
+   "num": [
+    70,
+    "years from commencement"
+   ],
+   "q": "the representation of the Anglo-Indian community in the House of the People and in the Legislative Assemblies of the States by nomination"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "reservation of seats ends after eighty years and Anglo-Indian nomination after seventy years",
+   "when": "from the commencement of the Constitution",
+   "num": [
+    80,
+    "years from commencement (clause (a)); 70 for clause (b)"
+   ],
+   "q": "shall cease to have effect on the expiration of a period of eighty years in respect of clause (a) and seventy years in respect of clause (b) from the commencement of this Constitution"
+  },
+  {
+   "k": "saving",
+   "who": "Other",
+   "what": "existing representation continues until the then House or Assembly is dissolved",
+   "when": "until dissolution of the existing House or Assembly",
+   "q": "nothing in this article shall affect any representation in the House of the People or in the Legislative Assembly of a State until the dissolution of the then existing House or Assembly, as the case may be"
+  }
+ ],
+ "doubts": []
+}

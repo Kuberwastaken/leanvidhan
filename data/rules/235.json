@@ -1,0 +1,27 @@
+{
+ "art": "235",
+ "rules": [
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "control district courts and subordinate courts, including posting, promotion and leave",
+   "q": "The control over district courts and courts subordinate thereto including the posting and promotion of, and the grant of leave to, persons belonging to the judicial service of a State and holding any post inferior to the post of district judge shall be vested in the High Court"
+  },
+  {
+   "k": "saving",
+   "who": "Judges",
+   "to": "High Court",
+   "what": "keep any right of appeal under service-condition law",
+   "q": "nothing in this article shall be construed as taking away from any such person any right of appeal which he may have under the law regulating the conditions of his service"
+  },
+  {
+   "k": "ban",
+   "who": "High Court",
+   "to": "Judges",
+   "what": "deal with a judicial officer otherwise than under his service conditions",
+   "q": "as authorising the High Court to deal with him otherwise than in accordance with the conditions of his service prescribed under such law"
+  }
+ ],
+ "doubts": []
+}

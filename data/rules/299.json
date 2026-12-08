@@ -1,0 +1,30 @@
+{
+ "art": "299",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "contracts of the Union or a State are expressed to be made by the President or the Governor",
+   "q": "All contracts made in the exercise of the executive power of the Union or of a State shall be expressed to be made by the President, or by the Governor of the State, as the case may be"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "what": "contracts and assurances are executed for the President or Governor by persons and in a manner he directs or authorises",
+   "q": "all such contracts and all assurances of property made in the exercise of that power shall be executed on behalf of the President or the Governor by such persons and in such manner as he may direct or authorise"
+  },
+  {
+   "k": "immunity",
+   "who": "President",
+   "what": "neither the President nor the Governor is personally liable on such contracts or assurances",
+   "q": "Neither the President nor the Governor shall be personally liable in respect of any contract or assurance made or executed for the purposes of this Constitution, or for the purposes of any enactment relating to the Government of India heretofore in force"
+  },
+  {
+   "k": "immunity",
+   "who": "Public servants",
+   "what": "persons making or executing such contracts for them are not personally liable",
+   "q": "nor shall any person making or executing any such contract or assurance on behalf of any of them be personally liable in respect thereof"
+  }
+ ],
+ "doubts": []
+}

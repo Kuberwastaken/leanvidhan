@@ -1,0 +1,36 @@
+{
+ "art": "18",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "The State",
+   "what": "confer any title other than a military or academic distinction",
+   "q": "No title, not being a military or academic distinction, shall be conferred by the State."
+  },
+  {
+   "k": "ban",
+   "who": "Citizens",
+   "what": "accept any title from a foreign State",
+   "q": "No citizen of India shall accept any title from any foreign State."
+  },
+  {
+   "k": "ban",
+   "who": "Public servants",
+   "what": "accept a foreign title without the President's consent, while holding an office of profit or trust, if not a citizen",
+   "unless": [
+    "the President consents"
+   ],
+   "q": "No person who is not a citizen of India shall, while he holds any office of profit or trust under the State, accept without the consent of the President any title from any foreign State."
+  },
+  {
+   "k": "ban",
+   "who": "Public servants",
+   "what": "accept any present, emolument or office from a foreign State without the President's consent",
+   "unless": [
+    "the President consents"
+   ],
+   "q": "No person holding any office of profit or trust under the State shall, without the consent of the President, accept any present, emolument, or office of any kind from or under any foreign State."
+  }
+ ],
+ "doubts": []
+}

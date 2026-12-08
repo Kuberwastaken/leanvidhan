@@ -1,0 +1,22 @@
+{
+ "art": "47",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "regard raising nutrition and living standards and improving public health as among its primary duties",
+   "q": "The State shall regard the raising of the level of nutrition and the standard of living of its people and the improvement of public health as among its primary duties"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "endeavour to bring about prohibition of intoxicating drinks and injurious drugs except for medicinal purposes",
+   "unless": [
+    "for medicinal purposes"
+   ],
+   "q": "the State shall endeavour to bring about prohibition of the consumption except for medicinal purposes of intoxicating drinks and of drugs which are injurious to health."
+  }
+ ],
+ "doubts": []
+}

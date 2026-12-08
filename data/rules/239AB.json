@@ -1,0 +1,46 @@
+{
+ "art": "239AB",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "act when satisfied on the Lieutenant Governor's report or otherwise",
+   "q": "If the President, on receipt of a report from the Lieutenant Governor or otherwise, is satisfied"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "suspend by order provisions of article 239AA or laws under it",
+   "if": [
+    "administration cannot be carried on under 239AA",
+    "or suspension is necessary or expedient for proper administration"
+   ],
+   "q": "the President may by order suspend the operation of any provision of article 239AA or of all or any of the provisions of any law made in pursuance of that"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "trigger: administration cannot be carried on under article 239AA",
+   "q": "that a situation has arisen in which the administration of the National Capital Territory cannot be carried on in accordance with the provisions of article 239AA or of any law made in pursuance of that article"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "trigger: suspension necessary or expedient for proper administration",
+   "q": "that for the proper administration of the National Capital Territory it is necessary or expedient so to do"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "suspend only for the period and on the conditions specified in the law",
+   "q": "for such period and subject to such conditions as may be specified in such law"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make incidental and consequential provisions to administer the Territory under 239 and 239AA",
+   "q": "make such incidental and consequential provisions as may appear to him to be necessary or expedient for administering the National Capital Territory in accordance with the provisions of article 239 and article 239AA"
+  }
+ ],
+ "doubts": []
+}

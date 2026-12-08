@@ -1,0 +1,16 @@
+{
+ "art": "223",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "High Court",
+   "what": "appoint one of the other Judges to perform the Chief Justice's duties",
+   "if": [
+    "the office of Chief Justice is vacant, or he is unable to perform its duties"
+   ],
+   "q": "When the office of Chief Justice of a High Court is vacant or when any such Chief Justice is, by reason of absence or otherwise, unable to perform the duties of his office, the duties of the office shall be performed by such one of the other Judges of the Court as the President may appoint for the purpose"
+  }
+ ],
+ "doubts": []
+}

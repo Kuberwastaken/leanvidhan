@@ -1,0 +1,36 @@
+{
+ "art": "378",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Public Service Commission",
+   "what": "make members of the Dominion Public Service Commission members of the Union Commission, unless they elected otherwise",
+   "unless": [
+    "they have elected otherwise"
+   ],
+   "q": "The members of the Public Service Commission for the Dominion of India holding office immediately before the commencement of this Constitution shall, unless they have elected otherwise, become on such commencement the members of the Public Service Commission for the Union"
+  },
+  {
+   "k": "right",
+   "who": "Public Service Commission",
+   "what": "continue in office until their term under earlier rules expires",
+   "q": "continue to hold office until the expiration of their term of office as determined under the rules which were applicable immediately before such commencement to such members."
+  },
+  {
+   "k": "effect",
+   "who": "Public Service Commission",
+   "what": "make members of Provincial or group Commissions members of the corresponding State or Joint Commission, unless they elected otherwise",
+   "unless": [
+    "they have elected otherwise"
+   ],
+   "q": "The Members of a Public Service Commission of a Province or of a Public Service Commission serving the needs of a group of Provinces holding office immediately before the commencement of this Constitution shall, unless they have elected otherwise, become on such commencement the members of the Public Service Commission for the corresponding State or the members of the Joint State Public Service Commission serving the needs of the corresponding States, as the case may be"
+  },
+  {
+   "k": "override",
+   "who": "Public Service Commission",
+   "what": "continuation applies notwithstanding article 316(1) and (2), subject to the proviso to 316(2)",
+   "q": "notwithstanding anything in clauses (1) and (2) of article 316 but subject to the proviso to clause (2) of that article"
+  }
+ ],
+ "doubts": []
+}

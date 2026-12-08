@@ -1,0 +1,29 @@
+{
+ "art": "250",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws on GST or State List matters for the whole or any part of India during an Emergency",
+   "if": [
+    "Proclamation of Emergency in operation"
+   ],
+   "when": "while a Proclamation of Emergency is in operation",
+   "q": "Notwithstanding anything in this Chapter, Parliament shall, while a Proclamation of Emergency is in operation, have power to make laws for the whole or any part of the territory of India with respect to goods and services tax provided under article 246A or any of the matters enumerated in the State List"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "a law beyond Parliament's ordinary competence ceases six months after the Emergency ends, except things done",
+   "unless": [
+    "things done or omitted before the six months end"
+   ],
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "A law made by Parliament which Parliament would not but for the issue of a Proclamation of Emergency have been competent to make shall, to the extent of the incompetency, cease to have effect on the expiration of a period of six months after the Proclamation has ceased to operate, except as respects things done or omitted to be done before the expiration of the said period"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,33 @@
+{
+ "art": "274",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Members of Parliament",
+   "what": "introduce or move in either House a Bill affecting States' taxes, without the President's recommendation",
+   "unless": [
+    "the President has recommended it"
+   ],
+   "q": "No Bill or amendment which imposes or varies any tax or duty in which States are interested, or which varies the meaning of the expression \"agricultural income\" as defined for the purposes of the enactments relating to Indian income-tax, or which affects the principles on which under any of the foregoing provisions of this Chapter moneys are or may be distributable to States, or which imposes any such surcharge for the purposes of the Union as is mentioned in the foregoing provisions of this Chapter, shall be introduced or moved in either House of Parliament except on the recommendation of the President"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"tax or duty in which States are interested\" is defined by the two cases below",
+   "q": "the expression \"tax or duty in which States are interested\" means"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "a tax or duty whose net proceeds are wholly or partly assigned to a State",
+   "q": "a tax or duty the whole or part of the net proceeds whereof are assigned to any State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "a tax or duty by reference to whose net proceeds sums are payable from the Consolidated Fund of India to a State",
+   "q": "a tax or duty by reference to the net proceeds whereof sums are for the time being payable out of the Consolidated Fund of India to any State"
+  }
+ ],
+ "doubts": []
+}

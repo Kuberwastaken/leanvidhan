@@ -1,0 +1,20 @@
+{
+ "art": "17",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "untouchability is abolished and its practice in any form is forbidden",
+   "q": "\"Untouchability\" is abolished and its practice in any form is forbidden."
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "to": "Everyone",
+   "what": "enforcement of any disability arising from untouchability is an offence punishable by law",
+   "q": "The enforcement of any disability arising out of \"Untouchability\" shall be an offence punishable in accordance with law."
+  }
+ ],
+ "doubts": []
+}

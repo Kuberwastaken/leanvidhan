@@ -1,0 +1,61 @@
+{
+ "art": "172",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "lasts five years from its first meeting, unless sooner dissolved",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "Every Legislative Assembly of every State, unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer"
+  },
+  {
+   "k": "effect",
+   "who": "Legislative Assembly",
+   "what": "expiry of five years dissolves the Assembly",
+   "q": "the expiration of the said period of five years shall operate as a dissolution of the Assembly"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "extend an Assembly's term by law, a year at a time, during Emergency",
+   "if": [
+    "a Proclamation of Emergency is in operation"
+   ],
+   "num": [
+    1,
+    "year at a time"
+   ],
+   "q": "the said period may, while a Proclamation of Emergency is in operation, be extended by Parliament by law for a period not exceeding one year at a time"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "extension may not run beyond six months after the Proclamation ceases",
+   "num": [
+    6,
+    "months after Proclamation ceases"
+   ],
+   "q": "not extending in any case beyond a period of six months after the Proclamation has ceased to operate"
+  },
+  {
+   "k": "immunity",
+   "who": "Legislative Council",
+   "what": "the Council is not subject to dissolution",
+   "q": "The Legislative Council of a State shall not be subject to dissolution"
+  },
+  {
+   "k": "duty",
+   "who": "Legislative Council",
+   "what": "one-third of members retire every second year as Parliament provides",
+   "num": [
+    0.3333,
+    "of members every second year"
+   ],
+   "q": "as nearly as possible one-third of the members thereof shall retire as soon as may be on the expiration of every second year in accordance with the provisions made in that behalf by Parliament by law"
+  }
+ ],
+ "doubts": []
+}

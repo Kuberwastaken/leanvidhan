@@ -1,0 +1,14 @@
+{
+ "art": "188",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Members of State Legislatures",
+   "to": "Governor",
+   "what": "make and subscribe the Third Schedule oath or affirmation before the Governor or his appointee before taking a seat",
+   "when": "before taking his seat",
+   "q": "Every member of the Legislative Assembly or the Legislative Council of a State shall, before taking his seat, make and subscribe before the Governor, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule"
+  }
+ ],
+ "doubts": []
+}

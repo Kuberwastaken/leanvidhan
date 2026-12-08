@@ -1,0 +1,51 @@
+{
+ "art": "25",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Everyone",
+   "what": "freedom of conscience and the right freely to profess, practise and propagate religion",
+   "unless": [
+    "public order, morality, health or other Part III provisions require otherwise"
+   ],
+   "q": "all persons are equally entitled to freedom of conscience and the right freely to profess, practice and propagate religion."
+  },
+  {
+   "k": "override",
+   "who": "Everyone",
+   "what": "this right is subject to public order, morality, health and other provisions of Part III",
+   "q": "Subject to public order, morality and health and to the other provisions of this Part"
+  },
+  {
+   "k": "power",
+   "who": "The State",
+   "what": "keep existing laws and make laws on the matters below",
+   "q": "Nothing in this article shall affect the operation of any existing law or prevent the State from making any law-"
+  },
+  {
+   "k": "power",
+   "who": "The State",
+   "what": "regulate or restrict secular activity associated with religious practice",
+   "q": "regulating or restricting any economic, financial, political or other secular activity which may be associated with religious practice;"
+  },
+  {
+   "k": "power",
+   "who": "The State",
+   "what": "provide for social welfare and reform and open Hindu public religious institutions to all Hindus",
+   "q": "providing for social welfare and reform or the throwing open of Hindu religious institutions of a public character to all classes and sections of Hindus."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "wearing and carrying of kirpans is part of the profession of the Sikh religion",
+   "q": "The wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Hindus in clause (2)(b) includes Sikhs, Jainas and Buddhists, and institutions accordingly",
+   "q": "In sub-clause (b) of clause (2), the reference to Hindus shall be construed as including a reference to persons professing the Sikh, Jaina or Buddhist religion, and the reference to Hindu religious institutions shall be construed accordingly."
+  }
+ ],
+ "doubts": []
+}

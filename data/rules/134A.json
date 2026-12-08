@@ -1,0 +1,28 @@
+{
+ "art": "134A",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "what": "decide whether to give a certificate when passing a judgment, decree, final order or sentence under articles 132, 133 or 134",
+   "q": "Every High Court, passing or making a judgment, decree, final order, or sentence, referred to in clause (1) of article 132 or clause (1) of article 133, or clause (1) of article 134"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "what": "determine on its own motion whether a certificate may be given",
+   "q": "may, if it deems fit so to do, on its own motion"
+  },
+  {
+   "k": "duty",
+   "who": "High Court",
+   "what": "determine whether a certificate may be given, after an oral application at the time of judgment",
+   "if": [
+    "an oral application is made by or for the party aggrieved immediately after the judgment"
+   ],
+   "when": "as soon as may be after the judgment",
+   "q": "shall, if an oral application is made, by or on behalf of the party aggrieved, immediately after the passing or making of such judgment, decree, final order or sentence, determine, as soon as may be after such passing or making, the question whether a certificate of the nature referred to in clause (1) of article 132, or clause (1) of article 133 or, as the case may be, sub-clause (c) of clause (1) of article 134, may be given in respect of that case"
+  }
+ ],
+ "doubts": []
+}

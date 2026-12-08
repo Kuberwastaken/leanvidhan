@@ -1,0 +1,72 @@
+{
+ "art": "100",
+ "rules": [
+  {
+   "k": "override",
+   "what": "questions decided by majority, save as the Constitution otherwise provides",
+   "q": "Save as otherwise provided in this Constitution"
+  },
+  {
+   "k": "procedure",
+   "what": "decide all questions by a majority of members present and voting, excluding the presiding officer",
+   "num": [
+    0.5,
+    "of members present and voting (majority)"
+   ],
+   "q": "all questions at any sitting of either House or joint sitting of the Houses shall be determined by a majority of votes of the members present and voting, other than the Speaker or person acting as Chairman or Speaker"
+  },
+  {
+   "k": "ban",
+   "who": "Chairman",
+   "what": "vote in the first instance (Chairman, Speaker or person acting as such)",
+   "q": "The Chairman or Speaker, or person acting as such, shall not vote in the first instance"
+  },
+  {
+   "k": "power",
+   "who": "Chairman",
+   "what": "exercise a casting vote on an equality of votes (Chairman, Speaker or acting person)",
+   "if": [
+    "equality of votes"
+   ],
+   "q": "but shall have and exercise a casting vote in the case of an equality of votes"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "act despite a vacancy in the membership of either House",
+   "q": "Either House of Parliament shall have power to act notwithstanding any vacancy in the membership thereof"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "proceedings stay valid though a person not entitled sat or voted",
+   "q": "any proceedings in Parliament shall be valid notwithstanding that it is discovered subsequently that some person who was not entitled so to do sat or voted or otherwise took part in the proceedings"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "fix a different quorum by law",
+   "q": "Until Parliament by law otherwise provides"
+  },
+  {
+   "k": "limit",
+   "what": "quorum of either House is one-tenth of its total members",
+   "when": "until Parliament by law otherwise provides",
+   "num": [
+    0.1,
+    "of the total number of members of the House"
+   ],
+   "q": "the quorum to constitute a meeting of either House of Parliament shall be one-tenth of the total number of members of the House"
+  },
+  {
+   "k": "duty",
+   "who": "Chairman",
+   "what": "adjourn the House or suspend the meeting until there is a quorum",
+   "if": [
+    "no quorum during a meeting"
+   ],
+   "q": "it shall be the duty of the Chairman or Speaker, or person acting as such, either to adjourn the House or to suspend the meeting until there is a quorum"
+  }
+ ],
+ "doubts": []
+}

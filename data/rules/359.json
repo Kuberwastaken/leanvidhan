@@ -1,0 +1,92 @@
+{
+ "art": "359",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "All courts",
+   "what": "suspend by order the right to move any court to enforce named Part III rights, except articles 20 and 21",
+   "if": [
+    "a Proclamation of Emergency is in operation"
+   ],
+   "unless": [
+    "the rights are those in articles 20 and 21"
+   ],
+   "when": "while the Proclamation is in force or a shorter period the order specifies",
+   "q": "Where a Proclamation of Emergency is in operation, the President may by order declare that the right to move any court for the enforcement of such of the rights conferred by Part III (except articles 20 and 21) as may be mentioned in the order and all proceedings pending in any court for the enforcement of the rights so mentioned shall remain suspended for the period during which the Proclamation is in force or for such shorter period as may be specified in the order"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "while such an order operates, Part III rights named in it do not restrict law-making or executive action",
+   "unless": [
+    "the rights are those in articles 20 and 21"
+   ],
+   "when": "while the order is in operation",
+   "q": "While an order made under clause (1) mentioning any of the rights conferred by Part III (except articles 20 and 21) is in operation, nothing in that Part conferring those rights shall restrict the power of the State as defined in the said Part to make any law or to take any executive action which the State would but for the provisions contained in that Part be competent to make or to take"
+  },
+  {
+   "k": "effect",
+   "who": "The State",
+   "what": "a law made to that extent lapses when the order ceases, except things done or omitted before",
+   "when": "as soon as the order ceases to operate",
+   "q": "but any law so made shall, to the extent of the incompetency, cease to have effect as soon as the order aforesaid ceases to operate, except as respects things done or omitted to be done before the law so ceases to have effect"
+  },
+  {
+   "k": "power",
+   "who": "The State",
+   "what": "extend such law and action to States or territories outside a partial Emergency if threatened by activities in the Emergency area",
+   "if": [
+    "the Emergency is in operation only in part of India",
+    "security is threatened by activities in the Emergency area"
+   ],
+   "q": "Provided that where a Proclamation of Emergency is in operation only in any part of the territory of India, any such law may be made, or any such executive action may be taken, under this article in relation to or in any State or Union territory in which or in any part of which the Proclamation of Emergency is not in operation, if and in so far as the security of India or any part of the territory thereof is threatened by activities in or in relation to the part of the territory of India in which the Proclamation of Emergency is in operation"
+  },
+  {
+   "k": "limit",
+   "who": "The State",
+   "what": "limit the clause by the two exclusions that follow",
+   "q": "Nothing in clause (1A) shall apply"
+  },
+  {
+   "k": "limit",
+   "who": "The State",
+   "what": "clause (1A) does not cover a law lacking a recital that it relates to the Emergency",
+   "q": "to any law which does not contain a recital to the effect that such law is in relation to the Proclamation of Emergency in operation when it is made"
+  },
+  {
+   "k": "limit",
+   "who": "The State",
+   "what": "clause (1A) does not cover executive action taken otherwise than under a law with such a recital",
+   "q": "to any executive action taken otherwise than under a law containing such a recital"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "extend the order to the whole or any part of India",
+   "q": "An order made as aforesaid may extend to the whole or any part of the territory of India"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "a partial Emergency order extends to other parts only if he finds extension necessary because of threat from the Emergency area",
+   "if": [
+    "the Emergency is in operation only in part of India"
+   ],
+   "unless": [
+    "the President is satisfied that security is threatened by activities in the Emergency area and finds extension necessary"
+   ],
+   "q": "where a Proclamation of Emergency is in operation only in a part of the territory of India, any such order shall not extend to any other part of the territory of India unless the President, being satisfied that the security of India or any part of the territory thereof is threatened by activities in or in relation to the part of the territory of India in which the Proclamation of Emergency is in operation, considers such extension to be necessary"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay every such order before each House of Parliament as soon as may be",
+   "when": "as soon as may be",
+   "q": "Every order made under clause (1) shall, as soon as may be after it is made, be laid before each House of Parliament"
+  }
+ ],
+ "doubts": []
+}

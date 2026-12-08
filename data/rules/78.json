@@ -1,0 +1,37 @@
+{
+ "art": "78",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Prime Minister",
+   "to": "President",
+   "what": "perform the duties listed below towards the President",
+   "q": "It shall be the duty of the Prime Minister-"
+  },
+  {
+   "k": "duty",
+   "who": "Prime Minister",
+   "to": "President",
+   "what": "communicate to the President all Council decisions on administration and legislative proposals",
+   "q": "to communicate to the President all decisions of the Council of Ministers relating to the administration of the affairs of the Union and proposals for legislation;"
+  },
+  {
+   "k": "duty",
+   "who": "Prime Minister",
+   "to": "President",
+   "what": "furnish information on administration and legislative proposals as the President calls for",
+   "q": "to furnish such information relating to the administration of the affairs of the Union and proposals for legislation as the President may call for; and"
+  },
+  {
+   "k": "duty",
+   "who": "Prime Minister",
+   "to": "Union Ministers",
+   "what": "submit to the Council any matter a Minister decided but the Council has not considered, if the President requires",
+   "if": [
+    "the President so requires"
+   ],
+   "q": "if the President so requires, to submit for the consideration of the Council of Ministers any matter on which a decision has been taken by a Minister but which has not been considered by the Council."
+  }
+ ],
+ "doubts": []
+}

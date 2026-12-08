@@ -1,0 +1,22 @@
+{
+ "art": "130",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Supreme Court",
+   "what": "sit in Delhi or at such other place or places as appointed",
+   "q": "The Supreme Court shall sit in Delhi or in such other place or places"
+  },
+  {
+   "k": "power",
+   "who": "Chief Justice of India",
+   "to": "Supreme Court",
+   "what": "appoint other places for the Supreme Court to sit, with the President's approval",
+   "if": [
+    "approval of the President"
+   ],
+   "q": "as the Chief Justice of India may, with the approval of the President, from time to time, appoint"
+  }
+ ],
+ "doubts": []
+}

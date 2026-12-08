@@ -1,0 +1,74 @@
+{
+ "art": "323A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "provide by law for tribunals to adjudicate recruitment and service disputes of public servants",
+   "q": "Parliament may, by law, provide for the adjudication or trial by administrative tribunals of disputes and complaints with respect to recruitment and conditions of service of persons appointed to public services and posts"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "make the tribunal law cover the matters listed in clause (2)",
+   "q": "A law made under clause (1) may"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "establish a Union administrative tribunal and separate tribunals for each State or several States",
+   "q": "provide for the establishment of an administrative tribunal for the Union and a separate administrative tribunal for each State or for two or more States"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "specify the jurisdiction, powers (including contempt) and authority of the tribunals",
+   "q": "specify the jurisdiction, powers (including the power to punish for contempt) and authority which may be exercised by each of the said tribunals"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "provide the procedure, limitation and rules of evidence for the tribunals",
+   "q": "provide for the procedure (including provisions as to limitation and rules of evidence) to be followed by the said tribunals"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "exclude the jurisdiction of all courts except the Supreme Court under article 136",
+   "q": "exclude the jurisdiction of all courts, except the jurisdiction of the Supreme Court under article 136, with respect to the disputes or complaints referred to in clause (1)"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "transfer pending cases from courts and authorities to the tribunal",
+   "q": "provide for the transfer to each such administrative tribunal of any cases pending before any court or other authority immediately before the establishment of such tribunal"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "repeal or amend any presidential order under clause (3) of article 371D",
+   "q": "repeal or amend any order made by the President under clause (3) of article 371D"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Tribunals",
+   "what": "make supplemental provisions, including fees, for the tribunals' effective functioning and speedy disposal",
+   "q": "contain such supplemental, incidental and consequential provisions (including provisions as to fees) as Parliament may deem necessary for the effective functioning of, and for the speedy disposal of cases by, and the enforcement of the orders of, such tribunals"
+  },
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "apply article 323A despite anything else in the Constitution or other law",
+   "q": "The provisions of this article shall have effect notwithstanding anything in any other provision of this Constitution or in any other law for the time being in force"
+  }
+ ],
+ "doubts": []
+}

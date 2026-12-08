@@ -1,0 +1,20 @@
+{
+ "art": "87",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "address both Houses together and state the causes of the summons",
+   "when": "at the commencement of the first session after each general election and of each year",
+   "q": "At the commencement of the first session after each general election to the House of the People and at the commencement of the first session of each year the President shall address both Houses of Parliament assembled together and inform Parliament of the causes of its summons."
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "make rules for each House to allot time to discuss the matters in the address",
+   "q": "Provision shall be made by the rules regulating the procedure of either House for the allotment of time for discussion of the matters referred to in such address ."
+  }
+ ],
+ "doubts": []
+}

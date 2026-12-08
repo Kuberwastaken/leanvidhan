@@ -1,0 +1,164 @@
+{
+ "art": "124",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Supreme Court",
+   "what": "set up a Supreme Court of India of the Chief Justice and other Judges",
+   "q": "There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than seven other Judges"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "at most seven other Judges, unless Parliament by law prescribes a larger number",
+   "unless": [
+    "Parliament by law prescribes a larger number"
+   ],
+   "num": [
+    7,
+    "other Judges"
+   ],
+   "q": "of not more than seven other Judges"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Judges",
+   "what": "appoint every Judge of the Supreme Court by warrant on the recommendation of the National Judicial Appointments Commission",
+   "q": "Every Judge of the Supreme Court shall be appointed by the President by warrant under his hand and seal on the recommendation of the National Judicial Appointments Commission referred to in article 124A"
+  },
+  {
+   "k": "limit",
+   "who": "Judges",
+   "what": "hold office until sixty-five years of age",
+   "num": [
+    65,
+    "years of age"
+   ],
+   "q": "shall hold office until he attains the age of sixty-five years"
+  },
+  {
+   "k": "effect",
+   "what": "the two provisos below qualify the tenure rule",
+   "q": "Provided that"
+  },
+  {
+   "k": "power",
+   "who": "Judges",
+   "to": "President",
+   "what": "resign office by a signed writing to the President",
+   "q": "a Judge may, by writing under his hand addressed to the President, resign his office"
+  },
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "a Judge may be removed only in the manner of clause (4)",
+   "q": "a Judge may be removed from his office in the manner provided in clause (4)"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "determine by law who fixes a Judge's age and how",
+   "q": "The age of a Judge of the Supreme Court shall be determined by such authority and in such manner as Parliament may by law provide"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be a citizen of India, and also meet (a), (b) or (c)",
+   "q": "A person shall not be qualified for appointment as a Judge of the Supreme Court unless he is a citizen of India"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "have been a High Court Judge for at least five years",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "has been for at least five years a Judge of a High Court or of two or more such Courts in succession"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "have been a High Court advocate for at least ten years",
+   "num": [
+    10,
+    "years"
+   ],
+   "q": "has been for at least ten years an advocate of a High Court or of two or more such Courts in succession"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be a distinguished jurist in the President's opinion",
+   "q": "is, in the opinion of the President, a distinguished jurist"
+  },
+  {
+   "k": "definition",
+   "what": "High Court means one exercising, or formerly exercising, jurisdiction in any part of India",
+   "q": "In this clause High Court means a High Court which exercises, or which at any time before the commencement of this Constitution exercised, jurisdiction in any part of the territory of India"
+  },
+  {
+   "k": "effect",
+   "what": "service in judicial office not below district judge after becoming an advocate counts toward advocate years",
+   "q": "In computing for the purpose of this clause the period during which a person has been an advocate, any period during which a person has held judicial office not inferior to that of a district judge after he became an advocate shall be included"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "to": "Judges",
+   "what": "remove a Judge except by his order after an address from each House",
+   "q": "A Judge of the Supreme Court shall not be removed from his office except by an order of the President passed after an address by each House of Parliament"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "the address needs a majority of the total membership of each House",
+   "num": [
+    0.5,
+    "of the total membership of that House (majority)"
+   ],
+   "q": "supported by a majority of the total membership of that House"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "the address needs two-thirds of members present and voting",
+   "num": [
+    0.6667,
+    "of the members present and voting"
+   ],
+   "q": "and by a majority of not less than two-thirds of the members of that House present and voting"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "the address must be presented to the President in the same session on proved misbehaviour or incapacity",
+   "if": [
+    "ground of proved misbehaviour or incapacity"
+   ],
+   "q": "has been presented to the President in the same session for such removal on the ground of proved misbehaviour or incapacity"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "regulate by law the address procedure and the investigation and proof of misbehaviour or incapacity",
+   "q": "Parliament may by law regulate the procedure for the presentation of an address and for the investigation and proof of the misbehaviour or incapacity of a Judge under clause (4)"
+  },
+  {
+   "k": "duty",
+   "who": "Judges",
+   "to": "President",
+   "what": "take the Third Schedule oath or affirmation before the President or his appointee before entering office",
+   "when": "before entering upon office",
+   "q": "Every person appointed to be a Judge of the Supreme Court shall, before he enters upon his office, make and subscribe before the President, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule"
+  },
+  {
+   "k": "ban",
+   "who": "Judges",
+   "what": "plead or act in any court or before any authority in India after holding office as a Supreme Court Judge",
+   "q": "No person who has held office as a Judge of the Supreme Court shall plead or act in any court or before any authority within the territory of India"
+  }
+ ],
+ "doubts": []
+}

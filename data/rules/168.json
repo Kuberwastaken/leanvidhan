@@ -1,0 +1,52 @@
+{
+ "art": "168",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "State Legislature",
+   "what": "set up a Legislature for every State, consisting of the Governor and the Houses",
+   "q": "For every State there shall be a Legislature which shall consist of the Governor"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "two Houses in Andhra Pradesh, Bihar, Madhya Pradesh, Maharashtra and Karnataka",
+   "num": [
+    2,
+    "Houses"
+   ],
+   "q": "in the States of Andhra Pradesh, Bihar, Madhya Pradesh, Maharashtra, Karnataka"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "two Houses in Tamil Nadu, Telangana and Uttar Pradesh",
+   "num": [
+    2,
+    "Houses"
+   ],
+   "q": "Tamil Nadu, Telangana and Uttar Pradesh, two Houses"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "one House in other States",
+   "num": [
+    1,
+    "House"
+   ],
+   "q": "in other States, one House"
+  },
+  {
+   "k": "definition",
+   "what": "with two Houses, one is the Legislative Council and the other the Legislative Assembly",
+   "q": "Where there are two Houses of the Legislature of a State, one shall be known as the Legislative Council and the other as the Legislative Assembly"
+  },
+  {
+   "k": "definition",
+   "what": "with one House, it is the Legislative Assembly",
+   "q": "where there is only one House, it shall be known as the Legislative Assembly"
+  }
+ ],
+ "doubts": []
+}

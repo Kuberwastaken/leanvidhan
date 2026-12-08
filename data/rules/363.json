@@ -1,0 +1,48 @@
+{
+ "art": "363",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "All courts",
+   "what": "hear disputes arising from pre-Constitution treaties with Rulers of Indian States",
+   "unless": [
+    "Article 143 reference to the Supreme Court"
+   ],
+   "q": "neither the Supreme Court nor any other court shall have jurisdiction in any dispute arising out of any provision of a treaty, agreement, covenant, engagement, sanad or other similar instrument which was entered into or executed before the commencement of this Constitution by any Ruler of an Indian State"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "what": "hear disputes on rights, liabilities or obligations under Constitution provisions on such treaties",
+   "unless": [
+    "Article 143 reference to the Supreme Court"
+   ],
+   "q": "or in any dispute in respect of any right accruing under or any liability or obligation arising out of any of the provisions of this Constitution relating to any such treaty, agreement, covenant, engagement, sanad or other similar instrument"
+  },
+  {
+   "k": "override",
+   "who": "All courts",
+   "what": "exclusion applies notwithstanding the Constitution but subject to article 143",
+   "q": "Notwithstanding anything in this Constitution but subject to the provisions of article 143"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "fix the meaning of terms in this article",
+   "q": "In this article-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Indian State means territory recognised before the Constitution by the Crown or Dominion Government",
+   "q": "\"Indian State\" means any territory recognised before the commencement of this Constitution by His Majesty or the Government of the Dominion of India as being such a State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Ruler includes Prince, Chief or other person recognised as Ruler before the Constitution",
+   "q": "\"Ruler\" includes the Prince, Chief or other person recognised before such commencement by His Majesty or the Government of the Dominion of India as the Ruler of any Indian State"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,44 @@
+{
+ "art": "201",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Governor",
+   "what": "declare that he assents to a reserved Bill or withholds assent",
+   "q": "When a Bill is reserved by a Governor for the consideration of the President, the President shall declare either that he assents to the Bill or that he withholds assent therefrom"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Governor",
+   "what": "direct the Governor to return a Bill, if not a Money Bill, with the article 200 message",
+   "unless": [
+    "the Bill is a Money Bill"
+   ],
+   "q": "where the Bill is not a Money Bill, the President may direct the Governor to return the Bill to the House or, as the case may be, the Houses of the Legislature of the State together with such a message as is mentioned in the first proviso to article 200"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "what": "reconsider a returned Bill within six months of receiving the message",
+   "when": "within six months of receipt of the message",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "when a Bill is so returned, the House or Houses shall reconsider it accordingly within a period of six months from the date of receipt of such message"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "President",
+   "what": "present again to the President a Bill passed again with or without amendment",
+   "if": [
+    "the Bill is passed again with or without amendment"
+   ],
+   "q": "or Houses with or without amendment, it shall be presented again to the President for his consideration"
+  }
+ ],
+ "doubts": []
+}

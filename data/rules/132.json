@@ -1,0 +1,31 @@
+{
+ "art": "132",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Everyone",
+   "to": "Supreme Court",
+   "what": "appeal to the Supreme Court from a High Court judgment, decree or final order if a constitutional question is certified",
+   "if": [
+    "High Court certifies under article 134A a substantial question of law on the interpretation of this Constitution"
+   ],
+   "q": "An appeal shall lie to the Supreme Court from any judgment, decree or final order of a High Court in the territory of India, whether in a civil, criminal or other proceeding"
+  },
+  {
+   "k": "right",
+   "who": "Everyone",
+   "to": "Supreme Court",
+   "what": "appeal on the ground that the constitutional question was wrongly decided, where a certificate is given",
+   "if": [
+    "a certificate is given"
+   ],
+   "q": "Where such a certificate is given, any party in the case may appeal to the Supreme Court on the ground that any such question as aforesaid has been wrongly decided"
+  },
+  {
+   "k": "definition",
+   "what": "final order includes an order deciding an issue that would finally dispose of the case if decided for the appellant",
+   "q": "the expression final order includes an order deciding an issue which, if decided in favour of the appellant, would be sufficient for the final disposal of the case"
+  }
+ ],
+ "doubts": []
+}

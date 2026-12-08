@@ -1,0 +1,47 @@
+{
+ "art": "120",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "the language rule applies notwithstanding Part XVII but subject to article 348",
+   "q": "Notwithstanding anything in Part XVII, but subject to the provisions of article 348"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "transact business in Hindi or in English",
+   "q": "business in Parliament shall be transacted in Hindi or in English"
+  },
+  {
+   "k": "power",
+   "who": "Chairman",
+   "to": "Members of Parliament",
+   "what": "permit a member who cannot express himself in Hindi or English to speak in his mother-tongue",
+   "if": [
+    "the member cannot adequately express himself in Hindi or in English"
+   ],
+   "q": "the Chairman of the Council of States or Speaker of the House of the People, or person acting as such, as the case may be, may permit any member who cannot adequately express himself in Hindi or in English to address the House in his mother-tongue"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "after fifteen years the words 'or in English' are treated as omitted from this article",
+   "unless": [
+    "Parliament by law otherwise provides"
+   ],
+   "num": [
+    15,
+    "years from commencement"
+   ],
+   "q": "this article shall, after the expiration of a period of fifteen years from the commencement of this Constitution, have effect as if the words or in English were omitted therefrom"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "after the expiration of a period of fifteen years from the commencement of this Constitution",
+   "why": "A fifteen-year period from 1950 ended long ago, so the clause points to a date long past; the text does not say whether the words 'or in English' are now omitted or Parliament has provided otherwise."
+  }
+ ]
+}

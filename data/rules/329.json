@@ -1,0 +1,29 @@
+{
+ "art": "329",
+ "rules": [
+  {
+   "k": "override",
+   "who": "All courts",
+   "what": "apply article 329 notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution"
+  },
+  {
+   "k": "immunity",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "a law on delimitation of constituencies or allotment of seats under article 327 or 328 cannot be questioned in any court",
+   "q": "the validity of any law relating to the delimitation of constituencies or the allotment of seats to such constituencies, made or purporting to be made under article 327 or article 328, shall not be called in question in any court"
+  },
+  {
+   "k": "immunity",
+   "who": "Members of Parliament",
+   "to": "All courts",
+   "what": "an election to Parliament or a State Legislature can be questioned only by an election petition",
+   "unless": [
+    "questioned by an election petition under the appropriate Legislature's law"
+   ],
+   "q": "no election to either House of Parliament or to the House or either House of the Legislature of a State shall be called in question except by an election petition presented to such authority and in such manner as may be provided for by or under any law made by the appropriate Legislature"
+  }
+ ],
+ "doubts": []
+}

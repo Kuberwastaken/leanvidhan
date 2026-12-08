@@ -1,0 +1,78 @@
+{
+ "art": "199",
+ "rules": [
+  {
+   "k": "definition",
+   "what": "a Bill is a Money Bill if it contains only provisions on the listed matters",
+   "q": "a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters, namely"
+  },
+  {
+   "k": "definition",
+   "what": "imposition, abolition, remission, alteration or regulation of any tax",
+   "q": "the imposition, abolition, remission, alteration or regulation of any tax"
+  },
+  {
+   "k": "definition",
+   "what": "regulation of State borrowing or guarantees, or the law on State financial obligations",
+   "q": "the regulation of the borrowing of money or the giving of any guarantee by the State, or the amendment of the law with respect to any financial obligations undertaken or to be undertaken by the State"
+  },
+  {
+   "k": "definition",
+   "what": "custody of the Consolidated Fund or Contingency Fund and payments into or out of them",
+   "q": "the custody of the Consolidated Fund or the Contingency Fund of the State, the payment of moneys into or the withdrawal of moneys from any such Fund"
+  },
+  {
+   "k": "definition",
+   "what": "appropriation of moneys out of the Consolidated Fund of the State",
+   "q": "the appropriation of moneys out of the Consolidated Fund of the State"
+  },
+  {
+   "k": "definition",
+   "what": "declaring expenditure charged on the Consolidated Fund, or increasing it",
+   "q": "the declaring of any expenditure to be expenditure charged on the Consolidated Fund of the State, or the increasing of the amount of any such expenditure"
+  },
+  {
+   "k": "definition",
+   "what": "receipt, custody or issue of money for the Consolidated Fund or public account",
+   "q": "the receipt of money on account of the Consolidated Fund of the State or the public account of the State or the custody or issue of such money"
+  },
+  {
+   "k": "definition",
+   "what": "any matter incidental to the matters in sub-clauses (a) to (f)",
+   "q": "any matter incidental to any of the matters specified in sub-clauses (a) to (f)"
+  },
+  {
+   "k": "definition",
+   "what": "fines, licence fees, service fees and local taxes alone do not make a Bill a Money Bill",
+   "q": "A Bill shall not be deemed to be a Money Bill by reason only that it provides for the imposition of fines or other pecuniary penalties, or for the demand or payment of fees for licences or fees for services rendered"
+  },
+  {
+   "k": "definition",
+   "what": "a Bill dealing with a tax by a local authority for local purposes is not thereby a Money Bill",
+   "q": "or by reason that it provides for the imposition, abolition, remission, alteration or regulation of any tax by any local authority or body for local purposes"
+  },
+  {
+   "k": "power",
+   "who": "Speaker",
+   "what": "decide finally whether a Bill is a Money Bill",
+   "if": [
+    "a question arises whether a Bill is a Money Bill"
+   ],
+   "q": "If any question arises whether a Bill introduced in the Legislature of a State which has a Legislative Council is a Money Bill or not"
+  },
+  {
+   "k": "immunity",
+   "who": "Speaker",
+   "what": "his decision whether a Bill is a Money Bill is final",
+   "q": "a State which has a Legislative Council is a Money Bill or not, the decision of the Speaker of the Legislative Assembly of such State thereon shall be final"
+  },
+  {
+   "k": "duty",
+   "who": "Speaker",
+   "to": "Legislative Council",
+   "what": "endorse on every Money Bill a signed certificate that it is a Money Bill",
+   "q": "There shall be endorsed on every Money Bill when it is transmitted to the Legislative Council under article 198, and when it is presented to the Governor for assent under article 200, the certificate of the Speaker of the Legislative Assembly signed by him that it is a Money Bill"
+  }
+ ],
+ "doubts": []
+}

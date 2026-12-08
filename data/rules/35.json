@@ -1,0 +1,49 @@
+{
+ "art": "35",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "only Parliament, not State Legislatures, may legislate on the following matters",
+   "q": "Notwithstanding anything in this Constitution,-"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws on matters under articles 16(3), 32(3), 33 and 34 exclusively",
+   "q": "Parliament shall have, and the Legislature of a State shall not have, power to make laws-"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make laws on matters under articles 16(3), 32(3), 33 and 34",
+   "q": "with respect to any of the matters which under clause (3) of article 16, clause (3) of article 32, article 33 and article 34 may be provided for by law made by Parliament; and"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "prescribe punishment for acts declared offences under Part III",
+   "q": "for prescribing punishment for those acts which are declared to be offences under this Part"
+  },
+  {
+   "k": "duty",
+   "who": "Parliament",
+   "what": "make laws prescribing punishment for those acts as soon as may be after commencement",
+   "when": "as soon as may be after commencement",
+   "q": "and Parliament shall, as soon as may be after the commencement of this Constitution, make laws for prescribing punishment for the acts referred to in sub-clause (ii);"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "what": "existing laws on those matters stay in force until Parliament alters, repeals or amends them",
+   "q": "any law in force immediately before the commencement of this Constitution in the territory of India with respect to any of the matters referred to in sub-clause (i) of clause (a) or providing for punishment for any act referred to in sub-clause (ii) of that clause shall, subject to the terms thereof and to any adaptations and modifications that may be made therein under article 372, continue in force until altered or repealed or amended by Parliament."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"law in force\" has the meaning in article 372",
+   "q": "In this article, the expression \"law in force'' has the same meaning as in article 372."
+  }
+ ],
+ "doubts": []
+}

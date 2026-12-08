@@ -1,0 +1,46 @@
+{
+ "art": "187",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "what": "each House has a separate secretarial staff",
+   "q": "The House or each House of the Legislature of a State shall have a separate secretarial staff"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "create posts common to both Houses",
+   "q": "nothing in this clause shall, in the case of the Legislature of a State having a Legislative Council, be construed as preventing the creation of posts common to both Houses of such Legislature"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "regulate by law recruitment and service conditions of secretarial staff",
+   "q": "The Legislature of a State may by law regulate the recruitment, and the conditions of service of persons appointed, to the secretarial staff of the House or Houses of the Legislature of the State"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "make rules on secretarial staff recruitment and service conditions until the Legislature legislates",
+   "if": [
+    "the Legislature has not yet made provision by law"
+   ],
+   "q": "Until provision is made by the Legislature of the State under clause (2), the Governor may, after consultation with the Speaker of the Legislative Assembly or the Chairman of the Legislative Council, as the case may be, make rules regulating the recruitment, and the conditions of service of persons appointed, to the secretarial staff of the Assembly or the Council"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Speaker",
+   "what": "consult the Speaker or the Chairman before making such rules",
+   "q": "after consultation with the Speaker of the Legislative Assembly or the Chairman of the Legislative Council, as the case may be"
+  },
+  {
+   "k": "override",
+   "who": "Governor",
+   "what": "such rules take effect subject to any law the Legislature makes",
+   "q": "any rules so made shall have effect subject to the provisions of any law made under the said clause"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,38 @@
+{
+ "art": "208",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "make rules for each House's procedure and conduct of business, subject to the Constitution",
+   "q": "A House of the Legislature of a State may make rules for regulating, subject to the provisions of this Constitution, its procedure and the conduct of its business"
+  },
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "until rules are made, the pre-Constitution rules for the corresponding Province apply, as modified by the Speaker or Chairman",
+   "if": [
+    "no rules have been made under clause (1)"
+   ],
+   "q": "Until rules are made under clause (1), the rules of procedure and standing orders in force immediately before the commencement of this Constitution with respect to the Legislature for the corresponding Province shall have effect in relation to the Legislature of the State subject to such modifications and adaptations as may be made therein by the Speaker of the Legislative Assembly, or the Chairman of the Legislative Council, as the case may be"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "make rules on communications between the two Houses, after consulting the Speaker and the Chairman",
+   "if": [
+    "the State has a Legislative Council"
+   ],
+   "q": "the Legislative Council, may make rules as to the procedure with respect to communications between the two Houses"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Speaker",
+   "what": "consult the Speaker and the Chairman before making such rules",
+   "q": "after consultation with the Speaker of the Legislative Assembly and the Chairman of the Legislative Council"
+  }
+ ],
+ "doubts": []
+}

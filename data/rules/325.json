@@ -1,0 +1,19 @@
+{
+ "art": "325",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "The State",
+   "what": "maintain one general electoral roll for every territorial constituency",
+   "q": "There shall be one general electoral roll for every territorial constituency for election to either House of Parliament or to the House or either House of the Legislature of a State"
+  },
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Citizens",
+   "what": "make a person ineligible for the roll or claim a special roll on grounds only of religion, race, caste or sex",
+   "q": "no person shall be ineligible for inclusion in any such roll or claim to be included in any special electoral roll for any such constituency on grounds only of religion, race, caste, sex or any of them"
+  }
+ ],
+ "doubts": []
+}

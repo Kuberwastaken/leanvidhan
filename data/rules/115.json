@@ -1,0 +1,49 @@
+{
+ "art": "115",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "act in the cases in (a) and (b) as set out below",
+   "q": "The President shall"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "supplementary statement is due when a law's grant is found insufficient for the year",
+   "q": "if the amount authorised by any law made in accordance with the provisions of article 114 to be expended for a particular service for the current financial year is found to be insufficient for the purposes of that year"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "supplementary statement is due when a need arises for expenditure on a new service not in the annual statement",
+   "q": "or when a need has arisen during the current financial year for supplementary or additional expenditure upon some new service not contemplated in the annual financial statement for that year"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "a demand for excess is due when money was spent beyond the amount granted",
+   "q": "if any money has been spent on any service during a financial year in excess of the amount granted for that service and for that year"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "lay another statement of the estimated expenditure before both Houses",
+   "q": "cause to be laid before both the Houses of Parliament another statement showing the estimated amount of that expenditure"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Lok Sabha",
+   "what": "present to the Lok Sabha a demand for the excess",
+   "q": "or cause to be presented to the House of the People a demand for such excess, as the case may be"
+  },
+  {
+   "k": "effect",
+   "what": "articles 112, 113 and 114 apply to such statements, demands and appropriation laws as to the annual ones",
+   "q": "The provisions of articles 112, 113 and 114 shall have effect in relation to any such statement and expenditure or demand and also to any law to be made authorising the appropriation of moneys out of the Consolidated Fund of India to meet such expenditure or the grant in respect of such demand"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,37 @@
+{
+ "art": "127",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "High Court",
+   "what": "request a High Court Judge to attend as ad hoc Judge of the Supreme Court",
+   "if": [
+    "no quorum of Supreme Court Judges is available",
+    "reference by the Chief Justice of India",
+    "previous consent of the President",
+    "consultation with the Chief Justice of the High Court concerned"
+   ],
+   "q": "the National Judicial Appointments Commission on a reference made to it by the Chief Justice of India, may with the previous consent of the President and after consultation with the Chief Justice of the High Court concerned, request in writing the attendance at the sittings of the Court, as an ad hoc Judge, for such period as may be necessary, of a Judge of a High Court duly qualified for appointment as a Judge of the Supreme Court"
+  },
+  {
+   "k": "power",
+   "who": "Chief Justice of India",
+   "what": "designate the High Court Judge to be requested",
+   "q": "to be designated by the Chief Justice of India"
+  },
+  {
+   "k": "duty",
+   "who": "Judges",
+   "what": "attend the Supreme Court's sittings in priority to other duties (the designated Judge)",
+   "q": "It shall be the duty of the Judge who has been so designated, in priority to other duties of his office, to attend the sittings of the Supreme Court at the time and for the period for which his attendance is required"
+  },
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "the ad hoc Judge has all the jurisdiction, powers and privileges of a Supreme Court Judge while attending",
+   "q": "while so attending he shall have all the jurisdiction, powers and privileges, and shall discharge the duties, of a Judge of the Supreme Court"
+  }
+ ],
+ "doubts": []
+}

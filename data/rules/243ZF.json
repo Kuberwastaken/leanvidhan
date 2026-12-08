@@ -1,0 +1,39 @@
+{
+ "art": "243ZF",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "keep inconsistent Municipal laws in force until amended, repealed, or one year passes",
+   "when": "until amended or repealed, or one year from commencement, whichever is earlier",
+   "num": [
+    1,
+    "year"
+   ],
+   "q": "any provision of any law relating to Municipalities in force in a State immediately before the commencement of the Constitution (Seventy-fourth Amendment) Act, 1992, which is inconsistent with the provisions of this Part, shall continue to be in force until amended or repealed by a competent Legislature or other competent authority or until the expiration of one year from such commencement, whichever is earlier"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "apply this saving notwithstanding anything in this Part",
+   "q": "Notwithstanding anything in this Part"
+  },
+  {
+   "k": "saving",
+   "who": "Municipality",
+   "what": "existing Municipalities continue till their term ends, unless dissolved by resolution",
+   "unless": [
+    "dissolved sooner by resolution of the Legislative Assembly, or each House of a bicameral Legislature"
+   ],
+   "q": "all the Municipalities existing immediately before such commencement shall continue till the expiration of their duration"
+  },
+  {
+   "k": "power",
+   "who": "Legislative Assembly",
+   "to": "Municipality",
+   "what": "dissolve an existing Municipality before term by resolution",
+   "q": "unless sooner dissolved by a resolution passed to that effect by the Legislative Assembly of that State or, in the case of a State having a Legislative Council, by each House of the Legislature of that State"
+  }
+ ],
+ "doubts": []
+}

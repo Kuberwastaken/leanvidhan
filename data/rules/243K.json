@@ -1,0 +1,62 @@
+{
+ "art": "243K",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Election Commission",
+   "what": "vest superintendence of Panchayat elections in a State Election Commission headed by a State Election Commissioner",
+   "q": "The superintendence, direction and control of the preparation of electoral rolls for, and the conduct of, all elections to the Panchayats shall be vested in a State Election Commission consisting of a State Election Commissioner to be appointed by the Governor"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "appoint the State Election Commissioner",
+   "q": "a State Election Commissioner to be appointed by the Governor"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "determine the Commissioner's service conditions and tenure by rule",
+   "unless": [
+    "State Legislature has made a law on it"
+   ],
+   "q": "the conditions of service and tenure of office of the State Election Commissioner shall be such as the Governor may by rule determine"
+  },
+  {
+   "k": "override",
+   "who": "State Legislature",
+   "what": "its law prevails over the Governor's rules on Commissioner's service",
+   "q": "Subject to the provisions of any law made by the Legislature of a State"
+  },
+  {
+   "k": "immunity",
+   "who": "Election Commission",
+   "what": "the State Election Commissioner is removable only as a High Court Judge is",
+   "q": "the State Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a Judge of a High Court"
+  },
+  {
+   "k": "immunity",
+   "who": "Election Commission",
+   "what": "service conditions cannot be varied to the Commissioner's disadvantage after appointment",
+   "q": "the conditions of service of the State Election Commissioner shall not be varied to his disadvantage after his appointment"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Election Commission",
+   "what": "make staff available to the State Election Commission on its request",
+   "if": [
+    "State Election Commission requests"
+   ],
+   "q": "The Governor of a State shall, when so requested by the State Election Commission, make available to the State Election Commission such staff as may be necessary for the discharge of the functions conferred on the State Election Commission by clause (1)"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "make law on all matters relating to Panchayat elections",
+   "q": "the Legislature of a State may, by law, make provision with respect to all matters relating to, or in connection with, elections to the Panchayats"
+  }
+ ],
+ "doubts": []
+}

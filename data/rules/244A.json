@@ -1,0 +1,92 @@
+{
+ "art": "244A",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "form an autonomous State within Assam from tribal areas of the Sixth Schedule table",
+   "q": "Notwithstanding anything in this Constitution, Parliament may, by law, form within the State of Assam an autonomous State comprising (whether wholly or in part) all or any of the tribal areas specified in Part I of the table appended to paragraph 20 of the Sixth Schedule and create therefor"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "create a Legislature, elected or partly nominated, for the autonomous State",
+   "q": "a body, whether elected or partly nominated and partly elected, to function as a Legislature for the autonomous State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "create a Council of Ministers for the autonomous State",
+   "q": "a Council of Ministers"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "specify the constitution, powers and functions of those bodies",
+   "q": "or both with such constitution, powers and functions, in each case, as may be specified in the law"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "make the autonomy law cover the particulars in paragraphs (a) to (e)",
+   "q": "Any such law as is referred to in clause (1) may, in particular"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "specify State List and Concurrent List matters the autonomous Legislature may legislate on, exclusively or not",
+   "q": "specify the matters enumerated in the State List or the Concurrent List with respect to which the Legislature of the autonomous State shall have power to make laws for the whole or any part thereof, whether to the exclusion of the Legislature of the State of Assam or otherwise"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "define the matters to which the autonomous State's executive power extends",
+   "q": "define the matters with respect to which the executive power of the autonomous State shall extend"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "assign to the autonomous State Assam taxes attributable to it",
+   "q": "provide that any tax levied by the State of Assam shall be assigned to the autonomous State in so far as the proceeds thereof are attributable to the autonomous State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "provide that references to a State in the Constitution include the autonomous State",
+   "q": "provide that any reference to a State in any article of this Constitution shall be construed as including a reference to the autonomous State"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "Autonomous council",
+   "what": "make supplemental, incidental and consequential provisions",
+   "q": "make such supplemental, incidental and consequential provisions as may be deemed necessary"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "amendments on legislative or executive matters need two-thirds of members present and voting in each House",
+   "num": [
+    0.6667,
+    "of members present and voting"
+   ],
+   "q": "An amendment of any such law as aforesaid in so far as such amendment relates to any of the matters specified in sub-clause (a) or sub- clause (b) of clause (2) shall have no effect unless the amendment is passed in each House of Parliament by not less than two-thirds of the members present and voting"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "such a law is not an amendment under article 368 even if it amends the Constitution",
+   "q": "Any such law as is referred to in this article shall not be deemed to be an amendment of this Constitution for the purposes of article 368 notwithstanding that it contains any provision which amends or has the effect of amending this Constitution"
+  }
+ ],
+ "doubts": []
+}

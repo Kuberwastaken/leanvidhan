@@ -1,0 +1,20 @@
+{
+ "art": "234",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Subordinate courts",
+   "what": "appoint persons other than district judges to the State judicial service",
+   "q": "Appointments of persons other than district judges to the judicial service of a State shall be made by the Governor of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Subordinate courts",
+   "what": "make appointment rules only after consulting the Public Service Commission and High Court",
+   "q": "in accordance with rules made by him in that behalf after consultation with the State Public Service Commission and with the High Court exercising jurisdiction in relation to such State"
+  }
+ ],
+ "doubts": []
+}

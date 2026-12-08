@@ -1,0 +1,17 @@
+{
+ "art": "21A",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "The State",
+   "to": "Women and children",
+   "what": "provide free and compulsory education to children aged six to fourteen, in the manner the State determines by law",
+   "num": [
+    6,
+    "to fourteen years of age"
+   ],
+   "q": "The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine."
+  }
+ ],
+ "doubts": []
+}

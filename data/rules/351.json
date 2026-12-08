@@ -1,0 +1,24 @@
+{
+ "art": "351",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "promote the spread of the Hindi language",
+   "q": "It shall be the duty of the Union to promote the spread of the Hindi language"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "develop Hindi as a medium of expression for India's composite culture",
+   "q": "to develop it so that it may serve as a medium of expression for all the elements of the composite culture of India"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "enrich Hindi by assimilating Hindustani and Eighth Schedule languages, and drawing on Sanskrit",
+   "q": "to secure its enrichment by assimilating without interfering with its genius, the forms, style and expressions used in Hindustani and in the other languages of India specified in the Eighth Schedule, and by drawing, wherever necessary or desirable, for its vocabulary, primarily on Sanskrit and secondarily on other languages"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,67 @@
+{
+ "art": "227",
+ "rules": [
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "superintend all courts and tribunals throughout its territories",
+   "q": "Every High Court shall have superintendence over all courts and tribunals throughout the territories in relation to which it exercises jurisdiction"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "call for returns from such courts",
+   "q": "call for returns from such courts"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "make general rules and prescribe forms for the practice and proceedings of such courts",
+   "q": "make and issue general rules and prescribe forms for regulating the practice and proceedings of such courts"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "prescribe forms for books, entries and accounts kept by officers of such courts",
+   "q": "prescribe forms in which books, entries and accounts shall be kept by the officers of any such courts"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "settle tables of fees for the sheriff, clerks, officers, attorneys, advocates and pleaders",
+   "q": "The High Court may also settle tables of fees to be allowed to the sheriff and all clerks and officers of such courts and to attorneys, advocates and pleaders practising therein"
+  },
+  {
+   "k": "limit",
+   "who": "High Court",
+   "what": "its rules, forms and fee tables must not conflict with any law in force",
+   "q": "any rules made, forms prescribed or tables settled under clause (2) or clause (3) shall not be inconsistent with the provision of any law for the time being in force"
+  },
+  {
+   "k": "duty",
+   "who": "High Court",
+   "to": "Governor",
+   "what": "obtain the Governor's previous approval for such rules, forms and tables",
+   "q": "and shall require the previous approval of the Governor"
+  },
+  {
+   "k": "limit",
+   "who": "High Court",
+   "what": "no superintendence over courts or tribunals constituted under law relating to the Armed Forces",
+   "q": "Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribunal constituted by or under any law relating to the Armed Forces"
+  },
+  {
+   "k": "procedure",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "clause (2) lists powers without prejudice to the general superintendence",
+   "q": "Without prejudice to the generality of the foregoing provision, the High Court may"
+  }
+ ],
+ "doubts": []
+}

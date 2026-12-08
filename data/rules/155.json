@@ -1,0 +1,13 @@
+{
+ "art": "155",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Governor",
+   "what": "appoint the Governor of a State by warrant under his hand and seal",
+   "q": "The Governor of a State shall be appointed by the President by warrant under his hand and seal"
+  }
+ ],
+ "doubts": []
+}

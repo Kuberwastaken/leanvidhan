@@ -1,0 +1,40 @@
+{
+ "art": "294",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the vestings and transfers below take effect on commencement",
+   "when": "from commencement of the Constitution",
+   "q": "As from the commencement of this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "pre-commencement Dominion of India property and assets vest in the Union",
+   "when": "from commencement of the Constitution",
+   "q": "all property and assets which immediately before such commencement were vested in His Majesty for the purposes of the Government of the Dominion of India"
+  },
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "pre-commencement Governor's Province property and assets vest in the corresponding State",
+   "when": "from commencement of the Constitution",
+   "q": "all property and assets which immediately before such commencement were vested in His Majesty for the purposes of the Government of each Governor's Province shall vest respectively in the Union and the corresponding State"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the Dominion's and each Province's rights, liabilities and obligations pass to the Government of India and the corresponding State",
+   "when": "from commencement of the Constitution",
+   "q": "all rights, liabilities and obligations of the Government of the Dominion of India and of the Government of each Governor's Province, whether arising out of any contract or otherwise, shall be the rights, liabilities and obligations respectively of the Government of India and the Government of each corresponding State"
+  },
+  {
+   "k": "override",
+   "who": "Union Government",
+   "what": "vesting is subject to adjustments for the creation of Pakistan and the partitioned Provinces",
+   "q": "subject to any adjustment made or to be made by reason of the creation before the commencement of this Constitution of the Dominion of Pakistan or of the Provinces of West Bengal, East Bengal, West Punjab and East Punjab"
+  }
+ ],
+ "doubts": []
+}

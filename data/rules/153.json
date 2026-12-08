@@ -1,0 +1,18 @@
+{
+ "art": "153",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Governor",
+   "what": "set up a Governor for each State",
+   "q": "There shall be a Governor for each State"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "appoint the same person as Governor of two or more States",
+   "q": "nothing in this article shall prevent the appointment of the same person as Governor for two or more States"
+  }
+ ],
+ "doubts": []
+}

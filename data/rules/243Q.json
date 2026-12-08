@@ -1,0 +1,55 @@
+{
+ "art": "243Q",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Municipality",
+   "what": "constitute in every State the Municipalities listed in (a) to (c)",
+   "q": "There shall be constituted in every State"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Municipality",
+   "what": "constitute a Nagar Panchayat for a transitional area",
+   "q": "a Nagar Panchayat (by whatever name called) for a transitional area, that is to say, an area in transition from a rural area to an urban area"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Municipality",
+   "what": "constitute a Municipal Council for a smaller urban area",
+   "q": "a Municipal Council for a smaller urban area"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Municipality",
+   "what": "constitute a Municipal Corporation for a larger urban area",
+   "q": "a Municipal Corporation for a larger urban area"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Municipality",
+   "what": "constitute them in accordance with this Part",
+   "q": "in accordance with the provisions of this Part"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Municipality",
+   "what": "declare by public notification an industrial township where no Municipality is constituted",
+   "q": "a Municipality under this clause may not be constituted in such urban area or part thereof as the Governor may, having regard to the size of the area and the municipal services being provided or proposed to be provided by an industrial establishment in that area and such other factors as he may deem fit, by public notification, specify to be an industrial township"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Municipality",
+   "what": "specify by public notification what is a transitional, smaller or larger urban area",
+   "q": "\"a transitional area\", \"a smaller urban area\" or \"a larger urban area\" means such area as the Governor may, having regard to the population of the area, the density of the population therein, the revenue generated for local administration, the percentage of employment in non- agricultural activities, the economic importance or such other factors as he may deem fit, specify by public notification for the purposes of this Part"
+  }
+ ],
+ "doubts": []
+}

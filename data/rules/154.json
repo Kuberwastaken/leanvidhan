@@ -1,0 +1,36 @@
+{
+ "art": "154",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Government",
+   "what": "hold the State's executive power, exercised directly or through subordinate officers under the Constitution",
+   "q": "The executive power of the State shall be vested in the Governor and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution"
+  },
+  {
+   "k": "effect",
+   "what": "the limits in (a) and (b) apply to this article",
+   "q": "Nothing in this article shall"
+  },
+  {
+   "k": "effect",
+   "who": "Governor",
+   "what": "existing laws' functions given to other authorities are not transferred to the Governor",
+   "q": "be deemed to transfer to the Governor any functions conferred by any existing law on any other authority"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "confer by law functions on authorities subordinate to the Governor",
+   "q": "prevent Parliament or the Legislature of the State from conferring by law functions on any authority subordinate to the Governor"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "confer by law functions on authorities subordinate to the Governor",
+   "q": "or the Legislature of the State from conferring by law functions on any authority subordinate to the Governor"
+  }
+ ],
+ "doubts": []
+}

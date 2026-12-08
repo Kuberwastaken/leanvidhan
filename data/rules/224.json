@@ -1,0 +1,53 @@
+{
+ "art": "224",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "additional Judges may be appointed where business temporarily increases",
+   "q": "If by reason of any temporary increase in the business of a High Court or by reason"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "High Court",
+   "what": "appoint qualified additional Judges for a period of up to two years, in consultation with the Commission",
+   "if": [
+    "business has temporarily increased or work is in arrears, and the number of Judges should be increased"
+   ],
+   "num": [
+    2,
+    "years at most"
+   ],
+   "q": "of arrears of work therein, it appears to the President that the number of the Judges of that Court should be for the time being increased, the President may, in consultation with the National Judicial Appointments Commission, appoint duly qualified persons to be additional Judges of the Court for such period not exceeding two years as he may specify"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "High Court",
+   "what": "appoint a qualified person to act as a Judge until the permanent Judge resumes",
+   "if": [
+    "a Judge other than the Chief Justice is unable to perform his duties or is appointed to act as Chief Justice"
+   ],
+   "q": "the President may, in consultation with the National Judicial Appointments Commission, appoint a duly qualified person to act as a Judge of that Court until the permanent Judge has resumed his duties"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "to": "High Court",
+   "what": "this applies when a Judge other than the Chief Justice is unable to act or acts temporarily as Chief Justice",
+   "q": "When any Judge of a High Court other than the Chief Justice is by reason of absence or for any other reason unable to perform the duties of his office or is appointed to act temporarily as Chief Justice"
+  },
+  {
+   "k": "limit",
+   "who": "Judges",
+   "what": "an additional or acting Judge does not hold office after sixty-two years of age",
+   "num": [
+    62,
+    "years of age"
+   ],
+   "q": "No person appointed as an additional or acting Judge of a High Court shall hold office after attaining the age of sixty-two years"
+  }
+ ],
+ "doubts": []
+}

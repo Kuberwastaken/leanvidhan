@@ -1,0 +1,49 @@
+{
+ "art": "174",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "summon each House of the State Legislature to meet",
+   "when": "from time to time",
+   "q": "The Governor shall from time to time summon the House or each House of the Legislature of the State to meet at such time and place as he thinks fit"
+  },
+  {
+   "k": "limit",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "leave no more than six months between sessions",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "prorogue the House or either House",
+   "when": "from time to time",
+   "q": "prorogue the House or either House"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "act on the sessions and life of the House or Houses",
+   "when": "from time to time",
+   "q": "The Governor may from time to time"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "dissolve the Legislative Assembly",
+   "when": "from time to time",
+   "q": "dissolve the Legislative Assembly"
+  }
+ ],
+ "doubts": []
+}

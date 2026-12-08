@@ -1,0 +1,58 @@
+{
+ "art": "243P",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "apply these definitions to this Part unless context requires otherwise",
+   "q": "In this Part, unless the context otherwise requires,"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'Committee' as one constituted under article 243S",
+   "q": "\"Committee\" means a Committee constituted under article 243S"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'district' as a district in a State",
+   "q": "\"district\" means a district in a State"
+  },
+  {
+   "k": "definition",
+   "who": "Governor",
+   "what": "define 'Metropolitan area' as one of ten lakh population or more, notified by the Governor",
+   "num": [
+    1000000,
+    "population"
+   ],
+   "q": "\"Metropolitan area\" means an area having a population of ten lakhs or more, comprised in one or more districts and consisting of two or more Municipalities or Panchayats or other contiguous areas, specified by the Governor by public notification to be a Metropolitan area for the purposes of this Part"
+  },
+  {
+   "k": "definition",
+   "who": "Governor",
+   "what": "define 'Municipal area' as a Municipality's territory as the Governor notifies",
+   "q": "\"Municipal area\" means the territorial area of a Municipality as is notified by the Governor"
+  },
+  {
+   "k": "definition",
+   "who": "Municipality",
+   "what": "define 'Municipality' as a self-government institution under article 243Q",
+   "q": "\"Municipality\" means an institution of self-government constituted under article 243Q"
+  },
+  {
+   "k": "definition",
+   "who": "Panchayat",
+   "what": "define 'Panchayat' as one constituted under article 243B",
+   "q": "\"Panchayat\" means a Panchayat constituted under article 243B"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "define 'population' as that at the last census with published figures",
+   "q": "\"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published"
+  }
+ ],
+ "doubts": []
+}

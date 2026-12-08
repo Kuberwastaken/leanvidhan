@@ -1,0 +1,36 @@
+{
+ "art": "51",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "endeavour to promote the aims listed below in international affairs",
+   "q": "The State shall endeavour to-"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "promote international peace and security",
+   "q": "promote international peace and security;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "maintain just and honourable relations between nations",
+   "q": "maintain just and honourable relations between nations;"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "foster respect for international law and treaty obligations",
+   "q": "foster respect for international law and treaty obligations in the dealings of organised peoples with one another; and"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "what": "encourage settlement of international disputes by arbitration",
+   "q": "encourage settlement of international disputes by arbitration."
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,34 @@
+{
+ "art": "175",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "address the Legislative Assembly or either House or both Houses assembled",
+   "q": "The Governor may address the Legislative Assembly or, in the case of a State having a Legislative Council, either House of the Legislature of the State, or both Houses assembled together"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Members of State Legislatures",
+   "what": "require members to attend for the address",
+   "q": "may for that purpose require the attendance of members"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "State Legislature",
+   "what": "send messages to the House or Houses on a pending Bill or otherwise",
+   "q": "The Governor may send messages to the House or Houses of the Legislature of the State, whether with respect to a Bill then pending in the Legislature or otherwise"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Governor",
+   "what": "consider the matter required by the Governor's message with all convenient despatch",
+   "q": "a House to which any message is so sent shall with all convenient despatch consider any matter required by the message to be taken into consideration"
+  }
+ ],
+ "doubts": []
+}

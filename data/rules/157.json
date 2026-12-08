@@ -1,0 +1,22 @@
+{
+ "art": "157",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "be a citizen of India to be appointed Governor",
+   "q": "No person shall be eligible for appointment as Governor unless he is a citizen of India"
+  },
+  {
+   "k": "qualification",
+   "who": "Everyone",
+   "what": "have completed thirty-five years of age to be appointed Governor",
+   "num": [
+    35,
+    "years of age"
+   ],
+   "q": "has completed the age of thirty-five years"
+  }
+ ],
+ "doubts": []
+}

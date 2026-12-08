@@ -1,0 +1,18 @@
+{
+ "art": "243ZN",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Co-operative society",
+   "what": "provide that the annual general body meeting is convened within six months of the financial year's close",
+   "when": "within six months of the close of the financial year",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "The Legislature of a State may, by law, make provisions that the annual general body meeting of every co-operative society shall be convened within a period of six months of close of the financial year to transact the business as may be provided in such law"
+  }
+ ],
+ "doubts": []
+}

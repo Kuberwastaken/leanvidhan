@@ -1,0 +1,13 @@
+{
+ "art": "243ZR",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Other",
+   "to": "Co-operative society",
+   "what": "apply this Part to multi-State societies, reading State Legislature, State Act and State Government as Parliament, Central Act and Central Government",
+   "q": "The provisions of this Part shall apply to the multi-State co-operative societies subject to the modification that any reference to \"Legislature of a State\", \"State Act\" or \"State Government\" shall be construed as a reference to \"Parliament\", \"Central Act\" or \"the Central Government\" respectively"
+  }
+ ],
+ "doubts": []
+}

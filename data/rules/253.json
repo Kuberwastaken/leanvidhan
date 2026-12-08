@@ -1,0 +1,15 @@
+{
+ "art": "253",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "make any law for India to implement a treaty, agreement, convention or international decision",
+   "if": [
+    "the law implements a treaty or international decision"
+   ],
+   "q": "Parliament has power to make any law for the whole or any part of the territory of India for implementing any treaty, agreement or convention with any other country or countries or any decision made at any international conference, association or other body"
+  }
+ ],
+ "doubts": []
+}

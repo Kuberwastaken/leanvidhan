@@ -1,0 +1,303 @@
+{
+ "art": "366",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "give listed expressions the meanings assigned unless the context requires otherwise",
+   "q": "In this Constitution, unless the context otherwise requires, the following expressions have the meanings hereby respectively assigned to them, that is to say-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "agricultural income as defined in income-tax enactments",
+   "q": "\"agricultural income\" means agricultural income as defined for the purposes of the enactments relating to Indian income-tax"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Anglo-Indian as person of European male-line descent domiciled and born in India",
+   "q": "\"an Anglo-Indian\" means a person whose father or any of whose other male progenitors in the male line is or was of European descent but who is domiciled within the territory of India and is or was born within such territory of parents habitually resident therein and not established there for temporary purposes only"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "article as an article of this Constitution",
+   "q": "\"article\" means an article of this Constitution"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "borrow as including raising money by annuities, and loan accordingly",
+   "q": "\"borrow\" includes the raising of money by the grant of annuities, and \"loan\" shall be construed accordingly"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "clause as a clause of the article where the expression occurs",
+   "q": "\"clause\" means a clause of the article in which the expression occurs"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "corporation tax as income tax on companies meeting three conditions",
+   "q": "\"corporation tax\" means any tax on income, so far as that tax is payable by companies and is a tax in the case of which the following conditions are fulfilled:-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "corporation tax: not chargeable on agricultural income",
+   "q": "that it is not chargeable in respect of agricultural income"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "corporation tax: no deduction of tax paid from dividends to individuals",
+   "q": "that no deduction in respect of the tax paid by companies is, by any enactments which may apply to the tax, authorised to be made from dividends payable by the companies to individuals"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "corporation tax: no provision to credit tax against individuals' income-tax",
+   "q": "that no provision exists for taking the tax so paid into account in computing for the purposes of Indian income-tax the total income of individuals receiving such dividends, or in computing the Indian income-tax payable by, or refundable to, such individuals"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "determine the corresponding Province, Indian State or State in cases of doubt",
+   "if": [
+    "there is doubt"
+   ],
+   "q": "\"corresponding Province\", \"corresponding Indian State\" or \"corresponding State\" means in cases of doubt such Province, Indian State or State as may be determined by the President to be the corresponding Province, the corresponding Indian State or the corresponding State, as the case may be, for the particular purpose in question"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "debt as including liability to repay capital by annuities and under guarantees",
+   "q": "\"debt\" includes any liability in respect of any obligation to repay capital sums by way of annuities and any liability under any guarantee, and \"debt charges\" shall be construed accordingly"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "estate duty as duty on principal value of property passing on death",
+   "q": "\"estate duty\" means a duty to be assessed on or by reference to the principal value, ascertained in accordance with such rules as may be prescribed by or under laws made by Parliament or the Legislature of a State relating to the duty, of all property passing upon death or deemed, under the provisions of the said laws, so to pass"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "existing law as pre-Constitution law, Ordinance, order, bye-law, rule or regulation",
+   "q": "\"existing law\" means any law, Ordinance, order, bye-law, rule or regulation passed or made before the commencement of this Constitution by any Legislature, authority or person having power to make such a law, Ordinance, order, bye-law, rule or regulation;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Federal Court as constituted under the Government of India Act, 1935",
+   "q": "\"Federal Court\" means the Federal Court constituted under the Government of India Act, 1935"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "goods as including all materials, commodities and articles",
+   "q": "\"goods\" includes all materials, commodities, and articles"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "goods and services tax as any tax on supply of goods or services except on alcoholic liquor",
+   "q": "\"goods and services tax\" means any tax on supply of goods, or services or both except taxes on the supply of the alcoholic liquor for human consumption"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "guarantee as including pre-Constitution obligations to cover profit shortfalls",
+   "q": "\"guarantee\" includes any obligation undertaken before the commencement of this Constitution to make payments in the event of the profits of an undertaking falling short of a specified amount"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "High Court as a court deemed a High Court for a State",
+   "q": "\"High Court\" means any Court which is deemed for the purposes of this Constitution to be a High Court for any State and includes-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "High Court as including courts constituted under this Constitution",
+   "q": "any Court in the territory of India constituted or reconstituted under this Constitution as a High Court; and"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "High Court as including any court Parliament declares a High Court by law",
+   "q": "any other Court in the territory of India which may be declared by Parliament by law to be a High Court for all or any of the purposes of this Constitution;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Indian State as territory the Dominion Government recognised as a State",
+   "q": "\"Indian State\" means any territory which the Government of the Dominion of India recognised as such a State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Part as a Part of this Constitution",
+   "q": "\"Part\" means a Part of this Constitution"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "pension as any pension payable to or for a person, including retired pay, gratuity and provident fund returns",
+   "q": "\"pension\" means a pension, whether contributory or not, of any kind whatsoever payable to or in respect of any person, and includes retired pay so payable; a gratuity so payable and any sum or sums so payable by way of the return, with or without interest thereon or any other addition thereto, of subscriptions to a provident fund"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Proclamation of Emergency as a Proclamation under article 352(1)",
+   "q": "\"Proclamation of Emergency\" means a Proclamation issued under clause (1) of article 352"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "public notification as notification in the Gazette of India or State Official Gazette",
+   "q": "\"public notification\" means a notification in the Gazette of India, or, as the case may be, the Official Gazette of a State"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "railway as excluding tramways within a municipal area and certain single-State lines",
+   "q": "\"railway\" does not include-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "railway excludes a tramway wholly within a municipal area",
+   "q": "a tramway wholly within a municipal area; or"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "railway excludes a single-State line declared by Parliament not to be a railway",
+   "q": "any other line of communication wholly situate in one State and declared by Parliament by law not to be a railway"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Ruler as person recognised as Ruler or successor before the Twenty-sixth Amendment",
+   "q": "\"Ruler\" means the Prince, Chief or other person who, at any time before the commencement of the Constitution (Twenty-sixth Amendment) Act, 1971, was recognised by the President as the Ruler of an Indian State or any person who, at any time before such commencement, was recognised by the President as the successor of such Ruler"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Schedule as a Schedule to this Constitution",
+   "q": "\"Schedule\" means a Schedule to this Constitution"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Scheduled Castes as castes deemed so under article 341",
+   "q": "\"Scheduled Castes\" means such castes, races or tribes or parts of or groups within such castes, races or tribes as are deemed under article 341 to be Scheduled Castes for the purposes of this Constitution"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Scheduled Tribes as tribes deemed so under article 342",
+   "q": "\"Scheduled Tribes\" means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed under article 342 to be Scheduled Tribes for the purposes of this Constitution"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "securities as including stock",
+   "q": "\"securities\" includes stock"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Services as anything other than goods",
+   "q": "\"Services\" means anything other than goods"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "State in articles 246A, 268, 269, 269A and 279A as including a Union territory with Legislature",
+   "q": "\"State\" with reference to articles 246A, 268, 269, 269A and article 279A includes a Union territory with Legislature"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "socially and educationally backward classes as classes deemed so under article 342A",
+   "q": "\"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of the Central Government or the State or Union territory, as the case may be"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sub-clause as a sub-clause of the clause where the expression occurs",
+   "q": "\"sub-clause\" means a sub-clause of the clause in which the expression occurs"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "taxation as including any tax or impost, general, local or special",
+   "q": "\"taxation\" includes the imposition of any tax or impost, whether general or local or special, and \"tax\" shall be construed accordingly"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "tax on income as including excess profits tax",
+   "q": "\"tax on income\" includes a tax in the nature of an excess profits tax"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "tax on sale or purchase of goods as including listed transfers",
+   "q": "\"tax on the sale or purchase of goods\" includes-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sale tax includes tax on transfer of property in goods otherwise than by contract",
+   "q": "a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sale tax includes tax on goods transferred in a works contract",
+   "q": "a tax on the transfer of property in goods (whether as goods or in some other form) involved in the execution of a works contract;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sale tax includes tax on delivery of goods on hire-purchase or instalments",
+   "q": "a tax on the delivery of goods on hire-purchase or any system of payment by instalments;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sale tax includes tax on transfer of the right to use goods",
+   "q": "a tax on the transfer of the right to use any goods for any purpose (whether or not for a specified period) for cash, deferred payment or other valuable consideration;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sale tax includes tax on supply of goods by an association to its member",
+   "q": "a tax on the supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "sale tax includes tax on supply of food or drink as part of a service",
+   "q": "a tax on the supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (whether or not intoxicating), where such supply or service, is for cash, deferred payment or other valuable consideration"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "treat such transfer, delivery or supply of goods as a sale by the supplier and purchase by the recipient",
+   "q": "and such transfer, delivery or supply of any goods shall be deemed to be a sale of those goods by the person making the transfer, delivery or supply and a purchase of those goods by the person to whom such transfer, delivery or supply is made"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Union territory as any specified in the First Schedule and any other territory of India",
+   "q": "\"Union territory\" means any Union territory specified in the First Schedule and includes any other territory comprised within the territory of India but not specified in that Schedule"
+  }
+ ],
+ "doubts": []
+}

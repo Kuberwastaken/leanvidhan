@@ -1,0 +1,67 @@
+{
+ "art": "269",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "what": "levy and collect taxes on inter-State sale, purchase and consignment of goods",
+   "unless": [
+    "article 269A provides otherwise"
+   ],
+   "q": "Taxes on the sale or purchase of goods and taxes on the consignment of goods except as provided in article 269A shall be levied and collected by the Government of India"
+  },
+  {
+   "k": "duty",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "assign such taxes to the States, deemed so assigned on or after 1 April 1996",
+   "when": "on or after 1 April 1996",
+   "num": [
+    1996,
+    "year, 1 April"
+   ],
+   "q": "but shall be assigned and shall be deemed to have been assigned to the States on or after the 1st day of April, 1996 in the manner provided in clause (2)"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "the Explanation fixes the meaning of two expressions used in this clause",
+   "q": "Explanation.-For the purposes of this clause"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"taxes on the sale or purchase of goods\" means inter-State sales taxes, other than on newspapers",
+   "q": "the expression \"taxes on the sale or purchase of goods\" shall mean taxes on sale or purchase of goods other than newspapers, where such sale or purchase takes place in the course of inter-State trade or commerce"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"taxes on the consignment of goods\" means taxes on inter-State consignments, to oneself or another",
+   "q": "the expression \"taxes on the consignment of goods\" shall mean taxes on the consignment of goods (whether the consignment is to the person making it or to any other person), where such consignment takes place in the course of inter-State trade or commerce"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "net proceeds, except those of Union territories, do not form part of the Consolidated Fund of India but go to the States",
+   "unless": [
+    "the proceeds are attributable to Union territories"
+   ],
+   "q": "The net proceeds in any financial year of any such tax, except in so far as those proceeds represent proceeds attributable to Union territories, shall not form part of the Consolidated Fund of India, but shall be assigned to the States within which that tax is leviable in that year"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "distribute the proceeds among States by principles Parliament formulates by law",
+   "q": "and shall be distributed among those States in accordance with such principles of distribution as may be formulated by Parliament by law"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "formulate by law principles for deciding when a sale or consignment is inter-State",
+   "q": "Parliament may by law formulate principles for determining when a sale or purchase of, or consignment of goods takes place in the course of inter- State trade or commerce"
+  }
+ ],
+ "doubts": []
+}

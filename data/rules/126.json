@@ -1,0 +1,16 @@
+{
+ "art": "126",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Judges",
+   "what": "appoint another Judge to perform the Chief Justice's duties",
+   "if": [
+    "office of Chief Justice vacant, or he is unable by absence or otherwise to perform his duties"
+   ],
+   "q": "the duties of the office shall be performed by such one of the other Judges of the Court as the President may appoint for the purpose"
+  }
+ ],
+ "doubts": []
+}

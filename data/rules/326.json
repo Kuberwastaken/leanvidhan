@@ -1,0 +1,31 @@
+{
+ "art": "326",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Lok Sabha",
+   "what": "elections to the House of the People and State Assemblies are on adult suffrage",
+   "q": "The elections to the House of the People and to the Legislative Assembly of every State shall be on the basis of adult suffrage"
+  },
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "be registered as a voter if a citizen aged at least eighteen",
+   "unless": [
+    "disqualified under the Constitution or a law on non-residence, unsoundness of mind, crime or corrupt or illegal practice"
+   ],
+   "num": [
+    18,
+    "years of age"
+   ],
+   "q": "every person who is a citizen of India and who is not less than eighteen years of age on such date as may be fixed in that behalf by or under any law made by the appropriate Legislature"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "what": "disqualify a voter only on grounds of non-residence, unsoundness of mind, crime or corrupt or illegal practice",
+   "q": "is not otherwise disqualified under this Constitution or any law made by the appropriate Legislature on the ground of non-residence, unsoundness of mind, crime or corrupt or illegal practice, shall be entitled to be registered as a voter at any such election"
+  }
+ ],
+ "doubts": []
+}

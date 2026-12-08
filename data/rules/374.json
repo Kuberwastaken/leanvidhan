@@ -1,0 +1,58 @@
+{
+ "art": "374",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Judges",
+   "what": "make Federal Court Judges Judges of the Supreme Court on commencement, unless they elected otherwise",
+   "unless": [
+    "they have elected otherwise"
+   ],
+   "q": "The Judges of the Federal Court holding office immediately before the commencement of this Constitution shall, unless they have elected otherwise, become on such commencement the Judges of the Supreme Court"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "to": "Supreme Court",
+   "what": "receive the salaries, allowances, leave and pension rights under article 125",
+   "q": "shall thereupon be entitled to such salaries and allowances and to such rights in respect of leave of absence and pension as are provided for under article 125 in respect of the Judges of the Supreme Court."
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "take over all suits, appeals and proceedings pending in the Federal Court",
+   "q": "All suits, appeals and proceedings, civil or criminal, pending in the Federal Court at the commencement of this Constitution shall stand removed to the Supreme Court, and the Supreme Court shall have jurisdiction to hear and determine the same"
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "give Federal Court judgments and orders the same force as if made by the Supreme Court",
+   "q": "the judgments and orders of the Federal Court delivered or made before the commencement of this Constitution shall have the same force and effect as if they had been delivered or made by the Supreme Court"
+  },
+  {
+   "k": "saving",
+   "who": "All courts",
+   "what": "not invalidate His Majesty in Council's authorised jurisdiction over appeals and petitions",
+   "q": "Nothing in this Constitution shall operate to invalidate the exercise of jurisdiction by His Majesty in Council to dispose of appeals and petitions from, or in respect of, any judgment, decree or order of any court within the territory of India in so far as the exercise of such jurisdiction is authorised by law"
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "treat orders of His Majesty in Council made after commencement as Supreme Court orders or decrees",
+   "q": "any order of His Majesty in Council made on any such appeal or petition after the commencement of this Constitution shall for all purposes have effect as if it were an order or decree made by the Supreme Court in the exercise of the jurisdiction conferred on such Court by this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "Supreme Court",
+   "what": "end the Privy Council authority's jurisdiction in Part B States and transfer pending appeals to the Supreme Court",
+   "q": "the jurisdiction of the authority functioning as the Privy Council in a State specified in Part B of the First Schedule to entertain and dispose of appeals and petitions from or in respect of any judgment, decree or order of any court within that State shall cease, and all appeals and other proceedings pending before the said authority at such commencement shall be transferred to, and disposed of by, the Supreme Court"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "make further provision by law to give effect to the article",
+   "q": "Further provision may be made by Parliament by law to give effect to the provisions of this article"
+  }
+ ],
+ "doubts": []
+}

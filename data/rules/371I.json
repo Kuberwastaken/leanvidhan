@@ -1,0 +1,22 @@
+{
+ "art": "371I",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "Goa Assembly has not less than thirty members",
+   "num": [
+    30,
+    "members"
+   ],
+   "q": "the Legislative Assembly of the State of Goa shall consist of not less than thirty members"
+  },
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "Goa provision applies notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution, the Legislative Assembly"
+  }
+ ],
+ "doubts": []
+}

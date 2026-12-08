@@ -1,0 +1,93 @@
+{
+ "art": "112",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "cause the annual financial statement of estimated receipts and expenditure to be laid before both Houses each year",
+   "when": "every financial year",
+   "q": "The President shall in respect of every financial year cause to be laid before both the Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year"
+  },
+  {
+   "k": "definition",
+   "what": "the statement is called the annual financial statement",
+   "q": "in this Part referred to as the annual financial statement"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "show estimates of expenditure under separate heads",
+   "q": "The estimates of expenditure embodied in the annual financial statement shall show separately"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "show separately the sums for expenditure charged on the Consolidated Fund",
+   "q": "the sums required to meet expenditure described by this Constitution as expenditure charged upon the Consolidated Fund of India"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "show separately the sums for other expenditure from the Consolidated Fund",
+   "q": "the sums required to meet other expenditure proposed to be made from the Consolidated Fund of India"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "distinguish expenditure on revenue account from other expenditure",
+   "q": "shall distinguish expenditure on revenue account from other expenditure"
+  },
+  {
+   "k": "definition",
+   "what": "the listed items are expenditure charged on the Consolidated Fund",
+   "q": "The following expenditure shall be expenditure charged on the Consolidated Fund of India"
+  },
+  {
+   "k": "effect",
+   "what": "President's emoluments, allowances and office expenditure are charged",
+   "q": "the emoluments and allowances of the President and other expenditure relating to his office"
+  },
+  {
+   "k": "effect",
+   "what": "salaries and allowances of the Chairman, Deputy Chairman, Speaker and Deputy Speaker are charged",
+   "q": "the salaries and allowances of the Chairman and the Deputy Chairman of the Council of States and the Speaker and the Deputy Speaker of the House of the People"
+  },
+  {
+   "k": "effect",
+   "what": "debt charges of the Government of India are charged",
+   "q": "debt charges for which the Government of India is liable including interest, sinking fund charges and redemption charges, and other expenditure relating to the raising of loans and the service and redemption of debt"
+  },
+  {
+   "k": "effect",
+   "what": "salaries, allowances and pensions of Supreme Court Judges are charged",
+   "q": "the salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court"
+  },
+  {
+   "k": "effect",
+   "what": "pensions of Federal Court Judges are charged",
+   "q": "the pensions payable to or in respect of Judges of the Federal Court"
+  },
+  {
+   "k": "effect",
+   "what": "pensions of High Court Judges are charged",
+   "q": "the pensions payable to or in respect of Judges of any High Court which exercises jurisdiction in relation to any area included in the territory of India or which at any time before the commencement of this Constitution exercised jurisdiction in relation to any area included in a Governor's Province of the Dominion of India"
+  },
+  {
+   "k": "effect",
+   "what": "salary, allowances and pension of the Comptroller and Auditor-General are charged",
+   "q": "the salary, allowances and pension payable to or in respect of the Comptroller and Auditor-General of India"
+  },
+  {
+   "k": "effect",
+   "what": "sums to satisfy any judgment, decree or award of a court or arbitral tribunal are charged",
+   "q": "any sums required to satisfy any judgment, decree or award of any court or arbitral tribunal"
+  },
+  {
+   "k": "effect",
+   "what": "other expenditure declared charged by the Constitution or by Parliament by law",
+   "q": "any other expenditure declared by this Constitution or by Parliament by law to be so charged"
+  }
+ ],
+ "doubts": []
+}

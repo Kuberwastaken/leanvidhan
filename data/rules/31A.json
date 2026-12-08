@@ -1,0 +1,105 @@
+{
+ "art": "31A",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Parliament",
+   "what": "laws on the listed subjects are not void for inconsistency with articles 14 or 19, despite article 13",
+   "q": "Notwithstanding anything contained in article 13, no law providing for-"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "law acquiring an estate or rights in it, or extinguishing or modifying such rights",
+   "q": "the acquisition by the State of any estate or of any rights therein or the extinguishment or modification of any such rights; or"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "law taking over management of property for a limited period",
+   "q": "the taking over of the management of any property by the State for a limited period either in the public interest or in order to secure the proper management of the property; or"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "law amalgamating two or more corporations",
+   "q": "the amalgamation of two or more corporations either in the public interest or in order to secure the proper management of any of the corporations; or"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "law extinguishing or modifying rights of managing agents, directors, or voting rights of shareholders",
+   "q": "the extinguishment or modification of any rights of managing agents, secretaries and treasurers, managing directors, directors or managers of corporations, or of any voting rights of shareholders thereof; or"
+  },
+  {
+   "k": "override",
+   "who": "The State",
+   "what": "law extinguishing or modifying rights under mineral search or winning agreements, leases or licences",
+   "q": "the extinguishment or modification of any rights accruing by virtue of any agreement, lease or licence for the purpose of searching for, or winning, any mineral or mineral oil, or the premature termination or cancellation of any such agreement, lease or licence,"
+  },
+  {
+   "k": "effect",
+   "who": "Parliament",
+   "what": "such a law shall not be deemed void for inconsistency with rights under articles 14 or 19",
+   "q": "shall be deemed to be void on the ground that it is inconsistent with, or takes away or abridges any of the rights conferred by article 14 or article 19:"
+  },
+  {
+   "k": "limit",
+   "who": "State Legislature",
+   "what": "a State law gets this protection only if reserved for and assented to by the President",
+   "unless": [
+    "reserved for the President and assented to by him"
+   ],
+   "q": "where such law is a law made by the Legislature of a State, the provisions of this article shall not apply thereto unless such law, having been reserved for the consideration of the President, has received his assent:"
+  },
+  {
+   "k": "limit",
+   "who": "The State",
+   "what": "may not acquire personally cultivated land within the ceiling limit, or buildings on it, without market-value compensation",
+   "if": [
+    "an estate law covers land held under personal cultivation"
+   ],
+   "unless": [
+    "compensation is at not less than market value"
+   ],
+   "q": "it shall not be lawful for the State to acquire any portion of such land as is within the ceiling limit applicable to him under any law for the time being in force or any building or structure standing thereon or appurtenant thereto, unless the law relating to the acquisition of such land, building or structure, provides for payment of compensation at a rate which shall not be less than the market value thereof."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "definitions in clause (2) apply in article 31A",
+   "q": "In this article,-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"estate\" has its meaning in local land tenure law and also includes the items listed",
+   "q": "the expression \"estate\" shall, in relation to any local area, have the same meaning as that expression or its local equivalent has in the existing law relating to land tenures in force in that area and shall also include-"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"estate\" includes any jagir, inam or muafi or similar grant, and janmam right in Tamil Nadu and Kerala",
+   "q": "any jagir, inam or muafi or other similar grant and in the States of Tamil Nadu and Kerala, any janmam right;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"estate\" includes land held under ryotwari settlement",
+   "q": "any land held under ryotwari settlement;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"estate\" includes agricultural land and land ancillary to agriculture",
+   "q": "any land held or let for purposes of agriculture or for purposes ancillary thereto, including waste land, forest land, land for pasture or sites of buildings and other structures occupied by cultivators of land, agricultural labourers and village artisans;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"rights\" in relation to an estate includes rights of proprietors, tenure-holders and intermediaries and rights in land revenue",
+   "q": "the expression \"rights\", in relation to an estate, shall include any rights vesting in a proprietor, sub-proprietor, under-proprietor, tenure- holder, raiyat, under-raiyat or other intermediary and any rights or privileges in respect of land revenue."
+  }
+ ],
+ "doubts": []
+}

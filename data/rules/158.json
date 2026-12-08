@@ -1,0 +1,59 @@
+{
+ "art": "158",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Governor",
+   "what": "be a member of either House of Parliament or of a State Legislature House",
+   "q": "The Governor shall not be a member of either House of Parliament or of a House of the Legislature of any State specified in the First Schedule"
+  },
+  {
+   "k": "effect",
+   "who": "Governor",
+   "what": "a member of Parliament or a State Legislature appointed Governor is deemed to vacate his seat on entering office",
+   "q": "if a member of either House of Parliament or of a House of the Legislature of any such State be appointed Governor, he shall be deemed to have vacated his seat in that House on the date on which he enters upon his office as Governor"
+  },
+  {
+   "k": "ban",
+   "who": "Governor",
+   "what": "hold any other office of profit",
+   "q": "The Governor shall not hold any other office of profit"
+  },
+  {
+   "k": "right",
+   "who": "Governor",
+   "what": "use official residences without paying rent",
+   "q": "The Governor shall be entitled without payment of rent to the use of his official residences"
+  },
+  {
+   "k": "right",
+   "who": "Governor",
+   "what": "receive emoluments, allowances and privileges determined by Parliament by law",
+   "q": "shall be also entitled to such emoluments, allowances and privileges as may be determined by Parliament by law"
+  },
+  {
+   "k": "saving",
+   "who": "Governor",
+   "what": "Second Schedule emoluments, allowances and privileges apply until Parliament provides",
+   "when": "until Parliament makes provision",
+   "q": "until provision in that behalf is so made, such emoluments, allowances and privileges as are specified in the Second Schedule"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "allocate among the States by order the emoluments of a Governor holding two or more States",
+   "if": [
+    "the same person is Governor of two or more States"
+   ],
+   "q": "Where the same person is appointed as Governor of two or more States, the emoluments and allowances payable to the Governor shall be allocated among the States in such proportion as the President may by order determine"
+  },
+  {
+   "k": "ban",
+   "who": "Parliament",
+   "to": "Governor",
+   "what": "diminish the Governor's emoluments and allowances during his term",
+   "q": "The emoluments and allowances of the Governor shall not be diminished during his term of office"
+  }
+ ],
+ "doubts": []
+}

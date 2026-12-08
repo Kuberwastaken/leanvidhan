@@ -1,0 +1,81 @@
+{
+ "art": "243U",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Municipality",
+   "what": "continue five years from its first meeting, unless dissolved sooner",
+   "unless": [
+    "sooner dissolved under law"
+   ],
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "Every Municipality, unless sooner dissolved under any law for the time being in force, shall continue for five years from the date appointed for its first meeting and no longer"
+  },
+  {
+   "k": "right",
+   "who": "Municipality",
+   "what": "a reasonable opportunity of being heard before dissolution",
+   "q": "a Municipality shall be given a reasonable opportunity of being heard before its dissolution"
+  },
+  {
+   "k": "immunity",
+   "who": "Municipality",
+   "what": "no law amendment dissolves a functioning Municipality before its term ends",
+   "q": "No amendment of any law for the time being in force shall have the effect of causing dissolution of a Municipality at any level, which is functioning immediately before such amendment, till the expiration of its duration specified in clause (1)"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "complete a Municipality election before its term expires",
+   "q": "An election to constitute a Municipality shall be completed"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "complete the election before its term expires",
+   "when": "before expiry of term",
+   "q": "before the expiry of its duration specified in clause (1)"
+  },
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "complete the election within six months of dissolution",
+   "when": "within six months of dissolution",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "before the expiration of a period of six months from the date of its dissolution"
+  },
+  {
+   "k": "saving",
+   "who": "State Government",
+   "what": "no election needed where under six months of the term remain",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "where the remainder of the period for which the dissolved Municipality would have continued is less than six months, it shall not be necessary to hold any election under this clause for constituting the Municipality for such period"
+  },
+  {
+   "k": "limit",
+   "who": "Municipality",
+   "what": "a Municipality formed after dissolution lasts only for the remainder of the dissolved term",
+   "q": "A Municipality constituted upon the dissolution of a Municipality before the expiration of its duration shall continue only for the remainder of the period for which the dissolved Municipality would have continued under clause (1) had it not been so dissolved"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "misaligned",
+   "q": "Provided that a Municipality shall be given a reasonable opportunity of being heard before its dissolution",
+   "other": {
+    "art": "243E",
+    "q": "Every Panchayat, unless sooner dissolved under any law for the time being in force, shall continue for five years from the date appointed for its first meeting and no longer"
+   },
+   "why": "Article 243U(1) gives a Municipality a hearing before dissolution, while the otherwise identical article 243E(1) has no such proviso for a Panchayat."
+  }
+ ]
+}

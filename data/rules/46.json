@@ -1,0 +1,20 @@
+{
+ "art": "46",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Scheduled Castes and Tribes",
+   "what": "promote with special care the educational and economic interests of weaker sections, especially Scheduled Castes and Tribes",
+   "q": "The State shall promote with special care the educational and economic interests of the weaker sections of the people, and, in particular, of the Scheduled Castes and the Scheduled Tribes"
+  },
+  {
+   "k": "goal",
+   "who": "The State",
+   "to": "Scheduled Castes and Tribes",
+   "what": "protect them from social injustice and all forms of exploitation",
+   "q": "and shall protect them from social injustice and all forms of exploitation."
+  }
+ ],
+ "doubts": []
+}

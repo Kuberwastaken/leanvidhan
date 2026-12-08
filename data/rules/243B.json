@@ -1,0 +1,22 @@
+{
+ "art": "243B",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Government",
+   "what": "constitute Panchayats at village, intermediate and district levels in every State",
+   "q": "There shall be constituted in every State, Panchayats at the village, intermediate and district levels in accordance with the provisions of this Part"
+  },
+  {
+   "k": "limit",
+   "who": "State Government",
+   "what": "may skip intermediate Panchayats in a State of up to twenty lakh population",
+   "num": [
+    2000000,
+    "population"
+   ],
+   "q": "Panchayats at the intermediate level may not be constituted in a State having a population not exceeding twenty lakhs"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,77 @@
+{
+ "art": "280",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Finance Commission",
+   "what": "constitute a Finance Commission by order within two years of commencement and every fifth year, or earlier",
+   "when": "within two years of commencement, then at the end of every fifth year or earlier as necessary",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "The President shall, within two years from the commencement of this Constitution and thereafter at the expiration of every fifth year or at such earlier time as the President considers necessary, by order constitute a Finance Commission"
+  },
+  {
+   "k": "creation",
+   "who": "Finance Commission",
+   "what": "a Chairman and four other members appointed by the President",
+   "num": [
+    4,
+    "other members"
+   ],
+   "q": "which shall consist of a Chairman and four other members to be appointed by the President"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "determine by law the qualifications and manner of selection of members",
+   "q": "Parliament may by law determine the qualifications which shall be requisite for appointment as members of the Commission and the manner in which they shall be selected"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "to": "President",
+   "what": "make recommendations to the President on the matters below",
+   "q": "It shall be the duty of the Commission to make recommendations to the President as to"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "what": "recommend how shared taxes are divided between Union and States and among the States",
+   "q": "the distribution between the Union and the States of the net proceeds of taxes which are to be, or may be, divided between them under this Chapter and the allocation between the States of the respective shares of such proceeds"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "what": "recommend principles governing grants-in-aid to States from the Consolidated Fund of India",
+   "q": "the principles which should govern the grants-in-aid of the revenues of the States out of the Consolidated Fund of India"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "what": "recommend measures to augment a State's Consolidated Fund to supplement Panchayat resources",
+   "q": "the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats in the State on the basis of the recommendations made by the Finance Commission of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "what": "recommend measures to augment a State's Consolidated Fund to supplement Municipality resources",
+   "q": "the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Municipalities in the State on the basis of the recommendations made by the Finance Commission of the State"
+  },
+  {
+   "k": "duty",
+   "who": "Finance Commission",
+   "what": "recommend on any other matter the President refers in the interests of sound finance",
+   "q": "any other matter referred to the Commission by the President in the interests of sound finance"
+  },
+  {
+   "k": "procedure",
+   "who": "Finance Commission",
+   "what": "determine its own procedure and have such powers as Parliament confers by law",
+   "q": "The Commission shall determine their procedure and shall have such powers in the performance of their functions as Parliament may by law confer on them"
+  }
+ ],
+ "doubts": []
+}

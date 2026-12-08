@@ -1,0 +1,62 @@
+{
+ "art": "80",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Rajya Sabha",
+   "what": "the Council of States consists of nominated members and representatives",
+   "q": "The Council of States shall consist of-"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "nominate twelve members",
+   "num": [
+    12,
+    "nominated members"
+   ],
+   "q": "twelve members to be nominated by the President in accordance with the provisions of clause (3); and"
+  },
+  {
+   "k": "limit",
+   "who": "Rajya Sabha",
+   "what": "not more than two hundred and thirty-eight representatives of the States and Union territories",
+   "num": [
+    238,
+    "representatives"
+   ],
+   "q": "not more than two hundred and thirty-eight representatives of the States and of the Union territories."
+  },
+  {
+   "k": "procedure",
+   "who": "Rajya Sabha",
+   "what": "seats for States and Union territories are allocated as in the Fourth Schedule",
+   "q": "The allocation of seats in the Council of States to be filled by representatives of the States and of the Union territories shall be in accordance with the provisions in that behalf contained in the Fourth Schedule."
+  },
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "nominate persons with special knowledge or practical experience in listed matters",
+   "q": "The members to be nominated by the President under sub-clause (a) of clause (1) shall consist of persons having special knowledge or practical experience in respect of such matters as the following, namely:-"
+  },
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "nominees' fields are literature, science, art and social service",
+   "q": "Literature, science, art and social service."
+  },
+  {
+   "k": "procedure",
+   "who": "Legislative Assembly",
+   "what": "representatives of each State are elected by elected Assembly members by proportional representation with single transferable vote",
+   "q": "The representatives of each State in the Council of States shall be elected by the elected members of the Legislative Assembly of the State in accordance with the system of proportional representation by means of the single transferable vote."
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "prescribe by law how Union territories' representatives are chosen",
+   "q": "The representatives of the Union territories in the Council of States shall be chosen in such manner as Parliament may by law prescribe."
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,53 @@
+{
+ "art": "288",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "State Legislature",
+   "what": "impose a tax on water or electricity of inter-State river authorities, in laws in force at commencement, unless the President provides",
+   "unless": [
+    "the President by order otherwise provides"
+   ],
+   "q": "no law of a State in force immediately before the commencement of this Constitution shall impose, or authorise the imposition of, a tax in respect of any water or electricity stored, generated, consumed, distributed or sold by any authority established by any existing law or any law made by Parliament for regulating or developing any inter-State river or river-valley"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "by order allow such taxes by a law in force at commencement",
+   "q": "Save in so far as the President may by order otherwise provide"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"law of a State in force\" includes pre-commencement State laws not repealed, even if not in operation",
+   "q": "The expression \"law of a State in force\" in this clause shall include a law of a State passed or made before the commencement of this Constitution and not previously repealed, notwithstanding that it or parts of it may not be then in operation either at all or in particular areas"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "what": "impose any such tax by law",
+   "q": "The Legislature of a State may by law impose, or authorise the imposition of, any such tax as is mentioned in clause (1)"
+  },
+  {
+   "k": "effect",
+   "who": "State Legislature",
+   "to": "President",
+   "what": "the tax law has no effect unless reserved for and assented to by the President",
+   "unless": [
+    "the President has assented after reservation"
+   ],
+   "q": "no such law shall have any effect unless it has, after having been reserved for the consideration of the President, received his assent"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "President",
+   "what": "where rates are fixed by rules or orders, the law must require the President's previous consent",
+   "if": [
+    "the law leaves rates to rules or orders made by an authority"
+   ],
+   "q": "if any such law provides for the fixation of the rates and other incidents of such tax by means of rules or orders to be made under the law by any authority, the law shall provide for the previous consent of the President being obtained to the making of any such rule or order"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,19 @@
+{
+ "art": "262",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "what": "provide by law for adjudication of disputes over waters of inter-State rivers",
+   "q": "Parliament may by law provide for the adjudication of any dispute or complaint with respect to the use, distribution or control of the waters of, or in, any inter-State river or river valley"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "All courts",
+   "what": "bar the Supreme Court and other courts from jurisdiction over such disputes",
+   "q": "Parliament may by law provide that neither the Supreme Court nor any other court shall exercise jurisdiction in respect of any such dispute or complaint as is referred to in clause (1)"
+  }
+ ],
+ "doubts": []
+}

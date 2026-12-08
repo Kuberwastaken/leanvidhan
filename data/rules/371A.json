@@ -1,0 +1,322 @@
+{
+ "art": "371A",
+ "rules": [
+  {
+   "k": "override",
+   "who": "Other",
+   "what": "special provisions for Nagaland apply notwithstanding anything in the Constitution",
+   "q": "Notwithstanding anything in this Constitution,-"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on Naga religious or social practices applies to Nagaland unless the Assembly resolves",
+   "unless": [
+    "Legislative Assembly of Nagaland resolves so"
+   ],
+   "q": "no Act of Parliament in respect of-"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on Naga religious or social practices applies to Nagaland",
+   "unless": [
+    "Legislative Assembly of Nagaland resolves so"
+   ],
+   "q": "religious or social practices of the Nagas"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on Naga customary law and procedure applies to Nagaland",
+   "unless": [
+    "Legislative Assembly of Nagaland resolves so"
+   ],
+   "q": "Naga customary law and procedure"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on civil and criminal justice by Naga customary law applies to Nagaland",
+   "unless": [
+    "Legislative Assembly of Nagaland resolves so"
+   ],
+   "q": "administration of civil and criminal justice involving decisions according to Naga customary law"
+  },
+  {
+   "k": "limit",
+   "who": "Parliament",
+   "to": "Legislative Assembly",
+   "what": "no Act on ownership and transfer of land and resources applies to Nagaland",
+   "unless": [
+    "Legislative Assembly of Nagaland resolves so"
+   ],
+   "q": "ownership and transfer of land and its resources, shall apply to the State of Nagaland unless the Legislative Assembly of Nagaland by a resolution so decides"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "bear special responsibility for law and order in Nagaland while disturbances continue",
+   "if": [
+    "in his opinion internal disturbances in the Naga Hills-Tuensang Area continue"
+   ],
+   "when": "for so long as the disturbances continue",
+   "q": "the Governor of Nagaland shall have special responsibility with respect to law and order in the State of Nagaland for so long as in his opinion internal disturbances occurring in the Naga Hills-Tuensang Area immediately before the formation of that State continue therein or in any part thereof"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "State Ministers",
+   "what": "exercise individual judgment after consulting the Council of Ministers on law and order",
+   "q": "in the discharge of his functions in relation thereto the Governor shall, after consulting the Council of Ministers, exercise his individual judgment as to the action to be taken"
+  },
+  {
+   "k": "immunity",
+   "who": "Governor",
+   "to": "All courts",
+   "what": "his discretion on whether a matter needs individual judgment is final and cannot be questioned",
+   "q": "if any question arises whether any matter is or is not a matter as respects which the Governor is under this sub-clause required to act in the exercise of his individual judgment, the decision of the Governor in his discretion shall be final, and the validity of anything done by the Governor shall not be called in question on the ground that he ought or ought not to have acted in the exercise of his individual judgment"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Governor",
+   "what": "end the Governor's special responsibility for law and order by order once no longer necessary",
+   "if": [
+    "President is satisfied it is no longer necessary"
+   ],
+   "q": "if the President on receipt of a report from the Governor or otherwise is satisfied that it is no longer necessary for the Governor to have special responsibility with respect to law and order in the State of Nagaland, he may by order direct that the Governor shall cease to have such responsibility with effect from such date as may be specified in the order"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Legislative Assembly",
+   "what": "ensure Union money for a service is included in that service's demand for a grant",
+   "q": "in making his recommendation with respect to any demand for a grant, the Governor of Nagaland shall ensure that any money provided by the Government of India out of the Consolidated Fund of India for any specific service or purpose is included in the demand for a grant relating to that service or purpose and not in any other demand"
+  },
+  {
+   "k": "creation",
+   "who": "Governor",
+   "what": "establish a regional council for Tuensang district of thirty-five members from a date he notifies",
+   "num": [
+    35,
+    "members"
+   ],
+   "q": "as from such date as the Governor of Nagaland may by public notification in this behalf specify, there shall be established a regional council for the Tuensang district consisting of thirty-five members"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules in his discretion for the regional council",
+   "q": "the Governor shall in his discretion make rules providing for-"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules on composition of the regional council and choice of members",
+   "q": "the composition of the regional council and the manner in which the members of the regional council shall be chosen:"
+  },
+  {
+   "k": "qualification",
+   "who": "Other",
+   "what": "Deputy Commissioner of Tuensang is ex officio Chairman; Vice-Chairman elected by members",
+   "q": "the Deputy Commissioner of the Tuensang district shall be the Chairman ex officio of the regional council and the Vice- Chairman of the regional council shall be elected by the members thereof from amongst themselves"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules on qualifications for membership of the regional council",
+   "q": "the qualifications for being chosen as, and for being, members of the regional council"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules on term, salaries and allowances of members",
+   "q": "the term of office of, and the salaries and allowances, if any, to be paid to members of, the regional council"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules on procedure and conduct of business of the regional council",
+   "q": "the procedure and conduct of business of the regional council"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules on appointment and service conditions of officers and staff",
+   "q": "the appointment of officers and staff of the regional council and their conditions of services"
+  },
+  {
+   "k": "procedure",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "make rules on any other matter needed for the council's constitution and functioning",
+   "q": "any other matter in respect of which it is necessary to make rules for the constitution and proper functioning of the regional council"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "administer Tuensang district for ten years or a longer period he notifies on the council's recommendation",
+   "when": "ten years from formation of Nagaland, or longer on regional council recommendation",
+   "num": [
+    10,
+    "years"
+   ],
+   "q": "for a period of ten years from the date of the formation of the State of Nagaland or for such further period as the Governor may, on the recommendation of the regional council, by public notification specify in this behalf"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "carry on the administration of Tuensang district",
+   "when": "during the period",
+   "q": "the administration of the Tuensang district shall be carried on by the Governor"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "what": "allocate State-wide Union money equitably between Tuensang and the rest in his discretion",
+   "when": "during the period",
+   "q": "where any money is provided by the Government of India to the Government of Nagaland to meet the requirements of the State of Nagaland as a whole, the Governor shall in his discretion arrange for an equitable allocation of that money between the Tuensang district and the rest of the State"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "to": "Governor",
+   "what": "no Nagaland Act applies to Tuensang unless the Governor so directs on council recommendation",
+   "unless": [
+    "Governor directs on recommendation of the regional council"
+   ],
+   "q": "no Act of the Legislature of Nagaland shall apply to Tuensang district unless the Governor, on the recommendation of the regional council, by public notification so directs"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "to": "Autonomous council",
+   "what": "apply a Nagaland Act to Tuensang with exceptions or modifications on council recommendation",
+   "q": "the Governor in giving such direction with respect to any such Act may direct that the Act shall in its application to the Tuensang district or any part thereof have effect subject to such exceptions or modifications as the Governor may specify on the recommendation of the regional council"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "give such directions retrospective effect",
+   "q": "any direction given under this sub-clause may be given so as to have retrospective effect"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "make regulations for the peace, progress and good government of Tuensang",
+   "when": "during the period",
+   "q": "the Governor may make regulations for the peace, progress and good government of the Tuensang district"
+  },
+  {
+   "k": "power",
+   "who": "Governor",
+   "what": "repeal or amend any Act of Parliament or other law applicable to Tuensang by regulation, retrospectively if necessary",
+   "q": "any regulations so made may repeal or amend with retrospective effect, if necessary, any Act of Parliament or any other law which is for the time being applicable to that district"
+  },
+  {
+   "k": "duty",
+   "who": "Governor",
+   "to": "Chief Minister",
+   "what": "appoint a Tuensang member of the Assembly as Minister for Tuensang affairs on the Chief Minister's advice",
+   "q": "one of the members representing the Tuensang district in the Legislative Assembly of Nagaland shall be appointed Minister for Tuensang affairs by the Governor on the advice of the Chief Minister"
+  },
+  {
+   "k": "duty",
+   "who": "Chief Minister",
+   "to": "Governor",
+   "what": "advise on the Minister for Tuensang affairs per the majority of Tuensang members",
+   "q": "the Chief Minister in tendering his advice shall act on the recommendation of the majority of the members as aforesaid"
+  },
+  {
+   "k": "right",
+   "who": "State Ministers",
+   "to": "Governor",
+   "what": "Minister for Tuensang affairs deals with Tuensang matters and has direct access to the Governor",
+   "q": "the Minister for Tuensang affairs shall deal with, and have direct access to the Governor on, all matters relating to the Tuensang district"
+  },
+  {
+   "k": "duty",
+   "who": "State Ministers",
+   "to": "Chief Minister",
+   "what": "Minister for Tuensang affairs keeps the Chief Minister informed",
+   "q": "but he shall keep the Chief Minister informed about the same"
+  },
+  {
+   "k": "override",
+   "who": "Governor",
+   "what": "decide all Tuensang matters finally in his discretion",
+   "q": "notwithstanding anything in the foregoing provisions of this clause, the final decision on all matters relating to the Tuensang district shall be made by the Governor in his discretion"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "count Nagaland Assembly members elected by the regional council as elected members in articles 54, 55 and 80(4)",
+   "q": "in articles 54 and 55 and clause (4) of article 80, references to the elected members of the Legislative Assembly of a State or to each such member shall include references to the members or member of the Legislative Assembly of Nagaland elected by the regional council established under this article"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "article 170 applies to Nagaland with the word forty-six for sixty",
+   "q": "in article 170-"
+  },
+  {
+   "k": "limit",
+   "who": "Legislative Assembly",
+   "what": "fix Nagaland Assembly at forty-six members by substituting forty-six for sixty",
+   "num": [
+    46,
+    "members"
+   ],
+   "q": "clause (1) shall, in relation to the Legislative Assembly of Nagaland, have effect as if for the word \"sixty\", the word \"forty- six\" had been substituted"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "treat election by regional council members as direct election in the same clause",
+   "q": "in the said clause, the reference to direct election from territorial constituencies in the State shall include election by the members of the regional council established under this article"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "read territorial constituencies in clauses (2) and (3) as those in Kohima and Mokokchung districts",
+   "q": "in clauses (2) and (3), references to territorial constituencies shall mean references to territorial constituencies in the Kohima and Mokokchung districts"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "remove difficulties in giving effect to this article by order, including adapting other articles",
+   "if": [
+    "a difficulty arises in giving effect to the provisions"
+   ],
+   "q": "the President may by order do anything (including any adaptation or modification of any other article) which appears to him to be necessary for the purpose of removing that difficulty"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "make no difficulty-removing order after three years from the formation of Nagaland",
+   "num": [
+    3,
+    "years"
+   ],
+   "q": "no such order shall be made after the expiration of three years from the date of the formation of the State of Nagaland"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "Kohima, Mokokchung and Tuensang districts have the meanings in the State of Nagaland Act, 1962",
+   "q": "Explanation.-In this article, the Kohima, Mokokchung and Tuensang districts shall have the same meanings as in the State of Nagaland Act, 1962"
+  }
+ ],
+ "doubts": []
+}

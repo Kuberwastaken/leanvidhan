@@ -1,0 +1,15 @@
+{
+ "art": "395",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "repeal the Independence Act 1947 and Government of India Act 1935 with amendments",
+   "unless": [
+    "the Abolition of Privy Council Jurisdiction Act, 1949"
+   ],
+   "q": "The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed"
+  }
+ ],
+ "doubts": []
+}

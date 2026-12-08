@@ -1,0 +1,25 @@
+{
+ "art": "279",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "\"net proceeds\" means the proceeds of a tax or duty reduced by the cost of collection",
+   "q": "\"net proceeds\" means in relation to any tax or duty the proceeds thereof reduced by the cost of collection"
+  },
+  {
+   "k": "duty",
+   "who": "Comptroller and Auditor-General",
+   "what": "ascertain and certify the net proceeds of any tax or duty in or attributable to any area, final",
+   "q": "the net proceeds of any tax or duty, or of any part of any tax or duty, in or attributable to any area shall be ascertained and certified by the Comptroller and Auditor-General of India, whose certificate shall be final"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "State Government",
+   "what": "by law or President by order provide for calculation, payment timing, adjustments between years and incidental matters",
+   "q": "a law made by Parliament or an order of the President may, in any case where under this Part the proceeds of any duty or tax are, or may be, assigned to any State, provide for the manner in which the proceeds are to be calculated, for the time from or at which and the manner in which any payments are to be made, for the making of adjustments between one financial year and another, and for any other incidental or ancillary matters"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,37 @@
+{
+ "art": "367",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "apply the General Clauses Act, 1897 to interpret the Constitution, subject to article 372 adaptations",
+   "unless": [
+    "the context otherwise requires"
+   ],
+   "q": "the General Clauses Act, 1897, shall, subject to any adaptations and modifications that may be made therein under article 372, apply for the interpretation of this Constitution as it applies for the interpretation of an Act of the Legislature of the Dominion of India"
+  },
+  {
+   "k": "effect",
+   "who": "Other",
+   "what": "read references to Acts or laws of Parliament or a State Legislature as including Ordinances",
+   "q": "Any reference in this Constitution to Acts or laws of, or made by, Parliament, or to Acts or laws of, or made by, the Legislature of a State , shall be construed as including a reference to an Ordinance made by the President or, to an Ordinance made by a Governor , as the case may be"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "foreign State as any State other than India",
+   "q": "\"foreign State\" means any State other than India"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "declare by order that a State is not a foreign State for specified purposes",
+   "if": [
+    "subject to any law made by Parliament"
+   ],
+   "q": "subject to the provisions of any law made by Parliament, the President may by order declare any State not to be a foreign State for such purposes as may be specified in the order"
+  }
+ ],
+ "doubts": []
+}

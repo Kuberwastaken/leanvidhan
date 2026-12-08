@@ -1,0 +1,52 @@
+{
+ "art": "241",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "High Court",
+   "what": "constitute a High Court for a Union territory",
+   "q": "Parliament may by law constitute a High Court for a Union territory"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "High Court",
+   "what": "declare any court in a Union territory a High Court",
+   "q": "declare any court in any such territory to be a High Court for all or any of the purposes of this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "High Court",
+   "what": "apply Chapter V of Part VI to Union territory High Courts as to article 214 courts",
+   "unless": [
+    "modifications or exceptions provided by Parliament by law"
+   ],
+   "q": "The provisions of Chapter V of Part VI shall apply in relation to every High Court referred to in clause (1) as they apply in relation to a High Court referred to in article 214"
+  },
+  {
+   "k": "power",
+   "who": "Parliament",
+   "to": "High Court",
+   "what": "modify or except Chapter V provisions for Union territory High Courts",
+   "q": "subject to such modifications or exceptions as Parliament may by law provide"
+  },
+  {
+   "k": "saving",
+   "who": "High Court",
+   "what": "a High Court exercising jurisdiction before the Seventh Amendment continues its jurisdiction over the Union territory",
+   "unless": [
+    "law of the appropriate Legislature made under constitutional powers"
+   ],
+   "q": "every High Court exercising jurisdiction immediately before the commencement of the Constitution (Seventh Amendment) Act, 1956, in relation to any Union territory shall continue to exercise such jurisdiction in relation to that territory after such commencement"
+  },
+  {
+   "k": "saving",
+   "who": "Parliament",
+   "to": "High Court",
+   "what": "keep power to extend or exclude a State High Court's jurisdiction over a Union territory",
+   "q": "Nothing in this article derogates from the power of Parliament to extend or exclude the jurisdiction of a High Court for a State to, or from, any Union territory or part thereof"
+  }
+ ],
+ "doubts": []
+}

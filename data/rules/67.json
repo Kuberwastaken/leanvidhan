@@ -1,0 +1,51 @@
+{
+ "art": "67",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Vice-President",
+   "what": "hold office for five years from entering office",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "The Vice-President shall hold office for a term of five years from the date on which he enters upon his office:"
+  },
+  {
+   "k": "override",
+   "who": "Vice-President",
+   "what": "the term is subject to resignation, removal and continuation in office",
+   "q": "Provided that-"
+  },
+  {
+   "k": "power",
+   "who": "Vice-President",
+   "what": "resign by writing addressed to the President",
+   "q": "a Vice-President may, by writing under his hand addressed to the President, resign his office;"
+  },
+  {
+   "k": "power",
+   "who": "Rajya Sabha",
+   "to": "Vice-President",
+   "what": "remove the Vice-President by resolution passed by a majority of all then members and agreed to by the Lok Sabha",
+   "q": "a Vice-President may be removed from his office by a resolution of the Council of States passed by a majority of all the then members of the Council and agreed to by the House of the People;"
+  },
+  {
+   "k": "limit",
+   "who": "Rajya Sabha",
+   "what": "no removal resolution may be moved without at least fourteen days' notice",
+   "num": [
+    14,
+    "days notice"
+   ],
+   "q": "but no resolution for the purpose of this clause shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution;"
+  },
+  {
+   "k": "duty",
+   "who": "Vice-President",
+   "what": "continue in office after the term ends until the successor enters office",
+   "q": "a Vice-President shall, notwithstanding the expiration of his term, continue to hold office until his successor enters upon his office."
+  }
+ ],
+ "doubts": []
+}

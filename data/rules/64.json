@@ -1,0 +1,24 @@
+{
+ "art": "64",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Vice-President",
+   "what": "the Vice-President is ex officio Chairman of the Council of States",
+   "q": "The Vice-President shall be ex officio Chairman of the Council of the States"
+  },
+  {
+   "k": "ban",
+   "who": "Vice-President",
+   "what": "hold any other office of profit",
+   "q": "and shall not hold any other office of profit:"
+  },
+  {
+   "k": "ban",
+   "who": "Vice-President",
+   "what": "while acting as President, perform the Chairman's duties or draw the Chairman's salary or allowance",
+   "q": "during any period when the Vice-President acts as President or discharges the functions of the President under article 65, he shall not perform the duties of the office of Chairman of the Council of States and shall not be entitled to any salary or allowance payable to the Chairman of the Council of States under article 97."
+  }
+ ],
+ "doubts": []
+}

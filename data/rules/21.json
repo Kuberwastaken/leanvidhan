@@ -1,0 +1,16 @@
+{
+ "art": "21",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "The State",
+   "to": "Everyone",
+   "what": "deprive any person of life or personal liberty except by procedure established by law",
+   "unless": [
+    "done according to procedure established by law"
+   ],
+   "q": "No person shall be deprived of his life or personal liberty except according to procedure established by law."
+  }
+ ],
+ "doubts": []
+}

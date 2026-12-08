@@ -1,0 +1,33 @@
+{
+ "art": "62",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Election Commission",
+   "what": "complete an election for a vacancy by expiry of term before the term expires",
+   "when": "before the term expires",
+   "q": "An election to fill a vacancy caused by the expiration of the term of office of President shall be completed before the expiration of the term."
+  },
+  {
+   "k": "limit",
+   "who": "Election Commission",
+   "what": "hold an election for a casual vacancy as soon as possible and within six months",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "An election to fill a vacancy in the office of President occurring by reason of his death, resignation or removal, or otherwise shall be held as soon as possible after, and in no case later than six months from, the date of occurrence of the vacancy"
+  },
+  {
+   "k": "right",
+   "who": "President",
+   "what": "the person elected to fill a vacancy holds office for the full five-year term from entering office, subject to article 56",
+   "num": [
+    5,
+    "years"
+   ],
+   "q": "the person elected to fill the vacancy shall, subject to the provisions of article 56, be entitled to hold office for the full term of five years from the date on which he enters upon his office."
+  }
+ ],
+ "doubts": []
+}

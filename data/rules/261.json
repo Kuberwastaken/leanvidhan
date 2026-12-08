@@ -1,0 +1,26 @@
+{
+ "art": "261",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Everyone",
+   "to": "The State",
+   "what": "give full faith and credit to public acts, records and judicial proceedings of the Union and every State",
+   "when": "throughout India",
+   "q": "Full faith and credit shall be given throughout the territory of India to public acts, records and judicial proceedings of the Union and of every State"
+  },
+  {
+   "k": "procedure",
+   "who": "Parliament",
+   "what": "provide by law how such acts are proved and their effect determined",
+   "q": "The manner in which and the conditions under which the acts, records and proceedings referred to in clause (1) shall be proved and the effect thereof determined shall be as provided by law made by Parliament"
+  },
+  {
+   "k": "effect",
+   "who": "All courts",
+   "what": "civil judgments and orders are executable anywhere in India according to law",
+   "q": "Final judgments or orders delivered or passed by civil courts in any part of the territory of India shall be capable of execution anywhere within that territory according to law"
+  }
+ ],
+ "doubts": []
+}

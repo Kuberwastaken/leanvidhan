@@ -1,0 +1,37 @@
+{
+ "art": "228",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "withdraw a pending case that involves a substantial question on interpreting the Constitution",
+   "if": [
+    "the case involves a substantial question of law on interpreting the Constitution, necessary for its disposal"
+   ],
+   "q": "If the High Court is satisfied that a case pending in a court subordinate to it involves a substantial question of law as to the interpretation of this Constitution the determination of which is necessary for the disposal of the case, it shall withdraw the case"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "dispose of the withdrawn case itself",
+   "q": "either dispose of the case itself"
+  },
+  {
+   "k": "power",
+   "who": "High Court",
+   "to": "Subordinate courts",
+   "what": "determine the question and return the case with a copy of its judgment on it",
+   "q": "determine the said question of law and return the case to the court from which the case has been so withdrawn together with a copy of its judgment on such question"
+  },
+  {
+   "k": "duty",
+   "who": "Subordinate courts",
+   "to": "High Court",
+   "what": "dispose of the returned case in conformity with the High Court's judgment",
+   "q": "the said court shall on receipt thereof proceed to dispose of the case in conformity with such judgment"
+  }
+ ],
+ "doubts": []
+}

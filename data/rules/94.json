@@ -1,0 +1,65 @@
+{
+ "art": "94",
+ "rules": [
+  {
+   "k": "effect",
+   "what": "the rules in (a) to (c) govern a member holding office as Speaker or Deputy Speaker",
+   "q": "A member holding office as Speaker or Deputy Speaker of the House of the People"
+  },
+  {
+   "k": "duty",
+   "who": "Speaker",
+   "to": "Lok Sabha",
+   "what": "vacate office on ceasing to be a member of the House (Speaker or Deputy Speaker)",
+   "if": [
+    "he ceases to be a member of the House of the People"
+   ],
+   "q": "(a) shall vacate his office if he ceases to be a member of the House of the People"
+  },
+  {
+   "k": "power",
+   "who": "Speaker",
+   "to": "Lok Sabha",
+   "what": "resign office by writing to the Deputy Speaker",
+   "q": "may at any time, by writing under his hand addressed, if such member is the Speaker, to the Deputy Speaker"
+  },
+  {
+   "k": "power",
+   "who": "Other",
+   "to": "Lok Sabha",
+   "what": "resign office by writing to the Speaker (the Deputy Speaker)",
+   "q": "and if such member is the Deputy Speaker, to the Speaker, resign his office"
+  },
+  {
+   "k": "power",
+   "who": "Lok Sabha",
+   "what": "remove the Speaker or Deputy Speaker by resolution of a majority of all then members",
+   "num": [
+    0.5,
+    "of all the then members (a majority)"
+   ],
+   "q": "may be removed from his office by a resolution of the House of the People passed by a majority of all the then members of the House"
+  },
+  {
+   "k": "limit",
+   "who": "Lok Sabha",
+   "what": "move no removal resolution without fourteen days' notice",
+   "num": [
+    14,
+    "days' notice"
+   ],
+   "q": "no resolution for the purpose of clause (c) shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution"
+  },
+  {
+   "k": "effect",
+   "who": "Speaker",
+   "what": "keep office on dissolution until just before the first meeting of the new House",
+   "if": [
+    "House of the People dissolved"
+   ],
+   "when": "until immediately before the first meeting after dissolution",
+   "q": "Provided further that, whenever the House of the People is dissolved, the Speaker shall not vacate his office until immediately before the first meeting of the House of the People after the dissolution"
+  }
+ ],
+ "doubts": []
+}

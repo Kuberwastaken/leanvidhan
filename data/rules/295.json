@@ -1,0 +1,47 @@
+{
+ "art": "295",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "the vestings below take effect on commencement",
+   "when": "from commencement of the Constitution",
+   "q": "As from the commencement of this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "property of a Part B-corresponding Indian State vests in the Union where held for Union List purposes",
+   "if": [
+    "the property was held for purposes that will be Union List purposes of the Union"
+   ],
+   "when": "from commencement of the Constitution",
+   "q": "all property and assets which immediately before such commencement were vested in any Indian State corresponding to a State specified in Part B of the First Schedule shall vest in the Union, if the purposes for which such property and assets were held immediately before such commencement will thereafter be purposes of the Union relating to any of the matters enumerated in the Union List"
+  },
+  {
+   "k": "effect",
+   "who": "Union Government",
+   "what": "rights, liabilities and obligations of such an Indian State pass to the Government of India where for Union List purposes",
+   "if": [
+    "the purposes will be Union List purposes of the Government of India"
+   ],
+   "when": "from commencement of the Constitution",
+   "q": "all rights, liabilities and obligations of the Government of any Indian State corresponding to a State specified in Part B of the First Schedule, whether arising out of any contract or otherwise, shall be the rights, liabilities and obligations of the Government of India, if the purposes for which such rights were acquired or liabilities or obligations were incurred before such commencement will thereafter be purposes of the Government of India relating to any of the matters enumerated in the Union List"
+  },
+  {
+   "k": "override",
+   "who": "Union Government",
+   "to": "State Government",
+   "what": "these vestings are subject to any agreement with the Government of that State",
+   "q": "subject to any agreement entered into in that behalf by the Government of India with the Government of that State"
+  },
+  {
+   "k": "effect",
+   "who": "State Government",
+   "what": "each Part B State Government succeeds the corresponding Indian State's Government for all other property, rights, liabilities and obligations",
+   "when": "from commencement of the Constitution",
+   "q": "the Government of each State specified in Part B of the First Schedule shall, as from the commencement of this Constitution, be the successor of the Government of the corresponding Indian State as regards all property and assets and all rights, liabilities and obligations, whether arising out of any contract or otherwise, other than those referred to in clause (1)"
+  }
+ ],
+ "doubts": []
+}

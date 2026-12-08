@@ -1,0 +1,19 @@
+{
+ "art": "186",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "State Government",
+   "to": "Speaker",
+   "what": "pay salaries and allowances to the Speaker, Deputy Speaker, Chairman and Deputy Chairman as the Legislature fixes by law",
+   "q": "There shall be paid to the Speaker and the Deputy Speaker of the Legislative Assembly, and to the Chairman and the Deputy Chairman of the Legislative Council, such salaries and allowances as may be respectively fixed by the Legislature of the State by law"
+  },
+  {
+   "k": "saving",
+   "who": "State Legislature",
+   "what": "until the Legislature provides by law, salaries and allowances are those in the Second Schedule",
+   "q": "until provision in that behalf is so made, such salaries and allowances as are specified in the Second Schedule"
+  }
+ ],
+ "doubts": []
+}

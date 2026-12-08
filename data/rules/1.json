@@ -1,0 +1,42 @@
+{
+ "art": "1",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Other",
+   "what": "constitute India, that is Bharat, as a Union of States",
+   "q": "India, that is Bharat, shall be a Union of States."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "the States and their territories are those in the First Schedule",
+   "q": "The States and the territories thereof shall be as specified in the First Schedule."
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "territory of India comprises three classes of territory",
+   "q": "The territory of India shall comprise"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "territory of India includes the territories of the States",
+   "q": "the territories of the States;"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "territory of India includes Union territories in the First Schedule",
+   "q": "the Union territories specified in the First Schedule; and"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "territory of India includes other territories that may be acquired",
+   "q": "such other territories as may be acquired."
+  }
+ ],
+ "doubts": []
+}

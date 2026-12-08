@@ -1,0 +1,106 @@
+{
+ "art": "243C",
+ "rules": [
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "make law on the composition of Panchayats",
+   "q": "the Legislature of a State may, by law, make provisions with respect to the composition of Panchayats"
+  },
+  {
+   "k": "duty",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "keep seat-to-population ratio the same throughout the State so far as practicable",
+   "q": "the ratio between the population of the territorial area of a Panchayat at any level and the number of seats in such Panchayat to be filled by election shall, so far as practicable, be the same throughout the State"
+  },
+  {
+   "k": "duty",
+   "who": "Panchayat",
+   "what": "fill all seats by direct election from territorial constituencies",
+   "q": "All the seats in a Panchayat shall be filled by persons chosen by direct election from territorial constituencies in the Panchayat area"
+  },
+  {
+   "k": "duty",
+   "who": "Panchayat",
+   "what": "divide the area into constituencies with an equal population-to-seat ratio so far as practicable",
+   "q": "each Panchayat area shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it shall, so far as practicable, be the same throughout the Panchayat area"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide by law for representation in Panchayats",
+   "q": "The Legislature of a State may, by law, provide for the representation"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for village Panchayat Chairpersons to sit in intermediate or district Panchayats",
+   "q": "of the Chairpersons of the Panchayats at the village level, in the Panchayats at the intermediate level or, in the case of a State not having Panchayats at the intermediate level, in the Panchayats at the district level"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for intermediate Panchayat Chairpersons to sit in district Panchayats",
+   "q": "of the Chairpersons of the Panchayats at the intermediate level, in the Panchayats at the district level"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for Lok Sabha and Assembly members to sit in Panchayats above village level",
+   "q": "of the members of the House of the People and the members of the Legislative Assembly of the State representing constituencies which comprise wholly or partly a Panchayat area at a level other than the village level, in such Panchayat"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for Rajya Sabha and Council members to sit in Panchayats where registered as electors",
+   "q": "of the members of the Council of States and the members of the Legislative Council of the State, where they are registered as electors within"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for them to sit in the intermediate Panchayat of their area",
+   "q": "a Panchayat area at the intermediate level, in Panchayat at the intermediate level"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide for them to sit in the district Panchayat of their area",
+   "q": "a Panchayat area at the district level, in Panchayat at the district level"
+  },
+  {
+   "k": "right",
+   "who": "Panchayat",
+   "what": "every Chairperson and member votes at Panchayat meetings, however chosen",
+   "q": "The Chairperson of a Panchayat and other members of a Panchayat whether or not chosen by direct election from territorial constituencies in the Panchayat area shall have the right to vote in the meetings of the Panchayats"
+  },
+  {
+   "k": "procedure",
+   "who": "Panchayat",
+   "what": "elect Chairpersons as paragraphs (a) and (b) provide",
+   "q": "The Chairperson of-\n(a) a Panchayat at the village level"
+  },
+  {
+   "k": "power",
+   "who": "State Legislature",
+   "to": "Panchayat",
+   "what": "provide by law how the village Panchayat Chairperson is elected",
+   "q": "a Panchayat at the village level shall be elected in such manner as the Legislature of a State may, by law, provide"
+  },
+  {
+   "k": "procedure",
+   "who": "Panchayat",
+   "what": "elect intermediate and district Chairpersons from among the elected members",
+   "q": "a Panchayat at the intermediate level or district level shall be elected by, and from amongst, the elected members thereof"
+  }
+ ],
+ "doubts": []
+}

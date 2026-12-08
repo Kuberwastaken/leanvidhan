@@ -1,0 +1,32 @@
+{
+ "art": "60",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Chief Justice of India",
+   "what": "make and subscribe an oath or affirmation before entering office, before the Chief Justice of India or the senior-most Judge available",
+   "when": "before entering upon office",
+   "q": "Every President and every person acting as President or discharging the functions of the President shall, before entering upon his office, make and subscribe in the presence of the Chief Justice of India or, in his absence, the senior-most Judge of the Supreme Court available, an oath or affirmation in the following form, that is to say-"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "swear or affirm to faithfully execute the office, preserve, protect and defend the Constitution and the law, and serve the people",
+   "q": "and will to the best of my ability preserve, protect and defend the Constitution and the law and that I will devote myself to the service and well-being of the people of India."
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "the oath begins with the swearing in the name of God to faithfully execute the office",
+   "q": "do swear in the name of God that I will faithfully execute the office"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "the oath may instead be a solemn affirmation of the office of President",
+   "q": "solemnly affirm of President (or discharge the functions of the President) of India"
+  }
+ ],
+ "doubts": []
+}
