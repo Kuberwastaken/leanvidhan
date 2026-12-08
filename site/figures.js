@@ -8,11 +8,6 @@ const $ = i => document.getElementById(i), yr = t => new Date(t).getUTCFullYear(
 
 /* ------------------------------------------------------------------ how it works */
 export function primer(law) {
-  const enc = new TextEncoder(), big = s => enc.encode(s).reduceRight((n, b) => n * 256n + BigInt(b), 0n), group = s => s.replace(/\B(?=(\d{3})+$)/g, ' ');
-  const one = () => { const s = $('p1').value, b = [...enc.encode(s)]; $('p1b').replaceChildren(...[...s].map(c => { const d = el('span'); d.append(el('b', '', c === ' ' ? '␣' : c), el('i', '', [...enc.encode(c)].join(' '))); return d; })); $('p1n').textContent = s ? group(String(big(s))) : '0'; };
-  $('p1').oninput = one;
-  one();
-  $('p1k').textContent = `Article 21, on life and liberty, is a number of ${String(big(law.law['21'])).length} digits. Article 19 has ${num(String(big(law.law['19'])).length)}.`;
   const Q = ['life or personal liberty', 'life and personal liberty'];
   tabs($('p2t'), ['A correct quote', 'A wrong quote'], i => {
     $('p2c').textContent = `cite liberty : a21 at 20260501 says\n  "${Q[i]}"`;
@@ -20,10 +15,10 @@ export function primer(law) {
     r.className = 'res8 ' + (ok ? 'ok' : 'no');
     r.replaceChildren(el('b', '', ok ? 'Accepted' : 'Refused'), ok ? ' The quote is correct, so Lean carries on.' : ' Lean says: ', ok ? '' : el('q', '', `these words are not in the article on that day. It reads: ${law.law['21'].trim()}`));
   });
-  const day = Array(60).fill(false), B = day.map((_, i) => { const b = el('button', '', i + 1); b.onclick = () => { day[i] = !day[i]; draw(); }; $('p3d').append(b); return b; });
-  const draw = () => { let run = 0, best = 0, end = -1; day.forEach((d, i) => { run = d ? run + 1 : 0; if (run > best) best = run; if (run === 30 && end < 0) end = i; }); B.forEach((b, i) => { b.className = day[i] ? (end >= 0 && i <= end && i > end - 30 ? 'in hit' : 'in') : ''; b.setAttribute('aria-pressed', day[i]); }); const r = $('p3r'), n = day.filter(Boolean).length; r.className = 'res8 ' + (end >= 0 ? 'no' : 'ok'); r.replaceChildren(el('b', '', end >= 0 ? 'Yes, removed.' : 'No, still a Minister.'), ` ${n} of 60 days in custody, and at most ${best} in a row.`); };
-  tabs($('p3t'), ['One day out in thirty', 'Thirty in a row', 'Clear'], i => { day.forEach((_, d) => { day[d] = i === 0 ? d % 30 !== 29 : i === 1 ? d >= 12 && d < 42 : false; }); draw(); });
-  $('p4n').replaceChildren(...Array.from({length: 100}, (_, i) => el('i', i % 2 ? 'ok' : 'x', i + 1)));
+  const day = Array(45).fill(false), B = day.map((_, i) => { const b = el('button', '', i + 1); b.onclick = () => { day[i] = !day[i]; draw(); }; $('p3d').append(b); return b; });
+  const draw = () => { let run = 0, best = 0, end = -1; day.forEach((d, i) => { run = d ? run + 1 : 0; if (run > best) best = run; if (run === 30 && end < 0) end = i; }); B.forEach((b, i) => { b.className = day[i] ? (end >= 0 && i <= end && i > end - 30 ? 'in hit' : 'in') : ''; b.setAttribute('aria-pressed', day[i]); }); const r = $('p3r'), n = day.filter(Boolean).length; r.className = 'res8 ' + (end >= 0 ? 'no' : 'ok'); r.replaceChildren(el('b', '', end >= 0 ? 'Yes, removed.' : 'No, still a Minister.'), ` ${n} of 45 days in custody, and at most ${best} in a row.`); };
+  tabs($('p3t'), ['One day out in thirty', 'Thirty in a row', 'Clear'], i => { day.forEach((_, d) => { day[d] = i === 0 ? d % 30 !== 29 : i === 1 ? d >= 8 && d < 38 : false; }); draw(); });
+  $('p4n').replaceChildren(...Array.from({length: 45}, (_, i) => el('i', i % 2 ? 'ok' : 'x', i + 1)));
 }
 
 /* ------------------------------------------------------------------ count any word */

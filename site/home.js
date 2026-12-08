@@ -45,8 +45,9 @@ function at(t) {
   while (k && EV[k][0] > t) k--;
   if ($('ev').textContent !== EV[k][1]) $('ev').textContent = EV[k][1];
 }
-const stop = () => { cancelAnimationFrame(raf); playing = false; $('play').textContent = 'Play 76 years'; };
-function play(time, from = now >= T1 ? T0 : now) { stop(); playing = true; $('play').textContent = 'Pause'; const s = performance.now(), d = time * (T1 - from) / (T1 - T0), f = n => { const k = Math.min(1, (n - s) / d); at(from + (T1 - from) * k); if (k < 1) raf = requestAnimationFrame(f); else stop(); }; raf = requestAnimationFrame(f); }
+const face = t => { const b = $('play'); b.title = t; b.setAttribute('aria-label', t); b.classList.toggle('on', playing); };
+const stop = () => { cancelAnimationFrame(raf); playing = false; face('Play 76 years'); };
+function play(time, from = now >= T1 ? T0 : now) { stop(); playing = true; face('Pause'); const s = performance.now(), d = time * (T1 - from) / (T1 - T0), f = n => { const k = Math.min(1, (n - s) / d); at(from + (T1 - from) * k); if (k < 1) raf = requestAnimationFrame(f); else stop(); }; raf = requestAnimationFrame(f); }
 $('play').onclick = () => { if (playing) stop(); else play(26000); };
 tips($('pic'), () => hero);
 let hw = 0;
@@ -70,7 +71,7 @@ function picture(id, build) {
   }};
   const start = () => { if (p.L) return; p.L = new Loom(c, W); p.L.size(); p.L.to(cloth(W, p.L.w, p.L.h, T1, q => [C.era[q.era]]), 0); };
   new IntersectionObserver((e, io) => { if (!e[0].isIntersecting) return; io.disconnect(); start(); }, {rootMargin: '600px'}).observe(box);
-  new IntersectionObserver((e, io) => { if (!e[0].isIntersecting) return; io.disconnect(); start(); p.on = true; p.go(1400); }, {threshold: .3}).observe(box);
+  new IntersectionObserver((e, io) => { if (!e[0].isIntersecting) return; io.disconnect(); start(); p.on = true; p.go(id === 'refp' || id === 'piles' ? 2400 : 1400); }, {threshold: id === 'refp' || id === 'piles' ? .55 : .3}).observe(box);
   let was = 0;
   new ResizeObserver(() => { const z = box.clientWidth * 1e4 + box.clientHeight; if (was && z !== was) p.go(0); was = z; }).observe(box);
   pics.push(p);
@@ -182,3 +183,9 @@ near.forEach(([a, b, o]) => beside($(a), $(b), o));
 if (touch) $('mac').addEventListener('click', e => { if (e.target.closest('.node')) setTimeout(() => sheet([$('msay').cloneNode(true), $('mlist').cloneNode(true)]), 30); });
 for (const f of each) (async () => f())().catch(e => console.error(e));
 if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+
+/* a pointer rests on each figure until you have used it */
+const ptrs = [...document.querySelectorAll('.ptr')], place = () => ptrs.forEach(p => { const n = p.nextElementSibling, i = p.firstElementChild; i.style.left = p.dataset.x * 100 + '%'; i.style.top = p.dataset.y * n.offsetHeight + 'px'; });
+ptrs.forEach(p => ['pointerenter', 'pointerdown'].forEach(e => p.nextElementSibling.addEventListener(e, () => p.classList.add('gone'), {once: true})));
+place();
+addEventListener('resize', place);
