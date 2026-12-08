@@ -1,0 +1,40 @@
+<section class="w hero">
+  <div class="hh"><h1>Law that compiles</h1>
+  <p class="lede">The Constitution of India as checked code: every article on every day since 1950, every amendment, every cross-reference. And a language in which anyone can write new law and see what it would change.</p></div>
+  <div class="run" id="run">
+    <div class="rb"><label for="pick">Running</label> <select id="pick">{BILLS}</select><button id="again" class="btn">Run again</button></div>
+    <div class="rc"><pre id="src" tabindex="0" aria-label="The bill, clause by clause"></pre>
+    <div class="rr"><div class="big"><b id="fit">0</b><span id="fitof">clauses fit the official text</span></div>
+      <div><p class="rt"><b id="hold">0</b> of {TESTS} tests of the Constitution still hold</p><div id="dots" class="dots lg"></div><ul id="fell"></ul></div>
+      <p id="rat" class="rat"></p></div></div>
+    <p class="k" id="status"></p>
+  </div>
+</section>
+
+<section class="band"><div class="w"><div class="sh"><h2>What it has found</h2><a href="cases/">All cases</a></div>
+  <div class="wall">
+    <a class="case wide" href="cases/the-raise/"><div class="mini tall" data-mini="the-raise"></div><div><h3>Earn ₹100 more, pay ₹104 more</h3><p>Above ₹12 lakh, a relief is meant to see that nobody loses by a raise. A cess is added after it. Proved for every income: there are 13,21,528 at which one more rupee leaves you poorer.</p></div></a>
+    <a class="case" href="cases/half-a-seat/"><div class="mini" data-mini="half-a-seat"></div><h3>Half of one seat</h3><p>An amendment now before the States requires fifty per cent more seats for each. In 19 of 36 places that is not a number.</p></a>
+    <a class="case" href="cases/five-years/"><div class="mini" data-mini="five-years"></div><h3>The House that never gets five years again</h3><p>What the simultaneous elections bill says, as opposed to what it means.</p></a>
+    <a class="case" href="faults/"><div class="mini" data-mini="verb"></div><h3>The official edition has lost a verb</h3><p>In 23 articles the Government's 2026 print differs from the law, and no Act explains why.</p></a>
+  </div></div></section>
+
+<section class="w pad"><div class="sh"><h2>Seventy-six years in one picture</h2><a href="time/">Open it and drag</a></div>
+  <p>Every article in a fixed place, coloured by who wrote the words. This is 1 February 1977, with the 42nd Amendment in red.</p>
+  <a href="time/#359@1977-02-01" class="clothlink" aria-label="Open the time machine"><canvas id="cloth"></canvas></a><div class="legend" id="legend"></div></section>
+
+<section class="band"><div class="w"><h2>How a law becomes checkable</h2>
+  <ol class="how">
+    <li><h3>Words</h3><p>The text is data with a history. {EDITS} edits lead from the Constitution of 1949 to today's official edition, and Lean's kernel has run every one.</p><a href="law/359/">See an article</a></li>
+    <li><h3>Rules</h3><p>Each line is read into rules: who must, may or must not do what. All 2,623 quote the words they rest on, and no line was skipped.</p><a href="cases/who-holds-what/">See who holds what</a></li>
+    <li><h3>Theorems</h3><p>Questions about the law become statements with proofs. A model that misquotes its article does not compile.</p><a href="proofs/">See the proofs</a></li>
+    <li><h3>Tests</h3><p>Properties the Constitution has today become a test suite. Every bill is run against it, like a change to a program.</p><a href="bills/">See the bills</a></li>
+  </ol></div></section>
+
+<section class="w pad two ask"><div><h2>Write some law</h2><p class="lede">Change an article. Add one. Try to abolish elections. The workbench tells you whether your clauses fit, what they leave dangling, which tests fall, and whether you would need the States.</p><a class="btn solid" href="write/">Open the workbench</a></div>
+<pre class="lean"><code>bill MyBill "My first amendment" at 20270101 where
+  clause "2" in a326
+    replace "eighteen years" with "sixteen years"
+
+#lint MyBill
+#test MyBill</code></pre></section>
