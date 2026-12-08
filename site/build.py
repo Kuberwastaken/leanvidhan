@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from fetch import ordinal
 from gen_lean import article as lean_article
 from rules import find, lines
-import library
+import explore, library, places
 
 REPO = "https://github.com/Kuberwastaken/leanvidhan/blob/main/"
 PDF = "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
@@ -31,10 +31,11 @@ def rule_head(r):
     return f'<i class="m m-{r["k"]}">{NAMED[r["k"]]}{"" if who else ":"}</i>' + (f' <b>{E(who)}:</b>' if who else "")
 
 
-NAV = [("law", "The law"), ("time", "Time"), ("ask", "Ask"), ("write", "Write"), ("bills", "Bills"), ("cases", "Cases"), ("faults", "Faults"), ("proofs", "Proofs")]
+NAV = [("explore", "Explore"), ("docs", "Docs")]
 RUN = """<h3>Run it yourself</h3><pre class="lean"><code>git clone https://github.com/Kuberwastaken/leanvidhan &amp;&amp; cd leanvidhan
 lake build            # everything; core Lean, no Mathlib
 bash tools/audit.sh   # no sorry, only the standard axioms</code></pre>"""
+WIDE = {"docs/workbench", "docs/learn", "docs/ask", "docs/faults"}
 BASE = "https://leanvidhan.kuber.studio/"
 OPEN = os.environ.get("LEANVIDHAN_OPEN") == "true"  # is the repository public? If not, nothing links to it
 KIND = {"duty": "must", "ban": "must not", "power": "may"}  # the rest are named, not conjugated
@@ -42,15 +43,23 @@ NAMED = {"right": "Right", "immunity": "Immunity", "definition": "Meaning", "cre
 
 
 def page(path, title, body, desc="", script="", cls="", here=None):
-    depth = len(path.split("/")) if path else 0
-    up = "../" * depth or "./"
-    here = here or path.split("/")[0]
-    nav = "".join(f'<a href="{up}{k}/"{" aria-current=page" if k == here else ""}>{v}</a>' for k, v in NAV)
-    body = re.sub(re.escape(REPO) + r"Leanvidhan/([\w/]+)\.lean(#L\d+)?", lambda m: f"{up}lean/{m[1]}/{m[2] or ''}", body)
-    body = re.sub(re.escape(REPO) + r"docs/([\w-]+)\.md", rf"{up}docs/\1/", body)
-    body = re.sub(re.escape(REPO) + r"(data/(?:history|rules)/)", rf"{up}\1", body)
+    """A page. `path` and the links in `body` may use the short names of places.py."""
+    new = places.move(path)
+    up = "../" * len([x for x in new.split("/") if x]) or "./"
+    body = re.sub(re.escape(REPO) + r"Leanvidhan/([\w/]+)\.lean(#L\d+)?", lambda m: "@@/lean/" + m[1] + "/" + (m[2] or ""), body)
+    body = re.sub(re.escape(REPO) + r"docs/([\w-]+)\.md", r"@@/docs/\1/", body)
+    body = re.sub(re.escape(REPO) + r"(data/(?:history|rules)/)", r"@@/\1", body)
     assert OPEN or REPO not in body, path
-    t = f"{title} · Leanvidhan" if title != "Leanvidhan" else title
+    old = "../" * len([x for x in path.split("/") if x]) or "./"
+    body = places.relink(body.replace("@@/", old), path, new)
+    top = new.split("/")[0]
+    here = "explore" if top in ("explore", "law") else top
+    nav = "".join(f'<a href="{up}{k}/"{" aria-current=true" if k == here else ""}>{v}</a>' for k, v in NAV)
+    if top == "docs":
+        side = "".join(f'<h2>{g}</h2>' + "".join(f'<a href="{up}{p}/"{" aria-current=page" if new == p or (p != "docs" and new.startswith(p + "/")) else ""}>{t}</a>' for p, t in L) for g, L in places.DOCS)
+        body = f'<div class="docs w{" wide" if new in WIDE or new.startswith("docs/lean/") else ""}"><details class="dn" open><summary>Docs</summary><nav aria-label="Docs">{side}</nav></details><div class="dc">{body}</div></div>'
+    t = f"{title} · Leanvidhan" if title != "Leanvidhan" else "Leanvidhan: the Constitution of India in Lean"
+    url = BASE + (new + "/" if new else "")
     out = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -58,28 +67,29 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
 <meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{BASE}{path + "/" if path else ""}">
-<meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path + "/" if path else ""}"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{BASE}card.png">
 <link rel="icon" href="{up}icon.svg">
+<link rel="preload" href="{up}fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css">
 </head>
-<body class="{cls}" data-up="{up}">
+<body class="{cls} p-{top or 'home'}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top w"><a class="brand" href="{up}">Leanvidhan</a><button id="sb" class="sb" aria-label="Search">Search</button><nav aria-label="Sections">{nav}</nav></div>
+<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">संविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="sb">Search</button></div>
 <main id="main">
 {body}
 </main>
-<footer><div class="w foot"><p>Not an official text and not legal advice. The official text is at <a href="https://www.legislative.gov.in">legislative.gov.in</a>. A proof here is about words: it does not say what a court would hold.</p>
-<p><a href="{up}learn/">Learn</a> <a href="{up}sources/">Sources</a> <a href="{up}lean/">The Lean</a>{' <a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}</p></div></footer>
+<footer class="foot"><p>Not an official text and not legal advice. The official text is at <a href="https://www.legislative.gov.in">legislative.gov.in</a>. A proof here is about words. It does not say what a court would hold.</p>
+<p><a href="{up}explore/">Explore</a><a href="{up}docs/">Docs</a><a href="{up}docs/sources/">Sources</a>{'<a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}<span>Apache 2.0</span></p></footer>
 {''.join(f'<script type="module" src="{up}{x}"></script>' for x in script.split() + ["search.js"])}
 </body>
 </html>
 """
-    f = OUT / path / "index.html" if path else OUT / "index.html"
-    f.parent.mkdir(parents=True, exist_ok=True)
-    f.write_text(out, "utf8", newline="\n")
+    d = OUT / new
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(out, "utf8", newline="\n")
 
 
 def badge(g):
@@ -119,6 +129,40 @@ class Site:
     who = lambda s, a: (f'{nth(a)} Amendment{", " + str(s.acts[a]["y"]) if s.acts[a]["y"] else ""}' if isinstance(a, int) else "the 2026 print" if a == "PRINT" else str(a))
     title = lambda s, a: "Preamble" if a == "PREAMBLE" else f"Article {a}"
 
+    def statutes(s, w):
+        """The check-up of the central Acts, for the figures; and every error as a line from the day it began."""
+        C = J("checkup.json")
+        ok = {(f["act"], f["sec"], f["rupees"]): f for f in J("fines_read.json")}
+        ids = list(C["acts"])
+        tot = lambda a: sum(a.get(k, 0) for k in ("dead", "fossil", "oldname", "missing"))
+        fin = []
+        for f in C["fines"]:
+            r = ok.get(tuple(f[:3]))
+            if r and not r["ok"]:
+                continue
+            fin.append([ids.index(f[0]), f[1], f[2]] + ([r["for"]] if r and r.get("for") else []))
+        fin += [[ids.index(f["act"]), f["sec"], f["rupees"], f["for"]] for f in J("fines_read.json") if f.get("add")]
+        s.ck = C
+        s.fin = fin
+        acts = [{"t": C["acts"][i]["t"], "y": C["acts"][i]["y"], "s": C["acts"][i]["s"], "w": C["acts"][i]["w"], "v": C["acts"][i]["v"], "e": tot(C["acts"][i])} for i in ids]
+        w("statutes.json", {"voice": C["voice"], "acts": acts, "fines": fin})
+        S = sorted((a for a in acts if a["w"] > 60), key=lambda a: a["w"])
+        q = [S[i * len(S) // 5:(i + 1) * len(S) // 5] for i in range(5)]
+        s.any = [f"{round(100 * sum(a['e'] > 0 for a in g) / len(g))}%" for g in q]
+        s.per = [f"{1000 * sum(a['e'] for a in g) / sum(a['w'] for a in g):.2f}" for g in q]
+        T = lambda i: C["acts"][i]["t"] if i in C["acts"] else s.central["acts"][i]["t"]
+        st = lambda v: " ".join(x.capitalize() if x not in ("of", "and", "to", "in", "the", "for") else x for x in v.split())
+        F = s.faults["faults"]
+        row = lambda f: {"s": f.get("since") if f.get("since") and not f.get("until") else None, "n": 1, "t": f["head"], "w": f["why"], "u": f"docs/faults/#f{f['id']}"}
+        dead = [{"s": f"{r['by_year']}-06-01", "n": r["sections"], "t": f"{st(r['act'])}, {r['year']}", "w": f"Repealed in {r['by_year']}, and still cited in {r['sections']} section{'s' if r['sections'] > 1 else ''} of {r['acts']} Act{'s' if r['acts'] > 1 else ''}", "u": "docs/cases/the-old-codes/"} for r in s.central["stale"]]
+        fos = [{"s": d, "n": len(v), "t": n[0].upper() + n[1:], "w": f"Gone since {d[:4]} ({why}), but {len(v)} sections of {len({a for a, _ in v})} Acts still speak of it, such as section {v[0][1].upper()} of {T(v[0][0]).replace('The ', 'the ', 1)}", "u": "docs/checkup/"} for n, d, why, v in C["fossil"] if len(v) > 1]
+        old = [{"s": d, "n": len(v), "t": n[0].upper() + n[1:], "w": f"Called {new} since {d[:4]}. {len(v)} sections of {len({a for a, _ in v})} Acts still use the old name", "u": "docs/checkup/"} for n, d, new, v in C["oldname"]]
+        mis = [{"s": None, "n": 1, "t": f"{T(a)}, section {sec.upper()}", "w": why, "u": "docs/checkup/"} for a, sec, c, why, quote in C["missing"]]
+        fam = lambda *k: [row(f) for f in F if f["family"] in k and f["kind"] != "repealed law cited"]
+        G = [("Points at a repealed law", "Acts that cite an Act which no longer exists", "e2", dead), ("Points at nothing", "a section or article that is not there", "e2", [r for r in fam("Reference")] + mis), ("Speaks of the past", "offices, money and States that are gone", "e4", fos), ("Uses an old name", "the State has changed its name since", "e4", old),
+             ("Dead but printed", "struck down, spent or never in force", "e6", fam("Status")), ("Cannot be obeyed", "impossible, or undoes itself", "e5", fam("Logic", "Alignment", "Grammar")), ("Misprinted", "the 2026 edition does not say what the law says", "e1", fam("Print", "Apparatus"))]
+        w("broken.json", [{"k": k, "d": d, "c": c, "n": sum(r["n"] for r in R), "r": sorted(R, key=lambda r: (r["s"] or "9", -r["n"]))} for k, d, c, R in G])
+
     # ------------------------------------------------------------ data for the scripts
     def data(s):
         arts = [{"id": a, "t": v["title"], "p": v["part"], "a": v["adopted"], "n": v["notes"],
@@ -127,6 +171,20 @@ class Site:
         w("data.json", {"acts": {n: a["y"] for n, a in s.acts.items()}, "arts": arts, "refs": {"good": len(s.refs["resolved_today"]), "broken": s.refs["broken"]}})
         w("law.json", {"law": {a: v["today"] for a, v in s.V.items()}, "titles": {a: v["title"] for a, v in s.V.items()}, "tests": s.charter})
         w("faults.json", s.faults)
+        mach, spans = [], {}
+        for a, rs in s.rules.items():
+            t = s.V[a]["today"]
+            spans[a] = {"k": sorted([*find(t, r["q"]), r["k"]] for r in rs), "f": []}
+            mach += [[r["who"], r["to"], r["k"], a, r["what"]] for r in rs if r.get("who") and r.get("to") and "Other" not in (r["who"], r["to"])]
+        for f in s.faults["faults"]:
+            if f["family"] == "Print" and f.get("print") and f["art"] in spans:
+                t, q = s.V[f["art"]]["today"], f["print"].strip("… ")
+                p = t.find(q)
+                p = p if p >= 0 else t.find(q[:40])
+                spans[f["art"]]["f"].append([max(0, p), max(0, p) + min(len(q), 400), f["id"]])
+        w("spans.json", spans)
+        w("machine.json", mach)
+        s.statutes(w)
         ids = [a for a in s.V if a != "PREAMBLE"]
         parts = []
         for i, a in enumerate(ids):
@@ -143,97 +201,8 @@ class Site:
         (OUT / "kernel.lean").write_text("import Lean\n" + re.sub(r"\n{3,}", "\n\n", k), "utf8", newline="\n")
 
     # ------------------------------------------------------------ the law
-    def law(s):
-        groups = defaultdict(list)
-        for a in s.V:
-            if a != "PREAMBLE":
-                groups[s.V[a]["part"]].append(a)
-        nf = Counter(f["art"] for f in s.faults["faults"] if f["art"])
-        out = []
-        for p, ids in groups.items():
-            live = [a for a in ids if s.V[a]["today"]]
-            cells = "".join(f'<a href="{a}/" class="{"off" if not s.V[a]["today"] else ""}{" ft" if nf[a] else ""}" title="{E(s.V[a]["title"])}">{a}</a>' for a in ids)
-            out.append(f'<section class="part" id="part-{p}"><div><h2>Part {p}</h2><p>{E(s.part.get(p, ""))}</p><p class="k">{len(live)} in force, {sum(len(s.rules.get(a, [])) for a in ids)} rules</p></div><div class="cells">{cells}</div></section>')
-        body = f"""<div class="w head"><h1>The whole law, in order</h1><p class="lede">Every provision of the Constitution has its own page: the words today and on any day since 1950, the rules read from them, the Lean that checks them, what refers to what, and the official page each came from.</p>
-<div class="row"><a class="btn" href="PREAMBLE/">Read the Preamble</a><label class="find">Find an article <input id="q" type="search" placeholder="21, or speech, or Governor" autocomplete="off"></label></div><div id="hits" class="hits"></div></div>
-<div class="w"><div id="map" class="fig"></div><p id="mapsay" class="mapsay" aria-live="polite"></p><p class="k">Every article in order, left to right, with the Parts below. Grey numbers in the list are no longer in force. A red mark means a fault is recorded there.</p></div>
-<div class="w">{''.join(out)}</div>"""
-        page("law", "The law", body, "Every article of the Constitution of India, with its history, its rules, its proofs and its sources.", "find.js map.js")
-        ids = list(s.V)
-        mods = {}
-        for f in (ROOT / "Leanvidhan" / "Const").glob("*.lean"):
-            for i, l in enumerate(f.read_text("utf8").split("\n"), 1):
-                m = re.match(r"def (\w+) : Article", l)
-                if m:
-                    mods[m[1]] = (f"Leanvidhan/Const/{f.name}", i, f.stem)
-        for i, a in enumerate(ids):
-            s.one(a, ids[i - 1] if i else None, ids[i + 1] if i + 1 < len(ids) else None, mods)
-
-    def one(s, a, prev, nxt, mods):
-        v, t = s.V[a], s.V[a]["today"]
-        pid = a.lower() if a == "PREAMBLE" else "a" + a
-        rs = []
-        for r in s.rules.get(a, []):
-            p = find(t, r["q"])
-            rs.append((p[0], p[1], r))
-        rs.sort(key=lambda x: x[0])
-        rows = []
-        if t:
-            for x, y in lines(t):
-                mine = [(i, r) for i, (p, q, r) in enumerate(rs) if x <= p < y]
-                txt, cur, marks = "", x, sorted({(rs[i][0], min(rs[i][1], y), i) for i, _ in mine})
-                for p, q, i in marks:
-                    if p < cur:
-                        continue
-                    txt += E(t[cur:p]) + f'<mark data-r="{i}">{E(t[p:q])}</mark>'
-                    cur = q
-                txt += E(t[cur:y])
-                li = ""
-                for i, r in mine:
-                    extra = "".join(f'<span class="c">{w} {E("; ".join(r[k]) if isinstance(r[k], list) else r[k])}</span>' for k, w in (("if", "if"), ("unless", "unless"), ("when", "when")) if r.get(k))
-                    num = f'<span class="c">{r["num"][0]:g} {E(r["num"][1])}</span>' if r.get("num") else ""
-                    li += f'<li data-r="{i}">{rule_head(r)} {E(r["what"])}{" <span class=c>to " + E(r["to"]) + "</span>" if r.get("to") else ""}{extra}{num}</li>'
-                rows.append(f'<div class="ln"><p class="law">{txt}</p><ul class="rl">{li}</ul></div>')
-        hist, seen = "", set()
-        if v["adopted"]:
-            hist += f'<li><a href="../../time/#{a}@1950-01-26">26 January 1950</a><span><i class="e0"></i>As adopted</span></li>'
-        for o in v["ops"]:
-            e = o["e"]
-            k = (str(e["act"]), e["date"])
-            if k in seen:
-                continue
-            seen.add(k)
-            src = ""
-            if isinstance(e["act"], int) and s.acts[e["act"]]["file"] in {f.split("/")[-1] for f in s.url}:
-                m = s.url["acts/" + s.acts[e["act"]]["file"]]
-                src = f' <a class="k" href="{E(m["url"])}">the Act</a>'
-            hist += f'<li><a href="../../time/#{a}@{e["date"]}">{day(e["date"])}</a><span><i class="e{ERA(e["act"])}"></i>{E(s.who(e["act"]))}{", s. " + E(e["sec"]) if e.get("sec") and e["act"] != "COURT" else ""}{src}</span></li>'
-        hist = hist or "<li><span></span><span>Enacted, but never brought into force</span></li>"
-        fl = "".join(f'<li><a href="../../faults/#f{f["id"]}">{E(f["head"])}</a> {badge(f["grade"])}</li>' for f in s.faults["faults"] if f["art"] == a or f.get("other") == a)
-        ln = lambda r, k: f'<a href="../{r[k]}/" title="{E(s.V[r[k]]["title"])}">{r[k]}</a>'
-        outs = ", ".join(dict.fromkeys(ln(r, "to") for r in s.out_refs[a]))
-        ins = ", ".join(dict.fromkeys(ln(r, "from") for r in s.in_refs[a]))
-        th = [x for x in s.thm if a in x["a"] and x["g"] not in ("Findings", "Refs")]
-        thl = "".join(f'<li><a href="{REPO}{x["f"]}#L{x["l"]}"><code>{E(x["n"])}</code></a> {E(x["d"])}</li>' for x in th[:14])
-        f, l, mod = mods[pid]
-        src = lean_article(v)
-        short = re.sub(r'law!"((?:[^"\\]|\\.){90})(?:[^"\\]|\\.)+"', r'law!"\1…"', src)
-        pg = s.T[a]["pages"]
-        body = f"""<div class="w head art"><p class="crumb"><a href="../">The law</a> / <a href="../#part-{v['part']}">Part {v['part']}, {E(s.part.get(v['part'], ''))}</a></p>
-<h1>{E(s.title(a))}</h1><p class="lede">{E(v['title'] if a != 'PREAMBLE' else 'What the Constitution is for')}</p>
-<div class="row">{f'<a class="btn" href="../{prev}/">{E(s.title(prev))}</a>' if prev else ''}{f'<a class="btn" href="../{nxt}/">{E(s.title(nxt))}</a>' if nxt else ''}<a class="btn" href="../../time/#{a}">See it change</a>{f'<a class="btn" href="../../write/#amend-{a}">Amend it</a>' if t else ''}</div></div>
-<div class="w cols"><div>
-{'<div class="two-h"><h2>The words</h2><h2>The rules in them</h2></div>' + ''.join(rows) if rows else '<h2>The words</h2><p class="gone">Not in force today. ' + ('Its last words: </p><p class="law">' + E(next((x for x in reversed([v['adopted']] + v['snaps']) if x), '')) + '</p>' if (v['adopted'] or v['ops']) else 'It was enacted but never brought into force.</p>')}
-<h2>The Lean</h2><p>The kernel runs the edits from the 1949 text and checks that they end at today's. <a href="{REPO}{f}#L{l}">Whole file</a>.</p><pre class="lean"><code>{E(short)}
-
-theorem {mod[0].lower() + mod[1:]}_ok : {mod[0].lower() + mod[1:]}.all Article.ok = true := by decide +kernel</code></pre>
-</div><aside><h3>History</h3><ul class="hist">{hist}</ul>
-{f'<h3>Faults</h3><ul class="plain">{fl}</ul>' if fl else ''}
-{f'<h3>Refers to</h3><p>{outs}</p>' if outs else ''}{f'<h3>Referred to by</h3><p>{ins}</p>' if ins else ''}
-{f'<h3>Theorems about it</h3><ul class="plain">{thl}</ul>' if thl else ''}
-{'<h3>Notes</h3>' + ''.join(f'<p class="k">{E(n)}</p>' for n in v['notes']) if v['notes'] else ''}
-<h3>Source</h3><p class="k"><a href="{PDF}#page={pg[0]}">Constitution of India, 1 May 2026, PDF page{'s' if pg[0] != pg[1] else ''} {pg[0]}{'–' + str(pg[1]) if pg[0] != pg[1] else ''}</a>. {'The 1949 text is collated from four early witnesses.' if v['adopted'] else ''} <a href="{REPO}data/history/{a}.json">History file</a>{f', <a href="{REPO}data/rules/{a}.json">rules file</a>' if t else ''}.</p></aside></div>"""
-        page(f"law/{a}", f"{s.title(a)}{': ' + v['title'] if a != 'PREAMBLE' else ''}", body, f"{s.title(a)} of the Constitution of India, {v['title']}: its words, rules, history since 1950, proofs and sources.", "article.js", here="law")
+    REPO = REPO
+    rule_head = staticmethod(rule_head)
 
     # ------------------------------------------------------------ bills
     STATUS = {
@@ -248,20 +217,8 @@ theorem {mod[0].lower() + mod[1:]}_ok : {mod[0].lower() + mod[1:]}.all Article.o
         return f'<a href="../../law/{a}/">{E(a)}</a>' if a in s.V else f'{E(a)}, new'
 
     def bills(s):
-        cards = ""
         for b in sorted(s.agree["bills"], reverse=True):
-            r, (st, long, links, what, cases) = s.agree["bills"][b], s.STATUS[b]
-            fell = set(r["fell"])
-            dots = "".join(f'<i class="{"x" if t["n"] in fell else ""}" title="{E(t["d"])}"></i>' for t in s.charter)
-            cards += f'<a class="bill" href="{b[1:]}/"><h2>{b[1:]}{nth(int(b[1:]))[-2:]}</h2><p class="lede">{E(what)}</p><p class="st">{E(st)}</p><div class="dots">{dots}</div><p class="k">{len(r["steps"])} clauses fit. {r["tests"] - len(fell)} of {r["tests"]} tests still hold.</p></a>'
-            s.bill(b, r, st, long, links, what, cases)
-        body = f"""<div class="w head"><h1>Bills, run like code</h1><p class="lede">Each clause is applied to the official text. If its words are not there, the bill does not compile. Then every test in the charter is asked of the Constitution the bill would leave behind.</p>
-<div class="row"><a class="btn solid" href="../write/">Write your own</a></div></div><div class="w bills">{cards}</div>
-<div class="band"><div class="w two"><div><h2>What a test is</h2><p>One line of Lean: a property the Constitution has today, asked of its words, answered by the kernel. There are {len(s.charter)} so far. A bill that makes one fall is not wrong. Changing a number of seats is the point of a bill about seats. What matters is the test nobody expected to fall.</p></div>
-<div><pre class="lean"><code>/-- Articles 20 and 21 cannot be suspended even in an Emergency. -/
-test life_survives_emergency :
-  a359.speaks now law!"(except articles 20 and 21)"</code></pre><p><a href="{REPO}Leanvidhan/Charter.lean">All {len(s.charter)} tests</a></p></div></div></div>"""
-        page("bills", "Bills", body, "Four live constitutional amendment bills applied to the official text, linted and tested.")
+            s.bill(b, s.agree["bills"][b], *s.STATUS[b])
 
     def bill(s, b, r, st, long, links, what, cases):
         fell = set(r["fell"])
@@ -273,7 +230,7 @@ test life_survives_emergency :
             tests += f'<p class="t {"x" if t["n"] in fell else "ok"}">{E(t["d"])}<code>{t["n"]}</code></p>'
         lint = "".join(f'<li><b>{E(f["kind"])}</b> {E(f["text"])}</li>' for f in r["findings"]) or "<li>Nothing: no reference left dangling, no phrase left behind, and none of these articles is on the proviso to article 368(2).</li>"
         cs = "".join(f'<a class="btn solid" href="../../cases/{c}/">{s.CASES[c][0]}</a>' for c in cases)
-        body = f"""<div class="w head"><p class="crumb"><a href="../">Bills</a></p><h1>The {nth(int(b[1:]))} Amendment Bill</h1><p class="lede">{E(what)}</p><p><b>{E(st)}.</b> {E(long)} {' '.join(f'<a href="{E(u)}">{E(t)}</a>.' for t, u in links)}</p><div class="row">{cs}<a class="btn" href="../../write/#{b}">Open it in the workbench</a></div></div>
+        body = f"""<div class="w head ah"><p class="crumb"><a href="../">Explore</a> A bill, not yet law</p><h1>The {nth(int(b[1:]))} Amendment Bill</h1><p class="lede">{E(what)}</p><p><b>{E(st)}.</b> {E(long)} {' '.join(f'<a href="{E(u)}">{E(t)}</a>.' for t, u in links)}</p><div class="row">{cs}<a class="btn" href="../../write/#{b}">Open it in the workbench</a></div></div>
 <div class="w stats"><div><b>{len(r['steps'])}</b>clauses, all of which fit the official text</div><div><b>{len(r['findings'])}</b>finding{'s' if len(r['findings']) != 1 else ''} from the linter</div><div><b>{len(fell)}</b>of {r['tests']} tests would no longer hold</div></div>
 <div class="w"><h2>What it changes that has a test</h2><div class="tests">{tests}</div><h2>What the linter says</h2><ul class="plain">{lint}</ul>
 <h2>Clause by clause</h2><div class="scroll"><table><thead><tr><th>Clause</th><th>Article</th><th>Takes out</th><th>Puts in</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -335,8 +292,8 @@ test life_survives_emergency :
     }
 
     def cases(s):
-        cards = "".join(f'<a class="case" href="{k}/"><div class="mini" data-mini="{k}"></div><h2>{E(t)}</h2><p>{E(d)}</p></a>' for k, (t, d) in s.CASES.items())
-        page("cases", "Cases", f'<div class="w head"><h1>Cases</h1><p class="lede">Questions that can be settled, settled. Each starts from quoted law, says what it assumes, and ends in theorems you can check.</p></div><div class="w cases">{cards}</div>',
+        cards = "".join(f'<a class="case" href="{k}/"><div class="mini" data-mini="{k}"></div><div><h2>{E(t)}</h2><p>{E(d)}</p></div></a>' for k, (t, d) in s.CASES.items())
+        page("cases", "Cases", f'<div class="w head"><h1>Case studies</h1><p class="lede">Questions that can be settled, settled. Each starts from quoted law, says what it assumes, and ends in theorems you can check.</p></div><div class="w cases">{cards}</div>',
              "Case studies in formal law: tax, elections, custody, amendment and more.", "mini.js")
         frag = SITE / "cases"
         pts = {}
@@ -422,11 +379,48 @@ test life_survives_emergency :
         page("sources", "Sources", body, "Every source document, with its publisher's address and fingerprint.")
 
     # ------------------------------------------------------------ fixed pages
+    def docs(s):
+        rows = [("See the whole Constitution and how it changed", "the home page", ""), ("Find an amendment, by year", "Explore, by year", "explore/"), ("Read an article as it stood on some day", "Explore, by article", "law/"), ("Find when some words came or went", "Ask", "ask/"), ("Write an amendment and test it", "the workbench", "write/"), ("Learn to do that", "six steps", "learn/"), ("Write one in Lean, with theorems", "the language", "docs/writing-bills/"), ("See what follows from a law", "case studies", "cases/"), ("Find a mistake in the law", "every error", "faults/"), ("Decide whether to believe any of this", "how it is checked", "proofs/")]
+        words = [("Formalise", "To write something so exactly that a machine can check it."), ("Lean", "A programming language whose compiler checks proofs. If a proof has a gap, the file does not compile."), ("Kernel", "The small part of Lean that has the last word. Everything else could be wrong and it would still catch a bad proof."), ("Theorem", "A statement with a proof the kernel has accepted. Here it is usually about words: what an article said on a day, or what follows from a clause."), ("Replay", "Start from the text of 1949, make every edit in order, and compare the end with the official text of today."), ("Rule", "One line of law read as who must, may or must not do what. A rule is a reading. Only its quotation is checked."), ("Test", "A fact about the Constitution today that a bill might undo. A bill that makes one fall is not wrong, but you would want to know."), ("Fault", "A place where the law, or its official print, does not work as written. Each says how it is known.")]
+        page("docs", "Docs", f"""<div class="head"><h1>Find your way</h1><p class="lede">This is the Constitution of India, and some law around it, written so that a machine can check it. You can read it, question it, and change it to see what would happen.</p></div>
+<table class="way"><thead><tr><th>If you want to</th><th>Go to</th></tr></thead><tbody>{''.join(f'<tr><td>{a}</td><td><a href="{("../" + u) if not u.startswith("docs/") else u[5:]}">{b}</a></td></tr>' for a, b, u in rows)}</tbody></table>
+<h2>Reading an article's page</h2><p>The bar under the title runs from 1950 to 2026. Each colour is a version. Press one to read it, and then choose how: <b>its rules</b>, <b>who wrote it</b>, <b>what changed</b>, or <b>Lean</b>. The arrow keys step through the versions. <a href="../law/19/">Try article 19</a>.</p>
+<h2>The colours</h2><p class="keys">{''.join(f'<span><i class="e{i}"></i>{t}</span>' for i, t in enumerate(("1949, as adopted", "1951 to 1974", "1975 to 1977, the Emergency", "1977 to 1979, the repair", "1980 to 1999", "2000 to 2023", "orders, ordinary Acts, and slips of the print")))}</p>
+<h2>Words used here</h2><dl class="gl">{''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in words)}</dl>
+<h2>What this is not</h2><p>It is not the official text, and it is not legal advice. The twelve Schedules are not replayed. A court may read a clause differently from its plain words, and often should.</p>""", "How to find your way around the Constitution of India in Lean, and what the words used here mean.")
+
+    def checkup(s):
+        C = s.ck
+        T = lambda i: C["acts"][i]["t"]
+        sec = lambda v: "; ".join(f"{T(a).replace('The ', '', 1)}, s. {k.upper()}" for a, k in v[:60]) + (f"; and {len(v) - 60} more" if len(v) > 60 else "")
+        tab = lambda L, h: f'<div class="scroll"><table><thead><tr><th>{h}</th><th>Gone or changed</th><th>Sections</th></tr></thead><tbody>' + "".join(f'<tr><td>{E(n[0].upper() + n[1:])}</td><td>{day(d)}: {E(w)}</td><td><details><summary>{len(v)}</summary><p class="k">{E(sec(v))}</p></details></td></tr>' for n, d, w, v in L) + "</tbody></table></div>"
+        tidy = lambda q: re.sub(r"\s+", " ", re.sub(r"\d+\[|[\[\]]|\d*\*{3}", "", q)).strip()
+        mis = "".join(f'<tr><td>{E(T(a))}, s. {E(k.upper())}</td><td>section {E(c)}</td><td>{E(y)}<br><span class="k">“{E(tidy(q))}”</span></td></tr>' for a, k, c, y, q in C["missing"])
+        low = "".join(f'<tr><td>₹{f[2]}</td><td>{E(f[3]) if len(f) > 3 else ""}</td><td>{E(T(list(C["acts"])[f[0]]))}, s. {E(f[1].upper())}</td></tr>' for f in sorted(s.fin, key=lambda f: f[2]) if f[2] <= 50)
+        page("docs/checkup", "The check-up of 802 Acts", f"""<div class="head"><h1>The check-up of {len(C['acts'])} Acts</h1><p class="lede">Four tests, run by a script on every section of every principal Act of Parliament in an open copy of the statute book.</p></div>
+<h2>What was checked</h2><p>The text is <a href="https://github.com/kanoonhq/open-laws">open-laws</a>, built from India Code and the Gazette. It is a copy and it stops at 2023, so some of these Acts have been amended or replaced since. Amending Acts are left out, because they talk about the sections of other Acts. So are Acts that another Act in the collection repeals. State amendments printed inside a section are ignored. That leaves {len(C['acts'])} Acts and {C['sections']:,} sections.</p>
+<h2>1. Does it cite a law that has been repealed?</h2><p>{sum(a.get('dead', 0) for a in C['acts'].values()):,} sections do. Each repeal is quoted from the Act that made it. The General Clauses Act usually carries such a reference over to the new law, so this is a trap for readers more than for courts. <a href="../../cases/the-old-codes/">The laws they cite</a></p>
+<h2>2. Does it cite a section of its own that is not there?</h2><p>A script found 72 places that looked like it. Each was then read against the whole Act, and {len(C['missing'])} were kept.</p><div class="scroll"><table><thead><tr><th>Where</th><th>Cites</th><th>Why it is broken</th></tr></thead><tbody>{mis}</tbody></table></div>
+<h2>3. Does it speak of something that no longer exists?</h2><p>Some of these are history told on purpose. Most are words nobody went back to change.</p>{tab(C['fossil'], 'Speaks of')}
+<h2>4. Does it use a State's old name?</h2>{tab(C['oldname'], 'Says')}
+<h2>The smallest fines</h2><p>Not an error, but a fact worth seeing. These are the fines of ₹50 or less, each read by eye. Daily and further fines are left out. A few of these Acts have since been replaced.</p><div class="scroll"><table><thead><tr><th>Fine</th><th>For</th><th>Where</th></tr></thead><tbody>{low}</tbody></table></div>
+<h2>Big laws and small</h2><p>An Act's problems are the number of its sections that fail any of the four tests, counted once for each test. The Acts are sorted by length and cut into five equal groups. From the shortest to the longest, the share with at least one problem is {', '.join(s.any)}. The problems per 1,000 words are {', '.join(s.per)}. A long Act has more chances to fail, which is why the first number rises. That the second falls is the surprise.</p>
+<h2>The voice of the law</h2><p>Counts of words in the same Acts. Each point on the curves takes in every Act passed within twelve years of it, as it stood in 2023, so an old Act includes its later amendments. “As may be prescribed” counts the ways an Act leaves something to rules.</p>
+<h2>What is proved</h2><p>These four tests are scripts and readings, not theorems. For the three old criminal codes each citation is also in Lean, with the sentence around it: <a href="{REPO}Leanvidhan/Central.lean">the files</a>.</p>""", "Four tests run on every section of 802 Acts of Parliament: repealed laws, missing sections, vanished offices and old names.")
+
     def fixed(s):
         sub = {"{FAULTS}": str(len(s.faults["faults"])), "{EDITS}": str(s.sum["edits"]), "{TESTS}": str(len(s.charter)), "{REPO}": REPO, "{THMS}": str(sum(x["k"] == "theorem" for x in s.thm)),
                "{BILLS}": "".join(f'<option value="{b}">{b[1:]}th Amendment Bill</option>'.replace("132th", "132nd").replace("131th", "131st") for b in sorted(s.agree["bills"], reverse=True))}
+        src = [f.read_text("utf8") for f in (ROOT / "Leanvidhan").rglob("*.lean")]
+        n = lambda p: sum(len(re.findall(p, x, re.M)) for x in src)
+        news = "".join(f'<li><time datetime="{d}">{day(d)}</time><p>{E(t)} <a href="{u}">More</a></p></li>' for d, t, u in J("updates.json"))
+        state = [(f"{n(r'^theorem '):,}", "theorems, all checked by Lean's kernel"), (str(n(r"\bsorry\b")), "<code>sorry</code>, which is how Lean marks a gap in a proof"), ("3", "axioms at most, the standard ones"), (f"{s.sum['edits']}", "edits from 1949 to today, replayed"), ("2,623", "rules, each quoting its article"), ("2,955 of 2,974", "spoiled edits caught"), (f"{len(src)}", f"files, {sum(x.count(chr(10)) for x in src):,} lines, nothing imported but Lean")]
+        assert state[1][0] == "0"
+        pr = sum(f["grade"] == "proved" for f in s.faults["faults"])
+        from explore import atoms
+        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
+                "{THREADS}": f"{sum(len(atoms(v)) for v in s.V.values()):,}"}
         for path, f, t, d, js, cls in (("", "home", "Leanvidhan", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
-                                  ("time", "time", "Time", "The whole Constitution on any day since 1950, coloured by who wrote the words.", "app.js", "time"),
                                   ("ask", "ask", "Ask the Constitution", "Type any words and see every day since 1950 on which the Constitution of India said them.", "ask.js", "askp"),
                                   ("learn", "learn", "Learn", "Write law in six small steps, checked as you type.", "learn.js", "write"),
                                   ("write", "write", "Write", "Write an amendment to the Constitution of India and see whether it fits, what it breaks and who must ratify it.", "write.js", "write")):
@@ -449,14 +443,21 @@ def main():
     (OUT / "src").mkdir()
     for b in s.agree["bills"]:
         shutil.copy(ROOT / "Leanvidhan" / "Bills" / f"{b}.lean", OUT / "src" / f"{b}.lean")
-    s.law(); s.bills(); s.fault_page(); s.cases(); s.proofs(); s.sources(); s.fixed()
-    library.lean(page); library.guides(page)
+    explore.Explore(s, page, day, nth, ERA, PDF).build()
+    s.bills(); s.fault_page(); s.cases(); s.proofs(); s.sources(); s.fixed()
+    library.lean(page); library.guides(page); s.docs(); s.checkup()
     library.index(s, [(k, v[0], v[1]) for k, v in s.CASES.items()], OUT)
     for d in ("history", "rules"):
         shutil.copytree(DATA / d, OUT / "data" / d)
     page("404", "Not found", '<div class="w head pad"><h1>There is no such page</h1><p class="lede">The official edition has nine references like that.</p><div class="row"><a class="btn solid" href="/">Start again</a><a class="btn" href="/law/">Find an article</a></div></div>', "", here="none")
     (OUT / "404.html").write_text((OUT / "404" / "index.html").read_text("utf8").replace('"../', '"/').replace("data-up=\"/\"", 'data-up="/"'), "utf8")
     shutil.rmtree(OUT / "404")
+    for o, n in [*places.MOVE.items(), ("time", "")]:                        # addresses that were live before
+        olds = [o] + ([f"{o}/{p.name}" for p in (OUT / n).iterdir() if p.is_dir() and o != "lean"] if n and o != "bills" else [f"bills/{x}" for x in (129, 130, 131, 132)] if o == "bills" else [])
+        for q in olds:
+            t = "/" + (places.move(q) + "/" if n else "")
+            (OUT / q).mkdir(parents=True, exist_ok=True)
+            (OUT / q / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE.rstrip("/")}{t}"><meta name="robots" content="noindex"><script>{"var m=/^#([0-9A-Z]+)(?:@(.+))?$/.exec(location.hash);location.replace(m?'/law/'+m[1]+'/'+(m[2]?'#'+m[2]:''):'/')" if o == "time" else f'location.replace("{t}"+location.hash)'}</script><meta http-equiv="refresh" content="0;url={t}"><a href="{t}">Moved here</a>\n', "utf8")
     library.sitemap(OUT, BASE)
     n = len(list(OUT.rglob("index.html")))
     print(f"site/dist: {n} pages, {sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) // 1024} KB")

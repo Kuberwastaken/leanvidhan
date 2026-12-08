@@ -1,5 +1,7 @@
 """The Lean sources and the guides as pages, and the search index. Used by build.py."""
 import html, json, re, shutil
+
+import places
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -106,12 +108,15 @@ def guides(page):
 
 def index(s, cases, out):
     """[kind, name, what, address]: everything on the site that has an address, except the words of the articles."""
-    X = [["Page", n, d, u] for n, d, u in (("Ask the Constitution", "every day it said some words", "ask/"), ("Workbench", "write a bill", "write/"), ("Learn", "write law in six steps", "learn/"), ("Time", "the Constitution on any day", "time/"), ("Faults", "everything found wrong", "faults/"), ("Sources", "where every word came from", "sources/"), ("Proofs", "how it is checked", "proofs/"), ("The Lean", "all the files", "lean/"))]
+    X = [["Page", n, d, u] for n, d, u in (("Ask the Constitution", "every day it said some words", "ask/"), ("Workbench", "write a bill", "write/"), ("Learn", "write law in six steps", "learn/"), ("By year", "every amendment and law", "explore/"), ("By article", "every article, every version", "law/"), ("Faults", "everything found wrong", "faults/"), ("Sources", "where every word came from", "sources/"), ("Proofs", "how it is checked", "proofs/"), ("The Lean", "all the files", "lean/"))]
     X += [["Case", t, d, f"cases/{k}/"] for k, t, d in cases]
     X += [["Article", "Preamble" if a == "PREAMBLE" else a, v["title"] if a != "PREAMBLE" else "We, the people of India", f"law/{a}/"] for a, v in s.V.items()]
-    X += [["Bill", f"{b[1:]}", s.agree["bills"][b]["title"], f"bills/{b[1:]}/"] for b in s.agree["bills"]]
-    X += [["Fault", f["head"], f["kind"], f"faults/#{f['id']}"] for f in s.faults["faults"]]
+    X += [["Bill", f"{b[1:]}", s.agree["bills"][b]["title"], f"explore/{b[1:]}/"] for b in s.agree["bills"]]
+    import explore
+    X += [["Amendment" if k.isdigit() else "Law", k if k.isdigit() else g["name"], g["name"] + ". " + g["line"] if k.isdigit() else g["line"], f"explore/{explore.slug(int(k) if k.isdigit() else k)}/"] for k, g in explore.GIST.items() if k not in explore.TYPO]
+    X += [["Fault", f["head"], f["kind"], f"faults/#f{f['id']}"] for f in s.faults["faults"]]
     X += [["Theorem", t["n"], t["d"], "lean/" + t["f"][len("Leanvidhan/"):-5] + f"/#L{t['l']}"] for t in s.thm]
+    X = [[k, n, d, places.move(u.split("#")[0].rstrip("/")) + "/" + ("#" + u.split("#")[1] if "#" in u else "")] for k, n, d, u in X]
     (out / "search.json").write_text(json.dumps(X, ensure_ascii=False, separators=(",", ":")), "utf8", newline="\n")
 
 

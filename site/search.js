@@ -40,10 +40,11 @@ function show() {
       p.append('… ' + t.slice(Math.max(0, k - 40), k).replace(/\n/g, ' '), el('mark', '', t.slice(k, k + s.length)), t.slice(k + s.length, k + s.length + 60).replace(/\n/g, ' ') + ' …');
       add('In the text', i, L.titles[i], `law/${i}/`, p);
     }
-    add('Ask', `“${raw}”`, 'on every day since 1950', 'ask/#q=' + encodeURIComponent(raw));
+    add('Ask', `“${raw}”`, 'on every day since 1950', 'docs/ask/#q=' + encodeURIComponent(raw));
   }
   if (!R.children.length) R.append(el('p', 'k', 'Nothing found'));
   mark([...R.querySelectorAll('a')]);
 }
 b.onclick = open;
+if (innerWidth < 1080) document.querySelector('.dn')?.removeAttribute('open');
 addEventListener('keydown', e => { if ((e.key === '/' && !e.ctrlKey && !e.metaKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) || (e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey))) { e.preventDefault(); open(); } });

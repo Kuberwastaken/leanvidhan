@@ -24,6 +24,7 @@ export function ribbons(box, R, pick) {
   });
   box.append(ax);
 }
+export const sum = (R, s) => { const now = R.filter(r => r.now).length, gone = R.length - now; return !R.length ? `No article has ever said “${s}”.` : `${now ? `${num(now)} article${now > 1 ? 's say' : ' says'} it today` : 'No article says it today'}${gone ? `, and ${num(gone)} no longer ${gone > 1 ? 'do' : 'does'}` : ''}.`; };
 let P = null;
 export const load = async () => { if (!P) { const [D, L] = await Promise.all([get('data.json'), get('law.json')]); P = prepare(D.arts.map(a => ({...a, title: L.titles[a.id]}))); } return P; };
 /** Gone first, then changed, then the rest. */
@@ -43,7 +44,7 @@ if ($('af')) {
     $('oe').textContent = '';
     r.ends.forEach(e => { const li = el('li'); li.append(el('b', '', long(e.day)), e.on ? (e.by == null ? ': there from the start' : `: put in by ${who(e.by)}`) : `: gone, by ${who(e.by)}`); $('oe').append(li); });
     if (r.now) $('oe').append(el('li', 'k', 'Still there.'));
-    $('og').href = `${up}time/#${r.id}@${day}`;
+    $('og').href = `${up}law/${r.id}/#${day}`;
     $('op').href = `${up}law/${r.id}/`;
     $('oth').textContent = theorem(r, q);
     if (jump) $('one').scrollIntoView({block: 'nearest'});

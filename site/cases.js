@@ -119,7 +119,7 @@ P['what-the-days-allowed'] = () => {
     const X = y => (y - 1950) / 76.4 * W, h = (H - 30) / R.length;
     for (let y = 1950; y <= 2020; y += W < 600 ? 20 : 10) s.append(svg('line', {x1: X(y), x2: X(y), y1: 0, y2: H - 24, class: 'grid'}), svg('text', {x: X(y), y: H - 6, 'text-anchor': y === 1950 ? 'start' : 'middle'}, y));
     R.forEach(([t, sp, a, c], i) => sp.forEach(([p, q]) => {
-      const first = p === sp[0][0], g = svg('a', {href: `${up}time/#${first ? a : '359A'}@${p}`}), x = X(T(p)), w = Math.max(3, X(T(q)) - x), right = x > W * .55 && x + w < W - 10;
+      const first = p === sp[0][0], g = svg('a', {href: `${up}law/${first ? a : '359A'}/#${p}`}), x = X(T(p)), w = Math.max(3, X(T(q)) - x), right = x > W * .55 && x + w < W - 10;
       g.append(svg('rect', {x, y: i * h + 18, width: w, height: h - 24, class: c}), svg('text', {x: right ? x : Math.min(x, W - 290 > 0 ? Math.max(0, Math.min(x, W - 340)) : 0), y: i * h + 13}, first ? t : ''));
       g.append(svg('title', {}, `Article ${a}, ${p} to ${q}`));
       s.append(g);

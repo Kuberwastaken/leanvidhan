@@ -55,7 +55,7 @@ function go(k) {
   tabs();
   check();
 }
-$('lnext').onclick = () => { if (i < S.length - 1) { go(i + 1); scrollTo({top: 0}); } else location.href = '../write/'; };
+$('lnext').onclick = () => { if (i < S.length - 1) { go(i + 1); scrollTo({top: 0}); } else location.href = '../workbench/'; };
 $('lhint').onclick = () => { ta.value = S[i].a; check(); };
 $('lreset').onclick = () => go(i);
 ta.oninput = check;
