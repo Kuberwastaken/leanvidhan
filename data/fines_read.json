@@ -1,0 +1,504 @@
+[
+ {
+  "act": "A1926-16",
+  "sec": "31",
+  "rupees": 5,
+  "ok": true,
+  "for": "trade union failing to send returns or notices"
+ },
+ {
+  "act": "A1948-63",
+  "sec": "20",
+  "rupees": 5,
+  "ok": true,
+  "for": "spitting in a factory outside the spittoons"
+ },
+ {
+  "act": "A1969-18",
+  "sec": "23",
+  "rupees": 10,
+  "ok": true,
+  "for": "minor breaches of birth and death registration law"
+ },
+ {
+  "act": "A1871-1",
+  "sec": "26",
+  "rupees": 10,
+  "ok": true,
+  "for": "letting pigs damage land, crops or public roads"
+ },
+ {
+  "act": "A1886-11",
+  "sec": "31",
+  "rupees": 10,
+  "ok": true,
+  "for": "dodging the fare on a tram"
+ },
+ {
+  "act": "A1938-5",
+  "sec": "7",
+  "rupees": 10,
+  "ok": true,
+  "for": "obstructing military manoeuvres or entering a camp without permission"
+ },
+ {
+  "act": "A1938-5",
+  "sec": "12",
+  "rupees": 10,
+  "ok": true,
+  "for": "obstructing artillery practice or entering its danger zone"
+ },
+ {
+  "act": "A1960-59",
+  "sec": "11",
+  "rupees": 10,
+  "ok": false
+ },
+ {
+  "act": "A1838-19",
+  "sec": "13",
+  "rupees": 10,
+  "ok": true,
+  "for": "fishing boat not marked, or without its registration certificate"
+ },
+ {
+  "act": "A1956-80",
+  "sec": "17",
+  "rupees": 20,
+  "ok": false
+ },
+ {
+  "act": "A1960-33",
+  "sec": "86",
+  "rupees": 20,
+  "ok": true,
+  "for": "ignoring a summons from a Manipur revenue officer"
+ },
+ {
+  "act": "A1960-43",
+  "sec": "86",
+  "rupees": 20,
+  "ok": true,
+  "for": "ignoring a summons from a Tripura revenue officer"
+ },
+ {
+  "act": "A1904-7",
+  "sec": "15",
+  "rupees": 20,
+  "ok": true,
+  "for": "breaking rules on visiting protected monuments"
+ },
+ {
+  "act": "A1949-8",
+  "sec": "7",
+  "rupees": 20,
+  "ok": true,
+  "for": "obstructing seaward artillery practice or entering its danger zone"
+ },
+ {
+  "act": "A1917-1",
+  "sec": "53",
+  "rupees": 20,
+  "ok": true,
+  "for": "breaking passenger conduct or ticket rules on inland vessels"
+ },
+ {
+  "act": "A1966-32",
+  "sec": "33",
+  "rupees": 20,
+  "ok": false
+ },
+ {
+  "act": "A1956-80",
+  "sec": "51",
+  "rupees": 25,
+  "ok": true,
+  "for": "ignoring a village court's summons in Manipur's hills"
+ },
+ {
+  "act": "A1960-39",
+  "sec": "18",
+  "rupees": 25,
+  "ok": true,
+  "for": "not reporting a truant child's change of custody in Delhi"
+ },
+ {
+  "act": "A1908-15",
+  "sec": "16",
+  "rupees": 25,
+  "ok": true,
+  "for": "seaman refusing orders to help fight a port fire"
+ },
+ {
+  "act": "A1960-59",
+  "sec": "11",
+  "rupees": 25,
+  "ok": false
+ },
+ {
+  "act": "A1955-25",
+  "sec": "8",
+  "rupees": 25,
+  "ok": true,
+  "for": "breaking compulsory Hindu marriage registration rules"
+ },
+ {
+  "act": "A1926-16",
+  "sec": "31",
+  "rupees": 50,
+  "ok": true,
+  "for": "trade union's continuing failure to send returns, total cap"
+ },
+ {
+  "act": "A1947-14",
+  "sec": "26",
+  "rupees": 50,
+  "ok": true,
+  "for": "worker taking part in an illegal strike"
+ },
+ {
+  "act": "A1947-14",
+  "sec": "38",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking rules made under the industrial disputes law"
+ },
+ {
+  "act": "A1948-8",
+  "sec": "43",
+  "rupees": 50,
+  "ok": true,
+  "for": "struck-off pharmacist not surrendering the registration certificate"
+ },
+ {
+  "act": "A1948-66",
+  "sec": "9",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking a Delhi or Ajmer-Merwara land development scheme"
+ },
+ {
+  "act": "A1950-42",
+  "sec": "203",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking rules under the Ajmer tenancy law"
+ },
+ {
+  "act": "A1952-62",
+  "sec": "34",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking rules for the air force reserves"
+ },
+ {
+  "act": "A1960-39",
+  "sec": "18",
+  "rupees": 50,
+  "ok": true,
+  "for": "defying a school attendance order, yearly cap per child"
+ },
+ {
+  "act": "A1969-18",
+  "sec": "23",
+  "rupees": 50,
+  "ok": true,
+  "for": "not reporting a birth or death, or reporting falsely"
+ },
+ {
+  "act": "A1971-76",
+  "sec": "49",
+  "rupees": 50,
+  "ok": true,
+  "for": "obstructing a District Council in Manipur's hill areas"
+ },
+ {
+  "act": "A1978-34",
+  "sec": "104",
+  "rupees": 50,
+  "ok": true,
+  "for": "pawnbroker not reporting suspected stolen goods, per article"
+ },
+ {
+  "act": "A1978-34",
+  "sec": "108",
+  "rupees": 50,
+  "ok": true,
+  "for": "gathering in a Delhi street to gamble"
+ },
+ {
+  "act": "A1978-34",
+  "sec": "110",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking certain Delhi Police regulations on streets and licences"
+ },
+ {
+  "act": "A1978-34",
+  "sec": "112",
+  "rupees": 50,
+  "ok": true,
+  "for": "running a Delhi eating house without registration"
+ },
+ {
+  "act": "A1978-34",
+  "sec": "119",
+  "rupees": 50,
+  "ok": true,
+  "for": "disobeying a Delhi police officer's lawful directions"
+ },
+ {
+  "act": "A1978-34",
+  "sec": "121",
+  "rupees": 50,
+  "ok": true,
+  "for": "refusing to serve as a Delhi special police officer"
+ },
+ {
+  "act": "A1988-59",
+  "sec": "178",
+  "rupees": 50,
+  "ok": true,
+  "for": "auto-rickshaw or motorcycle taxi refusing to carry passengers"
+ },
+ {
+  "act": "A1861-5",
+  "sec": "34",
+  "rupees": 50,
+  "ok": true,
+  "for": "causing obstruction or nuisance on a town road"
+ },
+ {
+  "act": "A1867-3",
+  "sec": "13",
+  "rupees": 50,
+  "ok": true,
+  "for": "gambling or staging animal fights in a public street"
+ },
+ {
+  "act": "A1871-1",
+  "sec": "27",
+  "rupees": 50,
+  "ok": true,
+  "for": "cattle pound-keeper neglecting duties or starving impounded cattle"
+ },
+ {
+  "act": "A1873-8",
+  "sec": "70",
+  "rupees": 50,
+  "ok": true,
+  "for": "damaging or obstructing a canal or its water flow"
+ },
+ {
+  "act": "A1878-17",
+  "sec": "21",
+  "rupees": 50,
+  "ok": true,
+  "for": "ferry toll collector not displaying the table of tolls"
+ },
+ {
+  "act": "A1878-17",
+  "sec": "25",
+  "rupees": 50,
+  "ok": true,
+  "for": "refusing to pay a ferry toll or obstructing its collector"
+ },
+ {
+  "act": "A1886-11",
+  "sec": "28",
+  "rupees": 50,
+  "ok": true,
+  "for": "obstructing the building of a tramway"
+ },
+ {
+  "act": "A1886-11",
+  "sec": "32",
+  "rupees": 50,
+  "ok": true,
+  "for": "sending dangerous goods by tram without giving notice"
+ },
+ {
+  "act": "A1886-11",
+  "sec": "33",
+  "rupees": 50,
+  "ok": true,
+  "for": "tramway licensee giving no traffic account, or a false one"
+ },
+ {
+  "act": "A1898-6",
+  "sec": "49",
+  "rupees": 50,
+  "ok": true,
+  "for": "postal carrier being drunk, careless or slow with mail"
+ },
+ {
+  "act": "A1898-6",
+  "sec": "50",
+  "rupees": 50,
+  "ok": true,
+  "for": "postal carrier quitting without permission or a month's notice"
+ },
+ {
+  "act": "A1898-6",
+  "sec": "63",
+  "rupees": 50,
+  "ok": true,
+  "for": "sticking bills on or defacing a post office or letter-box"
+ },
+ {
+  "act": "A1898-6",
+  "sec": "74",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking rules made under the Post Office Act"
+ },
+ {
+  "act": "A1901-2",
+  "sec": "5",
+  "rupees": 50,
+  "ok": true,
+  "for": "collecting tolls from exempt army or air force traffic"
+ },
+ {
+  "act": "A1908-15",
+  "sec": "27",
+  "rupees": 50,
+  "ok": true,
+  "for": "firing a gun in a port without lawful excuse"
+ },
+ {
+  "act": "A1923-6",
+  "sec": "18",
+  "rupees": 50,
+  "ok": true,
+  "for": "not reporting that you now own a cantonment house"
+ },
+ {
+  "act": "A1923-6",
+  "sec": "36",
+  "rupees": 50,
+  "ok": true,
+  "for": "obstructing an inspection or survey of a cantonment house"
+ },
+ {
+  "act": "A1952-35",
+  "sec": "25",
+  "rupees": 50,
+  "ok": true,
+  "for": "doctor not reporting a miner's notified disease"
+ },
+ {
+  "act": "A1958-44",
+  "sec": "436",
+  "rupees": 50,
+  "ok": true,
+  "for": "misbehaving as a passenger on a ship"
+ },
+ {
+  "act": "A1961-52",
+  "sec": "37",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking rules made under the Apprentices Act"
+ },
+ {
+  "act": "A1985-10",
+  "sec": "12",
+  "rupees": 50,
+  "ok": true,
+  "for": "riding on the roof of a Calcutta metro train"
+ },
+ {
+  "act": "A1989-24",
+  "sec": "168",
+  "rupees": 50,
+  "ok": true,
+  "for": "parent not signing a good-conduct bond for a child"
+ },
+ {
+  "act": "A2002-60",
+  "sec": "63",
+  "rupees": 50,
+  "ok": true,
+  "for": "riding on the roof of a metro train"
+ },
+ {
+  "act": "A1867-25",
+  "sec": "16a",
+  "rupees": 50,
+  "ok": true,
+  "for": "printer not giving the government free newspaper copies"
+ },
+ {
+  "act": "A1867-25",
+  "sec": "16b",
+  "rupees": 50,
+  "ok": true,
+  "for": "publisher not sending newspaper copies to the Press Registrar"
+ },
+ {
+  "act": "A1885-13",
+  "sec": "21",
+  "rupees": 50,
+  "ok": true,
+  "for": "sending or receiving messages by an unauthorised telegraph"
+ },
+ {
+  "act": "A1885-13",
+  "sec": "29a",
+  "rupees": 50,
+  "ok": true,
+  "for": "faking a document or mark of the telegraph department"
+ },
+ {
+  "act": "A1917-1",
+  "sec": "54",
+  "rupees": 50,
+  "ok": true,
+  "for": "breaking rules on ticket prices and water on inland vessels"
+ },
+ {
+  "act": "A1954-27",
+  "sec": "5",
+  "rupees": 50,
+  "ok": true,
+  "for": "publisher not delivering books or newspapers to public libraries"
+ },
+ {
+  "act": "A1956-53",
+  "sec": "8",
+  "rupees": 50,
+  "ok": true,
+  "for": "volunteer missing duty or breaking discipline in camp"
+ },
+ {
+  "act": "A1961-27",
+  "sec": "30",
+  "rupees": 50,
+  "ok": true,
+  "for": "using someone else's certificate of fitness as a transport worker"
+ },
+ {
+  "act": "A1988-59",
+  "sec": "182a",
+  "rupees": 1000000000,
+  "ok": true,
+  "for": "vehicle maker breaking construction and safety standards"
+ },
+ {
+  "act": "A1960-59",
+  "sec": "11",
+  "rupees": 50,
+  "ok": true,
+  "add": true,
+  "for": "beating or overloading an animal, first offence (and not less than ₹10)"
+ },
+ {
+  "act": "A1960-59",
+  "sec": "11",
+  "rupees": 100,
+  "ok": true,
+  "add": true,
+  "for": "the same again within three years, with or instead of prison"
+ }
+]
