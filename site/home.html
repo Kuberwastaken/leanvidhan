@@ -19,22 +19,26 @@
     <a class="case" href="faults/"><div class="mini" data-mini="verb"></div><h3>The official edition has lost a verb</h3><p>In 23 articles the Government's 2026 print differs from the law, and no Act explains why.</p></a>
   </div></div></section>
 
-<section class="w pad"><div class="sh"><h2>Seventy-six years in one picture</h2><a href="time/">Open it and drag</a></div>
-  <p>Every article in a fixed place, coloured by who wrote the words. This is 1 February 1977, with the 42nd Amendment in red.</p>
-  <a href="time/#359@1977-02-01" class="clothlink" aria-label="Open the time machine"><canvas id="cloth"></canvas></a><div class="legend" id="legend"></div></section>
+<section class="w pad"><div class="sh"><h2>Ask what it said, on any day</h2><a href="ask/">Ask more</a></div>
+  <form class="askbox" id="haf"><input id="haq" type="search" aria-label="Words to look for" autocomplete="off" spellcheck="false" value="internal disturbance"><button class="btn solid">Ask</button></form>
+  <p class="lede" id="hsay">In 1975 these two words were enough to declare an Emergency. They left article 352 in 1979, and came back for Punjab in 1988.</p><div id="hrib" class="rib"></div></section>
 
-<section class="band"><div class="w"><h2>How a law becomes checkable</h2>
+<section class="band"><div class="w"><div class="sh"><h2>Seventy-six years in one picture</h2><a href="time/">Open it and drag</a></div>
+  <p>Every article in a fixed place, coloured by who wrote the words. This is 1 February 1977, with the 42nd Amendment in red.</p>
+  <a href="time/#359@1977-02-01" class="clothlink" aria-label="Open the time machine"><canvas id="cloth"></canvas></a><div class="legend" id="legend"></div></div></section>
+
+<section class="w pad"><h2>How a law becomes checkable</h2>
   <ol class="how">
     <li><h3>Words</h3><p>The text is data with a history. {EDITS} edits lead from the Constitution of 1949 to today's official edition, and Lean's kernel has run every one.</p><a href="law/359/">See an article</a></li>
     <li><h3>Rules</h3><p>Each line is read into rules: who must, may or must not do what. All 2,623 quote the words they rest on, and no line was skipped.</p><a href="cases/who-holds-what/">See who holds what</a></li>
     <li><h3>Theorems</h3><p>Questions about the law become statements with proofs. A model that misquotes its article does not compile.</p><a href="proofs/">See the proofs</a></li>
     <li><h3>Tests</h3><p>Properties the Constitution has today become a test suite. Every bill is run against it, like a change to a program.</p><a href="bills/">See the bills</a></li>
-  </ol></div></section>
+  </ol></section>
 
-<section class="w pad two ask"><div><h2>Write some law</h2><p class="lede">Change an article. Add one. Try to abolish elections. The workbench tells you whether your clauses fit, what they leave dangling, which tests fall, and whether you would need the States.</p><a class="btn solid" href="write/">Open the workbench</a></div>
+<section class="band"><div class="w two ask"><div><h2>Write some law</h2><p class="lede">Change an article. Add one. Try to abolish elections. The workbench tells you whether your clauses fit, what they leave dangling, which tests fall, and whether you would need the States.</p><div class="row"><a class="btn solid" href="learn/">Learn in six steps</a><a class="btn" href="write/">Open the workbench</a></div></div>
 <pre class="lean"><code>bill MyBill "My first amendment" at 20270101 where
   clause "2" in a326
     replace "eighteen years" with "sixteen years"
 
 #lint MyBill
-#test MyBill</code></pre></section>
+#test MyBill</code></pre></div></section>

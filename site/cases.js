@@ -111,7 +111,7 @@ P['the-two-step'] = () => {
 
 /* ---------------------------------------------------------------- days */
 P['what-the-days-allowed'] = () => {
-  const R = [['The right to life could be suspended', [['1950-01-26', '1979-06-20']], '359', 'hot'], ['“Internal disturbance” was enough for an Emergency, and again in Punjab', [['1950-01-26', '1979-06-20'], ['1988-03-30', '1990-01-06']], '352', 'hot'], ['No court could question the declaration', [['1975-08-01', '1979-06-20']], '352', 'hot'],
+  const R = [['The right to life could be suspended', [['1950-01-26', '1979-06-20']], '359', 'hot'], ['“Internal disturbance” was enough for an Emergency', [['1950-01-26', '1979-06-20'], ['1988-03-30', '1990-01-06']], '352', 'hot'], ['No court could question the declaration', [['1975-08-01', '1979-06-20']], '352', 'hot'],
     ['The Lok Sabha had a six-year term', [['1977-01-03', '1979-06-20']], '83', 'hot'], ['The President need only consult the Election Commission', [['1977-01-03', '1979-06-20']], '103', 'hot'], ['Property was a fundamental right', [['1950-01-26', '1979-06-20']], '19', 'sol'],
     ['Restrictions on speech must be reasonable', [['1951-06-18', '2026-05-01']], '19', 'ok'], ['“Sovereignty and integrity” can limit speech', [['1963-10-05', '2026-05-01']], '19', 'sol'], ['Article 359 spares articles 20 and 21', [['1979-06-20', '2026-05-01']], '359', 'ok'], ['But in Punjab it spared only article 20', [['1988-03-30', '1990-01-06']], '359A', 'hot'], ['Punjab could be ruled from Delhi for five years', [['1991-03-12', '2026-05-01']], '356', 'sol']];
   const T = d => +d.slice(0, 4) + (+d.slice(5, 7) - 1) / 12 + +d.slice(8) / 365;

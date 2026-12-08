@@ -60,3 +60,8 @@ $('again').onclick = () => run($('pick').value);
 run('B132');
 minis();
 cloth($('cloth'), $('legend'), '1977-02-01');
+import('./ask.js').then(async A => {
+  const {ask} = await import('./asking.js'), P = await A.load();
+  A.ribbons($('hrib'), A.order(ask(P, 'internal disturbance')));
+});
+$('haf').onsubmit = e => { e.preventDefault(); location.href = 'ask/#q=' + encodeURIComponent($('haq').value); };
