@@ -1,0 +1,47 @@
+{
+ "art": "371",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "22",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "(1) Notwithstanding anything in this Constitution, the President may, by order made with respect to the State of Andhra Pradesh or Punjab, provide for the constitution and functions of regional committees of the Legislative Assembly of the State, for the modifications to be made in the rules of business of the Government and in the rules of procedure of the Legislative Assembly of the State and for any special responsibility of the Governor in order to secure the proper functioning of the regional committees. (2) Notwithstanding anything in this Constitution, the President may by order made with respect to the State of Bombay, provide for any special responsibility of the Governor for- (a) the establishment of separate development boards for Vidarbha, Marathwada. the rest of Maharashtra, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly; (b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and (c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.",
+   "whole": true
+  },
+  {
+   "act": "Bombay Reorganisation Act, 1960 (11 of 1960)",
+   "sec": "85",
+   "date": "1960-05-01",
+   "old": "the State of Bombay",
+   "new": "the State of Maharashtra or Gujarat"
+  },
+  {
+   "act": "Bombay Reorganisation Act, 1960 (11 of 1960)",
+   "sec": "85",
+   "date": "1960-05-01",
+   "old": "the rest of Maharashtra",
+   "new": "and the rest of Maharashtra or, as the case may be,"
+  },
+  {
+   "act": "Punjab Reorganisation Act, 1966 (31 of 1966)",
+   "sec": "26",
+   "date": "1966-11-01",
+   "old": "or Punjab",
+   "new": ""
+  },
+  {
+   "act": 32,
+   "sec": "2",
+   "date": "1974-07-01",
+   "old": "(1) Notwithstanding ... proper functioning of the regional committees.",
+   "new": "(1)"
+  }
+ ],
+ "notes": [
+  "The edition prints the omitted clause as its bare number and a row of stars, so the number is kept in the omitting edit.",
+  "Section 26 of the Punjab Reorganisation Act, 1966 omitted \"or Punjab\" from clause (1) from 1 November 1966. The edition has no footnote for it, because clause (1) has since gone. The section was read in a copy of that Act outside this repository.",
+  "The 1949 article, on control of Part B States, was replaced in 1956 by an unrelated provision."
+ ]
+}

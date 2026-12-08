@@ -1,12 +1,20 @@
 {
  "art": "314",
- "by": "footnotes",
+ "by": "reader",
+ "base_fix": [
+  [
+   " Chapter II. - Public Service Commissions",
+   ""
+  ]
+ ],
  "edits": [
   {
    "act": 28,
-   "sec": "29 and Sch",
+   "sec": "3",
    "date": "1972-08-29",
-   "new": null
+   "old": "",
+   "new": null,
+   "whole": true
   }
  ]
 }

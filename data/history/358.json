@@ -1,0 +1,48 @@
+{
+ "art": "358",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "52",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "Provided that where a Proclamation of Emergency is in operation only in any part of the territory of India, any such law may be made, or any such executive action may be taken, under this article in relation to or in any State or Union territory in which or in any part of which the Proclamation of Emergency is not in operation, if and in so far as the security of India or any part of the territory thereof is threatened by activities in or in relation to the part of the territory of India in which the Proclamation of Emergency is in operation.",
+   "after": "before the law so ceases to have effect"
+  },
+  {
+   "act": 44,
+   "sec": "39",
+   "date": "1979-06-20",
+   "old": "",
+   "new": "(1)",
+   "after": "^"
+  },
+  {
+   "act": 44,
+   "sec": "39",
+   "date": "1979-06-20",
+   "old": "While a Proclamation of Emergency is in operation",
+   "new": "While a Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression is in operation"
+  },
+  {
+   "act": 44,
+   "sec": "39",
+   "date": "1979-06-20",
+   "old": "where a Proclamation of Emergency",
+   "new": "where such Proclamation of Emergency"
+  },
+  {
+   "act": 44,
+   "sec": "39",
+   "date": "1979-06-20",
+   "old": "",
+   "new": "(2) Nothing in clause (1) shall apply- (a) to any law which does not contain a recital to the effect that such law is in relation to the Proclamation of Emergency in operation when it is made; or (b) to any executive action taken otherwise than under a law containing such a recital.",
+   "after": "part of the territory of India in which the Proclamation of Emergency is in operation."
+  }
+ ],
+ "notes": [
+  "The 59th Amendment did not edit this article. Article 359A modified how it applied to Punjab from 30 March 1988 to 6 January 1990.",
+  "The digital copy of the 44th Amendment misspells \"threatened\" as \"treatened\"; today's spelling is used."
+ ]
+}

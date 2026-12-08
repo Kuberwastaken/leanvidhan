@@ -1,0 +1,43 @@
+{
+ "art": "270",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "States specified in Part C of the First Schedule",
+   "new": "Union territories",
+   "nth": "all"
+  },
+  {
+   "act": 80,
+   "sec": "3",
+   "date": "2000-06-09",
+   "old": "",
+   "new": "(1) All taxes and duties referred to in the Union List, except the duties and taxes referred to in articles 268 and 269, respectively, surcharge on taxes and duties referred to in article 271 and any cess levied for specific purposes under any law made by Parliament shall be levied and collected by the Government of India and shall be distributed between the Union and the States in the manner provided in clause (2). (2) Such percentage, as may be prescribed, of the net proceeds of any such tax or duty in any financial year shall not form part of the Consolidated Fund of India, but shall be assigned to the States within which that tax or duty is leviable in that year, and shall be distributed among those States in such manner and from such time as may be prescribed in the manner provided in clause (3). (3) In this article, \"Prescribed\" means - (i) until a Finance Commission has been constituted, prescribed by the President by order, and (ii) after a Finance Commission has been constituted, prescribed by the President by order after considering the recommendations of the Finance Commission.",
+   "whole": true,
+   "retro": "1996-04-01"
+  },
+  {
+   "act": 101,
+   "sec": "10",
+   "date": "2016-09-16",
+   "old": "articles 268 and 269",
+   "new": "articles 268, 269 and 269A"
+  },
+  {
+   "act": 101,
+   "sec": "10",
+   "date": "2016-09-16",
+   "old": "",
+   "new": "(1A) The tax collected by the Union under clause (1) of article 246A shall also be distributed between the Union and the States in the manner provided in clause (2). (1B) The tax levied and collected by the Union under clause (2) of article 246A and article 269A, which has been used for payment of the tax levied by the Union under clause (1) of article 246A, and the amount apportioned to the Union under clause (1) of article 269A, shall also be distributed between the Union and the States in the manner provided in clause (2).",
+   "after": "shall be distributed between the Union and the States in the manner provided in clause (2)."
+  }
+ ],
+ "notes": [
+  "The Seventh Amendment changed clauses (2) and (3) in 1956. The edition does not footnote this because the Eightieth Amendment later replaced the article.",
+  "Section 3 of the Eighty-eighth Amendment (for \"articles 268 and 269\" read \"articles 268, 268A and 269\") was never brought into force, so it makes no edit.",
+  "Section 10 of the One Hundred and First Amendment is drafted to replace \"articles 268, 268A and 269\", words that had never come into force. It is applied to the words then in force, \"articles 268 and 269\", as today's print does."
+ ]
+}

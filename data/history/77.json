@@ -1,0 +1,24 @@
+{
+ "art": "77",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "14",
+   "date": "1977-01-03",
+   "after": "for the allocation among Ministers of the said business.",
+   "new": "(4) No court or other authority shall be entitled to require the production of any rules made under clause (3) for the more convenient transaction of the business of the Government of India.",
+   "old": ""
+  },
+  {
+   "act": 44,
+   "sec": "12",
+   "date": "1979-06-20",
+   "old": "No court or other authority ... Government of India.",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "The 44th Amendment omitted clause (4), which returns the article to its 1949 words. The edition still prints the number (4) before asterisks, so the number is kept."
+ ]
+}

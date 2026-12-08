@@ -1,0 +1,25 @@
+{
+ "art": "123",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 38,
+   "sec": "2",
+   "date": "1975-08-01",
+   "after": "Parliament would not under this Constitution be competent to enact, it shall be void.",
+   "retro": "1950-01-26",
+   "new": "(4) Notwithstanding anything in this Constitution, the satisfaction of the President mentioned in clause (1) shall be final and conclusive and shall not be questioned in any court on any ground.",
+   "old": ""
+  },
+  {
+   "act": 44,
+   "sec": "16",
+   "date": "1979-06-20",
+   "old": "Notwithstanding anything in this Constitution ... on any ground.",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "The 44th Amendment omitted clause (4), which returns the article to its 1949 words. The edition still prints the number (4) before asterisks, so the number is kept."
+ ]
+}

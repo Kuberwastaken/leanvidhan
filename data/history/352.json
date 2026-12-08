@@ -1,0 +1,96 @@
+{
+ "art": "352",
+ "by": "reader",
+ "base_fix": [
+  [
+   "(5) A Proclamation of Emergency declaring",
+   "(3) A Proclamation of Emergency declaring"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 38,
+   "sec": "5",
+   "date": "1975-08-01",
+   "old": "",
+   "new": "(4) The power conferred on the President by this article shall include the power to issue different Proclamations on different grounds, being war or external aggression or internal disturbance or imminent danger of war or external aggression or internal disturbance, whether or not there is a Proclamation already issued by the President under clause (1) and such Proclamation is in operation. (5) Notwithstanding anything in this Constitution,- (a) the satisfaction of the President mentioned in clause (1) and clause (3) shall be final and conclusive and shall not be questioned in any court on any ground; (b) subject to the provisions of clause (2), neither the Supreme Court nor any other court shall have jurisdiction to entertain any question, on any ground, regarding the validity of- (i) a declaration made by Proclamation by the President to the effect stated in clause (1); or (ii) the continued operation of such Proclamation.",
+   "after": "if the President is satisfied that there is imminent danger thereof.",
+   "retro": "1950-01-26"
+  },
+  {
+   "act": 42,
+   "sec": "48",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "in respect of the whole of India or of such part of the territory thereof as may be specified in the Proclamation",
+   "after": "make a declaration to that effect"
+  },
+  {
+   "act": 42,
+   "sec": "48",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "or varied",
+   "after": "(a) may be revoked"
+  },
+  {
+   "act": 42,
+   "sec": "48",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "(2A) Where a Proclamation issued under clause (1) is varied by a subsequent Proclamation, the provisions of clause (2) shall, so far as may be, apply in relation to such subsequent Proclamation as they apply in relation to a Proclamation issued under clause (1).",
+   "after": "a resolution approving the Proclamation has been also passed by the House of the People."
+  },
+  {
+   "act": 44,
+   "sec": "37",
+   "date": "1979-06-20",
+   "old": "internal disturbance",
+   "new": "armed rebellion",
+   "after": "threatened, whether by war or external aggression or"
+  },
+  {
+   "act": 44,
+   "sec": "37",
+   "date": "1979-06-20",
+   "old": "",
+   "new": "Explanation.-A Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression or by armed rebellion may be made before the actual occurrence of war or of any such aggression or rebellion, if the President is satisfied that there is imminent danger thereof.",
+   "after": "as may be specified in the Proclamation"
+  },
+  {
+   "act": 44,
+   "sec": "37",
+   "date": "1979-06-20",
+   "old": "(2) A Proclamation issued under clause (1)- (a) may be revoked ... imminent danger thereof.",
+   "new": "(2) A Proclamation issued under clause (1) may be varied or revoked by a subsequent Proclamation. (3) The President shall not issue a Proclamation under clause (1) or a Proclamation varying such Proclamation unless the decision of the Union Cabinet (that is to say, the Council consisting of the Prime Minister and other Ministers of Cabinet rank appointed under article 75) that such a Proclamation may be issued has been communicated to him in writing. (4) Every Proclamation issued under this article shall be laid before each House of Parliament and shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate at the expiration of one month unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament: Provided that if any such Proclamation (not being a Proclamation revoking a previous Proclamation) is issued at a time when the House of the People has been dissolved, or the dissolution of the House of the People takes place during the period of one month referred to in this clause, and if a resolution approving the Proclamation has been passed by the Council of States, but no resolution with respect to such Proclamation has been passed by the House of the People before the expiration of that period, the Proclamation shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution, unless before the expiration of the said period of thirty days a resolution approving the Proclamation has been also passed by the House of the People. (5) A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of the passing of the second of the resolutions approving the Proclamation under clause (4): Provided that if and so often as a resolution approving the continuance in force of such a Proclamation is passed by both Houses of Parliament the Proclamation shall, unless revoked, continue in force for a further period of six months from the date on which it would otherwise have ceased to operate under this clause: Provided further that if the dissolution of the House of the People takes place during any such period of six months and a resolution approving the continuance in force of such Proclamation has been passed by the Council of States but no resolution with respect to the continuance in force of such Proclamation has been passed by the House of the People during the said period, the Proclamation shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution unless before the expiration of the said period of thirty days, a resolution approving the continuance in force of the Proclamation has been also passed by the House of the People. (6) For the purposes of clauses (4) and (5), a resolution may be passed by either House of Parliament only by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting. (7) Notwithstanding anything contained in the foregoing clauses, the President shall revoke a Proclamation issued under clause (1) or a Proclamation varying such Proclamation if the House of the People passes a resolution disapproving, or, as the case may be, disapproving the continuance in force of, such Proclamation. (8) Where a notice in writing signed by not less than one-tenth of the total number of members of the House of the People has been given, of their intention to move a resolution for disapproving, or, as the case may be, for disapproving the continuance in force of, a Proclamation issued under clause (1) or a Proclamation varying such Proclamation,- (a) to the Speaker, if the House is in session; or (b) to the President, if the House is not in session, a special sitting of the House shall be held within fourteen days from the date on which such notice is received by the Speaker, or, as the case may be, by the President, for the purpose of considering such resolution."
+  },
+  {
+   "act": 44,
+   "sec": "37",
+   "date": "1979-06-20",
+   "old": "(4)",
+   "new": "(9)",
+   "after": "for the purpose of considering such resolution."
+  },
+  {
+   "act": 44,
+   "sec": "37",
+   "date": "1979-06-20",
+   "old": "internal disturbance",
+   "new": "armed rebellion",
+   "nth": "all",
+   "in": "(9) The power conferred ... such Proclamation is in operation."
+  },
+  {
+   "act": 44,
+   "sec": "37",
+   "date": "1979-06-20",
+   "old": "(5) Notwithstanding anything in this Constitution ... the continued operation of such Proclamation.",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "The 38th Amendment came into force on 1 August 1975 and says the insertion \"shall be deemed always to have been inserted\".",
+  "The 59th Amendment did not edit this article. Article 359A modified how it applied to Punjab from 30 March 1988 to 6 January 1990."
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "art": "316",
+ "by": "reader",
+ "base_fix": [
+  [
+   "to the State, resign his office",
+   "to the Governor or Rajpramukh of the State, resign his office"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh",
+   "new": "",
+   "nth": "all"
+  },
+  {
+   "act": 15,
+   "sec": "11",
+   "date": "1963-10-05",
+   "old": "",
+   "new": "(1A) If the office of the Chairman of the Commission becomes vacant or if any such Chairman is by reason of absence or for any other reason unable to perform the duties of his office, those duties shall, until some person appointed under clause (1) to the vacant office has entered on the duties thereof or, as the case may be, until the Chairman has resumed his duties, be performed by such one of the other members of the Commission as the President, in the case of the Union Commission or a Joint Commission, and the Governor of the State in the case of a State Commission, may appoint for the purpose.",
+   "after": "Government of an Indian State shall be included."
+  },
+  {
+   "act": 41,
+   "sec": "2",
+   "date": "1976-09-07",
+   "old": "sixty years",
+   "new": "sixty-two years"
+  }
+ ],
+ "notes": [
+  "The collated 1949 text lost the words \"Governor or Rajpramukh of the\" in clause (2)(a). The 1949 Gazette and two early Government prints have them, and the Seventh Amendment omits \"or Rajpramukh\" from clause (2).",
+  "The edition does not mark the omission of \"or Rajpramukh\" in clause (1), and the footnote for its marker in clause (2) is missing. The Schedule to the Seventh Amendment makes both.",
+  "The scan of the Fifteenth Amendment is damaged; clause (1A) is spelled from today's print."
+ ]
+}

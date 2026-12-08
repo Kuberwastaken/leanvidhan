@@ -1,0 +1,30 @@
+{
+ "art": "84",
+ "by": "reader",
+ "base_fix": [
+  [
+   "(б)",
+   "(b)"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 16,
+   "sec": "3",
+   "date": "1963-10-05",
+   "old": "(a) is a citizen of India;",
+   "new": "(a) is a citizen of India, and makes and subscribes before some person authorized in that behalf by the Election Commission an oath or affirmation according to the form set out for the purpose in the Third Schedule;"
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "authorized",
+   "new": "authorised"
+  }
+ ],
+ "notes": [
+  "The 16th Amendment has \"some person authorized in that behalf\", both in the typed copy and in the Gazette page of 5 October 1963. Today's print has \"authorised\". No Act makes the change; it is a change of spelling in the print.",
+  "base_fix replaces a Cyrillic letter in the label of clause (b)."
+ ]
+}

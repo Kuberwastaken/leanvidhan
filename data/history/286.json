@@ -1,0 +1,62 @@
+{
+ "art": "286",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 6,
+   "sec": "4",
+   "date": "1956-09-11",
+   "old": "Explanation -For ... passed in another State.",
+   "new": ""
+  },
+  {
+   "act": 6,
+   "sec": "4",
+   "date": "1956-09-11",
+   "old": "(2) Except in so far ... received his assent.",
+   "new": "(2) Parliament may by law formulate principles for determining when a sale or purchase of goods takes place in any of the ways mentioned in clause (1). (3) Any law of a State shall, in so far as it imposes or authorises the imposition of, a tax on the sale or purchase of goods declared by Parliament by law to be of special importance in inter-State trade or commerce, be subject to such restrictions and conditions in regard to the system of levy, rates and other incidents of the tax as Parliament may by law specify."
+  },
+  {
+   "act": 46,
+   "sec": "3",
+   "date": "1983-02-02",
+   "old": "(3) Any law ... Parliament may by law specify.",
+   "new": "(3) Any law of a State shall, in so far as it imposes, or authorises the imposition of,- (a) a tax on the sale or purchase of goods declared by Parliament by law to be of special importance in inter-State trade or commerce; or (b) a tax on the sale or purchase of goods, being a tax of the nature referred to in sub-clause (b), sub-clause (c) or sub-clause (d) of clause (29A) of article 366, be subject to such restrictions and conditions in regard to the system of levy, rates and other incidents of the tax as Parliament may by law specify."
+  },
+  {
+   "act": 101,
+   "sec": "13",
+   "date": "2016-09-16",
+   "old": "the sale or purchase of goods where such sale or purchase takes place",
+   "new": "the supply of goods or of services or both, where such supply takes place"
+  },
+  {
+   "act": 101,
+   "sec": "13",
+   "date": "2016-09-16",
+   "old": "goods",
+   "new": "goods or services or both",
+   "in": "(b) in the course ... territory of India",
+   "nth": "all"
+  },
+  {
+   "act": 101,
+   "sec": "13",
+   "date": "2016-09-16",
+   "old": "sale or purchase of goods takes place",
+   "new": "supply of goods or of services or both"
+  },
+  {
+   "act": 101,
+   "sec": "13",
+   "date": "2016-09-16",
+   "old": "(3) Any law ... Parliament may by law specify.",
+   "new": "(3)"
+  }
+ ],
+ "notes": [
+  "The Forty-sixth Amendment replaced clause (3) in 1983. The edition no longer footnotes this because the clause was omitted in 2016.",
+  "Clause (3) is omitted in law. The edition keeps its number as a placeholder, so \"(3)\" is left in the text.",
+  "Clause (2) has had no verb since 2016: the Act replaced \"sale or purchase of goods takes place\" with words that leave out \"takes place\". The print follows the Act."
+ ]
+}

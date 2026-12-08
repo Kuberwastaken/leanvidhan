@@ -1,0 +1,55 @@
+{
+ "art": "80",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "3(1)(a)",
+   "date": "1956-11-01",
+   "after": "two hundred and thirty-eight representatives of the States",
+   "new": "and of the Union territories",
+   "old": ""
+  },
+  {
+   "act": 7,
+   "sec": "3(1)(b)",
+   "date": "1956-11-01",
+   "after": "to be filled by representatives of the States",
+   "new": "and of the Union territories",
+   "old": ""
+  },
+  {
+   "act": 7,
+   "sec": "3(1)(c)",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": ""
+  },
+  {
+   "act": 7,
+   "sec": "3(1)(d)",
+   "date": "1956-11-01",
+   "old": "States specified in Part C of the First Schedule",
+   "new": "Union territories"
+  },
+  {
+   "act": 35,
+   "sec": "3",
+   "date": "1975-03-01",
+   "old": "The Council of States",
+   "after": "(1)",
+   "new": "Subject to the provisions of paragraph 4 of the Tenth Schedule, the Council of States"
+  },
+  {
+   "act": 36,
+   "sec": "5(b)",
+   "date": "1975-04-26",
+   "old": "Subject to the provisions of paragraph 4 of the Tenth Schedule,",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "The 36th Amendment received assent on 16 May 1975 and is deemed to have come into force on the day the Council of States passed the Bill, 26 April 1975, which is the date the edition gives.",
+  "Our copy of the 7th Amendment, s. 3(1)(d), quotes the old words as \"in Part of the First Schedule\"; the letter C has dropped out."
+ ]
+}

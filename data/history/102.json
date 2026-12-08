@@ -1,0 +1,25 @@
+{
+ "art": "102",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 52,
+   "sec": "3(a)",
+   "date": "1985-03-01",
+   "old": "(2) For the purposes of this article",
+   "new": "Explanation.-For the purposes of this clause"
+  },
+  {
+   "act": 52,
+   "sec": "3(b)",
+   "date": "1985-03-01",
+   "after": "a Minister either for the Union or for such State.",
+   "new": "(2) A person shall be disqualified for being a member of either House of Parliament if he is so disqualified under the Tenth Schedule.",
+   "old": ""
+  }
+ ],
+ "notes": [
+  "The 42nd Amendment, s. 19, would have substituted clause (1)(a). It was never brought into force, and the 44th Amendment, s. 45, omitted it from the 42nd Amendment Act on 20 June 1979.",
+  "The 35th Amendment's Tenth Schedule applied this article to Sikkim's representatives with modifications. That did not change its text."
+ ]
+}

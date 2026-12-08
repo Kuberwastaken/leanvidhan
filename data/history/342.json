@@ -1,0 +1,52 @@
+{
+ "art": "342",
+ "by": "reader",
+ "base_fix": [
+  [
+   " Official Language Chapter I. - |.-Language of the Union",
+   ""
+  ]
+ ],
+ "edits": [
+  {
+   "act": 1,
+   "sec": "11",
+   "date": "1951-06-18",
+   "old": "may, after consultation with the Governor or Rajpramukh of a State,",
+   "new": "may with respect to any State, and where it is a State specified in Part A or Part B of the First Schedule, after consultation with the Governor or Rajpramukh thereof,"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "or Union territory",
+   "after": "may with respect to any State"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": ""
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh",
+   "new": ""
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "or Union territory, as the case may be",
+   "after": "in relation to that State"
+  }
+ ],
+ "notes": [
+  "The 102nd Amendment only inserts article 342A after this article."
+ ]
+}

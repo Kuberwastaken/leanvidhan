@@ -1,0 +1,110 @@
+{
+ "art": "366",
+ "by": "reader",
+ "base_fix": [
+  [
+   "was bom within",
+   "was born within"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "(21) \"Rajpramukh\" means ... powers of the Rajpramukh in relation to that State;",
+   "new": "(21)"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "(30) \"Uparajpramukh\" ... as the Uparajpramukh of that State.",
+   "new": "(30) `Union territory' means any Union territory specified in the First Schedule and includes any other territory comprised within the territory of India but not specified in that Schedule."
+  },
+  {
+   "act": 26,
+   "sec": "4",
+   "date": "1971-12-28",
+   "old": "(22) \"Ruler\" in relation ... successor of such Ruler;",
+   "new": "(22) \"Ruler\" means the Prince, Chief or other person who, at any time before the commencement of the Constitution (Twenty-sixth Amendment) Act, 1971, was recognised by the President as the Ruler of an Indian State or any person who, at any time before such commencement, was recognised by the President as the successor of such Ruler;"
+  },
+  {
+   "act": 42,
+   "sec": "54",
+   "date": "1977-02-01",
+   "old": "",
+   "new": "(4A) \"Central law\" means any law other than a State law but does not include any amendment of this Constitution made under article 368;",
+   "after": "\"loan\" shall be construed accordingly;"
+  },
+  {
+   "act": 42,
+   "sec": "54",
+   "date": "1977-02-01",
+   "old": "",
+   "new": "(26A) \"State law\" means- (a) a State Act or an Act of the Legislature of a Union territory; (b) an Ordinance promulgated by the Governor of a State under article 213 or by the administrator of a Union territory under article 239B; (c) any provision with respect to a matter in the State List in a Central Act made before the commencement of this Constitution; (d) any provision with respect to a matter in the State List or the Concurrent List in a Provincial Act; (e) any notification, order, scheme, rule, regulation or bye-law or any other instrument having the force of law made under any Act, Ordinance or provisions referred to in sub-clause (a), sub-clause (b), sub-clause (c) or sub-clause (d); (f) any notification, order, scheme, rule, regulation or bye-law or any other instrument having the force of law, not falling under sub-clause (e), and made by a State Government or the administrator of a Union territory or an officer or authority subordinate to such Government or administrator; and (g) any other law (including any usage or custom having the force of law) with respect to a matter in the State List.",
+   "after": "(26) \"securities\" includes stock;"
+  },
+  {
+   "act": 43,
+   "sec": "11",
+   "date": "1978-04-13",
+   "old": "(4A) \"Central law\" means any law other than a State law but does not include any amendment of this Constitution made under article 368;",
+   "new": "(4A)"
+  },
+  {
+   "act": 43,
+   "sec": "11",
+   "date": "1978-04-13",
+   "old": "(26A) \"State law\" means- (a) a State Act or an Act of the Legislature of a Union territory; (b) an Ordinance promulgated by the Governor of a State under article 213 or by the administrator of a Union territory under article 239B; (c) any provision with respect to a matter in the State List in a Central Act made before the commencement of this Constitution; (d) any provision with respect to a matter in the State List or the Concurrent List in a Provincial Act; (e) any notification, order, scheme, rule, regulation or bye-law or any other instrument having the force of law made under any Act, Ordinance or provisions referred to in sub-clause (a), sub-clause (b), sub-clause (c) or sub-clause (d); (f) any notification, order, scheme, rule, regulation or bye-law or any other instrument having the force of law, not falling under sub-clause (e), and made by a State Government or the administrator of a Union territory or an officer or authority subordinate to such Government or administrator; and (g) any other law (including any usage or custom having the force of law) with respect to a matter in the State List.",
+   "new": ""
+  },
+  {
+   "act": 46,
+   "sec": "4",
+   "date": "1983-02-02",
+   "old": "",
+   "new": "(29A) \"tax on the sale or purchase of goods\" includes- (a) a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration; (b) a tax on the transfer of property in goods (whether as goods or in some other form) involved in the execution of a works contract; (c) a tax on the delivery of goods on hire-purchase or any system of payment by instalments; (d) a tax on the transfer of the right to use any goods for any purpose (whether or not for a specified period) for cash, deferred payment or other valuable consideration; (e) a tax on the supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration; (f) a tax on the supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (whether or not intoxicating), where such supply or service is for cash, deferred payment or other valuable consideration, and such transfer, delivery or supply of any goods shall be deemed to be a sale of those goods by the person making the transfer, delivery or supply and a purchase of those goods by the person to whom such transfer, delivery or supply is made;",
+   "after": "excess profits tax;"
+  },
+  {
+   "act": 101,
+   "sec": "14(i)",
+   "date": "2016-09-16",
+   "old": "",
+   "new": "(12A) \"goods and services tax\" means any tax on supply of goods, or services or both except taxes on the supply of the alcoholic liquor for human consumption;",
+   "after": "commodities, and articles;"
+  },
+  {
+   "act": 101,
+   "sec": "14(ii)",
+   "date": "2016-09-16",
+   "old": "",
+   "new": "(26A) \"Services\" means anything other than goods; (26B) \"State\" with reference to articles 246A, 268, 269, 269A and article 279A includes a Union territory with Legislature;",
+   "after": "(26) \"securities\" includes stock;"
+  },
+  {
+   "act": 102,
+   "sec": "5",
+   "date": "2018-08-15",
+   "old": "",
+   "new": "(26C) \"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of this Constitution;",
+   "after": "includes a Union territory with Legislature"
+  },
+  {
+   "act": 105,
+   "sec": "4",
+   "date": "2021-09-15",
+   "old": "(26C) \"socially ... purposes of this Constitution;",
+   "new": "(26C) \"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of the Central Government or the State or Union territory, as the case may be;"
+  }
+ ],
+ "notes": [
+  "The edition prints the omitted clause as its bare number and a row of stars, so the number is kept in the omitting edit.",
+  "For clause (26A) as inserted in 1976 the edition keeps no number; a different clause (26A) was inserted in 2016.",
+  "The edition dates clause (26C) from 14-8-2018 but the other sections of the 102nd Amendment from 15-8-2018. Section 1(2) of that Act speaks of one date, so 15 August 2018 is used.",
+  "Clause (22) kept its reference to \"clause (1) of article 291\" until 1971, although the Seventh Amendment had removed the clause number from article 291 in 1956.",
+  "The digital copy of the 42nd Amendment misspells \"include\" and \"territory\"; both are corrected.",
+  "The scan of the 26th Amendment reads \"article 368\" and \"clause (22)\" in section 4; the article meant is this one."
+ ]
+}

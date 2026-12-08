@@ -1,0 +1,62 @@
+{
+ "art": "244",
+ "by": "reader",
+ "base_fix": [
+  [
+   " Relations between the Union and the States Chapter I. - |.-Legislative Relations",
+   ""
+  ]
+ ],
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": ""
+  },
+  {
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971)",
+   "sec": "71(c)(i)",
+   "date": "1972-01-21",
+   "old": "the State of Assam",
+   "new": "the States of Assam and Meghalaya",
+   "after": "other than"
+  },
+  {
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971)",
+   "sec": "71(c)(ii)",
+   "date": "1972-01-21",
+   "old": "the State of Assam",
+   "new": "the States of Assam and Meghalaya and the Union territory of Mizoram",
+   "after": "tribal areas in"
+  },
+  {
+   "act": 49,
+   "sec": "2",
+   "date": "1985-04-01",
+   "old": "and Meghalaya",
+   "new": ", Meghalaya and Tripura",
+   "nth": "all"
+  },
+  {
+   "act": "State of Mizoram Act, 1986 (34 of 1986)",
+   "sec": "39",
+   "date": "1987-02-20",
+   "old": "Meghalaya and Tripura and the Union territory of Mizoram",
+   "new": "Meghalaya, Tripura and Mizoram"
+  },
+  {
+   "act": "State of Mizoram Act, 1986 (34 of 1986)",
+   "sec": "39",
+   "date": "1987-02-20",
+   "old": "Meghalaya and Tripura",
+   "new": "Meghalaya, Tripura and Mizoram"
+  }
+ ],
+ "notes": [
+  "Footnote 2 of the edition gives one set of old words for both clauses. Section 71(c) of the 1971 Act put different words in each: clause (2) also named the Union territory of Mizoram.",
+  "The wording of section 71 was read in the text of the 1971 Act. The change by the State of Mizoram Act rests on the edition's footnotes.",
+  "Acts 22, 73 and 74 only mention this article."
+ ]
+}

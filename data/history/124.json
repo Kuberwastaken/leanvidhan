@@ -1,0 +1,39 @@
+{
+ "art": "124",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 15,
+   "sec": "2",
+   "date": "1963-10-05",
+   "after": "(b) a Judge may be removed from his office in the manner provided in clause (4).",
+   "new": "(2A) The age of a Judge of the Supreme Court shall be determined by such authority and in such manner as Parliament may by law provide.",
+   "old": ""
+  },
+  {
+   "act": 99,
+   "sec": "2(a)",
+   "date": "2015-04-13",
+   "old": "after consultation with such of the Judges of the Supreme Court and of the High Courts in the States as the President may deem necessary for the purpose",
+   "new": "on the recommendation of the National Judicial Appointments Commission referred to in article 124A"
+  },
+  {
+   "act": 99,
+   "sec": "2(b)",
+   "date": "2015-04-13",
+   "old": "Provided that in the case of appointment of a Judge ... shall always be consulted:",
+   "new": ""
+  },
+  {
+   "act": 99,
+   "sec": "2(c)",
+   "date": "2015-04-13",
+   "old": "Provided further that",
+   "new": "Provided that"
+  }
+ ],
+ "notes": [
+  "The Supreme Court struck down the 99th Amendment on 16 October 2015 (Supreme Court Advocates-on-Record Association v. Union of India, AIR 2016 SC 117). The edition still prints the 99th Amendment's words, with a footnote on the judgment, so no edit undoes them.",
+  "The scan of the 15th Amendment reads \"(24)\" for \"(2A)\"."
+ ]
+}

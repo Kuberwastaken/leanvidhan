@@ -1,0 +1,35 @@
+{
+ "art": "360",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 38,
+   "sec": "8",
+   "date": "1975-08-01",
+   "old": "",
+   "new": "(5) Notwithstanding anything in this Constitution,- (a) the satisfaction of the President mentioned in clause (1) shall be final and conclusive and shall not be questioned in any court on any ground; (b) subject to the provisions of clause (2), neither the Supreme Court nor any other court shall have jurisdiction to entertain any question, on any ground, regarding the validity of- (i) a declaration made by Proclamation by the President to the effect stated in clause (1); or (ii) the continued operation of such Proclamation.",
+   "after": "including the Judges of the Supreme Court and the High Courts.",
+   "retro": "1950-01-26"
+  },
+  {
+   "act": 44,
+   "sec": "41",
+   "date": "1979-06-20",
+   "old": "(2) The provisions of clause (2) of article 352 ... Proclamation of Emergency issued under article 352.",
+   "new": "(2) A Proclamation issued under clause (1)- (a) may be revoked or varied by a subsequent Proclamation; (b) shall be laid before each House of Parliament; (c) shall cease to operate at the expiration of two months, unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament: Provided that if any such Proclamation is issued at a time when the House of the People has been dissolved or the dissolution of the House of the People takes place during the period of two months referred to in sub-clause (c), and if a resolution approving the Proclamation has been passed by the Council of States, but no resolution with respect to such Proclamation has been passed by the House of the People before the expiration of that period, the Proclamation shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution unless before the expiration of the said period of thirty days a resolution approving the Proclamation has been also passed by the House of the People."
+  },
+  {
+   "act": 44,
+   "sec": "41",
+   "date": "1979-06-20",
+   "old": "(5) Notwithstanding anything in this Constitution ... the continued operation of such Proclamation.",
+   "new": "(5)"
+  }
+ ],
+ "notes": [
+  "The 38th Amendment came into force on 1 August 1975 and says the insertion \"shall be deemed always to have been inserted\".",
+  "The edition prints the omitted clause as its bare number and a row of stars, so the number is kept in the omitting edit.",
+  "The edition's footnotes give no date for section 41 of the 44th Amendment. 20 June 1979 is taken from the footnotes to sections 37 to 40 and 42 of the same Act.",
+  "From 1950 to 1979 clause (2) borrowed clause (2) of article 352, so the 42nd Amendment's change to article 352(2) reached this article without editing it."
+ ]
+}

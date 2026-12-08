@@ -1,0 +1,22 @@
+{
+ "art": "372",
+ "by": "reader",
+ "base_fix": [
+  [
+   "after the expiration of three years",
+   "after the expiration of two years"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 1,
+   "sec": "12",
+   "date": "1951-06-18",
+   "old": "two years",
+   "new": "three years"
+  }
+ ],
+ "notes": [
+  "The Seventh Amendment only inserts article 372A after this article."
+ ]
+}

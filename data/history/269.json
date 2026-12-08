@@ -1,0 +1,70 @@
+{
+ "art": "269",
+ "by": "reader",
+ "base_fix": [
+  [
+   "(/) taxes on the sale",
+   "(f) taxes on the sale"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 6,
+   "sec": "3",
+   "date": "1956-09-11",
+   "old": "",
+   "new": "(g) taxes on the sale or purchase of goods other than newspapers, where such sale or purchase takes place in the course of inter-State trade or commerce.",
+   "after": "advertisements published therein."
+  },
+  {
+   "act": 6,
+   "sec": "3",
+   "date": "1956-09-11",
+   "old": "",
+   "new": "(3) Parliament may by law formulate principles for determining when a sale or purchase of goods takes place in the course of inter-State trade or commerce.",
+   "after": "as may be formulated by Parliament by law."
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "States specified in Part C of the First Schedule",
+   "new": "Union territories"
+  },
+  {
+   "act": 46,
+   "sec": "2",
+   "date": "1983-02-02",
+   "old": "",
+   "new": "(h) taxes on the consignment of goods (whether the consignment is to the person making it or to any other person), where such consignment takes place in the course of inter-State trade or commerce",
+   "after": "(g) taxes on the sale or purchase of goods other than newspapers, where such sale or purchase takes place in the course of inter-State trade or commerce."
+  },
+  {
+   "act": 46,
+   "sec": "2",
+   "date": "1983-02-02",
+   "old": "sale or purchase of goods",
+   "new": "sale or purchase of, or consignment of goods",
+   "after": "principles for determining when a"
+  },
+  {
+   "act": 80,
+   "sec": "2",
+   "date": "2000-06-09",
+   "old": "(1) The following duties ... formulated by Parliament by law.",
+   "new": "(1) Taxes on the sale or purchase of goods and taxes on the consignment of goods shall be levied and collected by the Government of India but shall be assigned and shall be deemed to have been assigned to the States on or after the 1st day of April, 1996 in the manner provided in clause (2). Explanation.-For the purposes of this clause; - (a) the expression \"taxes on the sale or purchase of goods\" shall mean taxes on sale or purchase of goods other than newspapers, where such sale or purchase takes place in the course of inter- State trade or commerce; (b) the expression \"taxes on the consignment of goods\" shall mean taxes on the consignment of goods (whether the consignment is to the person making it or to any other person), where such consignment takes place in the course of inter-State trade or commerce; (2) The net proceeds in any financial year of any such tax, except in so far as those proceeds represent proceeds attributable to Union territories, shall not form part of the Consolidated Fund of India, but shall be assigned to the States within which that tax is leviable in that year, and shall be distributed among those States in accordance with such principles of distribution as may be formulated by Parliament by law."
+  },
+  {
+   "act": 101,
+   "sec": "8",
+   "date": "2016-09-16",
+   "old": "",
+   "new": "except as provided in article 269A",
+   "after": "taxes on the consignment of goods",
+   "in": "(1) Taxes on ... levied and collected"
+  }
+ ],
+ "notes": [
+  "The transcript of the Eightieth Amendment has three typing slips, corrected from today's print: \"takes place takes place\", \"in ccordance\" and \"assigned to the State within which\". The authoritative Hindi text of the Act has the plural \"States\" and no repetition."
+ ]
+}

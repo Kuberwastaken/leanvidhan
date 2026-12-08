@@ -1,0 +1,50 @@
+{
+ "art": "16",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "under any State specified in the First Schedule or any local or other authority within its territory, any requirement as to residence within that State",
+   "new": "under the Government of, or any local or other authority within, a State or Union territory, any requirement as to residence within that State or Union territory"
+  },
+  {
+   "act": 77,
+   "sec": "2",
+   "date": "1995-06-17",
+   "after": "which, in the opinion of the State, is not adequately represented in the services under the State.",
+   "new": "(4A) Nothing in this article shall prevent the State from making any provision for reservation in matters of promotion to any class or classes of posts in the services under the State in favour of the Scheduled Castes and the Scheduled Tribes which, in the opinion of the State, are not adequately represented in the services under the State.",
+   "old": ""
+  },
+  {
+   "act": 81,
+   "sec": "2",
+   "date": "2000-06-09",
+   "after": "Scheduled Tribes which, in the opinion of the State, are not adequately represented in the services under the State.",
+   "new": "(4B) Nothing in this article shall prevent the State from considering any unfilled vacancies of a year which are reserved for being filled up in that year in accordance with any provision for reservation made under clause (4) or clause (4A) as a separate class of vacancies to be filled up in any succeeding year or years and such class of vacancies shall not be considered together with the vacancies of the year in which they are being filled up for determining the ceiling of fifty per cent reservation on total number of vacancies of that year",
+   "old": ""
+  },
+  {
+   "act": 85,
+   "sec": "2",
+   "date": "2002-01-04",
+   "old": "in matters of promotion to any class",
+   "retro": "1995-06-17",
+   "new": "in matters of promotion, with consequential seniority, to any class"
+  },
+  {
+   "act": 103,
+   "sec": "3",
+   "date": "2019-01-14",
+   "after": "a person professing a particular religion or belonging to a particular denomination.",
+   "new": "(6) Nothing in this article shall prevent the State from making any provision for the reservation of appointments or posts in favour of any economically weaker sections of citizens other than the classes mentioned in clause (4), in addition to the existing reservation and subject to a maximum of ten per cent. of the posts in each category.",
+   "old": ""
+  }
+ ],
+ "notes": [
+  "The 81st Amendment, s. 2, says \"for clause (4A), the following clauses shall be inserted\" but sets out only clause (4B). It is read as an insertion after clause (4A), as the edition and the 85th Amendment read it.",
+  "The 85th Amendment received assent on 4 January 2002 and is deemed to have come into force on 17 June 1995.",
+  "No English text of the 103rd Amendment is in data/acts.jsonl. Clause (6) is taken from today's print."
+ ]
+}

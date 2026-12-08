@@ -1,12 +1,17 @@
 {
  "art": "272",
- "by": "footnotes",
+ "by": "reader",
  "edits": [
   {
    "act": 80,
-   "sec": "29 and Sch",
+   "sec": "4",
    "date": "2000-06-09",
-   "new": null
+   "old": "",
+   "new": null,
+   "whole": true
   }
+ ],
+ "notes": [
+  "Section 4(2) of the Eightieth Amendment treats sums distributed after 1 April 1996 as if the article had been omitted from that day, but the omission itself is not backdated."
  ]
 }

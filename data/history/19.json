@@ -1,0 +1,97 @@
+{
+ "art": "19",
+ "by": "reader",
+ "base_fix": [
+  [
+   "or tends to an offence.",
+   "or tends to overthrow, the State."
+  ],
+  [
+   "in so far as it relates to prescribe,",
+   "in so far as it prescribes or empowers any authority to prescribe,"
+  ],
+  [
+   "(e) and (/) of",
+   "(e) and (f) of"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 1,
+   "sec": "3(1)(a)",
+   "date": "1951-06-18",
+   "old": "(2) Nothing in sub-clause (a) of clause (1) ... tends to overthrow, the State.",
+   "retro": "1950-01-26",
+   "new": "(2) Nothing in sub-clause (a) of clause (1) shall affect the operation of any existing law, or prevent the State from making any law, in so far as such law imposes reasonable restrictions on the exercise of the right conferred by the said sub-clause in the interests of the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence."
+  },
+  {
+   "act": 1,
+   "sec": "3(1)(b)",
+   "date": "1951-06-18",
+   "old": "nothing in the said sub-clause ... occupation, trade or business",
+   "new": "nothing in the said sub-clause shall affect the operation of any existing law in so far as it relates to, or prevent the State from making any law relating to- (i) the professional or technical qualifications necessary for practising any profession or carrying on any occupation, trade or business, or (ii) the carrying on by the State, or by a corporation owned or controlled by the State, of any trade, business, industry or service, whether to the exclusion, complete or partial, of citizens or otherwise"
+  },
+  {
+   "act": 16,
+   "sec": "2(a)",
+   "date": "1963-10-05",
+   "after": "right conferred by the said sub-clause in the interests of",
+   "new": "the sovereignty and integrity of India,",
+   "old": ""
+  },
+  {
+   "act": 16,
+   "sec": "2(b)",
+   "date": "1963-10-05",
+   "after": "in the interests of",
+   "in": "(3) Nothing in sub-clause (b) ... (4) Nothing",
+   "new": "the sovereignty and integrity of India or",
+   "old": ""
+  },
+  {
+   "act": 16,
+   "sec": "2(b)",
+   "date": "1963-10-05",
+   "after": "in the interests of",
+   "in": "(4) Nothing in sub-clause (c) ... (5) Nothing",
+   "new": "the sovereignty and integrity of India or",
+   "old": ""
+  },
+  {
+   "act": 44,
+   "sec": "2(a)(i)",
+   "date": "1979-06-20",
+   "after": "to reside and settle in any part of the territory of India;",
+   "new": "and",
+   "old": ""
+  },
+  {
+   "act": 44,
+   "sec": "2(a)(ii)",
+   "date": "1979-06-20",
+   "old": "to acquire, hold and dispose of property; and",
+   "new": ""
+  },
+  {
+   "act": 44,
+   "sec": "2(b)",
+   "date": "1979-06-20",
+   "old": "sub-clauses (d), (e) and (f)",
+   "new": "sub-clauses (d) and (e)"
+  },
+  {
+   "act": 97,
+   "sec": "2",
+   "date": "2012-02-08",
+   "after": "to form associations or unions",
+   "new": "or co-operative societies",
+   "old": ""
+  }
+ ],
+ "notes": [
+  "Clause (2) as substituted in 1951 is deemed always to have been enacted in that form. The change to clause (6) is not retrospective.",
+  "base_fix restores clauses (2) and (6) as the Gazette of 1949, the Government print and the transcription of the original have them. The 1949 text had picked up words from the 1951 edition, which already carried the First Amendment.",
+  "The 44th Amendment omitted sub-clause (f). The edition still prints the letter (f) before asterisks, so the letter is kept.",
+  "The file of the 15th Amendment names this article only because its last scanned page carries the start of the 16th Amendment. The 15th Amendment itself does not change article 19."
+ ]
+}

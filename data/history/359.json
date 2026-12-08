@@ -1,0 +1,53 @@
+{
+ "art": "359",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 38,
+   "sec": "7",
+   "date": "1975-08-01",
+   "old": "",
+   "new": "(1A) While an order made under clause (1) mentioning any of the rights conferred by Part III is in operation, nothing in that Part conferring those rights shall restrict the power of the State as defined in the said Part to make any law or to take any executive action which the State would but for the provisions contained in that Part be competent to make or to take, but any law so made shall, to the extent of the incompetency, cease to have effect as soon as the order aforesaid ceases to operate, except as respects things done or omitted to be done before the law so ceases to have effect.",
+   "after": "for such shorter period as may be specified in the order.",
+   "retro": "1950-01-26"
+  },
+  {
+   "act": 42,
+   "sec": "53",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "Provided that where a Proclamation of Emergency is in operation only in any part of the territory of India, any such law may be made, or any such executive action may be taken, under this article in relation to or in any State or Union territory in which or in any part of which the Proclamation of Emergency is not in operation, if and in so far as the security of India or any part of the territory thereof is threatened by activities in or in relation to the part of the territory of India in which the Proclamation of Emergency is in operation.",
+   "after": "before the law so ceases to have effect"
+  },
+  {
+   "act": 42,
+   "sec": "53",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "Provided that where a Proclamation of Emergency is in operation only in a part of the territory of India, any such order shall not extend to any other part of the territory of India unless the President, being satisfied that the security of India or any part of the territory thereof is threatened by activities in or in relation to the part of the territory of India in which the Proclamation of Emergency is in operation, considers such extension to be necessary.",
+   "after": "may extend to the whole or any part of the territory of India"
+  },
+  {
+   "act": 44,
+   "sec": "40",
+   "date": "1979-06-20",
+   "old": "the rights conferred by Part III",
+   "new": "the rights conferred by Part III (except articles 20 and 21)",
+   "nth": "all"
+  },
+  {
+   "act": 44,
+   "sec": "40",
+   "date": "1979-06-20",
+   "old": "",
+   "new": "(1B) Nothing in clause (1A) shall apply- (a) to any law which does not contain a recital to the effect that such law is in relation to the Proclamation of Emergency in operation when it is made; or (b) to any executive action taken otherwise than under a law containing such a recital.",
+   "after": "part of the territory of India in which the Proclamation of Emergency is in operation.",
+   "nth": 1
+  }
+ ],
+ "notes": [
+  "The 38th Amendment came into force on 1 August 1975 and says the insertion \"shall be deemed always to have been inserted\".",
+  "The digital copy of the 38th Amendment reads \"any of the right conferred\" in clause (1A). The 44th Amendment quotes the words as \"the rights conferred by Part III\", so that is used.",
+  "The 59th Amendment did not edit this article. Article 359A modified how it applied to Punjab from 30 March 1988 to 6 January 1990."
+ ]
+}

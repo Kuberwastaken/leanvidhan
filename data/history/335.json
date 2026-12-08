@@ -1,0 +1,30 @@
+{
+ "art": "335",
+ "by": "reader",
+ "base_fix": [
+  [
+   "House or Assembly, as the case may be. 335. ",
+   ""
+  ]
+ ],
+ "edits": [
+  {
+   "act": 82,
+   "sec": "2",
+   "date": "2000-09-08",
+   "old": "",
+   "new": "Provided that nothing in this article shall prevent in making of any provision in favour of the members of the Scheduled Castes and the Scheduled Tribes for relaxation in qualifying marks in any examination or lowering the standards of evaluation, for reservation in matters of promotion to any class or classes of services or posts in connection with the affairs of the Union or of a State",
+   "after": "affairs of the Union or of a State."
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "in matters of promotion",
+   "new": "in matters or promotion"
+  }
+ ],
+ "notes": [
+  "The Eighty-second Amendment reads \"for reservation in matters of promotion\"; the edition prints \"in matters or promotion\". No Act explains it. The authoritative Hindi text of the Act also means \"of\"."
+ ]
+}

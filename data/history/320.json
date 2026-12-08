@@ -1,0 +1,32 @@
+{
+ "art": "320",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh, as the case may be",
+   "new": ""
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh",
+   "new": "",
+   "nth": "all"
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "or the State Public Service Commission, as the case may be shall be consulted- (a)",
+   "new": "or the State Public Service (a)"
+  }
+ ],
+ "notes": [
+  "The edition of 1 May 2026 drops a line at a page break in clause (3). The page ends \"or the State Public Service\" and the next begins \"(a) on all matters\"; the words \"Commission, as the case may be, shall be consulted\" are not printed. No Act omitted them.",
+  "The footnote for \"or Rajpramukh, as the case may be\" in the proviso to clause (3) is missing from the edition. The Schedule to the Seventh Amendment makes the omission."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "art": "74",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "13",
+   "date": "1977-01-03",
+   "old": "(1) There shall be ... in the exercise of his functions.",
+   "new": "(1) There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice."
+  },
+  {
+   "act": 44,
+   "sec": "11",
+   "date": "1979-06-20",
+   "after": "act in accordance with such advice",
+   "new": "Provided that the President may require the Council of Ministers to reconsider such advice, either generally or otherwise, and the President shall act in accordance with the advice tendered after such reconsideration.",
+   "old": ""
+  }
+ ],
+ "notes": []
+}

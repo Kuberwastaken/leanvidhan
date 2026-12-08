@@ -1,0 +1,46 @@
+{
+ "art": "367",
+ "by": "reader",
+ "base_fix": [
+  [
+   "means any State other than India:",
+   "means any State other than India: Provided that, subject to the provisions of any law made by Parliament, the President may by order declare any State not to be a foreign State for such purposes as may be specified in the order."
+  ]
+ ],
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": ""
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh",
+   "new": ""
+  },
+  {
+   "act": "C.O. 272",
+   "sec": "2",
+   "date": "2019-08-05",
+   "old": "",
+   "new": "(4) For the purposes of this Constitution as it applies in relation to the State of Jammu and Kashmir- (a) references to this Constitution or to the provisions thereof shall be construed as references to the Constitution or the provisions thereof as applied in relation to the said State; (b) references to the person for the time being recognized by the President on the recommendation of the Legislative Assembly of the State as the Sadar-i-Riyasat of Jammu and Kashmir, acting on the advice of the Council of Ministers of the State for the time being in office, shall be construed as references to the Governor of Jammu and Kashmir; (c) references to the Government of the said State shall be construed as including references to the Governor of Jammu and Kashmir acting on the advice of his Council of Ministers; and (d) in proviso to clause (3) of article 370 of this Constitution, the expression \"Constituent Assembly of the State referred to in clause (2)\" shall read \"Legislative Assembly of the State\".",
+   "after": "for such purposes as may be specified in the order."
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "(4) For the purposes of this Constitution as it applies in relation to the State of Jammu and Kashmir- (a) references to this Constitution or to the provisions thereof shall be construed as references to the Constitution or the provisions thereof as applied in relation to the said State; (b) references to the person for the time being recognized by the President on the recommendation of the Legislative Assembly of the State as the Sadar-i-Riyasat of Jammu and Kashmir, acting on the advice of the Council of Ministers of the State for the time being in office, shall be construed as references to the Governor of Jammu and Kashmir; (c) references to the Government of the said State shall be construed as including references to the Governor of Jammu and Kashmir acting on the advice of his Council of Ministers; and (d) in proviso to clause (3) of article 370 of this Constitution, the expression \"Constituent Assembly of the State referred to in clause (2)\" shall read \"Legislative Assembly of the State\".",
+   "new": "(4)"
+  }
+ ],
+ "notes": [
+  "Clause (4) was added by C.O. 272 for the Constitution \"as it applies in relation to the State of Jammu and Kashmir\". Its words are in Appendix II of the edition.",
+  "PRINT: in the body the edition prints only \"(4)\" and a row of stars. No instrument omits the clause in words. C.O. 273 of 6 August 2019 applied the whole Constitution to Jammu and Kashmir \"without any modifications or exceptions\", which left the clause nothing to do.",
+  "Earlier orders applying the Constitution to Jammu and Kashmir modified this article in application only. They are not recorded."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "art": "275",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 22,
+   "sec": "3",
+   "date": "1969-09-25",
+   "old": "",
+   "new": "(1A) On and from the formation of the autonomous State under article 244A- (i) any sums payable under clause (a) of the second proviso to clause (1) shall, if the autonomous State comprises all the tribal areas referred to therein, be paid to the autonomous State, and, if the autonomous State comprises only some of those tribal areas, be apportioned between the State of Assam and the autonomous State as the President may, by order, specify; (ii) there shall be paid out of the Consolidated Fund of India as grants-in-aid of the revenues of the autonomous State sums, capital and recurring, equivalent to the costs of such schemes of development as may be undertaken by the autonomous State with the approval of the Government of India for the purpose of raising the level of administration of that State to that of the administration of the rest of the State of Assam.",
+   "after": "said areas to that of the administration of the rest of the areas of that State."
+  },
+  {
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971)",
+   "sec": "71(e)",
+   "date": "1972-01-21",
+   "old": "Part A",
+   "new": "Part I",
+   "after": "tribal areas specified in"
+  }
+ ]
+}

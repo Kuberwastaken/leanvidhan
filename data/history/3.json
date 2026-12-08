@@ -1,0 +1,37 @@
+{
+ "art": "3",
+ "by": "reader",
+ "base_fix": [
+  [
+   "it thinks fit. 3. Parliament may",
+   "Parliament may"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 5,
+   "sec": "2",
+   "date": "1955-12-24",
+   "old": "Provided that no Bill for the purpose ... have been ascertained by the President.",
+   "new": "Provided that no Bill for the purpose shall be introduced in either House of Parliament except on the recommendation of the President and unless, where the proposal contained in the Bill affects the area, boundaries or name of any of the States specified in Part A or Part B of the First Schedule, the Bill has been referred by the President to the Legislature of that State for expressing its views thereon within such period as may be specified in the reference or within such further period as the President may allow and the period so specified or allowed has expired."
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": ""
+  },
+  {
+   "act": 18,
+   "sec": "2",
+   "date": "1966-08-27",
+   "after": "the period so specified or allowed has expired.",
+   "new": "Explanation I.-In this article in clauses (a) to (e), \"State\" includes a Union territory, but in the proviso, \"State\" does not include a Union territory. Explanation II.-The power conferred on Parliament by clause (a) includes the power to form a new State or Union territory by uniting a part of any State or Union territory to any other State or Union territory.",
+   "old": ""
+  }
+ ],
+ "notes": [
+  "base_fix removes the end of article 2 and the number of article 3, which the 1949 text carries at the start of this article."
+ ]
+}

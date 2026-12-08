@@ -1,22 +1,63 @@
 {
  "art": "334",
- "by": "footnotes",
+ "by": "reader",
  "edits": [
   {
-   "act": 104,
+   "act": 8,
    "sec": "2",
-   "date": "2020-01-25",
-   "old": "",
-   "new": "",
-   "after": "^"
+   "date": "1960-01-05",
+   "old": "ten years",
+   "new": "twenty years"
+  },
+  {
+   "act": 23,
+   "sec": "5",
+   "date": "1970-01-23",
+   "old": "twenty years",
+   "new": "thirty years"
+  },
+  {
+   "act": 45,
+   "sec": "2",
+   "date": "1980-04-14",
+   "old": "thirty years",
+   "new": "forty years",
+   "retro": "1980-01-25"
+  },
+  {
+   "act": 62,
+   "sec": "2",
+   "date": "1990-01-25",
+   "old": "forty years",
+   "new": "fifty years",
+   "retro": "1989-12-20"
+  },
+  {
+   "act": 79,
+   "sec": "2",
+   "date": "2000-01-25",
+   "old": "fifty years",
+   "new": "sixty years"
+  },
+  {
+   "act": 95,
+   "sec": "2",
+   "date": "2010-01-25",
+   "old": "sixty years",
+   "new": "seventy years"
   },
   {
    "act": 104,
    "sec": "2",
    "date": "2020-01-25",
-   "old": "ten years",
-   "new": "eighty years in respect of clause (a) and seventy years in respect of clause (b)",
-   "after": "nomination, shall cease to have effect on the expiration of a period of"
+   "old": "seventy years",
+   "new": "eighty years in respect of clause (a) and seventy years in respect of clause (b)"
   }
+ ],
+ "notes": [
+  "Seven extensions. The edition's footnote goes back only to the Forty-fifth Amendment and leaves out the Eighth (ten to twenty years) and the Twenty-third (twenty to thirty).",
+  "The Forty-fifth and Sixty-second Amendments were deemed to have come into force before assent. For them `date` is the day of assent and `retro` the deemed day, which is the date the footnote gives.",
+  "The One Hundred and Fourth Amendment also replaced the marginal heading, which is not part of the body.",
+  "The One Hundred and Sixth Amendment only inserts article 334A after this article. Acts 73 and 74 only mention it."
  ]
 }

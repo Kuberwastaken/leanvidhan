@@ -1,13 +1,16 @@
 {
  "art": "371E",
- "by": "footnotes",
+ "by": "reader",
  "edits": [
   {
    "act": 32,
    "sec": "3",
    "date": "1974-07-01",
-   "new": "Parliament may by law provide for the establishment of a University in the State of Andhra Pradesh.",
-   "old": null
+   "old": null,
+   "new": "Parliament may by law provide for the establishment of a University in the State of Andhra Pradesh."
   }
+ ],
+ "notes": [
+  "The 36th Amendment only inserts article 371F after this article."
  ]
 }

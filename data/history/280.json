@@ -1,0 +1,48 @@
+{
+ "art": "280",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "(d)",
+   "new": "(c)",
+   "after": "article 306; and"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "(c) the continuance ... article 306; and",
+   "new": ""
+  },
+  {
+   "act": 73,
+   "sec": "3",
+   "date": "1993-04-24",
+   "old": "",
+   "new": "(bb) the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats in the State on the basis of the recommendations made by the Finance Commission of the State;",
+   "after": "out of the Consolidated Fund of India;"
+  },
+  {
+   "act": 74,
+   "sec": "3",
+   "date": "1993-06-01",
+   "old": "(c)",
+   "new": "(d)",
+   "after": "Finance Commission of the State;"
+  },
+  {
+   "act": 74,
+   "sec": "3",
+   "date": "1993-06-01",
+   "old": "",
+   "new": "(c) the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Municipalities in the State on the basis of the recommendations made by the Finance Commission of the State;",
+   "after": "Finance Commission of the State;"
+  }
+ ],
+ "notes": [
+  "The Seventh Amendment omitted the first sub-clause (c), on agreements with Part B States, and re-lettered (d) as (c). The edition has no footnote for this. The Seventy-fourth Amendment made it (d) again."
+ ]
+}

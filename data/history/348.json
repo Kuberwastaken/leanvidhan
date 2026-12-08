@@ -1,0 +1,20 @@
+{
+ "art": "348",
+ "by": "reader",
+ "base_fix": [
+  [
+   "Legislature of a State, of all Acts passed",
+   "Legislature of a State, (ii) of all Acts passed"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh",
+   "new": "",
+   "nth": "all"
+  }
+ ]
+}

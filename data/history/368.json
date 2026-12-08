@@ -1,0 +1,66 @@
+{
+ "art": "368",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "specified in Parts A and B of the First Schedule",
+   "new": ""
+  },
+  {
+   "act": 24,
+   "sec": "3",
+   "date": "1971-11-05",
+   "old": "",
+   "new": "(2)",
+   "after": "^"
+  },
+  {
+   "act": 24,
+   "sec": "3",
+   "date": "1971-11-05",
+   "old": "",
+   "new": "(1) Notwithstanding anything in this Constitution, Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution in accordance with the procedure laid down in this article.",
+   "after": "^"
+  },
+  {
+   "act": 24,
+   "sec": "3",
+   "date": "1971-11-05",
+   "old": "it shall be presented to the President for his assent and upon such assent being given to the Bill",
+   "new": "it shall be presented to the President who shall give his assent to the Bill and thereupon"
+  },
+  {
+   "act": 24,
+   "sec": "3",
+   "date": "1971-11-05",
+   "old": "",
+   "new": "(3) Nothing in article 13 shall apply to any amendment made under this article.",
+   "after": "is presented to the President for assent."
+  },
+  {
+   "act": 42,
+   "sec": "55",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "(4) No amendment of this Constitution (including the provisions of Part III) made or purporting to have been made under this article [whether before or after the commencement of section 55 of the Constitution (Forty-second Amendment) Act, 1976] shall be called in question in any court on any ground. (5) For the removal of doubts, it is hereby declared that there shall be no limitation whatever on the constituent power of Parliament to amend by way of addition, variation or repeal the provisions of this Constitution under this article.",
+   "after": "(3) Nothing in article 13 shall apply to any amendment made under this article."
+  },
+  {
+   "act": 101,
+   "sec": "15",
+   "date": "2016-09-16",
+   "old": "article 162 or article 241",
+   "new": "article 162, article 241 or article 279A"
+  }
+ ],
+ "notes": [
+  "Clauses (4) and (5) are still printed. The edition's footnote to them reads: \"Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 55 (w.e.f. 3-1-1977). This section has been declared invalid by the Supreme Court in Minerva Mills Ltd. and Others Vs. Union of India and Others AIR 1980 SC 1789.\" The judgment did not change the text.",
+  "The 24th Amendment also replaced the marginal heading \"Procedure for amendment of the Constitution\" with \"Power of Parliament to amend the Constitution and procedure therefor\". Headings are outside the replayed body.",
+  "The 26th Amendment does not touch this article: \"article 368\" in its section 4 is a scanning error for article 366.",
+  "The edition's footnote quotes the words omitted in 1956 as \"Part A and Part B\"; the 1949 text and the Seventh Amendment say \"Parts A and B\".",
+  "The 44th Amendment's statement of objects mentions amending article 368, but the Act as passed has no such section."
+ ]
+}
