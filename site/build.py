@@ -4,7 +4,8 @@
 
 Every page is real HTML with its content in it. Scripts add the moving parts.
 """
-import html, json, re, shutil, sys
+
+import html, json, os, re, shutil, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,6 +14,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from fetch import ordinal
 from gen_lean import article as lean_article
 from rules import find, lines
+import library
 
 REPO = "https://github.com/Kuberwastaken/leanvidhan/blob/main/"
 PDF = "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
@@ -29,7 +31,12 @@ def rule_head(r):
     return f'<i class="m m-{r["k"]}">{NAMED[r["k"]]}{"" if who else ":"}</i>' + (f' <b>{E(who)}:</b>' if who else "")
 
 
-NAV = [("law", "The law"), ("time", "Time"), ("faults", "Faults"), ("bills", "Bills"), ("write", "Write"), ("cases", "Cases"), ("proofs", "Proofs"), ("sources", "Sources")]
+NAV = [("law", "The law"), ("time", "Time"), ("ask", "Ask"), ("write", "Write"), ("bills", "Bills"), ("cases", "Cases"), ("faults", "Faults"), ("proofs", "Proofs")]
+RUN = """<h3>Run it yourself</h3><pre class="lean"><code>git clone https://github.com/Kuberwastaken/leanvidhan &amp;&amp; cd leanvidhan
+lake build            # everything; core Lean, no Mathlib
+bash tools/audit.sh   # no sorry, only the standard axioms</code></pre>"""
+BASE = "https://leanvidhan.kuber.studio/"
+OPEN = os.environ.get("LEANVIDHAN_OPEN") == "true"  # is the repository public? If not, nothing links to it
 KIND = {"duty": "must", "ban": "must not", "power": "may"}  # the rest are named, not conjugated
 NAMED = {"right": "Right", "immunity": "Immunity", "definition": "Meaning", "creation": "Creation", "qualification": "Who qualifies", "limit": "Limit", "procedure": "Procedure", "effect": "Effect", "override": "Override", "goal": "Goal", "saving": "Saving"}
 
@@ -39,6 +46,10 @@ def page(path, title, body, desc="", script="", cls="", here=None):
     up = "../" * depth or "./"
     here = here or path.split("/")[0]
     nav = "".join(f'<a href="{up}{k}/"{" aria-current=page" if k == here else ""}>{v}</a>' for k, v in NAV)
+    body = re.sub(re.escape(REPO) + r"Leanvidhan/([\w/]+)\.lean(#L\d+)?", lambda m: f"{up}lean/{m[1]}/{m[2] or ''}", body)
+    body = re.sub(re.escape(REPO) + r"docs/([\w-]+)\.md", rf"{up}docs/\1/", body)
+    body = re.sub(re.escape(REPO) + r"(data/(?:history|rules)/)", rf"{up}\1", body)
+    assert OPEN or REPO not in body, path
     t = f"{title} · Leanvidhan" if title != "Leanvidhan" else title
     out = f"""<!doctype html>
 <html lang="en">
@@ -47,20 +58,22 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
 <meta name="description" content="{E(desc)}">
-<meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://leanvidhan.kuber.studio/cloth.png">
+<link rel="canonical" href="{BASE}{path + "/" if path else ""}">
+<meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path + "/" if path else ""}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{BASE}card.png">
 <link rel="icon" href="{up}icon.svg">
 <link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body class="{cls}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top w"><a class="brand" href="{up}">Leanvidhan</a><nav aria-label="Sections">{nav}</nav></div>
+<div class="top w"><a class="brand" href="{up}">Leanvidhan</a><button id="sb" class="sb" aria-label="Search">Search</button><nav aria-label="Sections">{nav}</nav></div>
 <main id="main">
 {body}
 </main>
 <footer><div class="w foot"><p>Not an official text and not legal advice. The official text is at <a href="https://www.legislative.gov.in">legislative.gov.in</a>. A proof here is about words: it does not say what a court would hold.</p>
-<p><a href="{up}sources/">Sources</a> <a href="{up}proofs/">How it is checked</a> <a href="{up}write/">Write a bill</a></p></div></footer>
-{f'<script type="module" src="{up}{script}"></script>' if script else ''}
+<p><a href="{up}learn/">Learn</a> <a href="{up}sources/">Sources</a> <a href="{up}lean/">The Lean</a>{' <a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}</p></div></footer>
+{''.join(f'<script type="module" src="{up}{x}"></script>' for x in script.split() + ["search.js"])}
 </body>
 </html>
 """
@@ -114,6 +127,12 @@ class Site:
         w("data.json", {"acts": {n: a["y"] for n, a in s.acts.items()}, "arts": arts, "refs": {"good": len(s.refs["resolved_today"]), "broken": s.refs["broken"]}})
         w("law.json", {"law": {a: v["today"] for a, v in s.V.items()}, "titles": {a: v["title"] for a, v in s.V.items()}, "tests": s.charter})
         w("faults.json", s.faults)
+        ids = [a for a in s.V if a != "PREAMBLE"]
+        parts = []
+        for i, a in enumerate(ids):
+            if not parts or parts[-1][0] != s.V[a]["part"]:
+                parts.append([s.V[a]["part"], i])
+        w("refs.json", {"ids": ids, "titles": [s.V[a]["title"] for a in ids], "parts": parts, "good": [[r["from"], r["to"]] for r in s.refs["resolved_today"]], "bad": [r["from"] for r in s.refs["broken"] if not r["until"]]})
         w("bills.json", {k: {x: v[x] for x in ("title", "steps", "findings", "fell", "tests")} for k, v in s.agree["bills"].items()})
         w("attempts.json", s.attempts)
         c = s.central
@@ -136,10 +155,10 @@ class Site:
             cells = "".join(f'<a href="{a}/" class="{"off" if not s.V[a]["today"] else ""}{" ft" if nf[a] else ""}" title="{E(s.V[a]["title"])}">{a}</a>' for a in ids)
             out.append(f'<section class="part" id="part-{p}"><div><h2>Part {p}</h2><p>{E(s.part.get(p, ""))}</p><p class="k">{len(live)} in force, {sum(len(s.rules.get(a, [])) for a in ids)} rules</p></div><div class="cells">{cells}</div></section>')
         body = f"""<div class="w head"><h1>The whole law, in order</h1><p class="lede">Every provision of the Constitution has its own page: the words today and on any day since 1950, the rules read from them, the Lean that checks them, what refers to what, and the official page each came from.</p>
-<div class="row"><a class="btn" href="PREAMBLE/">Read the Preamble</a><label class="find">Find an article <input id="q" type="search" placeholder="21, or speech, or Governor" autocomplete="off"></label></div><div id="hits" class="hits"></div>
-<p class="k">Grey numbers are no longer in force. A red mark means a fault is recorded there.</p></div>
+<div class="row"><a class="btn" href="PREAMBLE/">Read the Preamble</a><label class="find">Find an article <input id="q" type="search" placeholder="21, or speech, or Governor" autocomplete="off"></label></div><div id="hits" class="hits"></div></div>
+<div class="w"><div id="map" class="fig"></div><p id="mapsay" class="mapsay" aria-live="polite"></p><p class="k">Every article in order, left to right, with the Parts below. Grey numbers in the list are no longer in force. A red mark means a fault is recorded there.</p></div>
 <div class="w">{''.join(out)}</div>"""
-        page("law", "The law", body, "Every article of the Constitution of India, with its history, its rules, its proofs and its sources.", "find.js")
+        page("law", "The law", body, "Every article of the Constitution of India, with its history, its rules, its proofs and its sources.", "find.js map.js")
         ids = list(s.V)
         mods = {}
         for f in (ROOT / "Leanvidhan" / "Const").glob("*.lean"):
@@ -381,9 +400,7 @@ test life_survives_emergency :
 <div class="band"><div class="w"><h2>Why it is fast</h2><div class="two"><div><p>A provision is stored as one natural number: its bytes, read in base 256. Lean's kernel does arithmetic on numbers of any size natively, so cutting a clause out of an article, or checking a quotation, is a division and a comparison.</p><p>One theorem, proved once, says that this arithmetic is text editing.</p></div><pre class="lean"><code>theorem splice_bytes (h : i + n ≤ t.len) (hn : new.Wf) :
     (t.splice i n new).bytes
       = t.bytes.take i ++ new.bytes ++ t.bytes.drop (i + n)</code></pre></div>
-<h3>Run it yourself</h3><pre class="lean"><code>git clone https://github.com/Kuberwastaken/leanvidhan &amp;&amp; cd leanvidhan
-lake build            # everything; core Lean, no Mathlib
-bash tools/audit.sh   # no sorry, only the standard axioms</code></pre></div></div>
+{RUN if OPEN else ''}</div></div>
 <div class="w pad"><h2>Every theorem</h2><p>{len(s.thm)} theorems, citations and tests, besides those generated for each Act and each article's rules.</p>{out}</div>"""
         page("proofs", "Proofs", body, "How the Constitution was checked in Lean, how the checker was tested, and every theorem.", "proofs.js")
 
@@ -410,6 +427,8 @@ bash tools/audit.sh   # no sorry, only the standard axioms</code></pre></div></d
                "{BILLS}": "".join(f'<option value="{b}">{b[1:]}th Amendment Bill</option>'.replace("132th", "132nd").replace("131th", "131st") for b in sorted(s.agree["bills"], reverse=True))}
         for path, f, t, d, js, cls in (("", "home", "Leanvidhan", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
                                   ("time", "time", "Time", "The whole Constitution on any day since 1950, coloured by who wrote the words.", "app.js", "time"),
+                                  ("ask", "ask", "Ask the Constitution", "Type any words and see every day since 1950 on which the Constitution of India said them.", "ask.js", "askp"),
+                                  ("learn", "learn", "Learn", "Write law in six small steps, checked as you type.", "learn.js", "write"),
                                   ("write", "write", "Write", "Write an amendment to the Constitution of India and see whether it fits, what it breaks and who must ratify it.", "write.js", "write")):
             b = (SITE / f"{f}.html").read_text("utf8")
             for k, v in sub.items():
@@ -426,12 +445,19 @@ def main():
     for f in list(SITE.glob("*.js")) + [SITE / "style.css", SITE / "fonts.css", SITE / "icon.svg"]:
         shutil.copy(f, OUT / f.name)
     shutil.copytree(SITE / "fonts", OUT / "fonts")
-    shutil.copy(ROOT / "docs" / "cloth-1977.png", OUT / "cloth.png")
+    shutil.copy(SITE / "card.png", OUT / "card.png")
     (OUT / "src").mkdir()
     for b in s.agree["bills"]:
         shutil.copy(ROOT / "Leanvidhan" / "Bills" / f"{b}.lean", OUT / "src" / f"{b}.lean")
     s.law(); s.bills(); s.fault_page(); s.cases(); s.proofs(); s.sources(); s.fixed()
-    (OUT / "404.html").write_text((OUT / "index.html").read_text("utf8"), "utf8")
+    library.lean(page); library.guides(page)
+    library.index(s, [(k, v[0], v[1]) for k, v in s.CASES.items()], OUT)
+    for d in ("history", "rules"):
+        shutil.copytree(DATA / d, OUT / "data" / d)
+    page("404", "Not found", '<div class="w head pad"><h1>There is no such page</h1><p class="lede">The official edition has nine references like that.</p><div class="row"><a class="btn solid" href="/">Start again</a><a class="btn" href="/law/">Find an article</a></div></div>', "", here="none")
+    (OUT / "404.html").write_text((OUT / "404" / "index.html").read_text("utf8").replace('"../', '"/').replace("data-up=\"/\"", 'data-up="/"'), "utf8")
+    shutil.rmtree(OUT / "404")
+    library.sitemap(OUT, BASE)
     n = len(list(OUT.rglob("index.html")))
     print(f"site/dist: {n} pages, {sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) // 1024} KB")
 
