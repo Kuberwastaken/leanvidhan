@@ -91,7 +91,7 @@ def lint (r : BillRecord) : CommandElabM (Array LintFinding) := do
         if before n && !alive n then out := out.push (.dangling id s!"article {n}")
   -- phrases replaced here and forgotten elsewhere
   for (c, _, o, w) in r.steps do
-    if (o.splitOn " ").length ≥ 6 && w != "" then
+    if (o.splitOn " ").length ≥ 9 && w != "" then
       for (id, t) in code do
         if let some t := t then
           if (t.splitOn o).length > 1 then out := out.push (.leftBehind c (if o.length > 90 then (o.take 87).toString ++ "..." else o) id)
