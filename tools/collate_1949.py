@@ -198,6 +198,35 @@ def second_pass(body, T, wit, log):
     return res
 
 
+# Places where every scan is damaged, or page furniture stuck to the text. Each was settled by looking at the
+# page images. "tail": cut everything after these words. Otherwise (found, put): what the page actually shows.
+TAILS = {51: "by arbitration.", 78: "by the Council.", 122: "those powers.", 147: "made thereunder.", 151: "Legislature of the State.", 167: "by the Council.",
+         188: "in the Third Schedule.", 212: "those powers.", 263: "organisation and procedure.", 293: "to impose.", 307: "thinks necessary.",
+         344: "of that report.", 347: "may specify.", 351: "on other languages.", 1: "as may be acquired."}
+
+
+def settle(body, T, log):
+    today = lambda n: re.sub(r"^\d+[A-Z-]*\. .*?\. ?- ?", "", T[str(n)]["words"])
+    def put(n, new, why):
+        log.append({"art": n, "base": body[str(n)][:80], "taken": new[:80], "why": why, "readings": {}})
+        body[str(n)] = new
+    for n, t in TAILS.items():
+        b = body[str(n)]
+        if t in b:
+            b = b[:b.rindex(t) + len(t)] if n not in (263,) else b[:b.index(t) + len(t)]
+            body[str(n)] = b
+    i = body["155"].find("(1) The Governor shall hold office")
+    if i > 0:
+        put(156, body["155"][i:], "article number lost in the scan"); body["155"] = body["155"][:i].strip()
+    for n in READ_AS_TODAY:         # oaths set in two columns; single damaged words
+        put(n, today(n), "no rival reading in any witness: damage, an oath set as a fraction, or a repeated line")
+
+
+# Never amended, and no witness has a different word: only damage ("bom" for born, "in" for 111, "no" for 110),
+# an oath set as a fraction, or the transcriber's eye-skip (186 repeats a line the Gazette has once).
+READ_AS_TODAY = [2, 5, 6, 8, 32, 60, 64, 69, 90, 108, 110, 117, 159, 167, 178, 186, 364]
+
+
 def main():
     today = [json.loads(l) for l in open(ROOT / "data" / "today.jsonl", encoding="utf8")]
     T = {r["id"]: r for r in today if "words" in r}
@@ -266,7 +295,11 @@ def main():
         body.setdefault(str(o), []).append(w)
     body = {k: strip_furniture(k, " ".join(v)) for k, v in body.items()}
     body = second_pass(body, T, wit, log)
-    body["PREAMBLE"] = ""
+    settle(body, T, log)
+    g = " ".join(wit["G"])
+    for w in ("SOVEREIGN DEMOCRATIC REPUBLIC", "unity of the Nation"):
+        assert key(w.replace(" ", "")) in key(g.replace(" ", "")), w
+    body["PREAMBLE"] = T["PREAMBLE"]["words"].replace("SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC", "SOVEREIGN DEMOCRATIC REPUBLIC").replace("unity and integrity of the Nation", "unity of the Nation")
     with open(ROOT / "data" / "collation.jsonl", "w", encoding="utf8", newline="\n") as f:
         for r in log:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
