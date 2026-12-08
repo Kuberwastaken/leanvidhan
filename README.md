@@ -17,7 +17,13 @@ The whole text as one continuous cloth, each article in a fixed place, coloured 
 ![The Constitution on 1 February 1977: black for 1949, blue for 1951 to 1974, and red threads of the 42nd Amendment throughout](docs/cloth-1977.png)
 ![The Constitution on 1 May 2026: less red, with green repairs of 1979, a gold block for panchayats and municipalities, and violet for changes since 2000](docs/cloth.png)
 
+## Why
+
+Ordinary language leaves gaps, and in a law those gaps hurt people. Mathematicians now write problems in Lean so that a computer can check any claimed answer. This does the same for law, so that its problems can be stated, searched for, counted and tested before a bill is passed.
+
 ## What it found
+
+**Ten bad rules a check would have caught.** A drug law that pointed at the wrong paragraph for seven years, adoption leave almost nobody could use, headlights that must be on but may be on high beam, and four amendments that took basic protections away. [`CaughtEarly.lean`](Leanvidhan/Cases/CaughtEarly.lean), [`Hindsight.lean`](Leanvidhan/Model/Hindsight.lean)
 
 **An amendment now before the States asks for half a seat.** The 132nd Amendment Bill gives each State and Union territory "an increase of fifty per cent." in its Lok Sabha seats. In 19 of the 36 the number is odd, so no allocation obeys it. [`FiftyPerCent.lean`](Leanvidhan/Cases/FiftyPerCent.lean)
 

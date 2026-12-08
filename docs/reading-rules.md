@@ -1,6 +1,6 @@
 # Reading an article into rules
 
-Every paragraph of the Constitution in force is read into typed rules: who must, may or must not do what, when, and unless what.
+We went through every paragraph of the Constitution and noted each rule in it: who must, may or must not do what, and when.
 A rule is a reading. What is *checked* is that it quotes the article exactly and that no paragraph was skipped.
 
 Write one file per article: `data/rules/<article>.json`
