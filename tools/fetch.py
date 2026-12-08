@@ -31,6 +31,28 @@ FIXED = [
      "OCR of the Ministry of Law edition as modified up to 1 September 1951."),
 ]
 
+SANSAD = "https://sansad.in/getFile/BillsTexts/LSBillTexts/"
+EGZ = "https://egazette.gov.in/WriteReadData/"
+PRS = "https://prsindia.org/files/bills_acts/bills_parliament/"
+EXTRA = [
+    ("bills/b132_ls.pdf", SANSAD + "PassedLoksabha/1581222026100519AM.pdf?source=legislation", "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026, as passed by the Lok Sabha"),
+    ("bills/b132_intro.pdf", SANSAD + "Asintroduced/as%20intro11302026123910PM.pdf?source=legislation", "The same Bill as introduced, with its statement of objects and reasons"),
+    ("bills/delim2.pdf", SANSAD + "PassedLoksabha/1591222026100549AM.pdf?source=legislation", "The Delimitation (Second) Bill, 2026, as passed by the Lok Sabha"),
+    ("bills/b131_intro.pdf", SANSAD + "Asintroduced/AS%20INTRO416202612944PM.pdf?source=legislation", "The Constitution (One Hundred and Thirty-first Amendment) Bill, 2026, as introduced"),
+    ("bills/b130.pdf", PRS + "2025/Constitution_(130th_Amendment)_Bill,2025.pdf", "The Constitution (One Hundred and Thirtieth Amendment) Bill, 2025, as introduced. Copy at PRS Legislative Research"),
+    ("bills/b129.pdf", PRS + "2024/Constitution_(One_Hundred_and_Twenty-Ninth_Amendment)_Bill,_2024.pdf", "The Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024, as introduced. Copy at PRS Legislative Research"),
+    ("tax/income_tax_act_2025_egazette_265620.pdf", EGZ + "2025/265620.pdf", "Income-tax Act, 2025 (30 of 2025). Gazette of India, 21 August 2025"),
+    ("tax/ita2025_corrigenda_egazette_269669.pdf", EGZ + "2026/269669.pdf", "Corrigenda to the Income-tax Act, 2025. 30 January 2026"),
+    ("tax/finance_act_2026_egazette_271439.pdf", EGZ + "2026/271439.pdf", "Finance Act, 2026 (4 of 2026). Gazette of India, 30 March 2026"),
+    ("tax/finance_act_2026_corrigenda_egazette_271980.pdf", EGZ + "2026/271980.pdf", "Corrigenda to the Finance Act, 2026. 22 April 2026"),
+    ("tax/act21_2026_taxation_other_laws_passed_both_houses.pdf", SANSAD + "PassedBothHouses/TAXATION824202654015PM.pdf?source=legislation", "Taxation and Other Laws (Amendment) Act, 2026 (21 of 2026), as passed by both Houses"),
+    ("tax/income_tax_rules_2026_egazette_271092.pdf", EGZ + "2026/271092.pdf", "Income-tax Rules, 2026. Gazette of India, 20 March 2026"),
+    ("tax/memo_finance_bill_2026.pdf", "https://www.indiabudget.gov.in/doc/memo.pdf", "Memorandum explaining the Finance Bill, 2026"),
+    ("acts_central/complete_main.gz", "https://raw.githubusercontent.com/kanoonhq/open-laws/a9a464df89cbbf5013aa83d74fadf98b4f0cbba9/data/indian_central_acts_complete.jsonl.gz", "open-laws: 861 central Acts, section by section, built from India Code and the Gazette. Not official"),
+    ("eci2022.pdf", "https://www.ceomanipur.nic.in/Documents/PressNote/presidential%20Election%202022/PN_56_09062022.pdf", "Election Commission of India, press note 56 of 9 June 2022: the presidential election and its votes. Copy at the Chief Electoral Officer, Manipur"),
+    ("prs2022.html", "https://prsindia.org/theprsblog/how-india-will-elect-its-next-president", "PRS Legislative Research, How India will elect its next President: 1971 populations and seats"),
+]
+
 UNITS = "zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth " \
         "fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth".split()
 TENS = {"twent": 20, "thirt": 30, "fort": 40, "fift": 50, "sixt": 60, "sevent": 70, "eight": 80, "ninet": 90}
@@ -83,7 +105,7 @@ def acts():
 
 def main():
     man = []
-    for name, url, what in FIXED:
+    for name, url, what in FIXED + EXTRA:
         get(url, CACHE / name)
         man.append((name, url, what))
     cat = acts()

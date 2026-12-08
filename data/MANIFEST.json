@@ -1342,5 +1342,117 @@
   "what": "The Constitution (One Hundred and Sixth Amendment) Act, 2023-20240111568304532",
   "bytes": 30571,
   "sha256": "fb173d2a2137b23bbdb4a7a622b8662bfc8e37f66993227c5b71a6c8e330e317"
+ },
+ {
+  "file": "bills/b132_ls.pdf",
+  "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation",
+  "what": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026, as passed by the Lok Sabha",
+  "bytes": 256370,
+  "sha256": "b4c1fa9f30d401a3d41cc46d65246ecebd043a4b7770d046538d9056605ee1da"
+ },
+ {
+  "file": "bills/b132_intro.pdf",
+  "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as%20intro11302026123910PM.pdf?source=legislation",
+  "what": "The same Bill as introduced, with its statement of objects and reasons",
+  "bytes": 319486,
+  "sha256": "d04459e445e2b2e9a1c56b2afbd3535039c6c1531255bca5eb3cbc4e5dd3497f"
+ },
+ {
+  "file": "bills/delim2.pdf",
+  "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1591222026100549AM.pdf?source=legislation",
+  "what": "The Delimitation (Second) Bill, 2026, as passed by the Lok Sabha",
+  "bytes": 283300,
+  "sha256": "3d2554d8430223d8b12f568aa857d083977fbfaddb9b3801ae54d99f5a8aa7d3"
+ },
+ {
+  "file": "bills/b131_intro.pdf",
+  "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO416202612944PM.pdf?source=legislation",
+  "what": "The Constitution (One Hundred and Thirty-first Amendment) Bill, 2026, as introduced",
+  "bytes": 349595,
+  "sha256": "05506943809a6ead70ce3d6b34a9110ce18509e9cd552266aed3723abb745593"
+ },
+ {
+  "file": "bills/b130.pdf",
+  "url": "https://prsindia.org/files/bills_acts/bills_parliament/2025/Constitution_(130th_Amendment)_Bill,2025.pdf",
+  "what": "The Constitution (One Hundred and Thirtieth Amendment) Bill, 2025, as introduced. Copy at PRS Legislative Research",
+  "bytes": 215698,
+  "sha256": "433eedd22819fc7642eb861beb3030839b3068771958cbdda193b730853b94e6"
+ },
+ {
+  "file": "bills/b129.pdf",
+  "url": "https://prsindia.org/files/bills_acts/bills_parliament/2024/Constitution_(One_Hundred_and_Twenty-Ninth_Amendment)_Bill,_2024.pdf",
+  "what": "The Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024, as introduced. Copy at PRS Legislative Research",
+  "bytes": 246148,
+  "sha256": "f6f96507d7d6c2e984e6262bf9483a5d83dc9b9ed75ea064159165809fa56ada"
+ },
+ {
+  "file": "tax/income_tax_act_2025_egazette_265620.pdf",
+  "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "what": "Income-tax Act, 2025 (30 of 2025). Gazette of India, 21 August 2025",
+  "bytes": 6428678,
+  "sha256": "7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c"
+ },
+ {
+  "file": "tax/ita2025_corrigenda_egazette_269669.pdf",
+  "url": "https://egazette.gov.in/WriteReadData/2026/269669.pdf",
+  "what": "Corrigenda to the Income-tax Act, 2025. 30 January 2026",
+  "bytes": 290071,
+  "sha256": "275049ba56c93f2ef47232ff07e0822851dc2f63349843d206ab3c74e94108a2"
+ },
+ {
+  "file": "tax/finance_act_2026_egazette_271439.pdf",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+  "what": "Finance Act, 2026 (4 of 2026). Gazette of India, 30 March 2026",
+  "bytes": 1600615,
+  "sha256": "f01136356e61b2534328153941a68f13afd06fe8587d347757c89101d9cc564f"
+ },
+ {
+  "file": "tax/finance_act_2026_corrigenda_egazette_271980.pdf",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271980.pdf",
+  "what": "Corrigenda to the Finance Act, 2026. 22 April 2026",
+  "bytes": 316548,
+  "sha256": "4f3e827772658dd47b311028068d0d1881f28010dec72e6aee07f847a4e78561"
+ },
+ {
+  "file": "tax/act21_2026_taxation_other_laws_passed_both_houses.pdf",
+  "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedBothHouses/TAXATION824202654015PM.pdf?source=legislation",
+  "what": "Taxation and Other Laws (Amendment) Act, 2026 (21 of 2026), as passed by both Houses",
+  "bytes": 592585,
+  "sha256": "7f843a82d983b5c64dfa64cc674562080e6abb6926d3e0cb20ec3858931a6d1e"
+ },
+ {
+  "file": "tax/income_tax_rules_2026_egazette_271092.pdf",
+  "url": "https://egazette.gov.in/WriteReadData/2026/271092.pdf",
+  "what": "Income-tax Rules, 2026. Gazette of India, 20 March 2026",
+  "bytes": 29347728,
+  "sha256": "af51e6719516e015ff53973b7d6144d782427ab547140a31de5c2b1f38c606cb"
+ },
+ {
+  "file": "tax/memo_finance_bill_2026.pdf",
+  "url": "https://www.indiabudget.gov.in/doc/memo.pdf",
+  "what": "Memorandum explaining the Finance Bill, 2026",
+  "bytes": 3124134,
+  "sha256": "78f81425565e23b16424b113d6a91e13292d912a8d55b75c5387f195159f3416"
+ },
+ {
+  "file": "acts_central/complete_main.gz",
+  "url": "https://raw.githubusercontent.com/kanoonhq/open-laws/a9a464df89cbbf5013aa83d74fadf98b4f0cbba9/data/indian_central_acts_complete.jsonl.gz",
+  "what": "open-laws: 861 central Acts, section by section, built from India Code and the Gazette. Not official",
+  "bytes": 10567875,
+  "sha256": "00b9c5781812c12de355febde18a99d41605be3f2d21f0606b1a090e251b3b1d"
+ },
+ {
+  "file": "prs2022.html",
+  "url": "https://prsindia.org/theprsblog/how-india-will-elect-its-next-president",
+  "what": "PRS Legislative Research, How India will elect its next President: 1971 populations and seats",
+  "bytes": 498050,
+  "sha256": "aa324dc0d8149eb6a3b301552f6df940ea5f1ab68253b460a7786202c1d450e8"
+ },
+ {
+  "file": "eci2022.pdf",
+  "url": "https://www.ceomanipur.nic.in/Documents/PressNote/presidential%20Election%202022/PN_56_09062022.pdf",
+  "what": "Election Commission of India, press note 56 of 9 June 2022: the presidential election and its votes. Copy at the Chief Electoral Officer, Manipur",
+  "bytes": 418968,
+  "sha256": "38e4f985dd0f9bb0662a3d36d61365c92e7cbc35180be6c04e1a6b111776349c"
  }
 ]
