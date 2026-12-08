@@ -1,4 +1,4 @@
-<div class="w head"><h1>The workbench</h1><p class="lede">Write an amendment to the Constitution of India. It is checked against the official text as you type, here in your browser.</p>
+<div class="w head"><h1>The workbench</h1><p class="lede">Write an amendment to the Constitution of India. It is checked against the official text as you type, here in your browser. New to this? <a href="../learn/">Write law in six steps</a>.</p>
 <div class="row"><label class="find">Start from <select id="ex"></select></label><button class="btn" id="share">Copy a link to this bill</button></div></div>
 <div class="w bench">
   <div class="ed"><div class="edw"><pre id="hl" aria-hidden="true"></pre><textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Your bill"></textarea></div>
@@ -14,7 +14,7 @@ clause "9" in a82 within "Provided also" replace "..." with "..."</code></pre><p
   <div class="res" aria-live="polite"><div id="verdict"></div><div id="out"></div></div>
 </div>
 <div class="band"><div class="w two"><div><h2>Have the kernel check it</h2><p>What you see above is a JavaScript program. To have your bill checked by Lean itself, take this file. It holds your bill, the articles it touches and the foundations, and needs nothing else.</p><div class="row"><button class="btn solid" id="copy">Copy the Lean file</button><a class="btn" id="save" download="bill.lean">Save it</a><a class="btn" id="live" target="_blank" rel="noopener">Open in Lean's web editor</a></div><p class="k" id="said" aria-live="polite"></p><p class="k">The last button sends the file to live.lean-lang.org, which is run by the Lean project.</p></div>
-<div><h2>Or add it to the project</h2><p>A bill in the repository is one file. It can quote any article on any date, state its own theorems, and is run against all {TESTS} tests whenever it changes.</p><pre class="lean"><code>import Leanvidhan.Lang.Lint
+<div><h2>Or go further in Lean</h2><p>With the project installed, a bill is one file. It can quote any article on any date, state its own theorems, and is run against all {TESTS} tests whenever it changes.</p><pre class="lean"><code>import Leanvidhan.Lang.Lint
 import Leanvidhan.Charter
 namespace Vidhan
 

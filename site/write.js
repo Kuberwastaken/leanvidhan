@@ -1,6 +1,7 @@
 import * as E from './engine.js';
 import {el, get, up} from './viz.js';
 import {leanFile, q} from './leanfile.js';
+import {painter} from './editor.js';
 
 const $ = i => document.getElementById(i);
 const L = await get('law.json'), kernel = fetch(up + 'kernel.lean').then(r => r.text());
@@ -27,23 +28,9 @@ bill StepOne "Step one" at 20270101 where
   clause "4" in a15 add "(7) Nothing in article 19B shall apply to this article.\\n"
   clause "5" in a31 replace "property" with "land"`],
   B132: ['132nd Amendment Bill'], B131: ['131st Amendment Bill'], B130: ['130th Amendment Bill'], B129: ['129th Amendment Bill'], blank: ['Nothing', 'bill MyBill "" at 20270101 where\n  clause "2" in a']};
-const ta = $('code'), hl = $('hl'), esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const ta = $('code'), draw = painter(ta, $('hl')), paint = () => draw(marks);
 let last = null, marks = [];
 
-function paint() {
-  const s = ta.value, bad = new Set(marks);
-  let out = '', i = 0;
-  const re = /"(?:[^"\\]|\\.)*"?|--[^\n]*|\b(?:bill|at|where|clause|in|within|replace|with|after|insert|strike|add|substitute|create)\b|\ba\d{1,3}[A-Z]{0,2}\b/g;
-  for (let m; (m = re.exec(s));) {
-    out += esc(s.slice(i, m.index));
-    const c = m[0][0] === '"' ? 's' : m[0].startsWith('--') ? 'c' : /^a\d/.test(m[0]) ? 'a' : 'k';
-    out += `<span class="${c}${bad.has(m.index) ? ' bad' : ''}">${esc(m[0])}</span>`;
-    i = m.index + m[0].length;
-  }
-  hl.innerHTML = out + esc(s.slice(i)) + '\n';
-  ta.style.height = 'auto';
-  ta.style.height = Math.max(280, ta.scrollHeight) + 'px';
-}
 const block = (title, kids, cls = '') => { const d = el('section', cls); d.append(el('h3', '', title), ...kids); return d; };
 
 function check() {
