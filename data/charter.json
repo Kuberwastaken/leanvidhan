@@ -1,0 +1,432 @@
+[
+{
+"n": "life_and_liberty",
+"d": "No person may be deprived of life or personal liberty except by procedure established by law.",
+"s": "Rights",
+"e": [
+"has",
+"21",
+"No person shall be deprived of his life or personal liberty except according to procedure established by law"
+]
+},
+{
+"n": "life_survives_emergency",
+"d": "Articles 20 and 21 cannot be suspended even in an Emergency.",
+"s": "Rights",
+"e": [
+"has",
+"359",
+"(except articles 20 and 21)"
+]
+},
+{
+"n": "equality_for_all",
+"d": "Equality before the law is owed to every person, not only to citizens.",
+"s": "Rights",
+"e": [
+"has",
+"14",
+"The State shall not deny to any person equality before the law"
+]
+},
+{
+"n": "rights_void_contrary_laws",
+"d": "A law that takes away a fundamental right is void.",
+"s": "Rights",
+"e": [
+"has",
+"13",
+"any law made in contravention of this clause shall, to the extent of the contravention, be void"
+]
+},
+{
+"n": "right_to_supreme_court",
+"d": "Anyone may go straight to the Supreme Court to enforce a fundamental right.",
+"s": "Rights",
+"e": [
+"has",
+"32",
+"The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed"
+]
+},
+{
+"n": "speech_reasonable",
+"d": "Restrictions on speech must be reasonable.",
+"s": "Rights",
+"e": [
+"part",
+"19",
+"(2) Nothing in sub-clause (a)",
+"(3) Nothing",
+"reasonable restrictions"
+]
+},
+{
+"n": "speech_not_for_public_interest",
+"d": "\"The interests of the general public\" are not a ground for restricting speech.",
+"s": "Rights",
+"e": [
+"not",
+[
+"part",
+"19",
+"(2) Nothing in sub-clause (a)",
+"(3) Nothing",
+"interests of the general public"
+]
+]
+},
+{
+"n": "twenty_four_hours",
+"d": "An arrested person must be brought before a magistrate within twenty-four hours.",
+"s": "Rights",
+"e": [
+"has",
+"22",
+"within a period of twenty-four hours of such arrest"
+]
+},
+{
+"n": "untouchability_abolished",
+"d": "Untouchability is abolished.",
+"s": "Rights",
+"e": [
+"has",
+"17",
+"\"Untouchability\" is abolished"
+]
+},
+{
+"n": "free_education",
+"d": "Children from six to fourteen have a right to free education.",
+"s": "Rights",
+"e": [
+"has",
+"21A",
+"free and compulsory education to all children of the age of six to fourteen years"
+]
+},
+{
+"n": "property_by_law",
+"d": "Property is protected, but only as a legal right.",
+"s": "Rights",
+"e": [
+"and",
+[
+"has",
+"300A",
+"No person shall be deprived of his property save by authority of law"
+],
+[
+"not",
+[
+"has",
+"19",
+"acquire, hold and dispose of property"
+]
+]
+]
+},
+{
+"n": "vote_at_eighteen",
+"d": "Every adult citizen of eighteen may vote.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"326",
+"not less than eighteen years of age"
+]
+},
+{
+"n": "five_year_house",
+"d": "The Lok Sabha lasts five years from its first meeting and no longer.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"83",
+"The House of the People, unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer"
+]
+},
+{
+"n": "five_year_assembly",
+"d": "So does a State Assembly.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"172",
+"shall continue for five years from the date appointed for its first meeting and no longer"
+]
+},
+{
+"n": "every_house_a_full_term",
+"d": "Nothing shortens the term of a House elected early: every Lok Sabha has the same five years.",
+"s": "Elections and Houses",
+"e": [
+"not",
+[
+"has",
+"83",
+"unexpired term"
+]
+]
+},
+{
+"n": "lok_sabha_530",
+"d": "At most 530 members of the Lok Sabha come from the States.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"81",
+"not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States"
+]
+},
+{
+"n": "lok_sabha_ut_20",
+"d": "At most 20 represent the Union territories.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"81",
+"not more than twenty members to represent the Union territories"
+]
+},
+{
+"n": "assembly_500",
+"d": "An Assembly has at most 500 members.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"170",
+"not more than five hundred, and not less than sixty, members"
+]
+},
+{
+"n": "one_ratio_for_all_states",
+"d": "Seats are shared among the States on one ratio to population, so far as practicable.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"81",
+"the ratio between that number and the population of the State is, so far as practicable, the same for all States"
+]
+},
+{
+"n": "freeze_ends_with_census",
+"d": "The freeze on seats ends with a census, not a date.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"82",
+"until the relevant figures for the first census taken after the year 2026 have been published"
+]
+},
+{
+"n": "president_1971",
+"d": "The value of a vote for President rests on the 1971 census until that census.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"55",
+"until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 1971 census"
+]
+},
+{
+"n": "women_wait_for_census",
+"d": "Women's reservation waits for a new census.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"334A",
+"after the relevant figures for the first census taken after commencement of the Constitution (One Hundred and Sixth Amendment) Act, 2023 have been published"
+]
+},
+{
+"n": "election_commission",
+"d": "Elections are run by an Election Commission.",
+"s": "Elections and Houses",
+"e": [
+"has",
+"324",
+"shall be vested in a Commission (referred to in this Constitution as the Election Commission)"
+]
+},
+{
+"n": "responsible_to_house",
+"d": "The Council of Ministers answers to the Lok Sabha.",
+"s": "Government",
+"e": [
+"has",
+"75",
+"The Council of Ministers shall be collectively responsible to the House of the People"
+]
+},
+{
+"n": "president_bound_by_advice",
+"d": "The President acts on ministerial advice.",
+"s": "Government",
+"e": [
+"has",
+"74",
+"who shall, in the exercise of his functions, act in accordance with such advice"
+]
+},
+{
+"n": "arrest_does_not_unseat",
+"d": "A Union Minister leaves office by losing confidence, by resignation, or after six months outside Parliament. Arrest is not a ground.",
+"s": "Government",
+"e": [
+"not",
+[
+"or",
+[
+"has",
+"75",
+"detained in custody"
+],
+[
+"has",
+"164",
+"detained in custody"
+],
+[
+"has",
+"239AA",
+"detained in custody"
+]
+]
+]
+},
+{
+"n": "fifteen_per_cent_cabinet",
+"d": "The Council of Ministers is capped at fifteen per cent of the House.",
+"s": "Government",
+"e": [
+"has",
+"75",
+"shall not exceed fifteen per cent. of the total number of members of the House of the People"
+]
+},
+{
+"n": "ordinance_six_weeks",
+"d": "An Ordinance dies six weeks after Parliament reassembles.",
+"s": "Government",
+"e": [
+"has",
+"123",
+"shall cease to operate at the expiration of six weeks from the reassembly of Parliament"
+]
+},
+{
+"n": "meet_every_six_months",
+"d": "Parliament must meet at least every six months.",
+"s": "Government",
+"e": [
+"has",
+"85",
+"six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session"
+]
+},
+{
+"n": "no_internal_disturbance",
+"d": "\"Internal disturbance\" is no longer enough for a national Emergency.",
+"s": "Emergencies",
+"e": [
+"not",
+[
+"has",
+"352",
+"internal disturbance"
+]
+]
+},
+{
+"n": "emergency_special_majority",
+"d": "An Emergency needs a special majority in each House.",
+"s": "Emergencies",
+"e": [
+"has",
+"352",
+"only by a majority of the total membership of that House and by a majority of not less than two-thirds of the Members of that House present and voting"
+]
+},
+{
+"n": "emergency_cabinet_in_writing",
+"d": "And the Cabinet's decision in writing.",
+"s": "Emergencies",
+"e": [
+"has",
+"352",
+"has been communicated to him in writing"
+]
+},
+{
+"n": "presidents_rule_three_years",
+"d": "President's rule in a State ends after three years at most.",
+"s": "Emergencies",
+"e": [
+"has",
+"356",
+"but no such Proclamation shall in any case remain in force for more than three years"
+]
+},
+{
+"n": "judges_secure",
+"d": "A judge of the Supreme Court is removed only by two-thirds of each House, for proved misbehaviour or incapacity.",
+"s": "Courts and federation",
+"e": [
+"has",
+"124",
+"on the ground of proved misbehaviour or incapacity"
+]
+},
+{
+"n": "high_court_writs",
+"d": "High Courts may issue writs.",
+"s": "Courts and federation",
+"e": [
+"has",
+"226",
+"writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them"
+]
+},
+{
+"n": "state_list_is_exclusive",
+"d": "States legislate exclusively on the State List.",
+"s": "Courts and federation",
+"e": [
+"has",
+"246",
+"the Legislature of any State has exclusive power to make laws for such State or any part thereof"
+]
+},
+{
+"n": "states_are_asked",
+"d": "A State must be asked for its views before its territory or name is changed.",
+"s": "Courts and federation",
+"e": [
+"has",
+"3",
+"referred by the President to the Legislature of that State for expressing its views thereon"
+]
+},
+{
+"n": "amendment_special_majority",
+"d": "An amendment needs a majority of all members and two-thirds of those voting, in each House.",
+"s": "Amending",
+"e": [
+"has",
+"368",
+"by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
+]
+},
+{
+"n": "amendment_half_the_states",
+"d": "Federal provisions need half the States as well.",
+"s": "Amending",
+"e": [
+"has",
+"368",
+"ratified by the Legislatures of not less than one-half of the States"
+]
+}
+]

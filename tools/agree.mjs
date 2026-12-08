@@ -1,0 +1,59 @@
+/* Two implementations of the bill language, written separately, must agree.
+
+   1. replay: the JavaScript replay of every article's history ends at today's text, as the kernel's does
+   2. bills: on each real bill, the browser engine and Lean accept the same clauses, report the same findings, and fail the same tests
+   3. spoiled bills: for each clause of each bill, change one letter of the words it looks for. Both must refuse. Here only the engine is asked;
+      Lean's refusal is the `bill` command failing to compile, shown in docs.
+
+   node tools/agree.mjs   writes data/agree.json with the results, exits 1 on any disagreement */
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath, pathToFileURL} from 'node:url';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const E = await import(pathToFileURL(path.join(ROOT, 'site', 'engine.js')));
+const read = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
+const V = read('build/versions.json'), tests = read('data/charter.json'), lean = read('data/lean_runs.json');
+let bad = 0;
+const say = (ok, m) => { if (!ok) { bad++; console.log('DISAGREE', m); } };
+
+let steps = 0;
+for (const [id, v] of Object.entries(V)) {
+  let t = v.adopted;
+  v.ops.forEach((o, k) => {
+    steps++;
+    if (o.op === 'omit') t = null;
+    else if (o.op === 'create') t = o.new;
+    else { say(t.startsWith(o.old, o.pos), `${id} edit ${k}: words not where the history says`); t = t.slice(0, o.pos) + o.new + t.slice(o.pos + o.old.length); }
+  });
+  say(t === v.today, `${id}: JavaScript replay does not end at today's text`);
+}
+console.log(`replay: ${Object.keys(V).length} provisions, ${steps} edits, same end text in JavaScript as in Lean`);
+
+const law = Object.fromEntries(Object.entries(V).map(([k, v]) => [k, v.today]));
+say(tests.every(t => E.ask(t.e, id => law[id])), 'a test fails on the law as it stands');
+const out = {replayed: steps, bills: {}, spoiled: 0, refused: 0, survivors: []};
+for (const [name, L] of Object.entries(lean)) {
+  const src = fs.readFileSync(path.join(ROOT, 'Leanvidhan', 'Bills', name + '.lean'), 'utf8');
+  const b = E.parse(src), run = E.enact(b, law), f = E.lint(run, law), fell = E.test(tests, run, law).filter(t => !t.ok).map(t => t.n);
+  say(run.ok, `${name}: ${run.steps.filter(s => !s.ok).map(s => s.sec + ' ' + s.error).join('; ')}`);
+  say(run.steps.length === L.clauses, `${name}: ${run.steps.length} clauses against ${L.clauses}`);
+  const A = f.map(x => x.text).sort(), B = L.findings.map(x => x[1]).sort();
+  say(JSON.stringify(A) === JSON.stringify(B), `${name}: findings\n  js   ${A.join('\n       ')}\n  lean ${B.join('\n       ')}`);
+  say(JSON.stringify(fell) === JSON.stringify(L.fell), `${name}: tests js ${fell} lean ${L.fell}`);
+  out.bills[name] = {title: b.title, steps: run.steps.map(({at, ...s}) => s), findings: f, fell, tests: tests.length,
+    before: Object.fromEntries(Object.keys(run.after).map(k => [k, law[k] ?? null])), after: run.after, titles: run.titles};
+  b.clauses.forEach((c, k) => {
+    if (!c.old) return;
+    for (let p = 0; p < c.old.length; p += Math.max(1, Math.floor(c.old.length / 12))) {
+      if (!/[a-z]/i.test(c.old[p])) continue;
+      out.spoiled++;
+      const m = structuredClone(b);
+      m.clauses[k].old = c.old.slice(0, p) + (c.old[p] === 'q' ? 'z' : 'q') + c.old.slice(p + 1);
+      if (E.enact(m, law).ok) out.survivors.push(`${name} clause ${c.sec}`); else out.refused++;
+    }
+  });
+  console.log(`${name}: ${run.steps.length} clauses, ${f.length} findings, ${fell.length} tests fall: same as Lean`);
+}
+console.log(`spoiled bills: ${out.refused} of ${out.spoiled} refused`);
+fs.writeFileSync(path.join(ROOT, 'data', 'agree.json'), JSON.stringify(out) + '\n');
+process.exit(bad ? 1 : 0);

@@ -1,0 +1,3931 @@
+[
+{
+"n": "Cases.FiftyPerCent.each_state",
+"k": "cite",
+"d": "",
+"st": "B132.a334A at 20270101 says \"the delimitation so undertaken shall provide for an increase of fifty per cent. in-\\n(a) the number of seats allocated to each State and Union territory in the House of the People\"",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 18,
+"a": [
+"334A"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.each_assembly",
+"k": "cite",
+"d": "",
+"st": "B132.a334A at 20270101 says \"(b) the total number of seats in the Legislative Assembly of each State and Union territory\"",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 19,
+"a": [
+"334A"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.no_room_to_round",
+"k": "theorem",
+"d": "Elsewhere the Constitution leaves room for whole numbers. Here it does not.",
+"st": "(B132.a334A.speaks 20270101 law!\"as nearly as may be\" || B132.a334A.speaks 20270101 law!\"so far as practicable\") = false ∧ a330.speaks 20260501 law!\"as nearly as may be\" = true ∧ a81.speaks 20260501 law!\"so far as practicable\" = true",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 22,
+"a": [
+"330",
+"334A",
+"81"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.odd_is_impossible",
+"k": "theorem",
+"d": "**An odd number of seats cannot rise by half.**",
+"st": "{s : Nat} (h : s % 2 = 1) : ¬ ∃ n, Half s n",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 32,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.even_is_exact",
+"k": "theorem",
+"d": "",
+"st": "{s : Nat} (h : s % 2 = 0) : ∃ n, Half s n",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 35,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.the_table",
+"k": "theorem",
+"d": "The table adds up: 36 places, 543 seats, 816 projected.",
+"st": "places.length = 36 ∧ total (·.now) places = 543 ∧ total (·.projected) places = 816",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 58,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.count_impossible",
+"k": "theorem",
+"d": "**In 19 of the 36, no whole number of seats obeys the words.**",
+"st": "(places.filter (fun p => p.now % 2 = 1)).length = 19",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 61,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.no_lawful_allocation",
+"k": "theorem",
+"d": "So no allocation at all satisfies the proviso: one State is enough, and there are nineteen.",
+"st": "¬ ∃ f : Place → Nat, ∀ p ∈ places, Half p.now (f p)",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 64,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.projection_vs_words",
+"k": "theorem",
+"d": "The Government's own table gives exactly half in 16 places and something else in 20: the 19, and one where half was possible.",
+"st": "(places.filter (fun p => decide (Half p.now p.projected))).length = 16 ∧ (places.filter (fun p => p.now % 2 = 0 && !decide (Half p.now p.projected))).map (·.name) = [\"Dadra and Nagar Haveli and Daman and Diu\"]",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 69,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.room_for_choice",
+"k": "theorem",
+"d": "Rounding the halves is worth up to nineteen seats: anything from 805 to 824 is as faithful as 816.",
+"st": "total (fun p => p.now + p.now / 2) places = 805 ∧ total (fun p => p.now + (p.now + 1) / 2) places = 824",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 73,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.rounded_down",
+"k": "theorem",
+"d": "Where the table rounds down although half a seat was left over, and where it gives nothing.",
+"st": "(places.filter (fun p => p.now % 2 = 1 && p.projected == p.now + p.now / 2)).map (·.name) = [\"Madhya Pradesh\", \"Odisha\", \"Chhattisgarh\", \"Jammu and Kashmir\", \"Andaman and Nicobar Islands\", \"Ladakh\", \"Lakshadweep\"]",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 76,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.ceilings_hold",
+"k": "theorem",
+"d": "The ceilings in article 81 are not the problem: even rounding every State up stays under 815, and every Union territory under 35.",
+"st": "total (fun p => p.now + (p.now + 1) / 2) (places.filter (·.state)) ≤ 815 ∧ total (fun p => p.now + (p.now + 1) / 2) (places.filter (!·.state)) ≤ 35",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 80,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.twelve_states_cannot",
+"k": "theorem",
+"d": "**In 12 of the 28 States the two sections cannot both be obeyed, however the halves are rounded.** Section 10 says it prevails.",
+"st": "(pairs.filter (fun p => !bothRules p)).map (·.name) = [\"Andhra Pradesh\", \"Bihar\", \"Chhattisgarh\", \"Jharkhand\", \"Madhya Pradesh\", \"Odisha\", \"Punjab\", \"Rajasthan\", \"Tamil Nadu\", \"Telangana\", \"Uttar Pradesh\", \"Uttarakhand\"]",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 107,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.april",
+"k": "theorem",
+"d": "17 April 2026: the 131st, 298 to 230 in a House of 543. A majority of the House, and not two-thirds of those voting. It needed 352.",
+"st": "carries 543 528 298 = false ∧ 543 < 2 * 298 ∧ carries 543 528 352 = true ∧ carries 543 528 351 = false",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 116,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.december_lok_sabha",
+"k": "theorem",
+"d": "1 December 2026: the 132nd, 363 to 166. Ten votes to spare.",
+"st": "carries 543 529 363 = true ∧ carries 543 529 353 = true ∧ carries 543 529 352 = false",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 119,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.december_rajya_sabha",
+"k": "theorem",
+"d": "3 December 2026: 177 to 65 in the Rajya Sabha, as reported.",
+"st": "carries 245 242 177 = true ∧ carries 245 242 161 = false",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 122,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.relief_at_twelve_lakh",
+"k": "cite",
+"d": "",
+"st": "ita156 at 20260401 says \"an amount equal to the amount by which the income-tax payable on such total income is in excess of the amount by which the total income exceeds twelve lakh rupees\"",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 39,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.cess_on_what_is_left",
+"k": "cite",
+"d": "",
+"st": "fa2026_3_15 at 20260401 says \"calculated at the rate of 4% of such income-tax and surcharge\"",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 40,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.and_they_meant_it",
+"k": "cite",
+"d": "",
+"st": "memo2026 at 20260401 says \"No marginal relief shall be available in respect of such cess.\"",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 41,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.at_the_lines",
+"k": "theorem",
+"d": "",
+"st": "withSurcharge 5000000 = 10800000000 ∧ withSurcharge 10000000 = 28380000000 ∧ withSurcharge 20000000 = 64170000000",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 67,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.slab_mid",
+"k": "theorem",
+"d": "",
+"st": "{y : Nat} (h1 : 1200000 ≤ y) (h2 : y ≤ 1600000) : slab y = 6000000 + 15 * (y - 1200000)",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 71,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.slab_top",
+"k": "theorem",
+"d": "",
+"st": "{y : Nat} (h : 2400000 ≤ y) : slab y = 30000000 + 30 * (y - 2400000)",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 73,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.slab_step",
+"k": "theorem",
+"d": "The table is a straight line on each 4 lakh, and no line is steeper than 30 per cent.",
+"st": "(y : Nat) : slab y ≤ slab (y + 1) ∧ slab (y + 1) ≤ slab y + 30",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 76,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.relief_over",
+"k": "theorem",
+"d": "From ₹12,70,589 the relief has run out and the table applies in full.",
+"st": "{y : Nat} (h : 1270589 ≤ y) : afterRebate y = slab y",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 99,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.relief_on",
+"k": "theorem",
+"d": "Up to there the tax is the excess itself.",
+"st": "{y : Nat} (h1 : 1200000 ≤ y) (h2 : y ≤ 1270588) : afterRebate y = 100 * (y - 1200000)",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 105,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.relief_below",
+"k": "theorem",
+"d": "",
+"st": "{y : Nat} (h : y ≤ 1200000) : afterRebate y = 0",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 111,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.sur0",
+"k": "theorem",
+"d": "Above 24 lakh the bill before cess, in one line for each stretch.",
+"st": "{y : Nat} (h : y ≤ 5000000) : withSurcharge y = 100 * afterRebate y",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 114,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.sur1",
+"k": "theorem",
+"d": "",
+"st": "{y : Nat} (h1 : 5000000 ≤ y) (h2 : y ≤ 10000000) : withSurcharge y = min (110 * (30000000 + 30 * (y - 2400000))) (10800000000 + 10000 * (y - 5000000))",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 116,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.sur2",
+"k": "theorem",
+"d": "",
+"st": "{y : Nat} (h1 : 10000000 ≤ y) (h2 : y ≤ 20000000) : withSurcharge y = min (115 * (30000000 + 30 * (y - 2400000))) (28380000000 + 10000 * (y - 10000000))",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 124,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.sur3",
+"k": "theorem",
+"d": "",
+"st": "{y : Nat} (h1 : 20000000 ≤ y) : withSurcharge y = min (125 * (30000000 + 30 * (y - 2400000))) (64170000000 + 10000 * (y - 20000000))",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 132,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.payable_le",
+"k": "theorem",
+"d": "Never more tax than income, so `kept` is a true subtraction.",
+"st": "(y : Nat) : payable y ≤ 1000000 * y",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 141,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.four_paise_poorer",
+"k": "theorem",
+"d": "**In these stretches each further rupee of income costs ₹1.04 in tax**: you keep four paise less than before.",
+"st": "{y : Nat} (h : Band y) : kept (y + 1) + 40000 = kept y",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 167,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.nowhere_else",
+"k": "theorem",
+"d": "**And nowhere else.** Outside them, one more rupee never leaves you with less.",
+"st": "{y : Nat} (h : ¬ Band y) : kept y ≤ kept (y + 1)",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 182,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.how_many",
+"k": "theorem",
+"d": "How many whole-rupee incomes that is: 70,588 and 1,61,194 and 1,96,946 and 8,92,800.",
+"st": "(1270588 - 1200000) + (5161194 - 5000000) + (10196946 - 10000000) + (20892800 - 20000000) = 1321528",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 204,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.better_to_stop_at_twelve_lakh",
+"k": "theorem",
+"d": "**If your total income is between ₹12,00,001 and ₹12,73,933, you would keep more by earning exactly ₹12,00,000.**",
+"st": "{y : Nat} (h1 : 1200000 < y) (h2 : y ≤ 1273933) : kept y < kept 1200000",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 207,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.worth_it_from",
+"k": "theorem",
+"d": "From ₹12,73,934 the raise is worth having.",
+"st": "{y : Nat} (h1 : 1273934 ≤ y) (h2 : y ≤ 1600000) : kept 1200000 < kept y",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 217,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.worst",
+"k": "theorem",
+"d": "The worst of it at 12 lakh: earn ₹70,588 more and keep ₹2,823.52 less. At 2 crore: earn ₹8,92,800 more and keep ₹35,712 less.",
+"st": "kept 1200000 - kept 1270588 = 2823520000 ∧ kept 20000000 - kept 20892800 = 35712000000",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 224,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.repaired",
+"k": "theorem",
+"d": "Up to 50 lakh, with that one change, earning more never leaves anyone with less.",
+"st": "{y : Nat} (h : y < 5000000) : payableRepaired (y + 1) ≤ payableRepaired y + 1000000",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 233,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.thirty_consecutive",
+"k": "cite",
+"d": "",
+"st": "B130.a75 at 20270101 says \"for any period of thirty consecutive days during holding the office as such, is arrested and detained in custody\"",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 13,
+"a": [
+"75"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.by_thirty_first",
+"k": "cite",
+"d": "",
+"st": "B130.a75 at 20270101 says \"to be tendered by the thirty-first day, after being taken in such custody\"",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 14,
+"a": [
+"75"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.may_return",
+"k": "cite",
+"d": "",
+"st": "B130.a75 at 20270101 says \"nothing in this clause shall prevent such Prime Minister or Minister from being subsequently appointed as the Prime Minister or a Minister, by the President, on his release from custody\"",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 15,
+"a": [
+"75"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.never_removed",
+"k": "theorem",
+"d": "**A Minister can spend 29 days of every 30 in custody, for ever, and never lose office under this clause.**",
+"st": "¬ Removed almostAlways",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 27,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.thirty_is_enough",
+"k": "theorem",
+"d": "And no pattern does better: any thirty days without a break in custody trip it.",
+"st": "{c : Diary} {s : Nat} (h : ∀ k, k < 30 → c (s + k) = true) : Removed c",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 34,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.five_years_of_it",
+"k": "theorem",
+"d": "Over a five-year term that is 1,766 days out of 1,826.",
+"st": "held almostAlways 1826 = 1766",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 42,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.no_charge_needed",
+"k": "theorem",
+"d": "The clause turns on arrest and detention on an allegation. A charge, trial or conviction is no part of the condition: the word is not there.",
+"st": "([\"charge\", \"convict\", \"trial\"].all fun w => !(((B130.a75.on 20270101).getD Text.empty).between law!\"(5A)\" law!\"(6)\").contains (Text.ofString w)) = true",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 45,
+"a": [
+"75"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.ThirtyDays.stray_if",
+"k": "theorem",
+"d": "The same clause for Delhi begins \"if a Minister\" and never comes to a \"then\": the two others have no \"if\".",
+"st": "B130.a239AA.speaks 20270101 law!\"if a Minister, who for any period of thirty consecutive days\" = true ∧ B130.a75.speaks 20270101 law!\"if a Minister, who\" = false ∧ B130.a164.speaks 20270101 law!\"if a Minister, who\" = false",
+"f": "Leanvidhan/Cases/ThirtyDays.lean",
+"l": 49,
+"a": [
+"164",
+"239AA",
+"75"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.full_term",
+"k": "cite",
+"d": "",
+"st": "B129.a83 at 20270101 says \"The five-year period from the date of first meeting of the House of the People shall be referred to as the full term of the House of the People.\"",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 23,
+"a": [
+"83"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.unexpired_term",
+"k": "cite",
+"d": "",
+"st": "B129.a83 at 20270101 says \"Where the House of the People is dissolved sooner than the expiry of its full term, the period between its date of dissolution and five years from the date of the first meeting shall be referred to as its unexpired term.\"",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 24,
+"a": [
+"83"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.next_house",
+"k": "cite",
+"d": "",
+"st": "B129.a83 at 20270101 says \"shall continue for such period as is equal to the unexpired term of the immediately preceding House of the People and expiration of this period shall operate as a dissolution of the House.\"",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 25,
+"a": [
+"83"
+],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.never_five_years_again",
+"k": "theorem",
+"d": "**One early dissolution, and no House ever has five years again**, even if none is ever dissolved early again.",
+"st": "{T sat : Nat} (h0 : 0 < sat) (h1 : sat < T) : ∀ n, 0 < terms T sat n ∧ terms T sat n < T | 0 => by simp only [terms, next, h1, ite_true]; omega | n + 1 => by obtain ⟨a, b⟩",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 38,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.they_alternate",
+"k": "theorem",
+"d": "The terms swing between what was left and what had been served.",
+"st": "{T sat : Nat} (h0 : 0 < sat) (h1 : sat < T) : ∀ n, terms T sat (2 * n) = T - sat ∧ terms T sat (2 * n + 1) = sat | 0 => by have e : terms T sat 0 = T - sat",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 45,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.after_four_years",
+"k": "theorem",
+"d": "A House that falls after four years: one year, four, one, four, one, four.",
+"st": "(List.range 6).map (terms 5 4) = [1, 4, 1, 4, 1, 4]",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 59,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.intended_recovers",
+"k": "theorem",
+"d": "A House that sits out its time is followed by one with the full term.",
+"st": "(T left : Nat) : nextIntended T left left = T",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 67,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.agree_at_first",
+"k": "theorem",
+"d": "The two readings agree on the first mid-term House, which is why the trouble is easy to miss...",
+"st": "{T sat : Nat} (h : sat < T) : next T sat = nextIntended T T sat",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 70,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.UnexpiredTerm.part_at_second",
+"k": "theorem",
+"d": "...and part at the second.",
+"st": "{T sat : Nat} (h0 : 0 < sat) (h1 : sat < T) : next T (next T sat) ≠ nextIntended T (next T sat) (next T sat)",
+"f": "Leanvidhan/Cases/UnexpiredTerm.lean",
+"l": 73,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Central.Crpc.part0_names_it",
+"k": "theorem",
+"d": "",
+"st": "part0.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Crpc.lean",
+"l": 224,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Crpc.part1_names_it",
+"k": "theorem",
+"d": "",
+"st": "part1.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Crpc.lean",
+"l": 428,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Crpc.part2_names_it",
+"k": "theorem",
+"d": "",
+"st": "part2.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Crpc.lean",
+"l": 568,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Crpc.how_many",
+"k": "theorem",
+"d": "",
+"st": "citing.length = 536",
+"f": "Leanvidhan/Central/Crpc.lean",
+"l": 572,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Evidence.part0_names_it",
+"k": "theorem",
+"d": "",
+"st": "part0.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Evidence.lean",
+"l": 142,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Evidence.how_many",
+"k": "theorem",
+"d": "",
+"st": "citing.length = 118",
+"f": "Leanvidhan/Central/Evidence.lean",
+"l": 146,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Ipc.part0_names_it",
+"k": "theorem",
+"d": "",
+"st": "part0.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Ipc.lean",
+"l": 224,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Ipc.part1_names_it",
+"k": "theorem",
+"d": "",
+"st": "part1.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Ipc.lean",
+"l": 428,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Ipc.part2_names_it",
+"k": "theorem",
+"d": "",
+"st": "part2.all (fun c => c.words.has c.pos named) = true",
+"f": "Leanvidhan/Central/Ipc.lean",
+"l": 546,
+"a": [],
+"g": "Central"
+},
+{
+"n": "Central.Ipc.how_many",
+"k": "theorem",
+"d": "",
+"st": "citing.length = 514",
+"f": "Leanvidhan/Central/Ipc.lean",
+"l": 550,
+"a": [],
+"g": "Central"
+},
+{
+"n": "life_and_liberty",
+"k": "test",
+"d": "No person may be deprived of life or personal liberty except by procedure established by law.",
+"st": "a21.speaks now law!\"No person shall be deprived of his life or personal liberty except according to procedure established by law\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 17,
+"a": [
+"21"
+],
+"g": "Charter"
+},
+{
+"n": "life_survives_emergency",
+"k": "test",
+"d": "Articles 20 and 21 cannot be suspended even in an Emergency.",
+"st": "a359.speaks now law!\"(except articles 20 and 21)\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 20,
+"a": [
+"359"
+],
+"g": "Charter"
+},
+{
+"n": "equality_for_all",
+"k": "test",
+"d": "Equality before the law is owed to every person, not only to citizens.",
+"st": "a14.speaks now law!\"The State shall not deny to any person equality before the law\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 23,
+"a": [
+"14"
+],
+"g": "Charter"
+},
+{
+"n": "rights_void_contrary_laws",
+"k": "test",
+"d": "A law that takes away a fundamental right is void.",
+"st": "a13.speaks now law!\"any law made in contravention of this clause shall, to the extent of the contravention, be void\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 26,
+"a": [
+"13"
+],
+"g": "Charter"
+},
+{
+"n": "right_to_supreme_court",
+"k": "test",
+"d": "Anyone may go straight to the Supreme Court to enforce a fundamental right.",
+"st": "a32.speaks now law!\"The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 29,
+"a": [
+"32"
+],
+"g": "Charter"
+},
+{
+"n": "speech_reasonable",
+"k": "test",
+"d": "Restrictions on speech must be reasonable.",
+"st": "((a19.on now).getD Text.empty).between law!\"(2) Nothing in sub-clause (a)\" law!\"(3) Nothing\" |>.contains law!\"reasonable restrictions\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 32,
+"a": [
+"19"
+],
+"g": "Charter"
+},
+{
+"n": "speech_not_for_public_interest",
+"k": "test",
+"d": "\"The interests of the general public\" are not a ground for restricting speech.",
+"st": "!(((a19.on now).getD Text.empty).between law!\"(2) Nothing in sub-clause (a)\" law!\"(3) Nothing\" |>.contains law!\"interests of the general public\")",
+"f": "Leanvidhan/Charter.lean",
+"l": 35,
+"a": [
+"19"
+],
+"g": "Charter"
+},
+{
+"n": "twenty_four_hours",
+"k": "test",
+"d": "An arrested person must be brought before a magistrate within twenty-four hours.",
+"st": "a22.speaks now law!\"within a period of twenty-four hours of such arrest\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 38,
+"a": [
+"22"
+],
+"g": "Charter"
+},
+{
+"n": "untouchability_abolished",
+"k": "test",
+"d": "Untouchability is abolished.",
+"st": "a17.speaks now law!\"\\\"Untouchability\\\" is abolished\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 41,
+"a": [
+"17"
+],
+"g": "Charter"
+},
+{
+"n": "free_education",
+"k": "test",
+"d": "Children from six to fourteen have a right to free education.",
+"st": "a21A.speaks now law!\"free and compulsory education to all children of the age of six to fourteen years\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 44,
+"a": [
+"21A"
+],
+"g": "Charter"
+},
+{
+"n": "property_by_law",
+"k": "test",
+"d": "Property is protected, but only as a legal right.",
+"st": "a300A.speaks now law!\"No person shall be deprived of his property save by authority of law\" && !a19.speaks now law!\"acquire, hold and dispose of property\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 47,
+"a": [
+"19",
+"300A"
+],
+"g": "Charter"
+},
+{
+"n": "vote_at_eighteen",
+"k": "test",
+"d": "Every adult citizen of eighteen may vote.",
+"st": "a326.speaks now law!\"not less than eighteen years of age\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 52,
+"a": [
+"326"
+],
+"g": "Charter"
+},
+{
+"n": "five_year_house",
+"k": "test",
+"d": "The Lok Sabha lasts five years from its first meeting and no longer.",
+"st": "a83.speaks now law!\"The House of the People, unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 55,
+"a": [
+"83"
+],
+"g": "Charter"
+},
+{
+"n": "five_year_assembly",
+"k": "test",
+"d": "So does a State Assembly.",
+"st": "a172.speaks now law!\"shall continue for five years from the date appointed for its first meeting and no longer\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 58,
+"a": [
+"172"
+],
+"g": "Charter"
+},
+{
+"n": "every_house_a_full_term",
+"k": "test",
+"d": "Nothing shortens the term of a House elected early: every Lok Sabha has the same five years.",
+"st": "!a83.speaks now law!\"unexpired term\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 61,
+"a": [
+"83"
+],
+"g": "Charter"
+},
+{
+"n": "lok_sabha_530",
+"k": "test",
+"d": "At most 530 members of the Lok Sabha come from the States.",
+"st": "a81.speaks now law!\"not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 64,
+"a": [
+"81"
+],
+"g": "Charter"
+},
+{
+"n": "lok_sabha_ut_20",
+"k": "test",
+"d": "At most 20 represent the Union territories.",
+"st": "a81.speaks now law!\"not more than twenty members to represent the Union territories\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 67,
+"a": [
+"81"
+],
+"g": "Charter"
+},
+{
+"n": "assembly_500",
+"k": "test",
+"d": "An Assembly has at most 500 members.",
+"st": "a170.speaks now law!\"not more than five hundred, and not less than sixty, members\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 70,
+"a": [
+"170"
+],
+"g": "Charter"
+},
+{
+"n": "one_ratio_for_all_states",
+"k": "test",
+"d": "Seats are shared among the States on one ratio to population, so far as practicable.",
+"st": "a81.speaks now law!\"the ratio between that number and the population of the State is, so far as practicable, the same for all States\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 73,
+"a": [
+"81"
+],
+"g": "Charter"
+},
+{
+"n": "freeze_ends_with_census",
+"k": "test",
+"d": "The freeze on seats ends with a census, not a date.",
+"st": "a82.speaks now law!\"until the relevant figures for the first census taken after the year 2026 have been published\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 76,
+"a": [
+"82"
+],
+"g": "Charter"
+},
+{
+"n": "president_1971",
+"k": "test",
+"d": "The value of a vote for President rests on the 1971 census until that census.",
+"st": "a55.speaks now law!\"until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 1971 census\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 79,
+"a": [
+"55"
+],
+"g": "Charter"
+},
+{
+"n": "women_wait_for_census",
+"k": "test",
+"d": "Women's reservation waits for a new census.",
+"st": "a334A.speaks now law!\"after the relevant figures for the first census taken after commencement of the Constitution (One Hundred and Sixth Amendment) Act, 2023 have been published\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 82,
+"a": [
+"334A"
+],
+"g": "Charter"
+},
+{
+"n": "election_commission",
+"k": "test",
+"d": "Elections are run by an Election Commission.",
+"st": "a324.speaks now law!\"shall be vested in a Commission (referred to in this Constitution as the Election Commission)\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 85,
+"a": [
+"324"
+],
+"g": "Charter"
+},
+{
+"n": "responsible_to_house",
+"k": "test",
+"d": "The Council of Ministers answers to the Lok Sabha.",
+"st": "a75.speaks now law!\"The Council of Ministers shall be collectively responsible to the House of the People\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 90,
+"a": [
+"75"
+],
+"g": "Charter"
+},
+{
+"n": "president_bound_by_advice",
+"k": "test",
+"d": "The President acts on ministerial advice.",
+"st": "a74.speaks now law!\"who shall, in the exercise of his functions, act in accordance with such advice\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 93,
+"a": [
+"74"
+],
+"g": "Charter"
+},
+{
+"n": "arrest_does_not_unseat",
+"k": "test",
+"d": "A Union Minister leaves office by losing confidence, by resignation, or after six months outside Parliament. Arrest is not a ground.",
+"st": "!(a75.speaks now law!\"detained in custody\" || a164.speaks now law!\"detained in custody\" || a239AA.speaks now law!\"detained in custody\")",
+"f": "Leanvidhan/Charter.lean",
+"l": 96,
+"a": [
+"164",
+"239AA",
+"75"
+],
+"g": "Charter"
+},
+{
+"n": "fifteen_per_cent_cabinet",
+"k": "test",
+"d": "The Council of Ministers is capped at fifteen per cent of the House.",
+"st": "a75.speaks now law!\"shall not exceed fifteen per cent. of the total number of members of the House of the People\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 99,
+"a": [
+"75"
+],
+"g": "Charter"
+},
+{
+"n": "ordinance_six_weeks",
+"k": "test",
+"d": "An Ordinance dies six weeks after Parliament reassembles.",
+"st": "a123.speaks now law!\"shall cease to operate at the expiration of six weeks from the reassembly of Parliament\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 102,
+"a": [
+"123"
+],
+"g": "Charter"
+},
+{
+"n": "meet_every_six_months",
+"k": "test",
+"d": "Parliament must meet at least every six months.",
+"st": "a85.speaks now law!\"six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 105,
+"a": [
+"85"
+],
+"g": "Charter"
+},
+{
+"n": "no_internal_disturbance",
+"k": "test",
+"d": "\"Internal disturbance\" is no longer enough for a national Emergency.",
+"st": "!a352.speaks now law!\"internal disturbance\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 110,
+"a": [
+"352"
+],
+"g": "Charter"
+},
+{
+"n": "emergency_special_majority",
+"k": "test",
+"d": "An Emergency needs a special majority in each House.",
+"st": "a352.speaks now law!\"only by a majority of the total membership of that House and by a majority of not less than two-thirds of the Members of that House present and voting\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 113,
+"a": [
+"352"
+],
+"g": "Charter"
+},
+{
+"n": "emergency_cabinet_in_writing",
+"k": "test",
+"d": "And the Cabinet's decision in writing.",
+"st": "a352.speaks now law!\"has been communicated to him in writing\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 116,
+"a": [
+"352"
+],
+"g": "Charter"
+},
+{
+"n": "presidents_rule_three_years",
+"k": "test",
+"d": "President's rule in a State ends after three years at most.",
+"st": "a356.speaks now law!\"but no such Proclamation shall in any case remain in force for more than three years\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 119,
+"a": [
+"356"
+],
+"g": "Charter"
+},
+{
+"n": "judges_secure",
+"k": "test",
+"d": "A judge of the Supreme Court is removed only by two-thirds of each House, for proved misbehaviour or incapacity.",
+"st": "a124.speaks now law!\"on the ground of proved misbehaviour or incapacity\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 124,
+"a": [
+"124"
+],
+"g": "Charter"
+},
+{
+"n": "high_court_writs",
+"k": "test",
+"d": "High Courts may issue writs.",
+"st": "a226.speaks now law!\"writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 127,
+"a": [
+"226"
+],
+"g": "Charter"
+},
+{
+"n": "state_list_is_exclusive",
+"k": "test",
+"d": "States legislate exclusively on the State List.",
+"st": "a246.speaks now law!\"the Legislature of any State has exclusive power to make laws for such State or any part thereof\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 130,
+"a": [
+"246"
+],
+"g": "Charter"
+},
+{
+"n": "states_are_asked",
+"k": "test",
+"d": "A State must be asked for its views before its territory or name is changed.",
+"st": "a3.speaks now law!\"referred by the President to the Legislature of that State for expressing its views thereon\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 133,
+"a": [
+"3"
+],
+"g": "Charter"
+},
+{
+"n": "amendment_special_majority",
+"k": "test",
+"d": "An amendment needs a majority of all members and two-thirds of those voting, in each House.",
+"st": "a368.speaks now law!\"by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 138,
+"a": [
+"368"
+],
+"g": "Charter"
+},
+{
+"n": "amendment_half_the_states",
+"k": "test",
+"d": "Federal provisions need half the States as well.",
+"st": "a368.speaks now law!\"ratified by the Legislatures of not less than one-half of the States\"",
+"f": "Leanvidhan/Charter.lean",
+"l": 141,
+"a": [
+"368"
+],
+"g": "Charter"
+},
+{
+"n": "opening_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "opening.all Article.ok = true",
+"f": "Leanvidhan/Const/Opening.lean",
+"l": 20,
+"a": [],
+"g": "Const"
+},
+{
+"n": "opening_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "opening.all Article.accounted = true",
+"f": "Leanvidhan/Const/Opening.lean",
+"l": 23,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partI_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partI.all Article.ok = true",
+"f": "Leanvidhan/Const/PartI.lean",
+"l": 61,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partI_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partI.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartI.lean",
+"l": 64,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartII.lean",
+"l": 72,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartII.lean",
+"l": 75,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartIII.lean",
+"l": 323,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartIII.lean",
+"l": 326,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIV_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partIV.all Article.ok = true",
+"f": "Leanvidhan/Const/PartIV.lean",
+"l": 198,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIV_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partIV.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartIV.lean",
+"l": 201,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIVA_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partIVA.all Article.ok = true",
+"f": "Leanvidhan/Const/PartIVA.lean",
+"l": 20,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIVA_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partIVA.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartIVA.lean",
+"l": 23,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIX_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partIX.all Article.ok = true",
+"f": "Leanvidhan/Const/PartIX.lean",
+"l": 171,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIX_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partIX.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartIX.lean",
+"l": 174,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIXA_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partIXA.all Article.ok = true",
+"f": "Leanvidhan/Const/PartIXA.lean",
+"l": 189,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIXA_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partIXA.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartIXA.lean",
+"l": 192,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIXB_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partIXB.all Article.ok = true",
+"f": "Leanvidhan/Const/PartIXB.lean",
+"l": 140,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partIXB_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partIXB.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartIXB.lean",
+"l": 143,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partV_100_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partV_100.all Article.ok = true",
+"f": "Leanvidhan/Const/PartV_100.lean",
+"l": 570,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partV_100_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partV_100.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartV_100.lean",
+"l": 573,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partV_150_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partV_150.all Article.ok = true",
+"f": "Leanvidhan/Const/PartV_150.lean",
+"l": 30,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partV_150_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partV_150.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartV_150.lean",
+"l": 33,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partV_50_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partV_50.all Article.ok = true",
+"f": "Leanvidhan/Const/PartV_50.lean",
+"l": 490,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partV_50_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partV_50.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartV_50.lean",
+"l": 493,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_150_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVI_150.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVI_150.lean",
+"l": 490,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_150_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVI_150.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVI_150.lean",
+"l": 493,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_200_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVI_200.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVI_200.lean",
+"l": 451,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_200_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVI_200.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVI_200.lean",
+"l": 454,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVII.lean",
+"l": 19,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVII.lean",
+"l": 22,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVIII.lean",
+"l": 134,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVIII.lean",
+"l": 137,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partX_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partX.all Article.ok = true",
+"f": "Leanvidhan/Const/PartX.lean",
+"l": 36,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partX_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partX.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartX.lean",
+"l": 39,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXI_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXI.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXI.lean",
+"l": 221,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXI_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXI.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXI.lean",
+"l": 224,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXII_250_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXII_250.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXII_250.lean",
+"l": 420,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXII_250_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXII_250.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXII_250.lean",
+"l": 423,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXII_300_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXII_300.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXII_300.lean",
+"l": 28,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXII_300_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXII_300.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXII_300.lean",
+"l": 31,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXIII.lean",
+"l": 75,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXIII.lean",
+"l": 78,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIV_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXIV.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXIV.lean",
+"l": 191,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIV_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXIV.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXIV.lean",
+"l": 194,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIVA_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXIVA.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXIVA.lean",
+"l": 34,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIVA_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXIVA.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXIVA.lean",
+"l": 37,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIX_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXIX.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXIX.lean",
+"l": 126,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIX_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXIX.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXIX.lean",
+"l": 129,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXV_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXV.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXV.lean",
+"l": 79,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXV_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXV.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXV.lean",
+"l": 82,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXVI_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXVI.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXVI.lean",
+"l": 253,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXVI_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXVI.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXVI.lean",
+"l": 256,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXVII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXVII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXVII.lean",
+"l": 114,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXVII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXVII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXVII.lean",
+"l": 117,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXVIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXVIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXVIII.lean",
+"l": 145,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXVIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXVIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXVIII.lean",
+"l": 148,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXX_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXX.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXX.lean",
+"l": 25,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXX_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXX.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXX.lean",
+"l": 28,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXI_350_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXXI_350.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXXI_350.lean",
+"l": 381,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXI_350_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXXI_350.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXXI_350.lean",
+"l": 384,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXXII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXXII.lean",
+"l": 46,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXXII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXXII.lean",
+"l": 49,
+"a": [],
+"g": "Const"
+},
+{
+"n": "Findings.law_320",
+"k": "cite",
+"d": "Article 320, p. 211 of the PDF. A clause has lost its verb. A line was dropped at a page break. As printed, clause (3) no longer says that the Commissions must be consulted.",
+"st": "a320 at 20260430 says \"The Union Public Service Commission or the State Public Service Commission, as the case may be shall be consulted- (a) on all matters relating to methods of recruitment\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 22,
+"a": [
+"320"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_320",
+"k": "cite",
+"d": "",
+"st": "a320 at 20260501 says \"The Union Public Service Commission or the State Public Service\\n(a) on all matters relating to methods of recruitment\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 23,
+"a": [
+"320"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_320",
+"k": "theorem",
+"d": "",
+"st": "a320.speaks 20260501 (law!\"The Union Public Service Commission or the State Public Service Commission, as the case may be shall be consulted- (a) on all matters relating to methods of recruitment\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 24,
+"a": [
+"320"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_217",
+"k": "cite",
+"d": "Article 217, p. 130 of the PDF. Two appointment rules spliced into one sentence. The 99th Amendment replaced the old consultation clause. The print keeps the tail of the old words after the new ones. The 99th Amendment was itself struck down in 2015, so neither version is the rule courts apply.",
+"st": "a217 at 20260430 says \"on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and shall hold office\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 27,
+"a": [
+"217"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_217",
+"k": "cite",
+"d": "",
+"st": "a217 at 20260501 says \"on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court, shall hold office\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 28,
+"a": [
+"217"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_217",
+"k": "theorem",
+"d": "",
+"st": "a217.speaks 20260501 (law!\"on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and shall hold office\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 29,
+"a": [
+"217"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_168",
+"k": "cite",
+"d": "Article 168, p. 106 of the PDF. Two Legislative Councils that never came into force. No date was ever appointed for Madhya Pradesh under section 8(2) of the 7th Amendment, and the print's own footnote says the date for Tamil Nadu is still \"to be notified\". Both are in the list of States with two Houses.",
+"st": "a168 at 20260430 says \"Andhra Pradesh, Bihar, Maharashtra, Karnataka,\\nTelangana and Uttar Pradesh\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 32,
+"a": [
+"168"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_168",
+"k": "cite",
+"d": "",
+"st": "a168 at 20260501 says \"Andhra Pradesh, Bihar, Madhya Pradesh, Maharashtra, Karnataka,\\nTamil Nadu, Telangana and Uttar Pradesh\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 33,
+"a": [
+"168"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_168",
+"k": "theorem",
+"d": "",
+"st": "a168.speaks 20260501 (law!\"Andhra Pradesh, Bihar, Maharashtra, Karnataka,\\nTelangana and Uttar Pradesh\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 34,
+"a": [
+"168"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_370",
+"k": "cite",
+"d": "Article 370, p. 263 of the PDF. The old article, with a garbled proviso. The declaration of 6 August 2019 replaced the article with one paragraph. The body of the edition still prints the old clauses; the new words are only in Appendix III. The proviso, meant to swap \"Constituent Assembly\" for \"Legislative Assembly\", has come out as nonsense.",
+"st": "a370 at 20260430 says \"All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 37,
+"a": [
+"370"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_370",
+"k": "cite",
+"d": "",
+"st": "a370 at 20260501 says \"Provided that the recommendation of the clause (2) of Legislative Assembly of the State shall be necessary before the President issues such a notification\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 38,
+"a": [
+"370"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_370",
+"k": "theorem",
+"d": "",
+"st": "a370.speaks 20260501 (law!\"All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 39,
+"a": [
+"370"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_335",
+"k": "cite",
+"d": "Article 335, p. 225 of the PDF. \"Of\" became \"or\". The 82nd Amendment says \"in matters of promotion\".",
+"st": "a335 at 20260430 says \"for reservation in matters of promotion to any class or classes of services or posts\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 42,
+"a": [
+"335"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_335",
+"k": "cite",
+"d": "",
+"st": "a335 at 20260501 says \"for reservation in matters or promotion to any class or classes of services or posts\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 43,
+"a": [
+"335"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_335",
+"k": "theorem",
+"d": "",
+"st": "a335.speaks 20260501 (law!\"for reservation in matters of promotion to any class or classes of services or posts\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 44,
+"a": [
+"335"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_108",
+"k": "cite",
+"d": "Article 108, p. 80 of the PDF. Bills lapse; they do not elapse. All four early witnesses, the Gazette of 26 November 1949 among them, have \"lapsed\". The article has never been amended.",
+"st": "a108 at 20260430 says \"unless the Bill has lapsed by reason of a dissolution of the House of the People\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 47,
+"a": [
+"108"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_108",
+"k": "cite",
+"d": "",
+"st": "a108 at 20260501 says \"unless the Bill has elapsed by reason of a dissolution of the House of the People\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 48,
+"a": [
+"108"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_108",
+"k": "theorem",
+"d": "",
+"st": "a108.speaks 20260501 (law!\"unless the Bill has lapsed by reason of a dissolution of the House of the People\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 49,
+"a": [
+"108"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_342A",
+"k": "cite",
+"d": "Article 342A, p. 233 of the PDF. A missing \"thing\". The 105th Amendment has \"anything\".",
+"st": "a342A at 20260430 says \"Notwithstanding anything contained in clauses (1) and (2)\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 52,
+"a": [
+"342A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_342A",
+"k": "cite",
+"d": "",
+"st": "a342A at 20260501 says \"Notwithstanding any contained in clauses (1) and (2)\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 53,
+"a": [
+"342A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_342A",
+"k": "theorem",
+"d": "",
+"st": "a342A.speaks 20260501 (law!\"Notwithstanding anything contained in clauses (1) and (2)\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 54,
+"a": [
+"342A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_25",
+"k": "cite",
+"d": "Article 25, p. 45 of the PDF. The right freely to practise religion, misspelt. The verb has been \"practise\" since 1949 and no Act changed it.",
+"st": "a25 at 20260430 says \"the right freely to profess, practise and propagate religion\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 57,
+"a": [
+"25"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_25",
+"k": "cite",
+"d": "",
+"st": "a25 at 20260501 says \"the right freely to profess, practice and propagate religion\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 58,
+"a": [
+"25"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_25",
+"k": "theorem",
+"d": "",
+"st": "a25.speaks 20260501 (law!\"the right freely to profess, practise and propagate religion\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 59,
+"a": [
+"25"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_247",
+"k": "cite",
+"d": "Article 247, p. 177 of the PDF. One law became several. Never amended.",
+"st": "a247 at 20260430 says \"of any existing law with respect to a matter enumerated in the Union List\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 62,
+"a": [
+"247"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_247",
+"k": "cite",
+"d": "",
+"st": "a247 at 20260501 says \"of any existing laws with respect to a matter enumerated in the Union List\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 63,
+"a": [
+"247"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_247",
+"k": "theorem",
+"d": "",
+"st": "a247.speaks 20260501 (law!\"of any existing law with respect to a matter enumerated in the Union List\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 64,
+"a": [
+"247"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_284",
+"k": "cite",
+"d": "Article 284, p. 194 of the PDF. A dropped \"the\". Never amended.",
+"st": "a284 at 20260430 says \"the public account of India or the public account of the State\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 67,
+"a": [
+"284"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_284",
+"k": "cite",
+"d": "",
+"st": "a284 at 20260501 says \"the public account of India or the public account of State\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 68,
+"a": [
+"284"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_284",
+"k": "theorem",
+"d": "",
+"st": "a284.speaks 20260501 (law!\"the public account of India or the public account of the State\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 69,
+"a": [
+"284"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_243ZJ",
+"k": "cite",
+"d": "Article 243ZJ, p. 169 of the PDF. \"Class or category\" became \"class of category\". The Gazette of the 97th Amendment has \"class or category\".",
+"st": "a243ZJ at 20260430 says \"having members from such class or category of persons\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 72,
+"a": [
+"243ZJ"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_243ZJ",
+"k": "cite",
+"d": "",
+"st": "a243ZJ at 20260501 says \"having members from such class of category of persons\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 73,
+"a": [
+"243ZJ"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_243ZJ",
+"k": "theorem",
+"d": "",
+"st": "a243ZJ.speaks 20260501 (law!\"having members from such class or category of persons\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 74,
+"a": [
+"243ZJ"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_371J",
+"k": "cite",
+"d": "Article 371J, p. 276 of the PDF. A lost \"in\". The Gazette of the 98th Amendment has \"seats in educational\".",
+"st": "a371J at 20260430 says \"reservation of a proportion of seats in educational and vocational training institutions\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 77,
+"a": [
+"371J"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_371J",
+"k": "cite",
+"d": "",
+"st": "a371J at 20260501 says \"reservation of a proportion of seats educational and vocational training institutions\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 78,
+"a": [
+"371J"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_371J",
+"k": "theorem",
+"d": "",
+"st": "a371J.speaks 20260501 (law!\"reservation of a proportion of seats in educational and vocational training institutions\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 79,
+"a": [
+"371J"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_33",
+"k": "cite",
+"d": "Article 33, p. 50 of the PDF. One person, or persons. The 50th Amendment has \"persons\", as the clause before it still does.",
+"st": "a33 at 20260430 says \"persons employed in, or in connection with, the telecommunication systems\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 82,
+"a": [
+"33"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_33",
+"k": "cite",
+"d": "",
+"st": "a33 at 20260501 says \"person employed in, or in connection with, the telecommunication systems\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 83,
+"a": [
+"33"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_33",
+"k": "theorem",
+"d": "",
+"st": "a33.speaks 20260501 (law!\"persons employed in, or in connection with, the telecommunication systems\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 84,
+"a": [
+"33"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_312A",
+"k": "cite",
+"d": "Article 312A, p. 206 of the PDF. \"Service\" became \"services\". The 28th Amendment has \"conditions of service\".",
+"st": "a312A at 20260430 says \"the conditions of service as respects remuneration, leave and pension\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 87,
+"a": [
+"312A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_312A",
+"k": "cite",
+"d": "",
+"st": "a312A at 20260501 says \"the conditions of services as respects remuneration, leave and pension\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 88,
+"a": [
+"312A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_312A",
+"k": "theorem",
+"d": "",
+"st": "a312A.speaks 20260501 (law!\"the conditions of service as respects remuneration, leave and pension\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 89,
+"a": [
+"312A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_338A",
+"k": "cite",
+"d": "Article 338A, p. 228 of the PDF. \"Any of such\" became \"any such\". The 89th Amendment has \"of any of such recommendations\".",
+"st": "a338A at 20260430 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 92,
+"a": [
+"338A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_338A",
+"k": "cite",
+"d": "",
+"st": "a338A at 20260501 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 93,
+"a": [
+"338A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_338A",
+"k": "theorem",
+"d": "",
+"st": "a338A.speaks 20260501 (law!\"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 94,
+"a": [
+"338A"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_338B",
+"k": "cite",
+"d": "Article 338B, p. 230 of the PDF. The same slip again. The Gazette of the 102nd Amendment has \"of any of such recommendations\".",
+"st": "a338B at 20260430 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 97,
+"a": [
+"338B"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_338B",
+"k": "cite",
+"d": "",
+"st": "a338B at 20260501 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 98,
+"a": [
+"338B"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_338B",
+"k": "theorem",
+"d": "",
+"st": "a338B.speaks 20260501 (law!\"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 99,
+"a": [
+"338B"
+],
+"g": "Findings"
+},
+{
+"n": "says_of_at",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} {d : Day} {i : Nat} {q : Text} (h : saysAt a d i q = true) : Says a d q",
+"f": "Leanvidhan/Kernel/Cite.lean",
+"l": 21,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Says.bytes",
+"k": "theorem",
+"d": "What a citation means in bytes: the article has the quotation in it.",
+"st": "{a : Article} {d : Day} {q : Text} (h : Says a d q) : ∃ t i, a.on d = some t ∧ (t.bytes.drop i).take q.len = q.bytes",
+"f": "Leanvidhan/Kernel/Cite.lean",
+"l": 28,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Op.run_splice",
+"k": "theorem",
+"d": "An accepted splice really does replace `old` by `new` and touches nothing else.",
+"st": "{i : Nat} {old new t u : Text} (h : (Op.splice i old new).run (some t) = some (some u)) : (t.bytes.drop i).take old.len = old.bytes ∧ u.bytes = t.bytes.take i ++ new.bytes ++ t.bytes.drop (i + old.len)",
+"f": "Leanvidhan/Kernel/History.lean",
+"l": 57,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "sameText_eq",
+"k": "theorem",
+"d": "",
+"st": "{a b : Option Text} (h : sameText a b = true) : a = b",
+"f": "Leanvidhan/Kernel/History.lean",
+"l": 89,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.ok_sound",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} (h : a.ok = true) : replay a.edits 0 a.adopted = some a.today",
+"f": "Leanvidhan/Kernel/History.lean",
+"l": 103,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.on_of_settled",
+"k": "theorem",
+"d": "Once the last edit is made, the article reads as it does today.",
+"st": "{a : Article} {d : Day} (h : a.ok = true) (hd : ∀ e ∈ a.edits, e.day ≤ d) : a.on d = a.today",
+"f": "Leanvidhan/Kernel/History.lean",
+"l": 116,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.on_of_untouched",
+"k": "theorem",
+"d": "Before the first edit, the article reads as adopted.",
+"st": "{a : Article} {d : Day} (hd : ∀ e ∈ a.edits, d < e.day) : a.on d = a.adopted",
+"f": "Leanvidhan/Kernel/History.lean",
+"l": 126,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Text.scan_iff",
+"k": "theorem",
+"d": "",
+"st": "(t q : Text) : ∀ n, scan t q n = true ↔ ∃ i, i ≤ n ∧ t.has i q = true | 0 => by constructor · intro h; exact ⟨0, Nat.le_refl _, h⟩ · rintro ⟨i, hi, h⟩ have : i = 0",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 24,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Text.contains_iff",
+"k": "theorem",
+"d": "",
+"st": "{t q : Text} : t.contains q = true ↔ ∃ i, t.has i q = true",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 42,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.speaks_iff",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} {d : Day} {q : Text} : a.speaks d q = true ↔ Says a d q",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 63,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.on_const",
+"k": "theorem",
+"d": "Between amendments an article does not change.",
+"st": "{a : Article} {x y d : Nat} (h : a.quiet x y = true) (h1 : x ≤ d) (h2 : d ≤ y) : a.on d = a.on x",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 78,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.on_settled",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} {x d : Nat} (h : a.settled x = true) (h1 : x ≤ d) : a.on d = a.on x",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 98,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.speaks_const",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} {x y d : Nat} {q : Text} (h : a.quiet x y = true) (h1 : x ≤ d) (h2 : d ≤ y) : a.speaks d q = a.speaks x q",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 107,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.speaks_settled",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} {x d : Nat} {q : Text} (h : a.settled x = true) (h1 : x ≤ d) : a.speaks d q = a.speaks x q",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 110,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "last_edit_before",
+"k": "theorem",
+"d": "",
+"st": "(d : Nat) : ∀ (es : List Edit) (s : Nat), s ≤ d → ∃ x, (x = s ∨ ∃ e ∈ es, x = e.day) ∧ s ≤ x ∧ x ≤ d ∧ ∀ e ∈ es, e.day ≤ d → e.day ≤ x | [], s, h => ⟨s, Or.inl rfl, Nat.le_refl _, h, by simp⟩ | e :: es, s, h => by obtain ⟨x, hx, h1, h2, h3⟩",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 118,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Article.always_sound",
+"k": "theorem",
+"d": "Then it holds on every day from `s`.",
+"st": "{a : Article} {s d : Nat} {P : Option Text → Bool} (h : a.always s P = true) (hd : s ≤ d) : P (a.on d) = true",
+"f": "Leanvidhan/Kernel/Search.lean",
+"l": 144,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "dec_lt",
+"k": "theorem",
+"d": "",
+"st": "∀ n c, ∀ b ∈ dec n c, b < 256 | 0, _, b, h => by simp [dec] at h | n + 1, c, b, h => by simp only [dec, List.mem_cons] at h rcases h with h | h · subst h; exact Nat.mod_lt _ (by decide) · exact dec_lt n _ b h",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 34,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "dec_enc",
+"k": "theorem",
+"d": "Reading back what was written.",
+"st": "∀ bs : List Nat, (∀ b ∈ bs, b < 256) → dec bs.length (enc bs) = bs | [], _ => rfl | b :: bs, h => by have hb : b < 256",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 43,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "enc_injective",
+"k": "theorem",
+"d": "Two texts of the same length with the same number are the same text.",
+"st": "{a b : List Nat} (ha : ∀ x ∈ a, x < 256) (hb : ∀ x ∈ b, x < 256) (hl : a.length = b.length) (h : enc a = enc b) : a = b",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 53,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "dec_append",
+"k": "theorem",
+"d": "",
+"st": "∀ m n c, dec (m + n) c = dec m c ++ dec n (c / 256 ^ m) | 0, n, c => by simp [dec] | m + 1, n, c => by have e : m + 1 + n = (m + n) + 1",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 57,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "dec_add_mul",
+"k": "theorem",
+"d": "Bytes above position `n` do not matter.",
+"st": "∀ n c d, dec n (c + 256 ^ n * d) = dec n c | 0, _, _ => rfl | n + 1, c, d => by have e : c + 256 ^ (n + 1) * d = c + 256 * (256 ^ n * d)",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 66,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "dec_mod",
+"k": "theorem",
+"d": "",
+"st": "(n c : Nat) : dec n (c % 256 ^ n) = dec n c",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 75,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Text.slice_bytes",
+"k": "theorem",
+"d": "",
+"st": "{t : Text} {i n : Nat} (h : i + n ≤ t.len) : (t.slice i n).bytes = (t.bytes.drop i).take n",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 116,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Text.splice_bytes",
+"k": "theorem",
+"d": "**The arithmetic is text editing.** What stood before position `i` and after the cut is untouched, and `new` stands between.",
+"st": "{t new : Text} {i n : Nat} (h : i + n ≤ t.len) (hn : new.Wf) : (t.splice i n new).bytes = t.bytes.take i ++ new.bytes ++ t.bytes.drop (i + n)",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 126,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Text.has_sound",
+"k": "theorem",
+"d": "",
+"st": "{t q : Text} {i : Nat} (h : t.has i q = true) : (t.bytes.drop i).take q.len = q.bytes",
+"f": "Leanvidhan/Kernel/Text.lean",
+"l": 150,
+"a": [],
+"g": "Kernel"
+},
+{
+"n": "Amendment.rights_protected",
+"k": "cite",
+"d": "",
+"st": "a13 at 19500126 says \"The State shall not make any law which takes away or abridges the rights conferred by this Part\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 37,
+"a": [
+"13"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.step_one_article_13",
+"k": "cite",
+"d": "",
+"st": "a13 at 19711105 says \"Nothing in this article shall apply to any amendment of this Constitution made under article 368.\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 38,
+"a": [
+"13"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.step_one_article_368",
+"k": "cite",
+"d": "",
+"st": "a368 at 19711105 says \"Nothing in article 13 shall apply to any amendment made under this article.\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 39,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.step_one_again",
+"k": "cite",
+"d": "",
+"st": "a368 at 19770103 says \"shall be called in question in any court on any ground\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 40,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.no_limitation_whatever",
+"k": "cite",
+"d": "",
+"st": "a368 at 19770103 says \"there shall be no limitation whatever on the constituent power of Parliament to amend\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 41,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.guarantee_untouched",
+"k": "theorem",
+"d": "The 24th Amendment left the guarantee itself, article 13(2), exactly as it was.",
+"st": "a13.speaks 19711105 law!\"The State shall not make any law which takes away or abridges the rights conferred by this Part\" = true",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 44,
+"a": [
+"13"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.void_but_printed",
+"k": "theorem",
+"d": "Clauses (4) and (5) were held void in 1980. They are still printed.",
+"st": "a368.speaks 20260501 law!\"there shall be no limitation whatever\" = true",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 47,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.stands_of_protects_limit",
+"k": "theorem",
+"d": "Protecting the limit is enough: what is protected survives any number of amendments.",
+"st": "{limit : F} {D : Doctrine F} (h : D limit = true) : Stands limit D",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 81,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.two_step",
+"k": "theorem",
+"d": "**The two-step.** If the limit itself is not protected, knock down only the limit, then everything. Both amendments are lawful when made.",
+"st": "{limit : F} {D : Doctrine F} (h : D limit = false) : Reach limit D whole ruin",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 89,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.first_step_looks_harmless",
+"k": "theorem",
+"d": "The first step takes away nothing but the limit: every right still stands after it.",
+"st": "{limit f : F} (hf : f ≠ limit) : (fun g => decide (g ≠ limit)) f = true",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 99,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.stands_iff",
+"k": "theorem",
+"d": "**Why *Minerva Mills* had to follow *Kesavananda*.** A doctrine that protects anything at all survives every lawful sequence of amendments if and only if it protects the limit on amendment.",
+"st": "{limit : F} {D : Doctrine F} (something : ∃ f, D f = true) : Stands limit D ↔ D limit = true",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 103,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.golakNath_falls",
+"k": "theorem",
+"d": "*Golak Nath* protected rights for as long as nobody amended article 13. The 24th Amendment did.",
+"st": "¬ Stands limitedPower golakNath",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 136,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.kesavananda_alone_falls",
+"k": "theorem",
+"d": "A basic structure without the limit in it would have fallen to the 42nd Amendment's article 368(4) and (5).",
+"st": "¬ Stands limitedPower kesavanandaAlone",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 140,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.minervaMills_stands",
+"k": "theorem",
+"d": "With it, no sequence of amendments of any length removes any of these features.",
+"st": "Stands limitedPower minervaMills",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 144,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.total_membership",
+"k": "cite",
+"d": "",
+"st": "a368 at 20260501 says \"by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 151,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.half_the_states",
+"k": "cite",
+"d": "",
+"st": "a368 at 20260501 says \"ratified by the Legislatures of not less than one-half of the States\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 152,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.fewest_in_lok_sabha",
+"k": "theorem",
+"d": "The fewest votes that can ever amend the Constitution in a House of 543: 272, and only if enough members stay away.",
+"st": "carries 543 408 272 ∧ ∀ v a, carries 543 v a → 272 ≤ a",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 160,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.full_lok_sabha",
+"k": "theorem",
+"d": "With every member voting it takes 362.",
+"st": "carries 543 543 362 ∧ ∀ a, carries 543 543 a → 362 ≤ a",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 165,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.blocking_third_rajya_sabha",
+"k": "theorem",
+"d": "In a full House of 245, 82 members can block any amendment.",
+"st": "(∀ a, carries 245 245 a → 245 - a < 82) ∧ carries 245 245 (245 - 81)",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 170,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.powers_of_the_legislature",
+"k": "cite",
+"d": "",
+"st": "a356 at 20260501 says \"declare that the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 185,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.passed_by_those_legislatures",
+"k": "cite",
+"d": "",
+"st": "a368 at 20260501 says \"by resolutions to that effect passed by those Legislatures\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 186,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.form_a_new_state",
+"k": "cite",
+"d": "",
+"st": "a3 at 20260501 says \"form a new State by separation of territory from any State or by uniting two or more States or parts of States\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 187,
+"a": [
+"3"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.for_expressing_its_views",
+"k": "cite",
+"d": "",
+"st": "a3 at 20260501 says \"referred by the President to the Legislature of that State for expressing its views thereon\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 188,
+"a": [
+"3"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.not_an_amendment",
+"k": "cite",
+"d": "",
+"st": "a4 at 20260501 says \"No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368.\"",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 189,
+"a": [
+"4"
+],
+"g": "Model"
+},
+{
+"n": "Amendment.parliament_ratifies_itself",
+"k": "theorem",
+"d": "On the broad reading a coalition holding Parliament and *no* State legislature can ratify its own amendment by taking over half the States.",
+"st": "(n : Nat) : ratifies .broad (takeOver ⟨0, 2 * n, 0⟩ n)",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 211,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.fourteen_of_twenty_eight",
+"k": "theorem",
+"d": "With 28 States: fourteen, and not one fewer.",
+"st": "ratifies .broad (takeOver ⟨0, 28, 0⟩ 14) ∧ ∀ k, k ≤ 28 → ratifies .broad (takeOver ⟨0, 28, 0⟩ k) → 14 ≤ k",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 215,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.narrow_closes_it",
+"k": "theorem",
+"d": "On the narrow reading President's rule never helps: it can only remove a friendly vote, not add one.",
+"st": "(u : Union) (k : Nat) (hk : k ≤ u.hostile) (h : ratifies .narrow (takeOver u k)) : ratifies .narrow u",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 221,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.redraw_by_division",
+"k": "theorem",
+"d": "The map is a way round even the narrow reading. One friendly State is enough to start: either divide it until the new States outnumber the rest, or merge the hostile ones into one. The States concerned are asked for their views, not their consent.",
+"st": "(h : Nat) : ratifies .narrow (redraw ⟨1, h + 1, 0⟩ h 0)",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 229,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Amendment.redraw_by_merger",
+"k": "theorem",
+"d": "",
+"st": "(h : Nat) : ratifies .narrow (redraw ⟨1, h + 1, 0⟩ 0 h)",
+"f": "Leanvidhan/Model/Amendment.lean",
+"l": 232,
+"a": [],
+"g": "Model"
+},
+{
+"n": "lit_congr",
+"k": "theorem",
+"d": "",
+"st": "{x d : Nat} : ∀ {ends : List Day}, (∀ p ∈ ends, (p ≤ d ↔ p ≤ x)) → lit ends d = lit ends x | [], _ => rfl | p :: ps, h => by have ih",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 27,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Article.follows_sound",
+"k": "theorem",
+"d": "",
+"st": "{a : Article} {s d : Nat} {ends : List Day} {P : Option Text → Bool} (h : a.follows s ends P = true) (hd : s ≤ d) : P (a.on d) = lit ends d",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 37,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Days.internal_disturbance",
+"k": "theorem",
+"d": "\"Internal disturbance\" was a ground for an Emergency from the first day to 19 June 1979.",
+"st": "(h : 19500126 ≤ d) : a352.speaks d law!\"internal disturbance\" = lit [19500126, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 77,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Days.property",
+"k": "theorem",
+"d": "The right to hold property was among the freedoms of article 19 on the same days.",
+"st": "(h : 19500126 ≤ d) : a19.speaks d law!\"acquire, hold and dispose of property\" = lit [19500126, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 81,
+"a": [
+"19"
+],
+"g": "Model"
+},
+{
+"n": "Days.only_consult",
+"k": "theorem",
+"d": "The President need only consult the Election Commission, and was not bound by it, from 3 January 1977 to 19 June 1979.",
+"st": "(h : 19500126 ≤ d) : a103.speaks d law!\"the President shall consult the Election Commission\" = lit [19770103, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 85,
+"a": [
+"103"
+],
+"g": "Model"
+},
+{
+"n": "Days.reasonable",
+"k": "theorem",
+"d": "A restriction on speech has had to be reasonable since 18 June 1951, and not before.",
+"st": "(h : 19500126 ≤ d) : (Speech.limits (a19.on d)).contains law!\"reasonable restrictions\" = lit [19510618] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 89,
+"a": [
+"19"
+],
+"g": "Model"
+},
+{
+"n": "Days.sovereignty",
+"k": "theorem",
+"d": "\"The sovereignty and integrity of India\" has been a ground for restricting speech since 5 October 1963, and not before.",
+"st": "(h : 19500126 ≤ d) : (Speech.limits (a19.on d)).contains law!\"sovereignty and integrity of India\" = lit [19631005] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 93,
+"a": [
+"19"
+],
+"g": "Model"
+},
+{
+"n": "Days.life_spared",
+"k": "theorem",
+"d": "Articles 20 and 21 have been out of reach of an order under article 359 since 20 June 1979, and not before.",
+"st": "(h : 19500126 ≤ d) : a359.speaks d law!\"(except articles 20 and 21)\" = lit [19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 97,
+"a": [
+"359"
+],
+"g": "Model"
+},
+{
+"n": "Days.punjab",
+"k": "theorem",
+"d": "Five years of President's rule in Punjab has been allowed by the words of article 356 since 12 March 1991, and not before.",
+"st": "(h : 19500126 ≤ d) : a356.speaks d law!\"shall be construed as a reference to five years\" = lit [19910312] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 101,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Days.lit_two",
+"k": "theorem",
+"d": "What a ribbon with two ends says, in plain terms.",
+"st": "{p q : Nat} (h : p ≤ q) : lit [p, q] d = true ↔ p ≤ d ∧ d < q",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 105,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Days.lit_one",
+"k": "theorem",
+"d": "And with one.",
+"st": "{p : Nat} : lit [p] d = true ↔ p ≤ d",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 112,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.life_suspendable_iff",
+"k": "theorem",
+"d": "**For twenty-nine years the right to life could be suspended; since 20 June 1979 it cannot.** A statement about every day from 26 January 1950 on.",
+"st": "{d : Nat} (h : 19500126 ≤ d) : lifeSuspendable d = true ↔ d < 19790620",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 33,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.ground_of_1975",
+"k": "theorem",
+"d": "The ground used in 1975 was in the text on 25 June 1975...",
+"st": "forInternalDisturbance 19750625 = true",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 58,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.ground_removed",
+"k": "theorem",
+"d": "...and has been gone since the 44th Amendment, which put a narrower one in its place.",
+"st": "{d : Nat} (h : 19790620 ≤ d) : forInternalDisturbance d = false ∧ forArmedRebellion d = true",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 61,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.beyond_courts_window",
+"k": "theorem",
+"d": "",
+"st": "{d : Nat} (h : 19500126 ≤ d) : beyondCourts d = true ↔ 19750801 ≤ d ∧ d < 19790620",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 74,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.first_approval_1950",
+"k": "cite",
+"d": "",
+"st": "a352 at 19500126 says \"shall cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 95,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.first_approval_now",
+"k": "cite",
+"d": "",
+"st": "a352 at 20260501 says \"cease to operate at the expiration of one month unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 96,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.renewal_now",
+"k": "cite",
+"d": "",
+"st": "a352 at 20260501 says \"A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of the passing of the second of the resolutions approving the Proclamation\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 97,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.special_majority_now",
+"k": "cite",
+"d": "",
+"st": "a352 at 20260501 says \"only by a majority of the total membership of that House and by a majority of not less than two-thirds of the Members of that House present and voting\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 98,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.cabinet_in_writing",
+"k": "cite",
+"d": "",
+"st": "a352 at 20260501 says \"unless the decision of the Union Cabinet (that is to say, the Council consisting of the Prime Minister and other Ministers of Cabinet rank appointed under article 75) that such a Proclamation may be issued has been communicated to him in writing\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 99,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.no_renewal_in_1950",
+"k": "theorem",
+"d": "In 1950 nothing in article 352 made an approved Proclamation end: the words \"six months\" are nowhere in it.",
+"st": "a352.speaks 19500126 law!\"six months\" = false",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 102,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.once_approved_for_ever",
+"k": "theorem",
+"d": "One approval, and the 1950 Emergency never has to come back to Parliament.",
+"st": "(m : Nat) : clock1950.alive 0 0 m",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 118,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.lapses_without_votes",
+"k": "theorem",
+"d": "Now `k` renewals buy at most `6(k+1)` months after the approval, whatever anyone intends.",
+"st": "{a k m : Nat} (h : clock1979.alive a k m) : m < 1 + 6 * (k + 1)",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 121,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.twenty_one_months_needs_three",
+"k": "theorem",
+"d": "So an Emergency as long as the last one (21 months, June 1975 to March 1977) would need at least three renewals, each by two-thirds of both Houses.",
+"st": "{a k : Nat} (h : clock1979.alive a k 20) : 3 ≤ k",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 128,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.states_rule_approval",
+"k": "cite",
+"d": "",
+"st": "a356 at 20260501 says \"cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 134,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.states_rule_ceiling",
+"k": "cite",
+"d": "",
+"st": "a356 at 20260501 says \"but no such Proclamation shall in any case remain in force for more than three years\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 135,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.states_rule_second_year",
+"k": "cite",
+"d": "",
+"st": "a356 at 20260501 says \"for any period beyond the expiration of one year from the date of issue of such Proclamation shall not be passed by either House of Parliament unless\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 136,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.punjab_five_years",
+"k": "cite",
+"d": "",
+"st": "a356 at 20260501 says \"in the case of the Proclamation issued under clause (1) on the 11th day of May, 1987 with respect to the State of Punjab, the reference in the first proviso to this clause to \\\"three years\\\" shall be construed as a reference to five years\"",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 137,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Emergency.punjab_ceiling_moves",
+"k": "theorem",
+"d": "",
+"st": "[19900106, 19900416, 19901004, 19910312].map punjabCeiling = [36, 42, 48, 60]",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 146,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Emergency.punjab_still_there",
+"k": "theorem",
+"d": "The proviso is still printed, nearly thirty-nine years after the Proclamation it names. It can apply to no other.",
+"st": "punjabCeiling 20260501 = 60",
+"f": "Leanvidhan/Model/Emergency.lean",
+"l": 150,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Federation.union_list",
+"k": "cite",
+"d": "",
+"st": "a246 at 20260501 says \"Parliament has exclusive power to make laws with respect to any of the matters enumerated in List I\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 14,
+"a": [
+"246"
+],
+"g": "Model"
+},
+{
+"n": "Federation.concurrent_list",
+"k": "cite",
+"d": "",
+"st": "a246 at 20260501 says \"the Legislature of any State also, have power to make laws with respect to any of the matters enumerated in List III\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 15,
+"a": [
+"246"
+],
+"g": "Model"
+},
+{
+"n": "Federation.state_list",
+"k": "cite",
+"d": "",
+"st": "a246 at 20260501 says \"the Legislature of any State has exclusive power to make laws for such State or any part thereof with respect to any of the matters enumerated in List II\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 16,
+"a": [
+"246"
+],
+"g": "Model"
+},
+{
+"n": "Federation.the_rest",
+"k": "cite",
+"d": "",
+"st": "a248 at 20260501 says \"Parliament has exclusive power to make any law with respect to any matter not enumerated in the Concurrent List or State List\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 17,
+"a": [
+"248"
+],
+"g": "Model"
+},
+{
+"n": "Federation.both_for_gst",
+"k": "cite",
+"d": "",
+"st": "a246A at 20260501 says \"have power to make laws with respect to goods and services tax imposed by the Union or by such State\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 18,
+"a": [
+"246A"
+],
+"g": "Model"
+},
+{
+"n": "Federation.door_249",
+"k": "cite",
+"d": "",
+"st": "a249 at 20260501 says \"by resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 37,
+"a": [
+"249"
+],
+"g": "Model"
+},
+{
+"n": "Federation.door_250",
+"k": "cite",
+"d": "",
+"st": "a250 at 20260501 says \"while a Proclamation of Emergency is in operation, have power to make laws for the whole or any part of the territory of India with respect to\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 38,
+"a": [
+"250"
+],
+"g": "Model"
+},
+{
+"n": "Federation.door_252",
+"k": "cite",
+"d": "",
+"st": "a252 at 20260501 says \"If it appears to the Legislatures of two or more States to be desirable\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 39,
+"a": [
+"252"
+],
+"g": "Model"
+},
+{
+"n": "Federation.door_253",
+"k": "cite",
+"d": "",
+"st": "a253 at 20260501 says \"for implementing any treaty, agreement or convention with any other country\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 40,
+"a": [
+"253"
+],
+"g": "Model"
+},
+{
+"n": "Federation.no_gap",
+"k": "theorem",
+"d": "**No gap.** Every subject, listed or not, has a legislature that can act on it.",
+"st": "(s : Subject) (o : Doors) : parliamentMay s o = true ∨ stateMay s = true",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 51,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Federation.residue",
+"k": "theorem",
+"d": "Anything nobody thought of in 1950 belongs to Parliament alone.",
+"st": "(o : Doors) : parliamentMay ⟨false, false, false⟩ o = true ∧ stateMay ⟨false, false, false⟩ = false",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 57,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Federation.closed_doors",
+"k": "theorem",
+"d": "With no door open, a State subject is out of Parliament's reach.",
+"st": "(s : Subject) (h : s.stateOnly = true) : parliamentMay s {} = false",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 61,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Federation.union_prevails",
+"k": "cite",
+"d": "",
+"st": "a254 at 20260501 says \"the law made by Parliament, whether passed before or after the law made by the Legislature of such State, or, as the case may be, the existing law, shall prevail\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 65,
+"a": [
+"254"
+],
+"g": "Model"
+},
+{
+"n": "Federation.unless_assented",
+"k": "cite",
+"d": "",
+"st": "a254 at 20260501 says \"if it has been reserved for the consideration of the President and has received his assent, prevail in that State\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 66,
+"a": [
+"254"
+],
+"g": "Model"
+},
+{
+"n": "Federation.parliament_may_return",
+"k": "cite",
+"d": "",
+"st": "a254 at 20260501 says \"nothing in this clause shall prevent Parliament from enacting at any time any law with respect to the same matter\"",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 67,
+"a": [
+"254"
+],
+"g": "Model"
+},
+{
+"n": "Federation.no_assent_no_effect",
+"k": "theorem",
+"d": "A State law without assent never prevails, however late it comes.",
+"st": "(u t : Nat) : stateLawPrevails u t false = false",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 73,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Federation.parliament_has_the_last_word",
+"k": "theorem",
+"d": "And one with assent prevails only until Parliament speaks again.",
+"st": "(u t : Nat) : ∃ u', u < u' ∧ ∀ b, stateLawPrevails u' t b = false",
+"f": "Leanvidhan/Model/Federation.lean",
+"l": 76,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.simple_majority",
+"k": "cite",
+"d": "",
+"st": "a100 at 20260501 says \"shall be determined by a majority of votes of the members present and voting\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 15,
+"a": [
+"100"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.quorum",
+"k": "cite",
+"d": "",
+"st": "a100 at 20260501 says \"the quorum to constitute a meeting of either House of Parliament shall be one-tenth of the total number of members of the House\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 16,
+"a": [
+"100"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.one_vote",
+"k": "theorem",
+"d": "**One vote can pass a law.** In a House of 543, with 55 in the room and 54 abstaining, a single aye carries.",
+"st": "passes 543 55 1 0",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 22,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.quorum_is_55",
+"k": "theorem",
+"d": "",
+"st": "{p a n : Nat} (h : passes 543 p a n) : 55 ≤ p",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 24,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.joint_sitting",
+"k": "cite",
+"d": "",
+"st": "a108 at 20260501 says \"is passed by a majority of the total number of members of both Houses present and voting, it shall be deemed for the purposes of this Constitution to have been passed by both Houses\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 30,
+"a": [
+"108"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.not_money_bills",
+"k": "cite",
+"d": "",
+"st": "a108 at 20260501 says \"nothing in this clause shall apply to a Money Bill\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 31,
+"a": [
+"108"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.lower_house_alone",
+"k": "theorem",
+"d": "With 543 and 245 members all voting, 395 in the House of the People beat everyone else in both Houses; 394 do not.",
+"st": "joint 395 148 0 245 ∧ ¬ joint 394 149 0 245",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 36,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.council_outvoted",
+"k": "theorem",
+"d": "A Bill every member of the Council opposes still passes if it has the Lok Sabha by a margin of 246.",
+"st": "{a n : Nat} (h : n + 245 < a) : joint a n 0 245",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 39,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.six_months_between_sittings",
+"k": "cite",
+"d": "",
+"st": "a85 at 20260501 says \"six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 48,
+"a": [
+"85"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.six_weeks_after",
+"k": "cite",
+"d": "",
+"st": "a123 at 20260501 says \"shall cease to operate at the expiration of six weeks from the reassembly of Parliament\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 49,
+"a": [
+"123"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.ordinance_at_most",
+"k": "theorem",
+"d": "**No Ordinance can outlive 226 days**: about seven and a half months.",
+"st": "(o : Ordinance) : o.life ≤ 226",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 63,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.ordinance_bound_is_sharp",
+"k": "theorem",
+"d": "The bound is reached by an Ordinance made the day Parliament rises.",
+"st": "∃ o : Ordinance, o.life = 226",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 68,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Parliament.silent_on_repromulgation",
+"k": "theorem",
+"d": "That is the life of one Ordinance. Article 123 has no word against making a lapsed one again; the bar on doing so routinely came from the Court (*D.C. Wadhwa*, 1987), not from the text.",
+"st": "(a123.speaks 20260501 law!\"again\" || a123.speaks 20260501 law!\"lapse\") = false",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 72,
+"a": [
+"123"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.assents_or_withholds",
+"k": "cite",
+"d": "",
+"st": "a111 at 20260501 says \"the President shall declare either that he assents to the Bill, or that he withholds assent therefrom\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 79,
+"a": [
+"111"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.as_soon_as_possible",
+"k": "cite",
+"d": "",
+"st": "a111 at 20260501 says \"as soon as possible after the presentation to him of a Bill for assent\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 80,
+"a": [
+"111"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.second_time",
+"k": "cite",
+"d": "",
+"st": "a111 at 20260501 says \"the President shall not withhold assent therefrom\"",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 81,
+"a": [
+"111"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.no_clock_in_111",
+"k": "theorem",
+"d": "No day, week, month or year is mentioned anywhere in article 111, then or now.",
+"st": "[law!\"day\", law!\"week\", law!\"month\", law!\"year\"].all (fun w => !a111.speaks 20260501 w) = true",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 84,
+"a": [
+"111"
+],
+"g": "Model"
+},
+{
+"n": "Parliament.assent_never_amended",
+"k": "theorem",
+"d": "Article 111 has not been amended since 1949.",
+"st": "a111.edits = []",
+"f": "Leanvidhan/Model/Parliament.lean",
+"l": 87,
+"a": [
+"111"
+],
+"g": "Model"
+},
+{
+"n": "President.multiples_of_a_thousand",
+"k": "cite",
+"d": "",
+"st": "a55 at 20220718 says \"as many votes as there are multiples of one thousand in the quotient obtained by dividing the population of the State by the total number of the elected members of the Assembly\"",
+"f": "Leanvidhan/Model/President.lean",
+"l": 18,
+"a": [
+"55"
+],
+"g": "Model"
+},
+{
+"n": "President.round_at_five_hundred",
+"k": "cite",
+"d": "",
+"st": "a55 at 20220718 says \"if, after taking the said multiples of one thousand, the remainder is not less than five hundred, then the vote of each member referred to in sub-clause (a) shall be further increased by one\"",
+"f": "Leanvidhan/Model/President.lean",
+"l": 19,
+"a": [
+"55"
+],
+"g": "Model"
+},
+{
+"n": "President.share_of_parliament",
+"k": "cite",
+"d": "",
+"st": "a55 at 20220718 says \"by dividing the total number of votes assigned to the members of the Legislative Assemblies of the States under sub-clauses (a) and (b) by the total number of the elected members of both Houses of Parliament, fractions exceeding one-half being counted as one and other fractions being disregarded\"",
+"f": "Leanvidhan/Model/President.lean",
+"l": 20,
+"a": [
+"55"
+],
+"g": "Model"
+},
+{
+"n": "President.census_of_1971",
+"k": "cite",
+"d": "",
+"st": "a55 at 20220718 says \"be construed as a reference to the 1971 census\"",
+"f": "Leanvidhan/Model/President.lean",
+"l": 21,
+"a": [
+"55"
+],
+"g": "Model"
+},
+{
+"n": "President.states_2022",
+"k": "theorem",
+"d": "4,033 members of the Assemblies, 5,43,231 votes.",
+"st": "(assemblies2022.map (·.members)).foldl (· + ·) 0 = 4033 ∧ statesTotal = 543231",
+"f": "Leanvidhan/Model/President.lean",
+"l": 52,
+"a": [],
+"g": "Model"
+},
+{
+"n": "President.parliament_2022",
+"k": "theorem",
+"d": "776 elected members of Parliament, 700 votes each, and a college of 10,86,431.",
+"st": "mpVote statesTotal 776 = 700 ∧ statesTotal + 776 * 700 = 1086431",
+"f": "Leanvidhan/Model/President.lean",
+"l": 55,
+"a": [],
+"g": "Model"
+},
+{
+"n": "President.heaviest_and_lightest",
+"k": "theorem",
+"d": "A vote in Uttar Pradesh weighs 208; in Sikkim, 7.",
+"st": "mlaVote 83849905 403 = 208 ∧ mlaVote 209843 32 = 7",
+"f": "Leanvidhan/Model/President.lean",
+"l": 58,
+"a": [],
+"g": "Model"
+},
+{
+"n": "President.parity",
+"k": "theorem",
+"d": "**\"Parity between the States as a whole and the Union\" is not luck.** Whatever the populations, the two halves of the college never differ by more than half the number of members of Parliament.",
+"st": "(s m : Nat) (hm : 0 < m) : 2 * (m * mpVote s m) ≤ 2 * s + m ∧ 2 * s ≤ 2 * (m * mpVote s m) + m",
+"f": "Leanvidhan/Model/President.lean",
+"l": 62,
+"a": [],
+"g": "Model"
+},
+{
+"n": "President.parity_2022",
+"k": "theorem",
+"d": "In 2022 the difference was 31 votes out of more than ten lakh.",
+"st": "statesTotal - 776 * mpVote statesTotal 776 = 31",
+"f": "Leanvidhan/Model/President.lean",
+"l": 69,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Restored.there_and_back",
+"k": "theorem",
+"d": "Amended, and back to the words of 1949.",
+"st": "[a83, a103, a172, a192, a225, a228, a329].all (fun a => !a.edits.isEmpty && sameWords a) = true",
+"f": "Leanvidhan/Model/Restored.lean",
+"l": 28,
+"a": [
+"103",
+"172",
+"192",
+"225",
+"228",
+"329",
+"83"
+],
+"g": "Model"
+},
+{
+"n": "Restored.six_year_house",
+"k": "theorem",
+"d": "The House of the People had a six-year term from 3 January 1977 to 19 June 1979, and on no other day.",
+"st": "{d : Nat} (h : 19500126 ≤ d) : sixYears d = true ↔ 19770103 ≤ d ∧ d < 19790620",
+"f": "Leanvidhan/Model/Restored.lean",
+"l": 35,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Restored.bound_by_commission",
+"k": "cite",
+"d": "",
+"st": "a103 at 19770102 says \"shall obtain the opinion of the Election Commission and shall act according to such opinion\"",
+"f": "Leanvidhan/Model/Restored.lean",
+"l": 51,
+"a": [
+"103"
+],
+"g": "Model"
+},
+{
+"n": "Restored.need_only_consult",
+"k": "cite",
+"d": "",
+"st": "a103 at 19770103 says \"the President shall consult the Election Commission\"",
+"f": "Leanvidhan/Model/Restored.lean",
+"l": 52,
+"a": [
+"103"
+],
+"g": "Model"
+},
+{
+"n": "Restored.bound_again",
+"k": "cite",
+"d": "",
+"st": "a103 at 19790620 says \"shall obtain the opinion of the Election Commission and shall act according to such opinion\"",
+"f": "Leanvidhan/Model/Restored.lean",
+"l": 53,
+"a": [
+"103"
+],
+"g": "Model"
+},
+{
+"n": "Speech.in_1950",
+"k": "theorem",
+"d": "As adopted: decency or morality, contempt of court, defamation, and the security of the State in other words. No \"public order\".",
+"st": "row 19500126 = [false, false, false, true, true, true, false, false]",
+"f": "Leanvidhan/Model/Speech.lean",
+"l": 28,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Speech.in_1951",
+"k": "theorem",
+"d": "The First Amendment added friendly relations, public order and incitement...",
+"st": "row 19510618 = [true, true, true, true, true, true, true, false]",
+"f": "Leanvidhan/Model/Speech.lean",
+"l": 30,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Speech.since_1963",
+"k": "theorem",
+"d": "...and the Sixteenth, sovereignty and integrity. It has been the same list since.",
+"st": "{d : Nat} (h : 19631005 ≤ d) : row d = [true, true, true, true, true, true, true, true]",
+"f": "Leanvidhan/Model/Speech.lean",
+"l": 32,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Speech.reasonable_since_1951",
+"k": "theorem",
+"d": "What the First Amendment gave in return: the restriction must be *reasonable*. The word was not there before.",
+"st": "(limits (a19.on 19500126)).contains law!\"reasonable restrictions\" = false ∧ ∀ d : Nat, 19510618 ≤ d → (limits (a19.on d)).contains law!\"reasonable restrictions\" = true",
+"f": "Leanvidhan/Model/Speech.lean",
+"l": 37,
+"a": [
+"19"
+],
+"g": "Model"
+},
+{
+"n": "Speech.public_interest_never",
+"k": "theorem",
+"d": "**The public interest has never been a ground for restricting speech**, on any day since 1950, though it has always been one for restricting a trade. The Supreme Court rested *Sakal Papers* (1962) on this difference between clauses (2) and (6).",
+"st": "{d : Nat} (h : 19500126 ≤ d) : (limits (a19.on d)).contains law!\"interests of the general public\" = false ∧ (tradeLimits (a19.on d)).contains law!\"interests of the general public\" = true",
+"f": "Leanvidhan/Model/Speech.lean",
+"l": 45,
+"a": [
+"19"
+],
+"g": "Model"
+},
+{
+"n": "Speech.property_until_1979",
+"k": "theorem",
+"d": "",
+"st": "property 19790619 = true ∧ ∀ d : Nat, 19790620 ≤ d → property d = false",
+"f": "Leanvidhan/Model/Speech.lean",
+"l": 58,
+"a": [],
+"g": "Model"
+},
+{
+"n": "references_land",
+"k": "theorem",
+"d": "",
+"st": "references.all Ref.lands = true",
+"f": "Leanvidhan/Refs.lean",
+"l": 364,
+"a": [],
+"g": "Refs"
+},
+{
+"n": "dangling_dangle",
+"k": "theorem",
+"d": "",
+"st": "dangling.all (fun r => r.2.danglesOn r.1) = true",
+"f": "Leanvidhan/Refs.lean",
+"l": 380,
+"a": [],
+"g": "Refs"
+},
+{
+"n": "clauseLost_lost",
+"k": "theorem",
+"d": "",
+"st": "clauseLost.all (fun r => r.2.saidOn r.1 && (r.2.dst.on r.1).isSome && !r.2.dst.speaks r.1 r.2.clause) = true",
+"f": "Leanvidhan/Refs.lean",
+"l": 387,
+"a": [],
+"g": "Refs"
+},
+{
+"n": "Tests.how_many",
+"k": "theorem",
+"d": "2,974 mutants of 710 edits.",
+"st": "count (fun a => (mutants a).length) = 2974",
+"f": "Leanvidhan/Tests/Mutation.lean",
+"l": 49,
+"a": [],
+"g": "Tests"
+},
+{
+"n": "Tests.none_survive_in_force",
+"k": "theorem",
+"d": "**In an article that is in force today, the checker rejects every mutant.** No edit can be dropped, moved, misquoted or repeated without the replay failing.",
+"st": "constitution.all (fun a => a.today.isNone || (survivors a).isEmpty) = true",
+"f": "Leanvidhan/Tests/Mutation.lean",
+"l": 53,
+"a": [],
+"g": "Tests"
+},
+{
+"n": "Tests.nineteen_survive",
+"k": "theorem",
+"d": "The nineteen that survive are in articles that have been omitted. There is no text of today to compare the end with, so a slip after the last cut goes unseen by the replay. The words an Act inserted are checked a second way, against the Act: see `Acts`.",
+"st": "count (fun a => (survivors a).length) = 19",
+"f": "Leanvidhan/Tests/Mutation.lean",
+"l": 57,
+"a": [],
+"g": "Tests"
+}
+]

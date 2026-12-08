@@ -1,0 +1,77 @@
+{
+"B129": {
+"clauses": 5,
+"findings": [],
+"tests": 39,
+"fell": [
+"every_house_a_full_term"
+],
+"raw": "The Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024\n5 clauses fit the text. 0 findings\nThe Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024\n39 tests, 38 still hold, 1 would no longer:\n  ✗ every_house_a_full_term: Nothing shortens the term of a House elected early: every Lok Sabha has the same five years.\n"
+},
+"B130": {
+"clauses": 3,
+"findings": [],
+"tests": 39,
+"fell": [
+"arrest_does_not_unseat"
+],
+"raw": "The Constitution (One Hundred and Thirtieth Amendment) Bill, 2025\n3 clauses fit the text. 0 findings\nThe Constitution (One Hundred and Thirtieth Amendment) Bill, 2025\n39 tests, 38 still hold, 1 would no longer:\n  ✗ arrest_does_not_unseat: A Union Minister leaves office by losing confidence, by resignation, or after six months outside Parliament. Arrest is not a ground.\n"
+},
+"B131": {
+"clauses": 14,
+"findings": [
+[
+"ratify",
+"article 55 is on the proviso to 368(2): clause (a) names it"
+],
+[
+"ratify",
+"article 81 is on the proviso to 368(2): the representation of States in Parliament"
+],
+[
+"ratify",
+"article 82 is on the proviso to 368(2): the representation of States in Parliament"
+]
+],
+"tests": 39,
+"fell": [
+"lok_sabha_530",
+"lok_sabha_ut_20",
+"freeze_ends_with_census",
+"president_1971",
+"women_wait_for_census"
+],
+"raw": "The Constitution (One Hundred and Thirty-first Amendment) Bill, 2026\n14 clauses fit the text. 3 findings\n  ratify       article 55 is on the proviso to 368(2): clause (a) names it\n  ratify       article 81 is on the proviso to 368(2): the representation of States in Parliament\n  ratify       article 82 is on the proviso to 368(2): the representation of States in Parliament\nThe Constitution (One Hundred and Thirty-first Amendment) Bill, 2026\n39 tests, 34 still hold, 5 would no longer:\n  ✗ lok_sabha_530: At most 530 members of the Lok Sabha come from the States.\n  ✗ lok_sabha_ut_20: At most 20 represent the Union territories.\n  ✗ freeze_ends_with_census: The freeze on seats ends with a census, not a date.\n  ✗ president_1971: The value of a vote for President rests on the 1971 census until that census.\n  ✗ women_wait_for_census: Women's reservation waits for a new census.\n"
+},
+"B132": {
+"clauses": 18,
+"findings": [
+[
+"ratify",
+"article 54 is on the proviso to 368(2): clause (a) names it"
+],
+[
+"ratify",
+"article 55 is on the proviso to 368(2): clause (a) names it"
+],
+[
+"ratify",
+"article 81 is on the proviso to 368(2): the representation of States in Parliament"
+],
+[
+"ratify",
+"article 82 is on the proviso to 368(2): the representation of States in Parliament"
+]
+],
+"tests": 39,
+"fell": [
+"lok_sabha_530",
+"lok_sabha_ut_20",
+"assembly_500",
+"freeze_ends_with_census",
+"president_1971",
+"women_wait_for_census"
+],
+"raw": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026\n18 clauses fit the text. 4 findings\n  ratify       article 54 is on the proviso to 368(2): clause (a) names it\n  ratify       article 55 is on the proviso to 368(2): clause (a) names it\n  ratify       article 81 is on the proviso to 368(2): the representation of States in Parliament\n  ratify       article 82 is on the proviso to 368(2): the representation of States in Parliament\nThe Constitution (One Hundred and Thirty-second Amendment) Bill, 2026\n39 tests, 33 still hold, 6 would no longer:\n  ✗ lok_sabha_530: At most 530 members of the Lok Sabha come from the States.\n  ✗ lok_sabha_ut_20: At most 20 represent the Union territories.\n  ✗ assembly_500: An Assembly has at most 500 members.\n  ✗ freeze_ends_with_census: The freeze on seats ends with a census, not a date.\n  ✗ president_1971: The value of a vote for President rests on the 1971 census until that census.\n  ✗ women_wait_for_census: Women's reservation waits for a new census.\n"
+}
+}
