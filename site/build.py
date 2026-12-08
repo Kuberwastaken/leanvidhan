@@ -31,11 +31,11 @@ def rule_head(r):
     return f'<i class="m m-{r["k"]}">{NAMED[r["k"]]}{"" if who else ":"}</i>' + (f' <b>{E(who)}:</b>' if who else "")
 
 
-NAV = [("explore", "Explore"), ("library", "Library"), ("docs", "Docs")]
+NAV = [("write", "Write a law"), ("explore", "Explore"), ("library", "Library"), ("docs", "Docs")]
 RUN = """<h3>Run it yourself</h3><pre class="lean"><code>git clone https://github.com/Kuberwastaken/leanvidhan &amp;&amp; cd leanvidhan
 lake build            # everything; core Lean, no Mathlib
 bash tools/audit.sh   # no sorry, only the standard axioms</code></pre>"""
-WIDE = {"docs/workbench", "docs/learn", "docs/ask", "docs/faults"}
+WIDE = {"write", "docs/learn", "docs/ask", "docs/faults"}
 BASE = "https://leanvidhan.kuber.studio/"
 OPEN = os.environ.get("LEANVIDHAN_OPEN") == "true"  # is the repository public? If not, nothing links to it
 KIND = {"duty": "must", "ban": "must not", "power": "may"}  # the rest are named, not conjugated
@@ -80,11 +80,11 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 </head>
 <body class="{cls} p-{top or 'home'}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">लीनविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="ic" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg></button><button id="th" class="ic" aria-label="Switch between light and dark" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.600M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M18.700 5.300l-1.800 1.800M7.100 16.900l-1.800 1.800"/></g><path class="moon" d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></div>
+<div class="top"><a class="brand" href="{up}"><svg viewBox="4 6 56 50" aria-hidden="true"><path d="M7 13h42M38 13v39h19M38 40c-5 5-11 8-16 6.500C15.500 44.500 14 36 18.500 30.500 23 25 32 25 38 31"/></svg>Leanvidhan <span lang="hi">लीनविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="ic" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg></button><button id="th" class="ic" aria-label="Switch between light and dark" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.600M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M18.700 5.300l-1.800 1.800M7.100 16.900l-1.800 1.800"/></g><path class="moon" d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></div>
 <main id="main">
 {body}
 </main>
-<footer class="foot"><p class="made">Made with &lt;3, coffee and Claude by <a href="https://x.com/kuberwastaken">Kuber Mehta</a></p><p><a href="{up}explore/">Explore</a><a href="{up}library/">Library</a><a href="{up}docs/">Docs</a><a href="{up}docs/sources/">Sources</a>{'<a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}</p>
+<footer class="foot"><p class="made">Made with &lt;3, coffee and AI by <a href="https://x.com/kuberwastaken">Kuber Mehta</a></p><p><a href="{up}explore/">Explore</a><a href="{up}library/">Library</a><a href="{up}docs/">Docs</a><a href="{up}docs/sources/">Sources</a>{'<a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}</p>
 <p class="legal">This is not the official text of the Constitution, and it is not legal advice. For the official text, see <a href="https://www.legislative.gov.in">legislative.gov.in</a>. Code under the Apache 2.0 licence.</p></footer>
 {''.join(f'<script type="module" src="{up}{x}"></script>' for x in script.split() + ["search.js"])}
 </body>

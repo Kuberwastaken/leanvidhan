@@ -121,14 +121,16 @@ G.tabs($('kt'), KT.map(k => k[0]), i => { kk = i; $('kindsay').textContent = KT[
 tips($('kindp'), () => P3.L);
 
 const FP = FA.faults.filter(f => f.law && f.print);
+/* a typo or one wrong word, or something bigger */
+const slight = f => { const a = f.law.split(/\s+/), b = f.print.split(/\s+/); let i = 0, j = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++; while (j < a.length - i && j < b.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++; return Math.max(a.length, b.length) - i - j <= 3; }, MILD = new Set(FA.faults.filter(f => f.law && f.print && slight(f)).map(f => f.id));
 const compare = f => {
   const p = (t, q, other, c) => { const d = el('div'), x = el('q', c); let i = 0, j = 0; while (i < q.length && q[i] === other[i]) i++; while (j < q.length - i && j < other.length - i && q[q.length - 1 - j] === other[other.length - 1 - j]) j++; while (i && /\S/.test(q[i - 1])) i--; while (j && /\S/.test(q[q.length - j])) j--; const a = q.slice(0, i), z = q.slice(q.length - j); x.append(a.length > 130 ? '… ' + a.slice(-120).replace(/^\S*\s/, '') : a, el('b', '', q.slice(i, q.length - j)), z.length > 130 ? z.slice(0, 120).replace(/\S*$/, '') + '…' : z); d.append(el('span', 'k', t), x); return d; };
   return [p('What the law says', f.law, f.print, 'l'), p('What was printed in 2026', f.print, f.law, '')];
 };
 $('cmp').append(...compare(FP.find(f => f.art === '320')));
 const P4 = picture('faultp', (w, h, {o, k}) => {
-  key(k, [['faint', 'printed correctly'], ['e2', 'printed wrongly']]);
-  const lay = cloth(W, w, h, T1, q => [q.f ? C.e2 : faded(C.k)]), pos = {}, used = [];
+  key(k, [['e4', 'a typo or one wrong word'], ['e2', 'something bigger'], ['faint', 'printed correctly']]);
+  const lay = cloth(W, w, h, T1, q => [q.f ? (MILD.has(q.f) ? C.e4 : C.e2) : faded(C.k)]), pos = {}, used = [];
   lay((i, x, y) => { const q = W.th[i]; if (q.f && !(q.a in pos)) pos[q.a] = [x, y]; });
   Object.entries(pos).forEach(([a, [x, y]]) => {
     const id = W.A[a].id, f = FP.find(f => f.art === id), tw = id.length * 9 + 14, lx = Math.min(w - tw, Math.max(0, x - tw / 2));
@@ -137,6 +139,7 @@ const P4 = picture('faultp', (w, h, {o, k}) => {
     used.push([lx, ly, tw]);
     const g = svg('g', {class: 'flagg', tabindex: 0, role: 'button', 'aria-label': `Article ${id}`});
     g.dataset.a = id;
+    if (!FP.some(x => x.art === id && !MILD.has(x.id))) g.classList.add('mild');
     g.append(svg('rect', {x: lx, y: ly, width: tw, height: 21, rx: 2, class: 'flag'}), svg('text', {x: lx + tw / 2, y: ly + 15.5, 'text-anchor': 'middle', class: 'flagt'}, id));
     if (f) {
       const l = el('a', '', 'Open this article'), N = () => [el('b', '', `Article ${id}. ${law.titles[id]}`), ...compare(f), el('p', '', f.why), ...(touch ? [l] : [])];
@@ -176,7 +179,7 @@ if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
 
 /* ------------------------------------------------------------------ everything else */
 /* each on its own, so that one failure cannot blank the page */
-const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => F.count(D, law), () => F.heat(D), () => G.machine(), () => G.broken(), () => G.size(), () => F.report(), () => F.cites(), () => G.fines(), () => G.voice(), () => F.tries(law), () => F.tryit(law, B), () => F.past(), () => F.asking(law)];
+const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => F.count(D, law), () => F.heat(D), () => G.machine(), () => G.broken(), () => G.size(), () => F.report(), () => F.cites(), () => G.fines(), () => G.voice(), () => F.tries(law), () => F.tryit(law), () => F.numbers(law), () => F.past(), () => F.asking(law)];
 const near = [['brk', 'bsay'], ['life', 'lsay'], ['heat', 'hts'], ['size', 'zsay'], ['cit', 'cits', {keep: true}], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
 near.push(['pch', 'psay']);
 near.forEach(([a, b, o]) => beside($(a), $(b), o));

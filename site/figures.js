@@ -4,6 +4,8 @@ import {ms, T0, T1} from './weave.js';
 import {long, who} from './strip.js';
 import {tabs} from './graphs.js';
 import * as E from './engine.js';
+import {painter} from './editor.js';
+import {pane} from './play.js';
 const $ = i => document.getElementById(i), yr = t => new Date(t).getUTCFullYear();
 
 /* ------------------------------------------------------------------ how it works */
@@ -164,9 +166,9 @@ function under(b, box) {
   if (b === document.activeElement || b.matches(':hover')) scrollBy({top: b.getBoundingClientRect().top - was, behavior: 'instant'});
 }
 
-/* ------------------------------------------------------------------ test a new law */
-export async function tryit(law, B) {
-  const one = c => `bill X "x" at 20270101 where\n  ${c}`, real = async b => (await fetch(`${up}src/${b}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill )/m, '').replace(/\n#lint[\s\S]*$/, '');
+/* ------------------------------------------------------------------ write a law, and test it */
+export async function tryit(law) {
+  const one = c => `bill MyBill "My bill" at 20270101 where\n  ${c}`, real = async b => (await fetch(`${up}src/${b}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill \w+ ")/m, '').replace(/\n#lint[\s\S]*$/, ''), ta = $('code'), draw = painter(ta, $('hl'), 300);
   const TRY = [
     ['Let people vote at sixteen', '326', one('clause "2" in a326 replace "eighteen years" with "sixteen years"'), 'This failure is expected. Lowering the voting age is the whole point of the change, and nothing else is affected.'],
     ['Let Parliament sit for six years', '83', one('clause "2" in a83 replace "five years from the date appointed" with "six years from the date appointed"'), 'Parliament really did this. From 1977 to 1979 the Lok Sabha had a six-year term, until a later amendment changed it back.'],
@@ -175,19 +177,53 @@ export async function tryit(law, B) {
     ['Let an Emergency suspend the right to life', '359', one('clause "2" in a359 within "(1) Where a Proclamation" replace "(except articles 20 and 21) as may be" with "as may be"'), 'Five words in brackets, added in 1979, are what protect the right to life during an Emergency. Take them out of this clause and the protection goes.'],
     ['The real one: the 132nd Amendment', null, 'B132', 'Parliament passed this in December 2026, and it now needs half the States to agree. It adds seats to the Lok Sabha, so some of these are the point. But it also ends the rule that seats wait for a new census.'],
   ];
-  const show = async k => {
-    const [, id, c, why] = TRY[k], r = E.enact(E.parse(c === 'B132' ? await real('B132') : c), law.law), t = E.test(law.tests, r, law.law), bad = t.filter(x => !x.ok), d = $('wd'), ids = Object.keys(r.after);
-    $('wv').className = 'vd8 ' + (bad.length ? 'no' : 'ok');
-    $('wv').textContent = bad.length ? `${bad.length} of ${t.length} tests fail` : `All ${t.length} tests pass`;
-    $('wm').textContent = why;
-    const a = id || ids.find(i => i === '81') || ids[0], was = law.law[a], cut = (w, first, last) => w.length < 300 ? w : (first ? '' : w.slice(0, 110).replace(/\S*$/, '')) + '… ' + (last ? '' : w.slice(-130).replace(/^\S*\s/, ''));
-    $('wt').textContent = id ? `What changes: article ${a}, ${(r.titles[a] || law.titles[a]).replace(/^./, x => x.toLowerCase())}` : `What changes: ${ids.length} articles. Here is article ${a}, on the size of the Lok Sabha`;
-    d.textContent = '';
-    if (r.after[a] == null) d.append(el('del', '', was.slice(0, 300).replace(/\S*$/, '…'))); else if (!was) d.append(el('ins', '', r.after[a])); else { const X = E.diff(was, r.after[a]); X.slice(0, 9).forEach(([w, x], i) => d.append(x === 'same' ? cut(w, i === 0, i === X.length - 1) : el(x === 'old' ? 'del' : 'ins', '', w))); }
-    $('wth').textContent = `The ${t.length} tests`;
-    $('wtests').replaceChildren(...[...bad, ...t.filter(x => x.ok)].map(x => { const p = el('p', x.ok ? 'ok' : 'no'); p.append(el('b', '', x.ok ? 'True' : 'No longer true'), x.d); return p; }));
+  let why = '';
+  const cut = (w, first, last) => w.length < 300 ? w : (first ? '' : w.slice(0, 110).replace(/\S*$/, '')) + '… ' + (last ? '' : w.slice(-130).replace(/^\S*\s/, ''));
+  const say = (c, t, m) => { $('wv').className = 'vd8 ' + c; $('wv').textContent = t; $('wm').textContent = m; };
+  const tests = t => { $('wth').textContent = `The ${t.length} tests`; $('wtests').replaceChildren(...[...t.filter(x => !x.ok), ...t.filter(x => x.ok)].map(x => { const p = el('p', x.ok ? 'ok' : 'no'); p.append(el('b', '', x.ok ? 'Still there' : 'No longer there'), x.d); return p; })); };
+  const run = empty => {
+    const s = ta.value;
+    $('wopen').href = `${up}write/#b=` + btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    $('wd').textContent = $('wt').textContent = '';
+    if (empty) { draw([]); say('', 'Nothing changed yet', 'Change some words above.'); tests(E.test(law.tests, {after: {}, steps: [], titles: {}}, law.law)); return null; }
+    let bill;
+    try { bill = E.parse(s); } catch (e) { draw(e.at != null ? [e.at] : []); say('no', 'Lean can\'t read that yet', `Line ${s.slice(0, e.at ?? 0).split('\n').length}: ${e.message}`); return null; }
+    const r = E.enact(bill, law.law), off = r.steps.filter(x => !x.ok);
+    draw(off.map(x => x.at));
+    if (off.length) { say('no', 'That doesn\'t fit the Constitution', `Clause ${off[0].sec}: ${off[0].error}`); return null; }
+    const t = E.test(law.tests, r, law.law), bad = t.filter(x => !x.ok).length, ids = Object.keys(r.after), a = ids.includes(P.at) ? P.at : ids[0], was = law.law[a], d = $('wd');
+    say(bad ? 'no' : 'ok', bad ? `${bad} of ${t.length} tests fail` : `All ${t.length} tests pass`, why || (bad ? 'The Constitution would no longer say these things in the words we look for.' : 'None of the basic facts we test is affected.'));
+    $('wt').textContent = ids.length > 1 ? `What changes: ${ids.length} articles. This is article ${a}` : a === 'PREAMBLE' ? 'What changes in the Preamble' : `What changes in article ${a}`;
+    if (r.after[a] == null) d.append(el('del', '', was.slice(0, 300).replace(/\S*$/, '…'))); else if (!was) d.append(el('ins', '', r.after[a])); else { const X = E.diff(was, r.after[a]); X.slice(0, 13).forEach(([w, x], i) => d.append(x === 'same' ? cut(w, i === 0, i === X.length - 1) : el(x === 'old' ? 'del' : 'ins', '', w))); }
+    tests(t);
+    return r;
   };
-  tabs($('wtry'), TRY.map(t => t[0]), k => { const b = $('wtry').querySelectorAll('button')[k]; under(b, $('wv').closest('.tryb')); return show(k); });
+  const off = () => { why = ''; $('wtry').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', false)); };
+  const P = pane(law, {tx: $('ptx'), art: $('part'), list: $('plist8'), name: $('pname'), ta, changed: empty => { off(); run(empty); }});
+  let tm = 0;
+  ta.oninput = () => { draw([]); clearTimeout(tm); tm = setTimeout(() => { off(); const r = run(); if (r) P.sync(r); }, 160); };
+  $('pclr').onclick = () => { off(); ta.value = 'bill MyBill "My bill" at 20270101 where'; P.sync({after: {}, titles: {}}); run(true); };
+  tabs($('wtry'), TRY.map(t => t[0]), async k => { const [, id, c, m] = TRY[k]; ta.value = c === 'B132' ? await real('B132') : c; why = m; P.go(id || '81'); const r = run(); if (r) P.sync(r); run(); });
+}
+
+/* ------------------------------------------------------------------ a text is a number */
+export function numbers(law) {
+  const enc = new TextEncoder(), big = s => enc.encode(s).reduceRight((n, b) => n * 256n + BigInt(b), 0n), sup = n => String(n).replace(/\d/g, d => '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]), fmt = n => String(n).replace(/\B(?=(\d{3})+$)/g, ' ');
+  let k = 13;
+  const draw = () => {
+    const s = $('n8').value.replace(/[^ -~]/g, ''), n = big(s);
+    k = Math.max(0, Math.min(s.length, k));
+    $('n8t').replaceChildren(...[...s].map((c, i) => { const b = el('button', i < k ? 'l' : 'r'); b.append(el('b', '', c === ' ' ? '·' : c), el('i', '', c.charCodeAt(0))); if (i === k) b.classList.add('cut'); b.title = 'Cut here'; b.setAttribute('aria-label', `Cut before ${c === ' ' ? 'the space' : c}`); b.onclick = () => { k = i; draw(); }; return b; }));
+    const p = 256n ** BigInt(k), l = n % p, r = n / p, back = v => { let o = ''; while (v > 0n) { o += String.fromCharCode(Number(v % 256n)); v /= 256n; } return o; };
+    $('n8n').textContent = fmt(n);
+    $('n8a').textContent = `N mod 256${sup(k)}`; $('n8l').textContent = fmt(l); $('n8lw').textContent = back(l) || ' ';
+    $('n8b').textContent = `N ÷ 256${sup(k)}`; $('n8r').textContent = fmt(r); $('n8rw').textContent = back(r) || ' ';
+  };
+  $('n8').oninput = draw;
+  draw();
+  const a = String(big(law.law['21'])), all = Object.values(law.law).reduce((t, x) => t + (x ? enc.encode(x).length : 0), 0) * Math.log10(256);
+  $('n8w').textContent = a;
+  $('n8k').textContent = `${a.length} digits. The whole Constitution takes about ${(all / 1e6).toFixed(1)} million.`;
 }
 
 /* ------------------------------------------------------------------ amendments that should have failed */
