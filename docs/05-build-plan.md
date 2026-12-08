@@ -4,8 +4,8 @@
 |---|---|---|
 | 0 Setup | repo skeleton, toolchain pinned, CI, MANIFEST | `lake build` green on empty kernel; CI green |
 | 1 Acquire and verify sources | `data/SOURCES.md`, all VERIFY items resolved, sha256 manifest | every URL opened, licence noted, 106 Acts present, count of amendments confirmed against Legislative Dept |
-| 2 Parse 1 May 2024 text | units.jsonl | Articles 1 to 395 plus inserted ones all present; omitted articles kept as units; clause counts spot checked on 25 random articles by hand |
-| 3 Parse and replay amendments | instruction JSON for 106 Acts; replay engine | replay of 1950 text plus all Acts equals the 1 May 2024 text with 0 unexplained diffs; each diff listed |
+| 2 Parse 1 May 2026 text | units.jsonl | Articles 1 to 395 plus inserted ones all present; omitted articles kept as units; clause counts spot checked on 25 random articles by hand |
+| 3 Parse and replay amendments | instruction JSON for 106 Acts; replay engine | replay of 1950 text plus all Acts equals the 1 May 2026 text with 0 unexplained diffs; each diff listed |
 | 4 Status and courts | status events, holdings for about 40 cases | each court status has a quoted holding and a link to the judgment |
 | 5 References | reference lists, Lean existence theorems | `lake build` passes; failures proved as failures; numbers reported |
 | 6 Rules and faults | Norms, faults, `data/verify/` second readings | every non-proved fault has a second reading; rejected ones kept with reason; sample 30 faults checked by a human |
