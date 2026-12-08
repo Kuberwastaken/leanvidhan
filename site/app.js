@@ -112,7 +112,7 @@ function read() {
   $('title').textContent = a.id === 'PREAMBLE' ? 'Preamble' : `${a.id}. ${a.t}`;
   $('art').value = a.id;
   L.textContent = H.textContent = N.textContent = '';
-  if (!r) L.append(el('span', 'gone', a.a || a.d.some(d => d <= now) ? 'Not in the Constitution on this day.' : `Not yet. It arrives on ${date(Math.min(...a.d))}.`));
+  if (!r) L.append(el('span', 'gone', !a.a && !a.o.length ? 'Enacted, but never brought into force.' : a.a || a.d.some(d => d <= now) ? 'Not in the Constitution on this day.' : `Not yet. It arrives on ${date(Math.min(...a.d))}.`));
   for (const [s, w] of r || []) {
     if (!s) { L.append(w); continue; }
     const u = el('u', '', w), o = a.o[s - 1];
@@ -143,7 +143,7 @@ function read() {
       : `${all.length} change${all.length > 1 ? 's' : ''}, ${add ? add + ' words in' : 'words taken out'}`;
     row(a.d[k], who(o[0]), verb + (o[7] ? `; deemed in force from ${date(ms(o[7]))}` : ''), era(o[0]), a.d[k] === last ? 'on' : a.d[k] > now ? 'off' : '');
   });
-  if (!a.o.length) H.append(el('li', 'none', 'Never amended.'));
+  if (!a.o.length) H.append(el('li', 'none', a.a ? 'Never amended.' : 'Never in force.'));
   if (a.n.length) { N.append(el('h3', '', 'Notes')); a.n.forEach(n => N.append(el('p', '', n))); }
 }
 function status() {
@@ -154,16 +154,18 @@ function status() {
   $('when').textContent = date(now);
   $('what').textContent = now >= T1 ? 'the official edition' : best ? `last change: ${who(best[0])}` : 'as adopted';
 }
+/* #359 is an article today; #359@1975-06-26 is the article on that day */
+const link = () => history.replaceState(null, '', '#' + A[cur].id + (now < T1 ? '@' + new Date(now).toISOString().slice(0, 10) : ''));
 function go(t) {
   now = Math.max(T0, Math.min(T1, t));
   $('t').value = Math.round((now - T0) / DAY);
   $('hand').style.left = geo.X(now) - 1 + 'px';
   cancelAnimationFrame(raf);
-  raf = requestAnimationFrame(() => { status(); weave(); read(); });
+  raf = requestAnimationFrame(() => { status(); weave(); read(); if (!timer) link(); });
 }
 function open(i, quiet) {
   cur = (i + A.length) % A.length;
-  if (!quiet) history.replaceState(null, '', '#' + A[cur].id);
+  if (!quiet) link();
   weave();
   read();
 }
@@ -271,7 +273,11 @@ fetch('data.json').then(r => r.json()).then(d => {
     s.append(i, `${e[0]}, ${e[1]}`);
     $('legend').append(s);
   });
-  const pick = () => { const i = A.findIndex(a => a.id === decodeURIComponent(location.hash.slice(1))); return i < 0 ? A.findIndex(a => a.id === '359') : i; };
+  const pick = () => {
+    const [id, day] = decodeURIComponent(location.hash.slice(1)).split('@'), i = A.findIndex(a => a.id === id);
+    now = /^\d{4}-\d\d-\d\d$/.test(day || '') ? Math.max(T0, Math.min(T1, ms(day))) : T1;
+    return i < 0 ? A.findIndex(a => a.id === '359') : i;
+  };
   cur = pick();
   const t = $('t'), full = () => { colours(); layout(); strip(); go(now); };
   t.min = 0;
@@ -294,7 +300,7 @@ fetch('data.json').then(r => r.json()).then(d => {
   $('prev').onclick = () => open(cur - 1);
   $('next').onclick = () => open(cur + 1);
   $('art').onchange = e => { const i = A.findIndex(a => a.id === e.target.value.trim().toUpperCase()); if (i >= 0) open(i); else e.target.value = A[cur].id; };
-  addEventListener('hashchange', () => open(pick(), true));
+  addEventListener('hashchange', () => { open(pick(), true); go(now); $('reader').scrollIntoView(); });
   const stops = [...new Set(A.flatMap(a => a.d))].sort((x, y) => x - y);
   $('play').onclick = () => {
     if (timer) return halt();
