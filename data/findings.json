@@ -1,0 +1,92 @@
+[
+ {
+  "art": "320",
+  "page": 211,
+  "head": "A clause has lost its verb",
+  "law": "The Union Public Service Commission or the State Public Service Commission, as the case may be shall be consulted- (a) on all matters relating to methods of recruitment",
+  "print": "The Union Public Service Commission or the State Public Service (a) on all matters relating to methods of recruitment",
+  "why": "A line was dropped at a page break. As printed, clause (3) no longer says that the Commissions must be consulted.",
+  "weight": 3
+ },
+ {
+  "art": "217",
+  "page": 130,
+  "head": "Two appointment rules spliced into one sentence",
+  "law": "on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and shall hold office",
+  "print": "on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court, shall hold office",
+  "why": "The 99th Amendment replaced the old consultation clause. The print keeps the tail of the old words after the new ones. The 99th Amendment was itself struck down in 2015, so neither version is the rule courts apply.",
+  "weight": 3
+ },
+ {
+  "art": "168",
+  "page": 106,
+  "head": "Two Legislative Councils that never came into force",
+  "law": "Andhra Pradesh, Bihar, Maharashtra, Karnataka, Telangana and Uttar Pradesh",
+  "print": "Andhra Pradesh, Bihar, Madhya Pradesh, Maharashtra, Karnataka, Tamil Nadu, Telangana and Uttar Pradesh",
+  "why": "No date was ever appointed for Madhya Pradesh under section 8(2) of the 7th Amendment, and the print's own footnote says the date for Tamil Nadu is still \"to be notified\". Both are in the list of States with two Houses.",
+  "weight": 3
+ },
+ {
+  "art": "370",
+  "page": 263,
+  "head": "The old article, with a garbled proviso",
+  "law": "All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir",
+  "print": "Provided that the recommendation of the clause (2) of Legislative Assembly of the State shall be necessary before the President issues such a notification",
+  "why": "The declaration of 6 August 2019 replaced the article with one paragraph. The body of the edition still prints the old clauses; the new words are only in Appendix III. The proviso, meant to swap \"Constituent Assembly\" for \"Legislative Assembly\", has come out as nonsense.",
+  "weight": 3
+ },
+ {
+  "art": "335",
+  "page": 225,
+  "head": "\"Of\" became \"or\"",
+  "law": "for reservation in matters of promotion to any class or classes of services or posts",
+  "print": "for reservation in matters or promotion to any class or classes of services or posts",
+  "why": "The 82nd Amendment says \"in matters of promotion\".",
+  "weight": 2
+ },
+ {
+  "art": "108",
+  "page": 80,
+  "head": "Bills lapse; they do not elapse",
+  "law": "unless the Bill has lapsed by reason of a dissolution of the House of the People",
+  "print": "unless the Bill has elapsed by reason of a dissolution of the House of the People",
+  "why": "All four early witnesses, the Gazette of 26 November 1949 among them, have \"lapsed\". The article has never been amended.",
+  "weight": 2
+ },
+ {
+  "art": "342A",
+  "page": 233,
+  "head": "A missing \"thing\"",
+  "law": "Notwithstanding anything contained in clauses (1) and (2)",
+  "print": "Notwithstanding any contained in clauses (1) and (2)",
+  "why": "The 105th Amendment has \"anything\".",
+  "weight": 2
+ },
+ {
+  "art": "25",
+  "page": 45,
+  "head": "The right freely to practise religion, misspelt",
+  "law": "the right freely to profess, practise and propagate religion",
+  "print": "the right freely to profess, practice and propagate religion",
+  "why": "The verb has been \"practise\" since 1949 and no Act changed it.",
+  "weight": 1
+ },
+ {
+  "art": "247",
+  "page": 177,
+  "head": "One law became several",
+  "law": "of any existing law with respect to a matter enumerated in the Union List",
+  "print": "of any existing laws with respect to a matter enumerated in the Union List",
+  "why": "Never amended.",
+  "weight": 1
+ },
+ {
+  "art": "284",
+  "page": 194,
+  "head": "A dropped \"the\"",
+  "law": "the public account of India or the public account of the State",
+  "print": "the public account of India or the public account of State",
+  "why": "Never amended.",
+  "weight": 1
+ }
+]
