@@ -1,0 +1,1346 @@
+[
+ {
+  "file": "coi2026.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+  "what": "Constitution of India as on 1st May, 2026. Legislative Department. The target text.",
+  "bytes": 2684622,
+  "sha256": "4c8e93689ec245e26db08e22b5ff3ad645c98736f0e5b7c8b6638acd7861f85b"
+ },
+ {
+  "file": "coi2024.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/fd9a27d23b774726afa29aca882d4a13.pdf",
+  "what": "Constitution of India as on 1st May, 2024. Legislative Department. Cross-check.",
+  "bytes": 9573311,
+  "sha256": "fbfed5cd02ba460eb6c19e29f92860414b9020df564ca8c207424f69e42b14d7"
+ },
+ {
+  "file": "ia/G.xml",
+  "url": "https://archive.org/download/TheConstitutionOfIndia1949/E-2358-1949-0000-109779_djvu.xml",
+  "what": "OCR of the Gazette of India Extraordinary, 26 November 1949: the Constitution as first published.",
+  "bytes": 4491067,
+  "sha256": "037878e44d0b333d3b4806114e9b7bb627477aa0d0de10f6d3f0f56eec046506"
+ },
+ {
+  "file": "ia/D.xml",
+  "url": "https://archive.org/download/the-constitution-of-india-illustrated-original-version-digital-transcription/The%20Constitution%20of%20India%20%28Illustrated%20Original%20Version%2C%20Digital%20Transcription%29_djvu.xml",
+  "what": "Transcription of the calligraphed original (1,000-copy photolithographic edition).",
+  "bytes": 7093750,
+  "sha256": "539bd2c5b26cd9315b8820d7980823fbee3f34ca10e4ffe72b4e648e16f8e93f"
+ },
+ {
+  "file": "ia/U.xml",
+  "url": "https://archive.org/download/in.ernet.dli.2015.501445/2015.501445.constitution-of_djvu.xml",
+  "what": "OCR of a Government print of the Constitution, Delhi University Library copy.",
+  "bytes": 4873875,
+  "sha256": "ab558fb38483b1ca7f74ac5a59f483cf8f98ad3b726fdb537abaaf77e93752be"
+ },
+ {
+  "file": "ia/E.xml",
+  "url": "https://archive.org/download/in.gov.ignca.7550/7550_djvu.xml",
+  "what": "OCR of the Ministry of Law edition as modified up to 1 September 1951.",
+  "bytes": 5892481,
+  "sha256": "45841c69e407f516bcdb04ae3d8b2be714c622e014ae8969a9d219dc0c90740d"
+ },
+ {
+  "file": "acts/a001-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f3789482ad0dfee795e54fb88c0401e6.pdf",
+  "what": "The Constitution (First Amendment) Act, 1951",
+  "bytes": 176266,
+  "sha256": "316dae4a42e11ccab825e47b495a8bf2ff0bebbb8877cfe61ba0756c19d1e9c9"
+ },
+ {
+  "file": "acts/a002-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/38ef0247f825a631d62ae585a9bf529c.pdf",
+  "what": "The Constitution (Second Amendment) Act, 1952",
+  "bytes": 149475,
+  "sha256": "4b50f2c25d89dd550df9946baa68049454bc69ef72d495bfe8c4291ba562e251"
+ },
+ {
+  "file": "acts/a003-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a38f619f6466e9c22e3726d9bc460d2e.pdf",
+  "what": "The Constitution (Third Amendment) Act, 1954",
+  "bytes": 327446,
+  "sha256": "0251d6693950126f3a15e68cbaddb00782b01096f7eaabe4f0d830ac30b49297"
+ },
+ {
+  "file": "acts/a003-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/d4b13be535b5e11a6784f227c57cf084.pdf",
+  "what": "The Constitution (Third Amendment) Act, 1954",
+  "bytes": 301533,
+  "sha256": "838c153d4a22aec2a5de527316f6214675b62c38031d7ac32bebac85ee932e50"
+ },
+ {
+  "file": "acts/a004-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/68badaa2da25d641c51992f854344773.pdf",
+  "what": "The Constitution (Fourth Amendment) Act, 1955",
+  "bytes": 169466,
+  "sha256": "162e5b7f2a7a27be0dc7823426ec4e5e089138cc0758fad0c5740085c24054c2"
+ },
+ {
+  "file": "acts/a005-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b465c9d672c55778e7701f795e2ce1fb.pdf",
+  "what": "The Constitution (Fifth Amendment) Act, 1955",
+  "bytes": 294724,
+  "sha256": "c3629021804a9e0aacb88cd8652635ca128b558cc2f0315efdb66dc89445d609"
+ },
+ {
+  "file": "acts/a006-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1a2c5f93dab41d00838c0cabe4ec6306.pdf",
+  "what": "The Constitution (Sixth Amendment) Act, 1956",
+  "bytes": 149125,
+  "sha256": "4d05b7f5ce74c7695a0774141fce00dc7731a96f400c64e5d3a3a38741634867"
+ },
+ {
+  "file": "acts/a007-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/7f6bac8249d681944c3218b11ef4d62a.pdf",
+  "what": "The Constitution (Seventh Amendment) Act, 1956",
+  "bytes": 229279,
+  "sha256": "301c37b48ef6b42451f524c41aaab36db200a5a18f4e41d380bc39dcba4b627f"
+ },
+ {
+  "file": "acts/a008-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/0cf16c3f1479074a87011e066396733e.pdf",
+  "what": "The Constitution (Eighth Amendment) Act, 1959",
+  "bytes": 160232,
+  "sha256": "61057b407610959f0bc909741fe975b02cc458a7688218efc64003a4e4c2cff0"
+ },
+ {
+  "file": "acts/a009-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/5aed44b7bcf65d872dfa970df29a9648.pdf",
+  "what": "The Constitution (Ninth Amendment) Act, 1960",
+  "bytes": 174657,
+  "sha256": "51dc73d0d0bf015c3c98a814a00fb9716d49c53737b953829bc285dc0890cc5d"
+ },
+ {
+  "file": "acts/a010-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/9e2f8aa7cad5798c56d811820d905067.pdf",
+  "what": "The Constitution (Tenth Amendment) Act, 1961",
+  "bytes": 168191,
+  "sha256": "5100b1e227f68a65b7aa5facf2bfe1f2ebb81623c5afff400b4b034f8b6b7818"
+ },
+ {
+  "file": "acts/a011-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2afd30b40699bdea0da82ff187745382.pdf",
+  "what": "The Constitution (Eleventh Amendment) Act, 1961",
+  "bytes": 150133,
+  "sha256": "639037838bccb831f3a37c198eb28c82ab3230c392b746a0d3ea701b7542e7fb"
+ },
+ {
+  "file": "acts/a012-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/90f537a2f96e5304e088b723b665d426.pdf",
+  "what": "The Constitution (Twelfth Amendment) Act, 1962",
+  "bytes": 149331,
+  "sha256": "5bb0b70814b9e19fbe28b82a4cd4aa52ec1c5f496e3612cfc821c15e363cc4dd"
+ },
+ {
+  "file": "acts/a013-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/47137a87ca0016acc39e9eb9fe883fad.pdf",
+  "what": "The Constitution (Thirteenth Amendment) Act, 1962",
+  "bytes": 319200,
+  "sha256": "b23f47730c8b9c98cdb801be821136a2c72f631f122844cffb9f5a9f0fc5c848"
+ },
+ {
+  "file": "acts/a014-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/8280fa9ccf56f067efd5cc9491297db8.pdf",
+  "what": "The Constitution (Fourteenth Amendment) Act, 1962",
+  "bytes": 154888,
+  "sha256": "41376f434508eab1fd219d7911272ad229759dd4c0916202abf0c65a969ae693"
+ },
+ {
+  "file": "acts/a015-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/e783be6f8c7c01084bd341be7389878b.pdf",
+  "what": "The Constitution (Fifteenth Amendment) Act, 1963",
+  "bytes": 437609,
+  "sha256": "9540d734aa50d1a3be2c6594babef6e722f99fc8fbc38922047b73ac31d9a075"
+ },
+ {
+  "file": "acts/a016-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/44c47a4fe2b7c4b4e9afb4509aeba383.pdf",
+  "what": "The Constitution (sixteenth Amendment) Act, 1963",
+  "bytes": 232757,
+  "sha256": "0740e7d99c0a341699749f873602084868dcf3442d62fe8eed2af4f55a5f3f96"
+ },
+ {
+  "file": "acts/a017-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/070cb7a0edb92c2d1fc0ca634ef60361.pdf",
+  "what": "The Constitution (Seventeenth Amendment) Act, 1964",
+  "bytes": 255643,
+  "sha256": "406ac5672925f755420950ebc006db8884d79efd207d2c64954b7919298d36ad"
+ },
+ {
+  "file": "acts/a018-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/75c9ecd6164365d5816e0de381d33194.pdf",
+  "what": "The Constitution (Eighteenth Amendment) Act, 1966",
+  "bytes": 224814,
+  "sha256": "97646c83318bd9d96211441e60ada6290db2313f4c963b82989da719b8d1191c"
+ },
+ {
+  "file": "acts/a019-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f6bc00d0cf640e651897539f1538caec.pdf",
+  "what": "The Constitution (Nineteenth Amendment) Act, 1966",
+  "bytes": 28963,
+  "sha256": "ab441730fde742bfedf397b9746c5e4a69faff53c922bc7898dc7cc70da56836"
+ },
+ {
+  "file": "acts/a020-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f81e5911e7c0855ebbc17420de69acc5.pdf",
+  "what": "The Constitution (Twentieth Amendment) Act, 1966",
+  "bytes": 31703,
+  "sha256": "91173c758f8f1876ed202e6dc50145396e5aeb334d623feb30a406bbd2b1688f"
+ },
+ {
+  "file": "acts/a021-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/33c21c8515cca2f3b602ff3a765ea035.pdf",
+  "what": "The Constitution (Twenty-first Amendment) Act, 1967",
+  "bytes": 28888,
+  "sha256": "2571fbf51b45c492c5a474e03760a1e0f89d8fea2fbe0c12819f84eaa75c3fa1"
+ },
+ {
+  "file": "acts/a022-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/5d6c7ed399a157defd3b146994808380.pdf",
+  "what": "The Constitution (Twenty-second Amendment) Act, 1969",
+  "bytes": 35394,
+  "sha256": "6c2321fcd309f01e695bac34fb4d38b014157c3cbf967851e9a463900008beac"
+ },
+ {
+  "file": "acts/a023-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/6421aae09fc09b38fdb9c3bd9a47921c.pdf",
+  "what": "The Constitution (Twenty-third Amendment) Act, 1969",
+  "bytes": 31881,
+  "sha256": "c46c2444ecc9b41a20cfa665ac8f98bda2acaf4caa2ae415d75cf6a80529d79d"
+ },
+ {
+  "file": "acts/a024-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2a321e3e1deabf4a8e1b878b640414d7.pdf",
+  "what": "The Constitution (Twenty-fourth Amendment) Act, 1971",
+  "bytes": 31649,
+  "sha256": "d7fbb7a715b05ad2331d2beec0d3feb0cccd81fd15a31209cfc21d27b3966c62"
+ },
+ {
+  "file": "acts/a025-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a6ff5abe015dc06b265ecc9485f7a7.pdf",
+  "what": "The Constitution (Twenty-fifth Amendment) Act, 1971",
+  "bytes": 14776,
+  "sha256": "176ee3ae26fe7c341a1908b97eadb0a3e4655169f97b3eee4b991a5872b081cd"
+ },
+ {
+  "file": "acts/a026-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c61e222417607ab6e944b07f79b55d1b.pdf",
+  "what": "The Constitution (Twenty-sixth Amendment) Act, 1971",
+  "bytes": 149501,
+  "sha256": "5e0fdf7b99d0929171c73f6f8007e98272dd21f14ff36d4ada5d8c9652d45323"
+ },
+ {
+  "file": "acts/a027-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/5eecdd73586cdaabe3ffc54ed2ab10f8.pdf",
+  "what": "The Constitution (Twenty-seventh Amendment) Act, 1971. Date on which the Act came into force:– (i) Ss. 1 and 3…..30-12-1971 (as per s. 1 (2) of the Act). (ii) Ss. 2, 4 and 5 15-2-1972 [GSR 73(E), dated 14-2-1972]",
+  "bytes": 19274,
+  "sha256": "853fd0bf3f9cc64c112701d9696516214eb46c7a8792d7f922b226acad42b867"
+ },
+ {
+  "file": "acts/a028-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1143f441527d1adf5744e7e0ccf35a47.pdf",
+  "what": "The Constitution (Twenty-eighth Amendment) Act, 1972",
+  "bytes": 14393,
+  "sha256": "53569ccc8d51d299273040b555e32104ee831a7a1c12a3c8149f004c7f8cafc9"
+ },
+ {
+  "file": "acts/a029-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/32c2b9a302c83703871e081351af5f49.pdf",
+  "what": "The Constitution (Twenty-ninth Amendment) Act, 1972",
+  "bytes": 11890,
+  "sha256": "ea4e2ad274107574c2996964fd66a6a870a742473896f8bc3080ab547adcd9ef"
+ },
+ {
+  "file": "acts/a030-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/d6970667d71b0cdaad2ad22b9d44d39c.pdf",
+  "what": "The Constitution (Thirtieth Amendment) Act, 1972",
+  "bytes": 12362,
+  "sha256": "9ecbf6ffc010c2929b886b07dc0d7665a931f9b79244f624e66e05e723794dd0"
+ },
+ {
+  "file": "acts/a031-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/03eeedc70a4dad36292b05d64bc8ddd4.pdf",
+  "what": "The Constitution (Thirty-first Amendment) Act, 1973",
+  "bytes": 18323,
+  "sha256": "9fc34c397b29cc016a0f1f24d351ec76d42912e1a770cceab1fb8ecfa8eaf76d"
+ },
+ {
+  "file": "acts/a032-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/86861e79e41f499cf994f1f13da1df46.pdf",
+  "what": "The Constitution (Thirty-second Amendment) Act, 1973",
+  "bytes": 24461,
+  "sha256": "b38071161cdc212ce1f2dc21f5a85bf54727ae63debe0a86488cd9bf085cfb3f"
+ },
+ {
+  "file": "acts/a033-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/3562bb99bdcf20112f8341cc8562d308.pdf",
+  "what": "The Constitution (Thirty-third Amendment) Act, 1974",
+  "bytes": 11197,
+  "sha256": "2d292ef2213051dd0b724cb06cc13330d29804a95c51d35b0eef21444600601c"
+ },
+ {
+  "file": "acts/a034-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/edc7f592dbf84a7300fc91819278c8af.pdf",
+  "what": "The Constitution (Thirty-fourth Amendment) Act, 1974",
+  "bytes": 12545,
+  "sha256": "bab44058782e0f65ee07a65b7762b9b07d38d3d15c74d4aa9542bc3bee19f291"
+ },
+ {
+  "file": "acts/a035-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c7c27cef78844056fc4033c78c1131ea.pdf",
+  "what": "The Constitution (Thirty-fifth Amendment) Act, 1974",
+  "bytes": 22789,
+  "sha256": "da6d8824237801c1e204b60a7fea09768652ea8791383f856eedf3ee1b11a304"
+ },
+ {
+  "file": "acts/a036-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2a875dab390ddae1419f7f050ccd6ed0.pdf",
+  "what": "The Constitution (Thirty-sixth Amendment) Act, 1975",
+  "bytes": 22300,
+  "sha256": "2aedd8249df25258ff012a3cbede974b64f1e99d6ff9c3e6b725027f785f90db"
+ },
+ {
+  "file": "acts/a038-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/bca8d0b507a4ddeadc5f7152f6c91193.pdf",
+  "what": "The Constitution (Thirty-eighth Amendment) Act, 1975",
+  "bytes": 38649,
+  "sha256": "f45bb2d1968dd335650b810d39fa4d77bbee99d7a7b845acebd80a6aa799a2b0"
+ },
+ {
+  "file": "acts/a039-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/023c05a84523bce30bca92bd293625c5.pdf",
+  "what": "The Constitution (Thirty-ninth Amendment) Act, 1975",
+  "bytes": 44510,
+  "sha256": "14eb4a18285487566ef2ceb018f5ca2387e8db97f350c5cbf710eabfb24f5e24"
+ },
+ {
+  "file": "acts/a040-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/33631a9257ad901c974cb48e870372e1.pdf",
+  "what": "The Constitution (Fortieth Amendment) Act, 1976",
+  "bytes": 42106,
+  "sha256": "7ffc07dc4838fa43c7d2819646bd6dfc0e738c4228f5aed432fa50134ccb1637"
+ },
+ {
+  "file": "acts/a041-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c6953501ff9bdbbffcd0fe0a6cc0cb8e.pdf",
+  "what": "The Constitution (Forty-first Amendment) Act, 1976",
+  "bytes": 33993,
+  "sha256": "1205931bc421496708a22e05c9a88d279a945a903505ef85403ae8d23b75f2c3"
+ },
+ {
+  "file": "acts/a042-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/9f820a53b6e6840a459bde27eb5d24e5.pdf",
+  "what": "The Constitution (Forty-second Amendment) Act, 1976. Date on which the Act came into force:– (i) Sections 2 to 5, 7 to 17, 20, 28, 29, 30, 33, 36, 43 to 53, 55, 56, 57 and 59. 3-1-1977 (ii) Sections 6, 23 to 26, 37 to 42, 54 and 58. 1-2-1977 (iii) Section 27 1-4-1977 [GSR 2(E), dated 3-1-1977].-2023030290",
+  "bytes": 112438,
+  "sha256": "9148fe881a4565beac0a545f710bf351e44ea551d1893b39875af8acb66ffc9f"
+ },
+ {
+  "file": "acts/a043-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/92ab0775a464da9f13fa816c402823f8.pdf",
+  "what": "The Constitution (Forty-third Amendment) Act, 1977",
+  "bytes": 36689,
+  "sha256": "6827cab7c33b35f1f9671543295ab95862b6ad526931000ffcb3685a9134cc7b"
+ },
+ {
+  "file": "acts/a044-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/376b37bf0ae18f1d9276ce226d0e67a1.pdf",
+  "what": "The Constitution (Forty-fourth Amendment) Act, 1978. Date on which the Act came into force:– (i) Sections 2, 4 to 16, 22, 23, 25 to 29, 31 to 42, 44 and 45 20-6-1979 [GSR 383(E), dated 19-6-1979]. (ii) Sections 17 to 21 and 30 1-8-1979 [GSR 383(E), dated 19-6-1979]",
+  "bytes": 83797,
+  "sha256": "428d3b207e4b62ab1568de542b45efe72e3ba75c69ebc60807e1567fabe2098d"
+ },
+ {
+  "file": "acts/a045-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/62194c761da541335c5e1d8b4da03aab.pdf",
+  "what": "The Constitution (Forty-fifth Amendment) Act, 1980",
+  "bytes": 29097,
+  "sha256": "ac675da542b7e4a8b2405a013a01548c99fe4ad42ab697ab17e4691dfb33471d"
+ },
+ {
+  "file": "acts/a046-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/45675709264e657076d95506afb1da2a.pdf",
+  "what": "The Constitution (Forty-sixth Amendment) Act, 1982",
+  "bytes": 52994,
+  "sha256": "668fd4dc6d7f2448dd9ee8a43381e67639c1c9ea195c9f51a76c866c7eae8baf"
+ },
+ {
+  "file": "acts/a046-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/7d8930e25d36d41f31bad94ef1639f63.pdf",
+  "what": "The Constitution (Forty-sixth Amendment) Act, 1982",
+  "bytes": 225891,
+  "sha256": "2d99521bcb95f19751311b824081ca3f3d12971ee46e888790159e31f2fb10d3"
+ },
+ {
+  "file": "acts/a047-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1dba504c5fcbc30e5c351f9769aa50cf.pdf",
+  "what": "The Constitution (Forty-seventh Amendment) Act, 1984",
+  "bytes": 311166,
+  "sha256": "33cc8b559ca84fc13b54e130bb7953cfc9711a8bcb5a1babed2193eec0c921cf"
+ },
+ {
+  "file": "acts/a047-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b13ee4d9fe904587911afadf86379838.pdf",
+  "what": "The Constitution (Forty-seventh Amendment) Act, 1984",
+  "bytes": 32196,
+  "sha256": "6439fcca69e8e3b5eadc2dd09239f35ff5bc68367a241d8f6276610af2f8e080"
+ },
+ {
+  "file": "acts/a048-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1b65d89d6107c526d5dc2102f3dcf479.pdf",
+  "what": "The Constitution (Forty-eighth Amendment) Act, 1984",
+  "bytes": 29928,
+  "sha256": "8a338ff931394656b85e2d2446b1d4e006c307bfb56bafe0be0e5b1777672746"
+ },
+ {
+  "file": "acts/a048-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1cd4431c22dfc5737849406d3646f3a5.pdf",
+  "what": "The Constitution (Forty-eighth Amendment) Act, 1984",
+  "bytes": 475633,
+  "sha256": "37483554d8946267f79685485da1138dd259efeaf41325518967d2cb7526bd79"
+ },
+ {
+  "file": "acts/a049-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/63e45ad1fb67b3ca83fd83935e5d39b3.pdf",
+  "what": "The Constitution (Forty-ninth Amendment) Act, 1984",
+  "bytes": 34009,
+  "sha256": "fc44222975055b22d9f86108099122e951c358f064deb62df6047d552f5bca15"
+ },
+ {
+  "file": "acts/a049-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/df30e0d69f758467edf39433eee565fd.pdf",
+  "what": "The Constitution (Forty-ninth Amendment) Act, 1984",
+  "bytes": 291458,
+  "sha256": "8ec15c322d078c323e8227d90792d832333d0590964654a2ec4270391985bcfd"
+ },
+ {
+  "file": "acts/a050-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1f7bf7e96483a235ea3a040419910cd8.pdf",
+  "what": "The Constitution (Fiftieth Amendment) Act, 1984",
+  "bytes": 495985,
+  "sha256": "3199df7ee68c9ab0a704cc25f0e7018b70cf0f34cca743923e6f74128b0360be"
+ },
+ {
+  "file": "acts/a050-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/92a0a27dfea67d7e6117a833aeff0da9.pdf",
+  "what": "The Constitution (Fiftieth Amendment) Act, 1984",
+  "bytes": 30235,
+  "sha256": "918d923573ad4632538d4dca2ffda93a8e58a25b69cbe62cafc742a2ea72424d"
+ },
+ {
+  "file": "acts/a051-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a0285cd36e42bf42aceb90f882f486ec.pdf",
+  "what": "The Constitution (Fifty-first Amendment) Act, 1984",
+  "bytes": 31086,
+  "sha256": "e83236b4a78a27d9fe8f913dbbd6a68e152745e6672e0810629fc6260678ad5f"
+ },
+ {
+  "file": "acts/a051-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f78318f9aad0bcfdcdf6fdfbf0471edf.pdf",
+  "what": "The Constitution (Fifty-first Amendment) Act, 1984",
+  "bytes": 646250,
+  "sha256": "67ddda1ce9b444b4bcfebee5dc6ef5cfa1e2513df43152ae42a08b45703536b2"
+ },
+ {
+  "file": "acts/a052-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2d3bb2cbee87a8e7ede010fe0ca27655.pdf",
+  "what": "The Constitution (Fifty-second Amendment) Act, 1985",
+  "bytes": 48942,
+  "sha256": "261c88937cfcf9f2bbc0b5af74e8560bbd5924c41d6103d124db8c9205bb7d66"
+ },
+ {
+  "file": "acts/a052-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/d84ddcf2bae6263ee452ab38c274893f.pdf",
+  "what": "The Constitution (Fifty-second Amendment) Act, 1985",
+  "bytes": 513012,
+  "sha256": "601fac191565db715b7de0d595c67476be9b69e05b95d7d0793d65089c5ae4c8"
+ },
+ {
+  "file": "acts/a053-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/e68528a633ea5357f007744cb3e21143.pdf",
+  "what": "The Constitution (Fifty-third Amendment) Act, 1986",
+  "bytes": 503326,
+  "sha256": "61c5fb058669fd6140f8b7d40415351fcdcaae5ff4e5d23574f9b28d2addac16"
+ },
+ {
+  "file": "acts/a053-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f1b620ba6a4d19f4fc9b83bb1d892160.pdf",
+  "what": "The Constitution (Fifty-third Amendment) Act, 1986",
+  "bytes": 32086,
+  "sha256": "bb6633395beeac47cb257dcf684a026ff9692c78ec25459c5d6b6614f51f41aa"
+ },
+ {
+  "file": "acts/a054-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/10490cf8cc0117c5dfab227ad228f6fc.pdf",
+  "what": "The Constitution (Fifty-fourth Amendment) Act, 1986",
+  "bytes": 31433,
+  "sha256": "2957f2f18ae6c2a3fc52ebbe867c35d36c8e92003dc261393baa90fcf0202857"
+ },
+ {
+  "file": "acts/a054-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/dbf322157a3f660876a84b0a82116bb0.pdf",
+  "what": "The Constitution (Fifty-fourth Amendment) Act, 1986",
+  "bytes": 317862,
+  "sha256": "7173aaffa83afe7d35bb7357d1646d20a4db4eb3a2942f74bb9b23f941d5c3cb"
+ },
+ {
+  "file": "acts/a055-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/7785afb771a18f9c18323e1deb5bbe7d.pdf",
+  "what": "The Constitution (Fifty-fifth Amendment) Act, 1986",
+  "bytes": 498448,
+  "sha256": "b8684a7d3e98438d442c00ebb59a87ae4e0e48e98d3da16a4bc7fcbfac0ac365"
+ },
+ {
+  "file": "acts/a055-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/de89f6e3d1d78cd9ce5fc456597278f2.pdf",
+  "what": "The Constitution (Fifty-fifth Amendment) Act, 1986",
+  "bytes": 32146,
+  "sha256": "ec765ad30d721da992fb943350756b5b08118e2d2ae53ca2a59bcca2f087b134"
+ },
+ {
+  "file": "acts/a056-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/04e04860c93f704a1f6a80b1a3f245c3.pdf",
+  "what": "The Constitution (Fifty-sixth Amendment) Act, 1987",
+  "bytes": 30434,
+  "sha256": "68544dd6c03bbc6fd5fca3f67eeef8ccea8ae316e7283e2864f4faad14d22d8d"
+ },
+ {
+  "file": "acts/a056-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/3ef81cde90b0bf68b31bdaf0a313bc55.pdf",
+  "what": "The Constitution (Fifty-sixth Amendment) Act, 1987",
+  "bytes": 495966,
+  "sha256": "26224d7f2f90ef4f4bb75cf7a17a62ac2172a4578c7ebcbdd0d069f4590aff06"
+ },
+ {
+  "file": "acts/a057-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/3b8f890171e2000fd23d21d261d5d0a3.pdf",
+  "what": "The Constitution (Fifty-seventh Amendment) Act, 1987",
+  "bytes": 34503,
+  "sha256": "c6ab8632627ef4ed6c51cbff38f64b256c712cbb5100b6d7c28c08dd9809149e"
+ },
+ {
+  "file": "acts/a057-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/71a5c746eb4de4d8a9bf1e37cd6f66c9.pdf",
+  "what": "The Constitution (Fifty-seventh Amendment) Act, 1987",
+  "bytes": 503190,
+  "sha256": "971cf5c631227e5d915a11982783be962e9428f468d779cffea5745ae8168abb"
+ },
+ {
+  "file": "acts/a058-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/12a318771c5670cf827c0a68ebf4c731.pdf",
+  "what": "The Constitution (Fifty-eighth Amendment) Act, 1987",
+  "bytes": 31726,
+  "sha256": "8a7b94a524acfd63f32458e3cea6fbf3682403c2c0ffff6c91e28b6f365fc2de"
+ },
+ {
+  "file": "acts/a059-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/3756888f4fb9ffa8e456c1a94e3eaf2f.pdf",
+  "what": "The Constitution (Fifty-ninth Amendment) Act, 1988",
+  "bytes": 36136,
+  "sha256": "7fd419bfe852fd923370afaebda2893d9d665329988877c8ba4672926b330683"
+ },
+ {
+  "file": "acts/a060-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1f71451452256d6fa3063c5678d7f8a9.pdf",
+  "what": "The Constitution (Sixtieth Amendment) Act, 1988",
+  "bytes": 30492,
+  "sha256": "b4aa8104af5360242bf6ffcd779c0adf8069474cfda05ba4ffa8b4fa62d11cfa"
+ },
+ {
+  "file": "acts/a060-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/749e79d462f9251fbf7d362009c2b4f7.pdf",
+  "what": "The Constitution (Sixtieth Amendment) Act, 1988",
+  "bytes": 84611,
+  "sha256": "7ca6c4fc81c6e40002f4659388b50ecae598c9234cef87e4b966ba03393e023d"
+ },
+ {
+  "file": "acts/a061-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/8446eabf82b28598535e8c5f1ef65508.pdf",
+  "what": "The Constitution (Sixty-first Amendment) Act, 1988",
+  "bytes": 29112,
+  "sha256": "bf3c9930f323fc1a573ff584fa3a0a781ee7f82c03e4ba22a758baa7dbecfb04"
+ },
+ {
+  "file": "acts/a061-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/e2c1d7e6127f2b6c3b402c4787bc72bd.pdf",
+  "what": "The Constitution (Sixty-first Amendment) Act, 1988",
+  "bytes": 84288,
+  "sha256": "59a8f7ef05c5b3b01d729871d921d0d4ff0fe7b07a7c3acafc0097c92225d041"
+ },
+ {
+  "file": "acts/a062-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/37c06d11aa745a5fcf3e79bdec076de3.pdf",
+  "what": "The Constitution (Sixty-second Amendment) Act, 1989",
+  "bytes": 85507,
+  "sha256": "8a40c864c40b2badbbd205787e16b059cc360495288f812e72534c5fd1fd3420"
+ },
+ {
+  "file": "acts/a062-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/ba766f1db4f622e4241ebcd8124838dc.pdf",
+  "what": "The Constitution (Sixty-second Amendment) Act, 1989",
+  "bytes": 29144,
+  "sha256": "fcb4bf9352868a69ca68d0a9e7c4067032c2021ec0e8c327628b5e5f2b9787ca"
+ },
+ {
+  "file": "acts/a063-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/97b635f28441c5be46ffda9b3ec11b05.pdf",
+  "what": "The Constitution (Sixty-third Amendment ) Act, 1989",
+  "bytes": 23204,
+  "sha256": "3c1c252bca2baba03f4fa5cf500bb9fab500ca70276b43cf34c047d6bf455197"
+ },
+ {
+  "file": "acts/a063-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b5ab483885454d08a510dbb34b72c3f5.pdf",
+  "what": "The Constitution (Sixty-third Amendment ) Act, 1989",
+  "bytes": 29049,
+  "sha256": "130ec2e27466a565acd6e251542722380725a8ecd5e6952b06001b24de6d5688"
+ },
+ {
+  "file": "acts/a064-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a82862d726c4ce4102d23cc814693051.pdf",
+  "what": "The Constitution (Sixty-fourth Amendment ) Act, 1990",
+  "bytes": 31316,
+  "sha256": "6b4c9f88c2c0a3892b405b09c6341229cb25f309d3e80bd4a852cc19e8f3ee4b"
+ },
+ {
+  "file": "acts/a064-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b4a35b8e466681e3c50e6c0f66692381.pdf",
+  "what": "The Constitution (Sixty-fourth Amendment ) Act, 1990",
+  "bytes": 103770,
+  "sha256": "f26affa24965675948b189c27896dc567abbf79f50425313e51b923d1e356e3f"
+ },
+ {
+  "file": "acts/a065-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/17b7a09c7b1fbb07df2a26209e631d7b.pdf",
+  "what": "The Constitution (Sixty-fifth Amendment) Act, 1990",
+  "bytes": 35850,
+  "sha256": "a5d08ec7448719dfd0711a9346a66943c32bd68a927ed03ec4f1db86fb7ccc54"
+ },
+ {
+  "file": "acts/a065-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a75e23abbba8cfa5f9ab048cccb5927c.pdf",
+  "what": "The Constitution (Sixty-fifth Amendment) Act, 1990",
+  "bytes": 210412,
+  "sha256": "6000a872dd095ac11feb147fb440b75a5b15edfd6afefdf9b550e47dcfb6fc3c"
+ },
+ {
+  "file": "acts/a066-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2591a38a078df7822d5edcf63ae52041.pdf",
+  "what": "The Constitution (Sixty-sixth Amendment) Act, 1990",
+  "bytes": 271164,
+  "sha256": "5b8ae44b5fa82cb361ebf7ff1628c90a35d964bbff6ec3014f5960290ea0de2d"
+ },
+ {
+  "file": "acts/a066-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf",
+  "what": "The Constitution (Sixty-sixth Amendment) Act, 1990",
+  "bytes": 360448,
+  "sha256": "8c792f2de965c9d846624b185647b52e5aad3daf216577c1344933909228ae4d"
+ },
+ {
+  "file": "acts/a067-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/3d081c80a5358ff987eb6dbd74c32f69.pdf",
+  "what": "The Constitution (Sixty-seventh Amendment) Act, 1990",
+  "bytes": 30530,
+  "sha256": "d56b368d92ef7f9546c4ec30494351c2b999770ed38c2fcfb4f1cb315f0cda92"
+ },
+ {
+  "file": "acts/a067-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b818367217d0d20aa155c2b700533029.pdf",
+  "what": "The Constitution (Sixty-seventh Amendment) Act, 1990",
+  "bytes": 114259,
+  "sha256": "f4e8d83f97683d1b5cc7ca1b072068a3dc3a8b5a3ec0639a3096d87c46df1e36"
+ },
+ {
+  "file": "acts/a068-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/9a742bf70ca7ec927b6af12294c07e5e.pdf",
+  "what": "The Constitution (Sixty-eighth Amendment) Act, 1991",
+  "bytes": 102819,
+  "sha256": "0cc39a3dffea266740405f168abe6f1cb35d5bffb8a9fe06fc2cf9a9b2a12f8c"
+ },
+ {
+  "file": "acts/a068-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/d27d3702f6ba11b069b74f3d42c8bf4e.pdf",
+  "what": "The Constitution (Sixty-eighth Amendment) Act, 1991",
+  "bytes": 31101,
+  "sha256": "67a5e7d8dcbb733e1757eede35b4bd26b2953b64b28f3add3735044f05d20036"
+ },
+ {
+  "file": "acts/a069-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/aa3bc467a9675e3216e0a0e7225d9710.pdf",
+  "what": "The Constitution (Sixty-ninth Amendment) Act, 1991",
+  "bytes": 168203,
+  "sha256": "1b8822347e0a0fffe88351397b51d6d3cc8bcbfd729378659624390bc4f0891d"
+ },
+ {
+  "file": "acts/a069-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/cb901ee7998206ee9f74849dff237ade.pdf",
+  "what": "The Constitution (Sixty-ninth Amendment) Act, 1991",
+  "bytes": 345264,
+  "sha256": "57355bd11bcf776bbfcb7a8c4eaa70e56bb2763929f0780a322bb6a58809df5f"
+ },
+ {
+  "file": "acts/a070-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2d46faf6ca6f0593377dd80efdcf42ca.pdf",
+  "what": "The Constitution (Seventieth Amendment) Act, 1992. Date on which the Act came into force:– (I) S.2……..Yet to be notified. (ii) S.3……..21-12-1991 (as per s.1 (2) of the Act)",
+  "bytes": 43032,
+  "sha256": "c741773b4eed2fd0ad56dd36c80c16697294999eb7fbdeef4713ee78899a9e63"
+ },
+ {
+  "file": "acts/a070-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/6bdc9fcb7696dd93c5d1c71c41e1b969.pdf",
+  "what": "The Constitution (Seventieth Amendment) Act, 1992. Date on which the Act came into force:– (I) S.2……..Yet to be notified. (ii) S.3……..21-12-1991 (as per s.1 (2) of the Act)",
+  "bytes": 32568,
+  "sha256": "e622bf705a5a4a974d0c706ace413ce37d357c8ec2ef700defd24e3c04e19715"
+ },
+ {
+  "file": "acts/a071-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/87042b42e6fd5757797be6d2250a7e32.pdf",
+  "what": "The Constitution (Seventy-first Amendment) Act, 1992",
+  "bytes": 28973,
+  "sha256": "f0c5f900fccd78243a3b5d5c2e206734414cda5df08f0ef29f12931d048a5f2a"
+ },
+ {
+  "file": "acts/a071-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/fbccc5cf34b804adb7cab21c08c6d57a.pdf",
+  "what": "The Constitution (Seventy-first Amendment) Act, 1992",
+  "bytes": 36437,
+  "sha256": "8c65b4d0167f6bb62b914b2219c2f62bbb62b82078d20f491807c6b501bc0f78"
+ },
+ {
+  "file": "acts/a072-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/37d3c636472df8a636b2d6f9d0044b94.pdf",
+  "what": "The Constitution (Seventy-second Amendment) Act, 1992",
+  "bytes": 53415,
+  "sha256": "e46716b20eef2dbe933b1b86957a24f742b9ab284f06f05e88089e30da9d9195"
+ },
+ {
+  "file": "acts/a072-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/5767a4c1cfd857e2b9521046e3681b6d.pdf",
+  "what": "The Constitution (Seventy-second Amendment) Act, 1992",
+  "bytes": 146330,
+  "sha256": "48f5f504cac6a9c5da8221c58ca33807b6eff3780f8fd108eaf9eb0f0a720aba"
+ },
+ {
+  "file": "acts/a073-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1e94fa6b399aaf1c08d80ece48bdc58b.pdf",
+  "what": "The Constitution (Seventy-third Amendment) Act, 1992",
+  "bytes": 554938,
+  "sha256": "e914f112e2f09f51076376f51fa1894a9e3dba800890a7c6f693e77cffeb38ff"
+ },
+ {
+  "file": "acts/a073-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/d6e04624ef8b6b869af003909507cfe6.pdf",
+  "what": "The Constitution (Seventy-third Amendment) Act, 1992",
+  "bytes": 61529,
+  "sha256": "92aee61f11e8ba4ea99f5fbca4170a0be9ddc1af59e487731051f5728c352914"
+ },
+ {
+  "file": "acts/a074-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/8e3828fa91baa94f3aaa74cdc4152cf2.pdf",
+  "what": "THE CONSTITUTION (SEVENTY-FOURTH AMENDMENT) ACT, 1992",
+  "bytes": 66822,
+  "sha256": "049e28f7cff79720c5a298e9facc5fdc7eaecdb78a707baad0504b214a788fd3"
+ },
+ {
+  "file": "acts/a074-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/fa71aaf6ea9b0ee726ff42b31d8ad18e.pdf",
+  "what": "THE CONSTITUTION (SEVENTY-FOURTH AMENDMENT) ACT, 1992",
+  "bytes": 598673,
+  "sha256": "bddddd2d082b6d03495ae3da881d82b4593ba30909f3d49b0e428d0be58cb853"
+ },
+ {
+  "file": "acts/a075-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/faea0cbd3a2507044cf008ea4a2327e9.pdf",
+  "what": "The Constitution (Seventy-fifth Amendment) Act, 1993",
+  "bytes": 43983,
+  "sha256": "8fd5900b29fdf5caf0f7d389be18f3625bab151a1e9430463e3a363c97c77290"
+ },
+ {
+  "file": "acts/a075-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/fda338a4ec06555ee424f9ea10759d0d.pdf",
+  "what": "The Constitution (Seventy-fifth Amendment) Act, 1993",
+  "bytes": 129666,
+  "sha256": "69b64479d61a6512ef32cc075e7d418f107930a38ba4124fce76a205740d1d6a"
+ },
+ {
+  "file": "acts/a076-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/d74238c639f48db50557d9e12350c37e.pdf",
+  "what": "The Constitution (Seventy-sixth Amendment) Act, 1994",
+  "bytes": 38443,
+  "sha256": "893d43520507783d31b082480c8eb0bcbf22c56b48384e9f754ac3bf7c213c98"
+ },
+ {
+  "file": "acts/a076-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f3b4ae82cc697454c66a98b610225f34.pdf",
+  "what": "The Constitution (Seventy-sixth Amendment) Act, 1994",
+  "bytes": 35778,
+  "sha256": "cf7846291f6cdad2e9f8aeec0c3771c9a381a309e881c85818706b590b1934a3"
+ },
+ {
+  "file": "acts/a077-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/264d83fe66fd497775911040b8c31a58.pdf",
+  "what": "The Constitution (Seventy-seventh Amendment) Act, 1995",
+  "bytes": 44920,
+  "sha256": "4318281d1cd4040eca9a95ca17bc0147261fead42c0e75c178945a7bf1dc5032"
+ },
+ {
+  "file": "acts/a077-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a6d304fce13d42d83222daab59e01415.pdf",
+  "what": "The Constitution (Seventy-seventh Amendment) Act, 1995",
+  "bytes": 30483,
+  "sha256": "b44400f310e2b39044bebbedc01b2a51cf9a2b12c3e5880d7b3965fd9d5d404f"
+ },
+ {
+  "file": "acts/a078-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/545b0ff2c61d1a6972905f0b50188a95.pdf",
+  "what": "The Constitution (Seventy eight Amendment) Act, 1995",
+  "bytes": 33347,
+  "sha256": "54ba091577faef973f9946c5ce64baad61f69d9cab772c67d754ed83e03395ad"
+ },
+ {
+  "file": "acts/a078-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a13812c40cae43da3d676f98ad1339ff.pdf",
+  "what": "The Constitution (Seventy eight Amendment) Act, 1995",
+  "bytes": 122643,
+  "sha256": "ae259d681b7e0ac66ed1b017406aff8b1e190eae6a8e8611fc70988f432a3576"
+ },
+ {
+  "file": "acts/a079-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/aa8dd2d35b1cf554eac245a7813f0ae9.pdf",
+  "what": "The Constitution (Seventy ninth Amendment) Act, 1999",
+  "bytes": 24248,
+  "sha256": "3c9d0ca4d684b320de902ed8a2359f9d749db35bbec2847146d8e807bb0f12b9"
+ },
+ {
+  "file": "acts/a079-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f44bc2266c00bac19672e503dcf056a2.pdf",
+  "what": "The Constitution (Seventy ninth Amendment) Act, 1999",
+  "bytes": 87354,
+  "sha256": "4fc3b50c96560453c67f755c3d285f54ff4ddfa35e02668ab8e13f7f82e1add2"
+ },
+ {
+  "file": "acts/a080-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/52c88f8883874610bc194666ef4df9ba.pdf",
+  "what": "The Constitution (Eightieth Amendment) Act, 2000",
+  "bytes": 101561,
+  "sha256": "2b796ce1fd26c0a4221dc292f2a93f6fe879d661a21dd3b851ef1aa8babb9770"
+ },
+ {
+  "file": "acts/a080-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/e87cb6624f9c380b43c396c1979342cf.pdf",
+  "what": "The Constitution (Eightieth Amendment) Act, 2000",
+  "bytes": 100022,
+  "sha256": "a877f10e4325a0d501a1e168b1bd2fd1cca0d4296613efd7e271987f9f44074e"
+ },
+ {
+  "file": "acts/a081-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/4dec63af126a32c5421e44c010773a37.pdf",
+  "what": "The Constitution (Eighty-first Amendment) Act, 2000",
+  "bytes": 35820,
+  "sha256": "0c7821980007bd0a2d5619779e4fa455714d48cd338ef29327aed25f16b78e43"
+ },
+ {
+  "file": "acts/a081-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/cfb3fbce2387ec465a8e6529647512ad.pdf",
+  "what": "The Constitution (Eighty-first Amendment) Act, 2000",
+  "bytes": 31402,
+  "sha256": "a11b75f8d610a528563f211064290401b7552511d089ef3884b0d13c4cfa5ebd"
+ },
+ {
+  "file": "acts/a082-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/163d821e39b1891f0321d008fea81e50.pdf",
+  "what": "The Constitution (Eighty-second Amendment) Act, 2000",
+  "bytes": 87684,
+  "sha256": "1c681452e347c85005e47226a7c532c4924dce0873b0789810ff2f385325292d"
+ },
+ {
+  "file": "acts/a082-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/abfb06d81a37639a8d12e7e1f5fc535a.pdf",
+  "what": "The Constitution (Eighty-second Amendment) Act, 2000",
+  "bytes": 30254,
+  "sha256": "6c5fe51c22bb39686b9b55fec356893b03fc40e8f9c5395eab4e223c5783705d"
+ },
+ {
+  "file": "acts/a083-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/539399ca5ab01f42f4893d2545dd17fb.pdf",
+  "what": "The Constitution (Eighty-third Amendment) Act, 2000",
+  "bytes": 26747,
+  "sha256": "e416495b9b8c3758681b94c7ac12d267e1bba3e5454afa618a8d8e381def9b51"
+ },
+ {
+  "file": "acts/a083-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/de0ef6f8f469f9a4b7d5421de25dfc2b.pdf",
+  "what": "The Constitution (Eighty-third Amendment) Act, 2000",
+  "bytes": 87543,
+  "sha256": "a62b5a203dbbdd3185cfd06c04090e9a60981a9172cc12438700be9f6fa1aa48"
+ },
+ {
+  "file": "acts/a084-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/83b59cded56c2aa5b1930cb2dac255b1.pdf",
+  "what": "The Constitution (Eighty-fourth Amendment) Act, 2001",
+  "bytes": 82717,
+  "sha256": "8e1b092f48f778807972467ff0aeedec2163e917d111eeb7487e1f6f2e7c283a"
+ },
+ {
+  "file": "acts/a084-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/879abe65ba0eac1dbfffa83ba5cd0438.pdf",
+  "what": "The Constitution (Eighty-fourth Amendment) Act, 2001",
+  "bytes": 175590,
+  "sha256": "85c9aee94d0d5a03248ce0286dd6a9bf2dd2454b402cc8f97921a002c46e9482"
+ },
+ {
+  "file": "acts/a085-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/0306241a215c6aafe8bee67f6a9fe894.pdf",
+  "what": "The Constitution (Eighty-fifth Amendment) Act, 2002",
+  "bytes": 30169,
+  "sha256": "057eb802bee15cd1d576729b70966f8972240eba580b82d43d1224c4d1ebb6ff"
+ },
+ {
+  "file": "acts/a085-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/576faa867a504faf2d2408e4ebc93084.pdf",
+  "what": "The Constitution (Eighty-fifth Amendment) Act, 2002",
+  "bytes": 30467,
+  "sha256": "5f2d30ecdfd9b4ddf1a27a79b01f401205f3254187330e9193bd5ca6a6132520"
+ },
+ {
+  "file": "acts/a086-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/16970eb1a68d4fe46ac40acd783a6c34.pdf",
+  "what": "The Constitution (Eighty-sixth Amendment) Act, 2002",
+  "bytes": 31954,
+  "sha256": "588aa67f5dc92dba88553ab0348aad7f9eed36b71305997cd21fe5837525f854"
+ },
+ {
+  "file": "acts/a086-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/97aa21e30cf3ca1e981e01f661f4fbde.pdf",
+  "what": "The Constitution (Eighty-sixth Amendment) Act, 2002",
+  "bytes": 138563,
+  "sha256": "94dd70575145560e97e9d16be4e437ae67abd8c0ad7d660d5f37942288e54646"
+ },
+ {
+  "file": "acts/a087-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/4ee71d8739a7cc881dd3db5818aea276.pdf",
+  "what": "The Constitution (Eighty-seventh Amendment) Act, 2003",
+  "bytes": 33364,
+  "sha256": "8442a72afb48eae5166f64b7599987134b9c88e3078dfe9fa010de53bb657032"
+ },
+ {
+  "file": "acts/a087-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/ba763f8738d9c5a13e212e9ea4cc6aaa.pdf",
+  "what": "The Constitution (Eighty-seventh Amendment) Act, 2003",
+  "bytes": 32062,
+  "sha256": "fbac66ef1502a5e5e4ce66cf063972816f5e3685211f1223b739ec0bea84591a"
+ },
+ {
+  "file": "acts/a088-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1488ce649fee8ec56a270137b2cb2e55.pdf",
+  "what": "The Constitution (Eighty-eighth Amendment) Act, 2003",
+  "bytes": 31669,
+  "sha256": "9e8cc82b0339844e93fdf03d86f397cd70156614f4c51edc663cd2c5dd7262e2"
+ },
+ {
+  "file": "acts/a088-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/380ef4c3a4b15b88c9475a808d9dd3d9.pdf",
+  "what": "The Constitution (Eighty-eighth Amendment) Act, 2003",
+  "bytes": 43737,
+  "sha256": "7ba6d323b5466c8d33a389fb2b311261d8890917de48b5e05d39d6b7e18fd76e"
+ },
+ {
+  "file": "acts/a089-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/0c2366570aee86b57258a378ddf6dbc1.pdf",
+  "what": "The Constitution (Eighty-ninth Amendment) Act, 2003",
+  "bytes": 36042,
+  "sha256": "f7a390daa4dbaf331af79cdbfd81461afbb4e945816107410dbfab4490a0533a"
+ },
+ {
+  "file": "acts/a089-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1c06547dec2602e5d21a93bea4995328.pdf",
+  "what": "The Constitution (Eighty-ninth Amendment) Act, 2003",
+  "bytes": 117776,
+  "sha256": "847c4b84e627245bcaa998c791fbe0e4d85fec19d27af08af0515cdcc21f7810"
+ },
+ {
+  "file": "acts/a090-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/4af6a31f7c56bdd0b93dbaaae0362190.pdf",
+  "what": "The Constitution (Ninetieth Amendment) Act, 2003",
+  "bytes": 29023,
+  "sha256": "6e3b88232747dcc708b2450d81d0e62e3ac9447ec73a3148897ee271a23275f5"
+ },
+ {
+  "file": "acts/a090-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/afbc0ced465349909336dac4fa6b57e6.pdf",
+  "what": "The Constitution (Ninetieth Amendment) Act, 2003",
+  "bytes": 30088,
+  "sha256": "b6fc2bdfdf4b9db752f838ad7c9acc85486408f4bc6a16c7140c90e2a441d232"
+ },
+ {
+  "file": "acts/a091-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/1bc0ff014a6cd9946d181eb268f1259b.pdf",
+  "what": "The Constitution (Ninety-First Amendment) Act, 2003",
+  "bytes": 247450,
+  "sha256": "b00bc7707a091fcce9453e633acb6f7e3df2b7670e6103ba9193e27ae334ddcd"
+ },
+ {
+  "file": "acts/a091-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c1fc3d01a3ca9b74121721257e4e738d.pdf",
+  "what": "The Constitution (Ninety-First Amendment) Act, 2003",
+  "bytes": 108274,
+  "sha256": "3ece6c3944ac2755951c0c2b2a7474950cabfb0df0423538439a40c71ec045d7"
+ },
+ {
+  "file": "acts/a092-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/0ca8c1dfa5f391a6ce9a1c173696fe27.pdf",
+  "what": "The Constitution (Ninety-Second Amendment) Act, 2003",
+  "bytes": 41458,
+  "sha256": "fedd8c54649d6000eb897d7bf3d47231be42f54f15d4fe26080fb2054743c03d"
+ },
+ {
+  "file": "acts/a092-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/2e3c0925d75850f85cafbf34aa72eb31.pdf",
+  "what": "The Constitution (Ninety-Second Amendment) Act, 2003",
+  "bytes": 108776,
+  "sha256": "396217fbeaf7c36220b9f856d6ae3c49bb17be7facda93f8a6cea98a47089c5c"
+ },
+ {
+  "file": "acts/a093-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/7de8c6ed9ad422729a868cb4468a490c.pdf",
+  "what": "The Constitution (Ninety-third Amendment) Act, 2005",
+  "bytes": 105838,
+  "sha256": "144798f13b5cc6ada49a14439e67a95618139286ba286f9c70de7be1c0db8faf"
+ },
+ {
+  "file": "acts/a093-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/aa777da5ac292230760bcc5778f5e0cc.pdf",
+  "what": "The Constitution (Ninety-third Amendment) Act, 2005",
+  "bytes": 124555,
+  "sha256": "8594c731ca153b0160cc5469a452748f53e0fbcebb88fb3996d32e9e5c57c199"
+ },
+ {
+  "file": "acts/a094-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
+  "what": "The Constitution (Ninety-fourth Amendment) Act, 2006",
+  "bytes": 27282,
+  "sha256": "9fd8cde6b5dae43b9f0a580b0dfb5956a7223f157d007cc7177ea6ad1bbc53c2"
+ },
+ {
+  "file": "acts/a094-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c11ce4127687b54ea43522350e5061c5.pdf",
+  "what": "The Constitution (Ninety-fourth Amendment) Act, 2006",
+  "bytes": 90140,
+  "sha256": "17949b3ffc3f99c842aee954ff4d6c2b74e77ab94f68ff353b2ad4cdafd1008e"
+ },
+ {
+  "file": "acts/a095-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/11/206474f718cdbfdc7dfe1a0b178e7518.pdf",
+  "what": "The Constitution (Ninety-fifth Amendment)Act, 2009",
+  "bytes": 582581,
+  "sha256": "944ca4cc31c5a63f9f2e8b1c28036baa38c9286026cc607fbd52af59dfc05735"
+ },
+ {
+  "file": "acts/a095-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/11/beb439bb8a76c1e1a2ed12080ae2fc04.pdf",
+  "what": "The Constitution (Ninety-fifth Amendment)Act, 2009",
+  "bytes": 80666,
+  "sha256": "a479325c8754fac80e315b3c3f135f2df9df868a673c66fe9dc991c0b302316c"
+ },
+ {
+  "file": "acts/a095-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/3f92c076e8d2a82c82e97b296a001df6.pdf",
+  "what": "The Constitution (Ninety-Fifth Amendment) Act, 2009-2023070626",
+  "bytes": 164923,
+  "sha256": "ee5f5a05dee64236c0b76041c7302a04567b79212a9a3f203b7733a426a36df5"
+ },
+ {
+  "file": "acts/a096-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
+  "what": "The Constitution (Ninety-sixth Amendment)Act, 2011",
+  "bytes": 421083,
+  "sha256": "eff27952dea1731a441f13ffa2843d24457d40c7d8e6ceb1441502234b52656c"
+ },
+ {
+  "file": "acts/a096-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b7fffb78c3a0114e03c2fb443c94ab33.pdf",
+  "what": "The Constitution (Ninety-sixth Amendment)Act, 2011",
+  "bytes": 103378,
+  "sha256": "e95e1cc236223f960a16d4e299e1f834029a7de0985cc66b79bac83ada73d57f"
+ },
+ {
+  "file": "acts/a097-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/4499315a6ffd7121c68adacbf1ad8dc9.pdf",
+  "what": "The Constitution (Ninety-seventh Amendment)Act, 2011",
+  "bytes": 1437444,
+  "sha256": "2a5e1424b372e9a6b205f3a96a2002ccd75b9179dd5843611f31a595dcdf9d5f"
+ },
+ {
+  "file": "acts/a097-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b9b1fbb31767c2b8691d66bb5b9de126.pdf",
+  "what": "The Constitution (Ninety-seventh Amendment)Act, 2011",
+  "bytes": 392749,
+  "sha256": "777f37b06a201507a023e2a32f3ec9acdc5034b0eea308b13c8e4973ccc8632e"
+ },
+ {
+  "file": "acts/a098-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/543af8337b820982df352f2ecacfbb23.pdf",
+  "what": "The Constitution (Ninety-eighth Amendment)Act, 2012",
+  "bytes": 217266,
+  "sha256": "83721135330e5420206d0a40d50e3df620354575316d7a8c5c9ec724e71967e8"
+ },
+ {
+  "file": "acts/a099-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/09c2097e2e34183043e9e3f6afc3753d.pdf",
+  "what": "The Constitution (Ninety-ninth Amendment) Act, 2014",
+  "bytes": 99831,
+  "sha256": "5f58f429044f61659521710a610fbe888a276ec98a9c1aa465a9726871b0b02b"
+ },
+ {
+  "file": "acts/a100-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/3b5b640b91d58f470aff54278d6d969b.pdf",
+  "what": "The Constitution (One Hundredth Amendment) Act, 2015",
+  "bytes": 133168,
+  "sha256": "3ad91d6d208e999ad835f54444d96544c4bfa812853f9f44a2ddacf238bbddf1"
+ },
+ {
+  "file": "acts/a100-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/b26d79c4ff541e190c425f01f4ddf3c1.pdf",
+  "what": "The Constitution (One Hundredth Amendment) Act, 2015",
+  "bytes": 795881,
+  "sha256": "3c09467f63070b3f515598755a760370ab8bfe93d087ebf0a1c6c1d7266ef01f"
+ },
+ {
+  "file": "acts/a100-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/453f000760c213e70e8ef505d7b41340.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDREDTH AMENDMENT) ACT, 2015-2023070614",
+  "bytes": 4797205,
+  "sha256": "007ffc1de821f279f0ec9b01fa51296cdb2454fb54e7e602d1d6b4eccd97b1de"
+ },
+ {
+  "file": "acts/a101-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/9543c06bc6c6333e5c61f477e98683bd.pdf",
+  "what": "The Constitution (One hundred and First Amendment) Act, 2016-2023010925",
+  "bytes": 5597840,
+  "sha256": "19a989a7b05fae58b94ae456d018202841977084c81d1f5b23d8b5751775dbd4"
+ },
+ {
+  "file": "acts/a101-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/8b32d6520e976f52efdc700d321ecf9b.pdf",
+  "what": "The Constitution (One Hundred One Amendment) Act, 2016",
+  "bytes": 486234,
+  "sha256": "ed2283894b683fcd0789f6f7991d70cc32ed51442ea28a67632ef4d97b637c55"
+ },
+ {
+  "file": "acts/a101-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
+  "what": "The Constitution (One Hundred One Amendment) Act, 2016",
+  "bytes": 1891645,
+  "sha256": "5b1aecec73a06766bf432269bf57cc2bfd668860eb552e8246ab9531b4d5d9ad"
+ },
+ {
+  "file": "acts/a101-3.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/df359aa58bb575e5d3b91a246a91510e.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FIRST AMENDMENT) ACT, 2016-2023070630",
+  "bytes": 1876463,
+  "sha256": "54ff529a8e361a71bb03f5f226e8ab820fedce7231727ee2671fd074cf5b6135"
+ },
+ {
+  "file": "acts/a102-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND SECOND AMENDMENT)ACT,2018",
+  "bytes": 670317,
+  "sha256": "39d019d9930f8cf4ab9c2db2d1ec06a97c23765ac8171e374bae3184d834e758"
+ },
+ {
+  "file": "acts/a102-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c7bf646c435ca6f149d713cac2974b82.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND SECOND AMENDMENT)ACT,2018",
+  "bytes": 181699,
+  "sha256": "513298ad905d22b2510efb2895495b44d69f8a24dbefa278154cf72461453a79"
+ },
+ {
+  "file": "acts/a102-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/3c3080c450a44c48dd89c492b6733753.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND SECOND AMENDMENT) ACT, 2018-2023070643",
+  "bytes": 994080,
+  "sha256": "16d3e3366a0eca78de0a610eb02537498bb8d8c35db8c3a2e8f5aacb500f4000"
+ },
+ {
+  "file": "acts/a103-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/b6d3d966f087e53f4ed57ca92cf7b1cb.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND THIRD AMENDMENT) ACT, 2019-2023070677",
+  "bytes": 431532,
+  "sha256": "6f04170b2d7399f0f2c5f5ca266f66a1914ef16065e06575e14b2f756a131387"
+ },
+ {
+  "file": "acts/a103-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/50a174b9fb7a7b98de57ddfe2ccc8425.pdf",
+  "what": "The Constitution (103rd Amendment) Act, 2019-2023070624",
+  "bytes": 1039152,
+  "sha256": "237ed0e6474fa1dcb44d4b6a79c0e0098e0c4d893c87dfadfdded92faea07990"
+ },
+ {
+  "file": "acts/a104-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/0dfcf799773805a92bf8df46d05caf55.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FOURTH AMENDMENT) ACT, 2019",
+  "bytes": 115066,
+  "sha256": "ca2a4a85d3594aad964ef904f5539b2d227296dca0f5a9d07027c1da46cb4583"
+ },
+ {
+  "file": "acts/a104-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FOURTH AMENDMENT) ACT, 2019",
+  "bytes": 603481,
+  "sha256": "46125bd43eef53d4a5680ad8cc15f2498ca7baeb39749e770132e5da8febbb35"
+ },
+ {
+  "file": "acts/a104-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/401b5f827f805c648ea497935c30342b.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FOURTH AMENDMENT) ACT,2019-2023070698",
+  "bytes": 295272,
+  "sha256": "f227050fe34178f112d4e1dd9a9582a83a9ee7911106aa6d76dac79cb587898f"
+ },
+ {
+  "file": "acts/a104-3.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/6001399b85f5b88536c28a21c38fa468.pdf",
+  "what": "The Constiution (One Hundred and Fourth Amendment) Act, 2019-2023070642-1",
+  "bytes": 69496,
+  "sha256": "6bcefe51a2822912ea54a0c2e8349008234ef7cf31c23f80c9e6cc1fdccdd32d"
+ },
+ {
+  "file": "acts/a104-4.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/fed7c06e0165b4a5fdf16b7bc6f7ae5e.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FOURTH AMENDMENT) ACT, 2019-2023070694-1",
+  "bytes": 541338,
+  "sha256": "4643accfef604e5513df87f74ab9b3016534b646ffdade37e5cc654ebfd84e6b"
+ },
+ {
+  "file": "acts/a104-5.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/f00849a0094710ccb35265970b0df0a1.pdf",
+  "what": "The Constitution (One Hundred and Fourth Amendment) Act, 2019-2023070664",
+  "bytes": 68228,
+  "sha256": "033f5772d2034ebd24e3522777ef7354b5672060497fb4095e2d490f4a7959bc"
+ },
+ {
+  "file": "acts/a104-6.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/151970665d21a8843a4835d2d757c899.pdf",
+  "what": "The Constitution (One Hundred and Fourth Amendment) Act, 2019-2023070629",
+  "bytes": 2613455,
+  "sha256": "8be7a32bc6d9f43d59345819a2619a10e2f90b55bdd758df486985aa0993d032"
+ },
+ {
+  "file": "acts/a105-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/c7f14fcb7ca4b50bc5b8f39a7e26f9ad.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FIFTH AMENDMENT) ACT, 2021-2023022489",
+  "bytes": 148572,
+  "sha256": "b654f45dd9db237e5718fe755ff8c4b36ec4515b5ef4d6a08d432273e3c67c8e"
+ },
+ {
+  "file": "acts/a105-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/f98100221cb33fa76e84162532b48d56.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FIFTH AMENDMENT) ACT, 2021-2023022489",
+  "bytes": 324075,
+  "sha256": "67766f9b560c2418b5d467e9fc10c64643fa0367808a11d7dbe4fa4b4c8c63ef"
+ },
+ {
+  "file": "acts/a105-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/9bceecf4525997d1e4fa24d83eadd4eb.pdf",
+  "what": "The Constitution (One Hundred and Fifth Amendment) Act, 2021-2023070668",
+  "bytes": 272334,
+  "sha256": "e7d49b69fcfd9506efe33516e01dd46dc426c6f5bfb4b8a9745f4f354570ac88"
+ },
+ {
+  "file": "acts/a105-3.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/5a8891f3b5dd5361fa09b9e629002fc3.pdf",
+  "what": "The Constitution (One hundred and Fifth Amendment) Act,2021-2023070662",
+  "bytes": 113397,
+  "sha256": "706751d8ca3515f668d1ce96984a9375e47bcafab4ee93a104231e68186c4b19"
+ },
+ {
+  "file": "acts/a105-4.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/6e84f0293567eaa462dfcfc0f1997fea.pdf",
+  "what": "The Constitution (One Hundred and Fifth Amendment) Act, 2021-2023070616",
+  "bytes": 180044,
+  "sha256": "70e9da524ef4cf41d0d2a0f8e288e0af5ca912cdb5ec2cf168f6761548b0ccd6"
+ },
+ {
+  "file": "acts/a105-5.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/4a41aed9f17ef621326ef12d4137dfdc.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FIFTH AMENDMENT) ACT,2021-2023070627",
+  "bytes": 70317,
+  "sha256": "415951a119aef93c3e88a990e72e967754fc0b158d5524c7a26a06f5725f9618"
+ },
+ {
+  "file": "acts/a105-6.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/0b9015f916147fcde3c22fb4a33e35db.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FIFTH AMENDMENT) ACT, 2021-2023070686",
+  "bytes": 339403,
+  "sha256": "6043cd7f18ad3585aed5fedb9498e75ff06eec832c15b47029263d05328cdbc5"
+ },
+ {
+  "file": "acts/a105-7.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/58d2f01f72603e965a55d2a604263f2b.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND FIFTH AMENDMENT) ACT, 2021-2023070642",
+  "bytes": 829256,
+  "sha256": "8b5105634c558254d9d0e0c076a0e027d5f75d00ecc4bd40735277aeeead73d8"
+ },
+ {
+  "file": "acts/a105-8.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/e1d634083cd95d87c91faa91dce2b79e.pdf",
+  "what": "The Constitution (One Hundred and Fifth Amendment) Act, 2021-2023070667",
+  "bytes": 855766,
+  "sha256": "5300c7cb42a37caea4cab235f7c19b805396383f2b375335b4071421cf78a03f"
+ },
+ {
+  "file": "acts/a106-0.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2026/06/ddc240d083b18e99fdde759c5725f553.pdf",
+  "what": "The Constitution (One Hundred and Sixth Amendment) Act, 2023",
+  "bytes": 296493,
+  "sha256": "cb97e5330eacfe6edbc9212160be1a660ed80d452d1b8e7b51db3c2b7935ea7f"
+ },
+ {
+  "file": "acts/a106-1.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/09/325fbd610915233ae54ee6bd065ab3e0.pdf",
+  "what": "The Constitution (106th Amendment) Act, 2023",
+  "bytes": 359954,
+  "sha256": "73a8d930790533032f3b993c214d176902157c9e070842983accaa09a7218296"
+ },
+ {
+  "file": "acts/a106-2.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/08/6097c566eaa47a826c79d2c80cd544dc.pdf",
+  "what": "The Constitution (106th Amendment) Act, 2023-202508111710153485",
+  "bytes": 6466661,
+  "sha256": "d8c4c6271bc4ab0f8b633553d1edf7118fd5d4ae0dc083b5618c25d8b2da2389"
+ },
+ {
+  "file": "acts/a106-3.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf",
+  "what": "The Constitution (One Hundred And Sixth Amendment) Act,2023",
+  "bytes": 270745,
+  "sha256": "6cfed39cd43e1bf000ff19a9a614d6852df79c067c26ee8d679a765bfc148e35"
+ },
+ {
+  "file": "acts/a106-4.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/da579778d4c180bcbb2d40af39dafba3.pdf",
+  "what": "The Constitution (One Hundred And Sixth Amendment) Act,2023",
+  "bytes": 150475,
+  "sha256": "105e5f045e6e7b20db2ef838e20de8b0bbab5cd8f26cc71486c18346c744515e"
+ },
+ {
+  "file": "acts/a106-5.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/1632df2741fa5ff26b929458bd202ad7.pdf",
+  "what": "The Constitution (106th Amendment) Act, 2023-202411131322964589",
+  "bytes": 1204016,
+  "sha256": "ef66e58f1e74316286f64ed80b012733549a49c50ea8e6f486be1703a610e9ca"
+ },
+ {
+  "file": "acts/a106-6.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/b0d464c8c3e6d12e28f7594f3082e7ee.pdf",
+  "what": "THE CONSTITUTION (ONE HUNDRED AND SIXTH AMENDMENT) ACT, 2023-202401311797261223",
+  "bytes": 85925,
+  "sha256": "5d68284c6b4d31c50201497f53557cbbea8daee4c380daa132bfb664cd207bbe"
+ },
+ {
+  "file": "acts/a106-7.pdf",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/06/e7776f385cb36a93281393941e04fd76.pdf",
+  "what": "The Constitution (One Hundred and Sixth Amendment) Act, 2023-20240111568304532",
+  "bytes": 30571,
+  "sha256": "fb173d2a2137b23bbdb4a7a622b8662bfc8e37f66993227c5b71a6c8e330e317"
+ }
+]
