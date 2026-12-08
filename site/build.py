@@ -61,10 +61,10 @@ def page(path, title, body, desc="", script="", cls="", here=None):
     t = f"{title} · Leanvidhan" if title != "Leanvidhan" else "Leanvidhan: the Constitution of India in Lean"
     url = BASE + (new + "/" if new else "")
     out = f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<script>try{{if(localStorage.theme==="dark")document.documentElement.dataset.theme="dark"}}catch{{}}</script>
+<script>try{{if(localStorage.look==="light")delete document.documentElement.dataset.theme}}catch{{}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
 <meta name="description" content="{E(desc)}">
@@ -73,14 +73,14 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{BASE}card.png">
 <link rel="icon" href="{up}icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{up}icon.png">
-<meta name="theme-color" content="#faf6ee">
+<meta name="theme-color" content="#0f1013">
 <link rel="preload" href="{up}fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body class="{cls} p-{top or 'home'}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">लीनविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="sb">Search</button><button id="th" class="sb" aria-label="Switch between light and dark">Dark</button></div>
+<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">लीनविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="sb">Search</button><button id="th" class="sb" aria-label="Switch between light and dark">Light</button></div>
 <main id="main">
 {body}
 </main>

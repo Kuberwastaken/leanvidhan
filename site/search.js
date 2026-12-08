@@ -48,7 +48,7 @@ function show() {
 b.onclick = open;
 /* light unless you choose dark */
 const th = document.getElementById('th'), name = () => { th.textContent = document.documentElement.dataset.theme === 'dark' ? 'Light' : 'Dark'; };
-th.onclick = () => { const d = document.documentElement.dataset.theme !== 'dark'; if (d) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme; try { localStorage.theme = d ? 'dark' : 'light'; } catch { /* private window */ } name(); dispatchEvent(new Event('theme')); };
+th.onclick = () => { const d = document.documentElement.dataset.theme !== 'dark'; if (d) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme; try { localStorage.look = d ? 'dark' : 'light'; } catch { /* private window */ } name(); dispatchEvent(new Event('theme')); };
 name();
 /* on a touch screen you tap */
 if (matchMedia('(hover:none)').matches) document.querySelectorAll('.hint').forEach(h => { const t = h.lastChild; t.textContent = t.textContent.replace(/, or point at/, ', or tap').replace(/^(Click|Point at|Move over)/, 'Tap').replace(/^Move (along|across)/, 'Slide $1'); });
