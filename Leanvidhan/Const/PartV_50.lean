@@ -328,7 +328,11 @@ def a83 : Article where
   title := "Duration of Houses of Parliament"
   part := "V"
   adopted := some law!"(1) The Council of States shall not be subject to dissolution, but as nearly as possible one-third of the members thereof shall retire as soon as may be on the expiration of every second year in accordance with the provisions made in that behalf by Parliament by law.\n(2) The House of the People, unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer and the expiration of the said period of five years shall operate as a dissolution of the House:\nProvided that the said period may, while a Proclamation of Emergency is in operation, be extended by Parliament by law for a period not exceeding one year at a time and not extending in any case beyond a period of six months after the Proclamation has ceased to operate.\n"
-  edits := []
+  edits := [
+    ⟨.amendment 42, "17", 19770103, .splice 453 law!"five years " law!"six years "⟩,
+    ⟨.amendment 42, "17", 19770103, .splice 341 law!"five years " law!"six years "⟩,
+    ⟨.amendment 44, "13", 19790620, .splice 452 law!"six years " law!"five years "⟩,
+    ⟨.amendment 44, "13", 19790620, .splice 341 law!"six years " law!"five years "⟩]
   today := some law!"(1) The Council of States shall not be subject to dissolution, but as nearly as possible one-third of the members thereof shall retire as soon as may be on the expiration of every second year in accordance with the provisions made in that behalf by Parliament by law.\n(2) The House of the People, unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer and the expiration of the said period of five years shall operate as a dissolution of the House:\nProvided that the said period may, while a Proclamation of Emergency is in operation, be extended by Parliament by law for a period not exceeding one year at a time and not extending in any case beyond a period of six months after the Proclamation has ceased to operate.\n"
 
 /-- Article 84. Qualification for membership of Parliament -/

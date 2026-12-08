@@ -55,7 +55,7 @@ def solve(B, a, events):
         if not g or not d or B.adopted.get(a) is None:
             raise Unknown("inserted and later omitted: its words are only in the Acts")
         act = 7 if g is True else ordinal(g[1])
-        sec = re.search(r"ss?\. ?(\d+(?: and Sch)?)", words)
+        sec = re.search(r"ss?\.\s*(\d+(?: and Sch)?)", words)
         return [{"act": act, "sec": sec[1] if sec else "29 and Sch", "date": f"{d[3]}-{int(d[2]):02d}-{int(d[1]):02d}", "new": None}]
     if a == "PREAMBLE":
         off = 0

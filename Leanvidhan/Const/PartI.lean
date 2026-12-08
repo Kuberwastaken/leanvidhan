@@ -29,7 +29,9 @@ def a2A : Article where
   title := "Sikkim to be associated with the Union"
   part := "I"
   adopted := none
-  edits := []
+  edits := [
+    ⟨.amendment 35, "2", 19750301, .create law!"Sikkim, which comprises the territories specified in the Tenth Schedule, shall be associated with the Union on the terms and conditions set out in that Schedule. "⟩,
+    ⟨.amendment 36, "5", 19750426, .omit⟩]
   today := none
 
 /-- Article 3. Formation of new States and alteration of areas, boundaries or names of existing States -/

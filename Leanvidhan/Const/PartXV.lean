@@ -56,8 +56,10 @@ def a329 : Article where
   id := "329"
   title := "Bar to interference by courts in electoral matters"
   part := "XV"
-  adopted := some law!"Notwithstanding anything in this Constitution -\n(a) the validity of any law relating to the delimitation of constituencies or the allotment of seats to such constituencies, made or purporting to be made under article 327 or article 328, shall not be called in question in any court;\n(b) no election to either House of Parliament or to the House or either House of the Legislature of a State shall be called in question except by an election petition presented to such authority and in such manner as may be provided for by or under any law made by the appropriate Legislature.\n"
-  edits := []
+  adopted := some law!"Notwithstanding anything in this Constitution- (a) the validity of any law relating to the delimitation of constituencies or the allotment of seats to such constituencies, made or purporting to be made under article 327 or article 328, shall not be called in question in any court;\n(b) no election to either House of Parliament or to the House or either House of the Legislature of a State shall be called in question except by an election petition presented to such authority and in such manner as may be provided for by or under any law made by the appropriate Legislature.\n"
+  edits := [
+    ⟨.amendment 39, "3", 19750810, .splice 0 law!"Notwithstanding anything in this Constitution- " law!"Notwithstanding anything in this Constitution -\nbut subject to the provisions of article 329A- "⟩,
+    ⟨.amendment 44, "35", 19790620, .splice 48 law!"but subject to the provisions of article 329A- " law!""⟩]
   today := some law!"Notwithstanding anything in this Constitution -\n(a) the validity of any law relating to the delimitation of constituencies or the allotment of seats to such constituencies, made or purporting to be made under article 327 or article 328, shall not be called in question in any court;\n(b) no election to either House of Parliament or to the House or either House of the Legislature of a State shall be called in question except by an election petition presented to such authority and in such manner as may be provided for by or under any law made by the appropriate Legislature.\n"
 
 /-- Article 329A. Special provision as to elections to Parliament in the case of Prime Minister and Speaker -/

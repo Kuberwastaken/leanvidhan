@@ -25,6 +25,7 @@ import Leanvidhan.Acts.A033
 import Leanvidhan.Acts.A035
 import Leanvidhan.Acts.A037
 import Leanvidhan.Acts.A038
+import Leanvidhan.Acts.A039
 import Leanvidhan.Acts.A040
 import Leanvidhan.Acts.A041
 import Leanvidhan.Acts.A042

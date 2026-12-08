@@ -1,0 +1,25 @@
+{
+ "art": "172",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "30",
+   "date": "1977-01-03",
+   "old": "five years",
+   "new": "six years",
+   "nth": "all"
+  },
+  {
+   "act": 44,
+   "sec": "24",
+   "date": "1979-09-06",
+   "old": "six years",
+   "new": "five years",
+   "nth": "all"
+  }
+ ],
+ "notes": [
+  "The Forty-second Amendment lengthened the term from five years to six; the Forty-fourth put it back. The edition prints one footnote for both."
+ ]
+}

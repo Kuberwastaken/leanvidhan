@@ -374,7 +374,6 @@ def dangling : List (Day × Ref) := [
   (19720829, ⟨a312A, 2579, law!"article 314", a314, 0, Text.empty⟩),
   (19790620, ⟨a323B, 912, law!"article 329 and article 329A", a329A, 0, Text.empty⟩),
   (20260501, ⟨a370, 74, law!"article 238", a238, 0, Text.empty⟩),
-  (19561101, ⟨a291, 869, law!"clause (1) of article 278", a278, 0, law!"(1)"⟩),
   (19561101, ⟨a370, 74, law!"article 238", a238, 0, Text.empty⟩),
   (20160912, ⟨a279A, 1287, law!"article 269A", a269A, 0, Text.empty⟩)]
 
@@ -382,6 +381,7 @@ theorem dangling_dangle : dangling.all (fun r => r.2.danglesOn r.1) = true := by
 
 /-- The article is there but the clause is not. -/
 def clauseLost : List (Day × Ref) := [
+  (19561101, ⟨a366, 4506, law!"clause (1) of article 291", a291, 0, law!"(1)"⟩),
   (20190806, ⟨a367, 1728, law!"clause (3) of article 370", a370, 0, law!"(3)"⟩)]
 
 theorem clauseLost_lost : clauseLost.all (fun r => r.2.saidOn r.1 && (r.2.dst.on r.1).isSome && !r.2.dst.speaks r.1 r.2.clause) = true := by decide +kernel

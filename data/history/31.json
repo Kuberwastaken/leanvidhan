@@ -35,5 +35,11 @@
   "The edition prints only the omission. The changes of 1955 and 1972 are known from the Acts alone.",
   "The 42nd Amendment, s. 3, inserts the sub-heading \"Saving of Certain Laws\" after this article. It does not change the article.",
   "The 1st Amendment inserts articles 31A and 31B after this article and does not change it."
+ ],
+ "base_fix": [
+  [
+   "clause (2}.",
+   "clause (2)."
+  ]
  ]
 }

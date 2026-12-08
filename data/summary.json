@@ -1,0 +1,53 @@
+{
+ "provisions": 507,
+ "adopted_1949": 396,
+ "inserted_later": 111,
+ "in_force_2026": 472,
+ "never_amended": 219,
+ "inserted_and_gone": [
+  "2A",
+  "31D",
+  "32A",
+  "131A",
+  "144A",
+  "226A",
+  "228A",
+  "257A",
+  "329A",
+  "359A"
+ ],
+ "never_in_force": [
+  "268A"
+ ],
+ "edits": 704,
+ "amendment_acts_with_edits": 92,
+ "words_1949": 56380,
+ "words_2026": 78362,
+ "histories_from_footnotes": 147,
+ "histories_by_reader": 164,
+ "passages_proved_verbatim": 396,
+ "passages_not_proved": 84,
+ "print_departures": 20,
+ "articles_with_print_departures": 17,
+ "references_land": 330,
+ "references_dangle_today": 9,
+ "references_dangled_before": 4,
+ "citations": 66,
+ "theorems_by_hand": 77,
+ "acts_missing_edits": [
+  3,
+  9,
+  21,
+  29,
+  34,
+  47,
+  66,
+  71,
+  76,
+  78,
+  88,
+  92,
+  96,
+  100
+ ]
+}

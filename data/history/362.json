@@ -1,12 +1,22 @@
 {
  "art": "362",
- "by": "footnotes",
+ "by": "reader",
  "edits": [
   {
-   "act": 26,
+   "act": 7,
    "sec": "29 and Sch",
+   "date": "1956-11-01",
+   "old": "clause (1) of",
+   "new": ""
+  },
+  {
+   "act": 26,
+   "sec": "2",
    "date": "1971-12-28",
    "new": null
   }
+ ],
+ "notes": [
+  "The Seventh Amendment left out \"clause (1) of\" because it had reduced article 291 to one clause."
  ]
 }

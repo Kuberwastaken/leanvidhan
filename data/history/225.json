@@ -1,0 +1,24 @@
+{
+ "art": "225",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "37",
+   "date": "1977-02-01",
+   "old": "Provided that any restriction to which the exercise of original jurisdiction by any of the High Courts with respect to any matter concerning the revenue or concerning any act ordered or done in the collection thereof was subject immediately before the commencement of this Constitution shall no longer apply to the exercise of such jurisdiction.",
+   "new": ""
+  },
+  {
+   "act": 44,
+   "sec": "29",
+   "date": "1979-06-20",
+   "old": "",
+   "after": "immediately before the commencement of this Constitution:",
+   "new": "Provided that any restriction to which the exercise of original jurisdiction by any of the High Courts with respect to any matter concerning the revenue or concerning any act ordered or done in the collection thereof was subject immediately before the commencement of this Constitution shall no longer apply to the exercise of such jurisdiction."
+  }
+ ],
+ "notes": [
+  "The Forty-second Amendment omitted the proviso and the Forty-fourth put the same words back."
+ ]
+}

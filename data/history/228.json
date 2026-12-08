@@ -1,0 +1,23 @@
+{
+ "art": "228",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "41",
+   "date": "1977-02-01",
+   "old": "it shall withdraw the case and may-",
+   "new": "it shall withdraw the case and, subject to the provisions of article 131A, may-"
+  },
+  {
+   "act": 43,
+   "sec": "9",
+   "date": "1978-04-13",
+   "old": "subject to the provisions of article 131A,",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "Changed by the Forty-second Amendment and restored by the Forty-third."
+ ]
+}

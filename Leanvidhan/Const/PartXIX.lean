@@ -45,7 +45,8 @@ def a362 : Article where
   part := "XIX"
   adopted := some law!"In the exercise of the power of Parliament or of the Legislature of a State to make laws or in the exercise of the executive power of the Union or of a State, due regard shall be had to the guarantee or assurance given under any such covenant or agreement as is referred to in clause (1) of article 291 with respect to the personal rights, privileges and dignities of the Ruler of an Indian State. "
   edits := [
-    ⟨.amendment 26, "29 and Sch", 19711228, .omit⟩]
+    ⟨.amendment 7, "29 and Sch", 19561101, .splice 277 law!"clause (1) of " law!""⟩,
+    ⟨.amendment 26, "2", 19711228, .omit⟩]
   today := none
 
 /-- Article 363. Bar to interference by courts in disputes arising out of certain treaties, agreements, etc -/
