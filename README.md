@@ -41,7 +41,7 @@ Sixteen of these are in [`Findings.lean`](Leanvidhan/Findings.lean), each with b
 
 **Nine references point at articles that are not there.** Another 330 are proved to land. [`Refs.lean`](Leanvidhan/Refs.lean)
 
-**1,668 sections of central Acts still cite repealed laws,** the old criminal codes above all. [`Central.lean`](Leanvidhan/Central.lean)
+**A check-up of 802 Acts of Parliament.** 1,657 of their sections cite a repealed law, eight cite a section that is not there, and 161 speak of things that are gone, such as Part B States and annas. The shortest fifth of Acts has 0.81 problems per 1,000 words and the longest 0.30, yet 89% of the longest have at least one. These are scripts and readings, not proofs. [`checkup.py`](tools/checkup.py)
 
 All 142 faults, sorted by kind and by how each is known, are in [`data/faults.json`](data/faults.json).
 
@@ -119,7 +119,7 @@ python tools/gen_lean.py            # needed once before the site
 python site/build.py && python -m http.server -d site/dist
 ```
 
-To rebuild the data from the sources, with PyMuPDF installed: `fetch.py`, `parse_today.py`, `collate_1949.py`, `notes.py`, `acts.py`, `solve.py`, `gen_lean.py`, `refs.py`, `findings.py`, `rules_lean.py`, `bills.py`, `central.py`, `attempts.py`, `faults.py`, `export.py`, `summary.py`, all in `tools/`, in that order. `data/MANIFEST.json` has the URL and checksum of every source. The scanned Acts also go through `ocr_scans.ps1`, which uses the OCR built into Windows.
+To rebuild the data from the sources, with PyMuPDF installed: `fetch.py`, `parse_today.py`, `collate_1949.py`, `notes.py`, `acts.py`, `solve.py`, `gen_lean.py`, `refs.py`, `findings.py`, `rules_lean.py`, `bills.py`, `central.py`, `checkup.py`, `attempts.py`, `faults.py`, `export.py`, `summary.py`, all in `tools/`, in that order. `data/MANIFEST.json` has the URL and checksum of every source. The scanned Acts also go through `ocr_scans.ps1`, which uses the OCR built into Windows.
 
 | Where | What |
 |---|---|
@@ -129,8 +129,13 @@ To rebuild the data from the sources, with PyMuPDF installed: `fetch.py`, `parse
 | `Leanvidhan/Model` | models of the Constitution, written by hand |
 | `Leanvidhan/Const`, `Acts`, `Refs`, `Findings`, `Rules`, `Central` | generated from `data/` |
 | `data/history`, `data/rules` | how each article changed ([how to write one](docs/writing-histories.md)), and the rules in it |
-| `site` | the site: every article, the fault register, the workbench and the cases |
+| `site` | the site: the home page is a case study in figures, `explore` has every law by year and every article by version, `docs` has the rest |
+| `data/gists.json` | one plain sentence on what each amendment did, written by a language model from the Act |
 
 ## Sources
 
 The Legislative Department, Ministry of Law and Justice, for the 2026 edition and the Amendment Acts. Parliament's website and the Gazette of India for bills and tax law. The Internet Archive for the early texts. PRS Legislative Research and the Election Commission of India for the 2022 presidential figures. [open-laws](https://github.com/kanoonhq/open-laws) for the central Acts.
+
+## Licence
+
+[Apache 2.0](LICENSE) for the code, proofs, readings and site. The law itself is not ours to license. See [NOTICE](NOTICE).
