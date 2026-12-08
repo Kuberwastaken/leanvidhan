@@ -1,0 +1,662 @@
+{
+ "1": {
+  "name": "Speech limits and land reform",
+  "line": "Widens the government's power to restrict speech, shields land reform laws from court challenge, and allows special help for disadvantaged groups.",
+  "more": "It answers court rulings on speech, caste-based admissions and land reform, and says speech limits must be \"reasonable\". A new protected list, the Ninth Schedule, shelters named laws from fundamental rights challenges."
+ },
+ "2": {
+  "name": "Larger Lok Sabha constituencies",
+  "line": "Lets a member of the Lok Sabha, the lower house of Parliament, represent more than 750,000 people.",
+  "more": "The Constitution had required at least one member for every 750,000 people, while capping elected members at 500. Dropping that requirement cleared the way for redrawing constituencies using the 1951 census."
+ },
+ "3": {
+  "name": "Control over essential goods",
+  "line": "Lets both Parliament and the states regulate trade, production and supply of food, cattle fodder, raw cotton and raw jute.",
+  "more": "It rewrites one entry in the list of subjects on which both levels of government can make laws. No article of the Constitution changes."
+ },
+ "4": {
+  "name": "Property takeovers and compensation",
+  "line": "Stops courts from striking down a law that takes private property because the compensation it offers is too low.",
+  "more": "It responds to Supreme Court rulings that even regulation limiting an owner's rights could require compensation. It also protects laws for temporary government management of property, and laws creating state monopolies in trade."
+ },
+ "5": {
+  "name": "Deadline for states' views",
+  "line": "Lets the President set a time limit for states to comment on proposed changes to their area, boundaries or name.",
+  "more": "Once the time runs out, Parliament can take up the proposal even if the state has not replied. The earlier rule required the states' views to be sought but set no deadline."
+ },
+ "6": {
+  "name": "Sales tax between states",
+  "line": "Gives Parliament, rather than the states, the power to tax sales of goods that cross state lines.",
+  "more": "The money still goes to the states, and newspapers are excluded. Parliament can also decide when a sale counts as interstate, and limit state taxes on goods it declares especially important to interstate trade."
+ },
+ "7": {
+  "name": "Reorganisation of the states",
+  "line": "Redraws India's map by ending the old three-class system of states and replacing it with states and Union territories.",
+  "more": "It carries out the 1956 reorganisation of states and drops the office of Rajpramukh, the head of certain former princely states. One person can now be Governor of several states, and Lok Sabha seats are to be readjusted after every census."
+ },
+ "8": {
+  "name": "Reserved seats extended to 1970",
+  "line": "Keeps reserved seats for Scheduled Castes and Scheduled Tribes, and nominated seats for Anglo-Indians, for ten more years.",
+  "more": "These arrangements in the Lok Sabha and state assemblies were due to end ten years after the Constitution began. The limit becomes twenty years."
+ },
+ "9": {
+  "name": "Land transfer to Pakistan",
+  "line": "Allows India to transfer certain border territories to Pakistan under agreements the two governments made between 1958 and 1960.",
+  "more": "The agreements settled boundary disputes involving Assam, Punjab, West Bengal and Tripura. The Supreme Court had advised that giving up territory required a constitutional amendment."
+ },
+ "10": {
+  "name": "Dadra and Nagar Haveli joins",
+  "line": "Makes Dadra and Nagar Haveli a Union territory of India and lets the President make regulations for governing it.",
+  "more": "The formerly Portuguese-ruled area had asked to join India. Its local council, the Varishta Panchayat, passed a formal resolution to that effect in June 1961."
+ },
+ "11": {
+  "name": "Electing the Vice-President",
+  "line": "Lets members of Parliament elect the Vice-President without having to gather for a joint meeting of both Houses.",
+  "more": "It also says the election of a President or Vice-President cannot be challenged because some seats among the voting members were empty. The government considered the joint meeting unnecessary and possibly impractical."
+ },
+ "12": {
+  "name": "Goa, Daman and Diu join",
+  "line": "Lists Goa, Daman and Diu as a Union territory and lets the President make regulations for governing it.",
+  "more": "India took over these Portuguese-ruled territories in December 1961. The listing is backdated to 20 December 1961, the day they were treated as becoming part of India."
+ },
+ "13": {
+  "name": "Special status for Nagaland",
+  "line": "Protects Naga customs, customary law and land ownership from Acts of Parliament unless Nagaland's own assembly agrees to apply them.",
+  "more": "It follows a 1960 agreement with Naga leaders to form a separate state from an area within Assam. The Governor gets special responsibility for law and order during unrest, and Tuensang district gets its own arrangements for ten years."
+ },
+ "14": {
+  "name": "Pondicherry and local legislatures",
+  "line": "Makes Pondicherry a Union territory and lets Parliament create legislatures and ministries for several Union territories.",
+  "more": "Pondicherry, Karikal, Mahe and Yanam had been French, and the limit on Lok Sabha members from Union territories rises from 20 to 25 to make room. Himachal Pradesh, Manipur, Tripura, and Goa, Daman and Diu could also get local governments."
+ },
+ "15": {
+  "name": "Judges and civil servants",
+  "line": "Raises the retirement age of High Court judges from 60 to 62 and rewrites the process for disciplining civil servants.",
+  "more": "Civil servants must be told the charges and heard before dismissal or demotion. People can also challenge government action in the High Court where the dispute arose, even if the authority is based elsewhere."
+ },
+ "16": {
+  "name": "Protecting India's sovereignty",
+  "line": "Allows reasonable limits on speech, assembly and association to protect India's sovereignty and integrity, and requires election candidates to swear an oath.",
+  "more": "Candidates for Parliament and state legislatures, along with ministers, legislators and senior judges, must pledge to uphold the country's sovereignty and integrity. The changes follow recommendations from a national integration committee."
+ },
+ "17": {
+  "name": "Wider land reform protection",
+  "line": "Extends protection from court challenges to land reform laws covering more kinds of farmland, including land held directly by cultivators.",
+  "more": "Courts had struck down several state laws because the land involved did not count as an \"estate\". Owners who farm their own land within the legal size limit get a safeguard: the government must pay at least market value to take it."
+ },
+ "18": {
+  "name": "Redrawing Union territories",
+  "line": "Makes clear that Parliament can create, merge or redraw Union territories in the same way as states.",
+  "more": "The category of Union territory was created in 1956, but the article on forming states was not updated to mention it. Parliament can also join part of one state or territory to another."
+ },
+ "19": {
+  "name": "End of election tribunals",
+  "line": "Removes the Election Commission's power to appoint special tribunals to decide disputes over parliamentary and state elections.",
+  "more": "It clears the way for High Courts to hear these cases instead. The Election Commission had recommended the change in its report on the 1962 general elections."
+ },
+ "20": {
+  "name": "Rescuing district judges' rulings",
+  "line": "Makes valid the past appointments and rulings of certain district judges whose selection or transfer had broken constitutional rules.",
+  "more": "Supreme Court judgments had thrown their decisions into doubt, and district courts in Uttar Pradesh had almost stopped working. The protection covers people already in judicial service or with at least seven years as lawyers."
+ },
+ "21": {
+  "name": "Sindhi language recognised",
+  "line": "Adds Sindhi to the Constitution's list of recognised languages, known as the Eighth Schedule.",
+  "more": "Sindhi speakers had long asked for this. Sindhi had no defined region of its own in India after Partition, but it had been the language of a province of undivided India."
+ },
+ "22": {
+  "name": "Autonomous state within Assam",
+  "line": "Lets Parliament create a self-governing state inside Assam for some of its tribal areas, with its own legislature and ministers.",
+  "more": "The power was used to set up Meghalaya, which later became a full state. The President can also create a committee of Assam's assembly that includes members elected from the tribal areas."
+ },
+ "23": {
+  "name": "Reserved seats extended to 1980",
+  "line": "Keeps reserved seats for Scheduled Castes and Scheduled Tribes, and nominated seats for Anglo-Indians, for another ten years.",
+  "more": "Nagaland is left out of the reservation for Scheduled Tribes because more than ninety per cent of its people are tribal. Governors can now nominate only one Anglo-Indian member to a state assembly, instead of as many as they think fit."
+ },
+ "24": {
+  "name": "Parliament's power to amend",
+  "line": "States that Parliament can change any part of the Constitution, including fundamental rights.",
+  "more": "It answers the Supreme Court's 1967 Golak Nath ruling, which said Parliament could not take those rights away. The President must now approve any constitutional amendment passed by Parliament, with no option to refuse."
+ },
+ "25": {
+  "name": "Property and economic policy",
+  "line": "Limits court challenges over payment for property the government takes, and protects laws meant to spread wealth more widely.",
+  "more": "After the Supreme Court's bank nationalisation ruling, owners are promised an \"amount\" rather than \"compensation\". Laws to share resources or prevent concentrated wealth can override certain fundamental rights, though in 1973 the Supreme Court struck down the part barring courts from checking a law's stated purpose."
+ },
+ "26": {
+  "name": "End of privy purses",
+  "line": "Ends official recognition of India's former princely rulers and abolishes the payments the government made to them.",
+  "more": "The payments, called privy purses, had been guaranteed when the princely states joined India. The constitutional promise to respect the rulers' personal rights and privileges is removed too."
+ },
+ "27": {
+  "name": "Northeast territories and Manipur",
+  "line": "Allows Mizoram its own legislature and ministers, and lets the President make regulations for Mizoram and Arunachal Pradesh.",
+  "more": "Manipur can have an assembly committee of members elected from its Hill Areas, as part of a wider reorganisation of the northeast. Administrators of Union territories with legislatures can issue temporary laws when the legislature is not sitting."
+ },
+ "28": {
+  "name": "Colonial-era officers' privileges",
+  "line": "Ends the guaranteed pay, leave, pension and disciplinary rights of civil servants appointed under British rule.",
+  "more": "Parliament can now change or cancel those terms, even for past periods. The government said a class of officers with unchangeable service conditions did not fit the changed social order."
+ },
+ "29": {
+  "name": "Kerala land reform laws",
+  "line": "Protects two Kerala land reform laws, passed in 1969 and 1971, from being struck down for violating fundamental rights.",
+  "more": "Courts had invalidated some key provisions of Kerala's land reforms, and the government feared tenants would suffer. The two laws join the Ninth Schedule, a list of protected laws that already included Kerala's main land reform Act."
+ },
+ "30": {
+  "name": "Civil appeals to Supreme Court",
+  "line": "Bases civil appeals to the Supreme Court on the importance of the legal question, not the money at stake.",
+  "more": "Cases worth at least 20,000 rupees could previously qualify on value alone. Now, as the Law Commission recommended, the High Court must certify that a case raises an important legal question that the Supreme Court needs to decide."
+ },
+ "31": {
+  "name": "Larger Lok Sabha",
+  "line": "Raises the maximum number of Lok Sabha members elected from the states from 500 to 525.",
+  "more": "The limit for Union territories falls from 25 to 20, and states with up to six million people are exempt from the rule matching seats to population. Reserved seats for Scheduled Tribes are also adjusted in the northeast."
+ },
+ "32": {
+  "name": "Fair opportunities in Andhra Pradesh",
+  "line": "Lets the President order fair access to government jobs and education for people from different parts of Andhra Pradesh.",
+  "more": "It follows the 1973 Six-Point Formula, agreed by state leaders after discontent in Telangana and other areas. It replaces an earlier system of regional committees and lets Parliament set up a university in the state."
+ },
+ "33": {
+  "name": "Resignations must be genuine",
+  "line": "Makes a legislator's resignation take effect only when the presiding officer of the House accepts it.",
+  "more": "The Speaker or Chairman must refuse a resignation that appears forced or fake. The rule covers Parliament and state legislatures, and responds to cases where state assembly members were pressured into resigning."
+ },
+ "34": {
+  "name": "Shield for land ceiling laws",
+  "line": "Protects more state laws limiting how much land a family can own from being struck down for violating fundamental rights.",
+  "more": "States had tightened their land limits after a 1972 conference of Chief Ministers. The protected list also gains two laws, from Bihar and for Gudalur, that abolish intermediaries between farmers and the government."
+ },
+ "35": {
+  "name": "Sikkim linked to India",
+  "line": "Makes Sikkim an associate of India, with its own terms and representation in Parliament, without making it a full state.",
+  "more": "Sikkim's Assembly had asked in 1974 for a place in India's parliamentary system. The arrangement was short-lived: Sikkim became a full state the following year."
+ },
+ "36": {
+  "name": "Sikkim becomes a state",
+  "line": "Makes Sikkim a full state of India, ending its brief status as an associate, and sets special rules for its government.",
+  "more": "Sikkim's Assembly had voted to abolish the Chogyal, its monarch, and join India. An opinion poll in April 1975 backed this by 59,637 votes to 1,496."
+ },
+ "37": {
+  "name": "Arunachal Pradesh legislature",
+  "line": "Lets Arunachal Pradesh, then a Union territory, have an elected legislature and a Council of Ministers.",
+  "more": "These were to replace an advisory council and counsellors working under a Chief Commissioner. The President's power to make regulations for the territory was to apply only while its Assembly was dissolved or suspended."
+ },
+ "38": {
+  "name": "Emergency decisions beyond courts",
+  "line": "Stops courts from questioning the President's decision to declare an emergency, take over a state's government or issue temporary laws.",
+  "more": "Passed during the Emergency of 1975, it gives similar protection to temporary laws issued by Governors and Union territory administrators. The 44th Amendment later removed the bar on court review."
+ },
+ "39": {
+  "name": "Prime Minister's election disputes",
+  "line": "Takes disputes over the election of the President, Vice-President, Prime Minister and Speaker away from the ordinary courts.",
+  "more": "It followed the Allahabad High Court's 1975 ruling against Prime Minister Indira Gandhi's election. The Supreme Court struck down the part covering her pending case later that year."
+ },
+ "40": {
+  "name": "Ocean resources and land laws",
+  "line": "Gives the Union government ownership of the resources in India's exclusive economic zone, the sea area beyond its territorial waters.",
+  "more": "Parliament, rather than a presidential proclamation, now sets the limits of India's sea zones. The Act also aims to protect more laws, including state land reforms, from challenges based on fundamental rights."
+ },
+ "41": {
+  "name": "State recruitment commissioners' retirement",
+  "line": "Raises the retirement age for members of state Public Service Commissions, which help recruit government staff, from 60 to 62.",
+  "more": "Officials and professors had little reason to join, because their own retirement ages of 58 and 60 left them only a short time to serve. The six-year limit on a term stays."
+ },
+ "42": {
+  "name": "Sweeping Emergency-era changes",
+  "line": "Strengthens the central government, limits the courts' power to strike down laws, and lists fundamental duties for every citizen.",
+  "more": "Passed during the Emergency, it adds \"socialist\" and \"secular\" to the Preamble and extends the Lok Sabha's term from five to six years. Later amendments reversed many of its changes."
+ },
+ "43": {
+  "name": "Court powers restored",
+  "line": "Gives the Supreme Court and High Courts back powers to review laws that were taken away during the Emergency.",
+  "more": "High Courts can again rule on central laws, and the special two-thirds majority of Supreme Court judges needed to strike down a law goes. Parliament's special power to make laws against \"anti-national activities\" is also removed."
+ },
+ "44": {
+  "name": "Safeguards after the Emergency",
+  "line": "Makes it harder to misuse emergency powers and turns the right to property from a fundamental right into an ordinary legal right.",
+  "more": "An emergency now needs war, external aggression or armed rebellion, not just \"internal disturbance\", and the right to life and liberty cannot be suspended. The Lok Sabha's term returns to five years."
+ },
+ "45": {
+  "name": "Reserved seats until 1990",
+  "line": "Keeps reserved seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and state assemblies for another ten years.",
+  "more": "The seats were due to end thirty years after the Constitution began, and the limit becomes forty. Nominated seats for the Anglo-Indian community continue for the same period."
+ },
+ "46": {
+  "name": "Wider sales tax",
+  "line": "Lets governments tax deals that work like sales, such as goods used in building contracts or sold on hire purchase.",
+  "more": "Supreme Court rulings, starting with the Gannon Dunkerley case in 1958, had kept such deals outside sales tax. Goods sent between states without a sale, for example to a company's own branch, can also be taxed."
+ },
+ "47": {
+  "name": "More land reforms protected",
+  "line": "Protects more state land reform laws from being struck down for violating fundamental rights.",
+  "more": "The laws were put forward by Assam, Bihar, Haryana, Tamil Nadu, Uttar Pradesh, West Bengal, and Goa, Daman and Diu. Some update laws that were already protected, since that protection did not cover later changes."
+ },
+ "48": {
+  "name": "Longer central rule in Punjab",
+  "line": "Allows direct rule of Punjab by the central government, which began in October 1983, to continue for up to two years.",
+  "more": "Going beyond one year normally required special conditions to be met. The government said the situation in the state might make a longer period necessary."
+ },
+ "49": {
+  "name": "Tribal self-government in Tripura",
+  "line": "Gives tribal areas in Tripura the constitutional system of self-governing district councils already used in parts of the north-east.",
+  "more": "Tripura already had a tribal district council, set up under an ordinary 1979 law. The state's Assembly had twice asked for it to have the firmer backing of the Constitution."
+ },
+ "50": {
+  "name": "Rights of intelligence staff",
+  "line": "Lets Parliament restrict the fundamental rights of intelligence staff, forces guarding public property and those running their communications systems.",
+  "more": "Parliament could already do this for the armed forces and the police. The stated aim is to ensure that these staff do their duties properly and maintain discipline."
+ },
+ "51": {
+  "name": "Tribal seats in the north-east",
+  "line": "Extends reserved Lok Sabha seats to Scheduled Tribes in Meghalaya, Nagaland, Arunachal Pradesh and Mizoram.",
+  "more": "Scheduled Tribes also get reserved seats in the state assemblies of Nagaland and Meghalaya. These areas had been left out of the reservation rules, and Meghalaya's Assembly had asked for the change in 1980."
+ },
+ "52": {
+  "name": "Anti-defection law",
+  "line": "Makes members of Parliament and state legislatures lose their seats if they quit their party or defy its voting instructions.",
+  "more": "Independent members lose their seats if they join a party after being elected. The detailed rules are in a new Tenth Schedule, added to curb politicians switching sides."
+ },
+ "53": {
+  "name": "Special protections for Mizoram",
+  "line": "Keeps Parliament's laws on Mizo religion, customs, customary justice and land from applying in Mizoram unless its Assembly agrees.",
+  "more": "It carries out part of the 1986 peace settlement with the Mizo National Front, which also promised statehood. The new state's Assembly must have at least forty members."
+ },
+ "54": {
+  "name": "Higher pay for judges",
+  "line": "Raises the salaries of Supreme Court and High Court judges and lets Parliament change them in future by ordinary law.",
+  "more": "Judges' salaries had not changed since 1950. The Chief Justice of India's monthly pay goes from Rs. 5,000 to Rs. 10,000, and a High Court judge's from Rs. 3,500 to Rs. 8,000."
+ },
+ "55": {
+  "name": "Special rules for Arunachal Pradesh",
+  "line": "Gives the Governor of the new state of Arunachal Pradesh special responsibility for law and order.",
+  "more": "The Governor must consult the state's ministers but makes the final decision, until the President ends this power. The government cited the state's sensitive location."
+ },
+ "56": {
+  "name": "Assembly for Goa",
+  "line": "Requires the Legislative Assembly of the new state of Goa to have at least thirty members.",
+  "more": "Goa was being separated from Daman and Diu, which became its own Union territory. The low minimum let the existing Assembly continue until elections for a planned forty-member house."
+ },
+ "57": {
+  "name": "Counting north-east tribal seats",
+  "line": "Sets how many assembly seats are reserved for Scheduled Tribes in Arunachal Pradesh, Meghalaya, Mizoram and Nagaland.",
+  "more": "If tribal members hold every seat in the existing assembly, all but one are reserved; otherwise, the reserved share matches the share they already hold. The rule lasts until seats are readjusted using the first census after 2000."
+ },
+ "58": {
+  "name": "Official Hindi Constitution",
+  "line": "Provides for an official Hindi text of the Constitution, kept up to date with all its amendments.",
+  "more": "The Constitution was adopted in English, with a Hindi translation published in 1950. The President can now publish that translation with updated wording, so that it can be used in legal work."
+ },
+ "59": {
+  "name": "Emergency powers for Punjab",
+  "line": "Makes it easier to declare an emergency in Punjab and allows direct central rule there to continue beyond one year.",
+  "more": "Citing rising terrorist violence, the government could base an emergency there on \"internal disturbance\", a ground removed nationwide after the Emergency of the 1970s. These changes were repealed in 1990."
+ },
+ "60": {
+  "name": "Higher cap on profession tax",
+  "line": "Raises the most a person can be charged in yearly tax on their job or trade from Rs. 250 to Rs. 2,500.",
+  "more": "The old limit dated from 1949, and states said rising prices had made it outdated. It also meant that people with high salaries paid no more than Rs. 250 a year."
+ },
+ "61": {
+  "name": "Voting age lowered to 18",
+  "line": "Lowers the voting age from 21 to 18 for elections to the Lok Sabha and state assemblies.",
+  "more": "The government said young people were politically aware and deserved a say. Many other countries, and some Indian states in their local elections, already used 18."
+ },
+ "62": {
+  "name": "Reserved seats until 2000",
+  "line": "Keeps reserved seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and state assemblies for another ten years.",
+  "more": "The seats were due to end forty years after the Constitution began, and the limit becomes fifty. Nominated seats for the Anglo-Indian community continue for the same period."
+ },
+ "63": {
+  "name": "Punjab emergency powers repealed",
+  "line": "Removes the special powers to declare an emergency in Punjab and to extend direct central rule there.",
+  "more": "The powers had been added in 1988 by the 59th Amendment. On reconsideration, the government said they were no longer needed."
+ },
+ "64": {
+  "name": "Punjab central rule extended",
+  "line": "Allows direct rule of Punjab by the central government, which began in May 1987, to last up to three and a half years.",
+  "more": "The normal maximum is three years, which was due to run out in May 1990. The government said conditions in the state were not yet right for free and peaceful elections."
+ },
+ "65": {
+  "name": "Scheduled Castes and Tribes commission",
+  "line": "Creates a national commission to watch over the rights of Scheduled Castes and Scheduled Tribes, replacing a single officer.",
+  "more": "The commission has a chairperson, a vice-chairperson and five other members. It looks into how constitutional protections are working, and its reports go to Parliament and state legislatures."
+ },
+ "66": {
+  "name": "More land laws protected",
+  "line": "Adds more state land laws to the list protected from being struck down for violating fundamental rights.",
+  "more": "The additions include Andhra Pradesh rules on land transfers in Scheduled Areas, which are areas with special protections for tribal communities, and a Bihar tenancy law."
+ },
+ "67": {
+  "name": "President's Rule in Punjab",
+  "line": "Central rule in Punjab can now last up to four years, instead of the three and a half allowed earlier in 1990.",
+  "more": "It applies to the direct rule imposed on Punjab in May 1987. The government said conditions in the State still did not allow free and peaceful elections to its Assembly."
+ },
+ "68": {
+  "name": "Longer Central rule in Punjab",
+  "line": "Central rule in Punjab can now last up to five years, instead of the four allowed by the previous extension.",
+  "more": "The normal limit for any State is three years. Punjab had been under direct rule since May 1987, and earlier extensions had already stretched the limit because elections were judged not possible."
+ },
+ "69": {
+  "name": "An elected Assembly for Delhi",
+  "line": "Delhi becomes the National Capital Territory, with its own elected Legislative Assembly and a Council of Ministers.",
+  "more": "It remains a Union territory, and its administrator is now called the Lieutenant Governor. Police, public order and land stay outside the Assembly's powers, and the President can step in if Delhi's government cannot function properly."
+ },
+ "70": {
+  "name": "Delhi and Pondicherry presidential votes",
+  "line": "Elected Assembly members in Delhi and Pondicherry gain a vote in choosing the President of India.",
+  "more": "Until then, only elected members of Parliament and of State Assemblies could vote. It also confirms that Parliament can fill in the details of Delhi's government by ordinary law, without the special procedure for changing the Constitution."
+ },
+ "71": {
+  "name": "Konkani, Manipuri and Nepali recognised",
+  "line": "Konkani, Manipuri and Nepali join the Constitution's list of recognised languages.",
+  "more": "The government was responding to demands for their inclusion. It noted that Nepali is also known in some areas as Gorkha Bhasa. The list, called the Eighth Schedule, grows from 15 languages to 18."
+ },
+ "72": {
+  "name": "Tribal seats in Tripura",
+  "line": "Scheduled Tribes in Tripura are guaranteed at least the share of State Assembly seats they held when the law took effect.",
+  "more": "The guarantee is temporary. It lasts until Assembly seats are reworked using the first census after 2000, and overrides the usual rule that ties reserved seats to population."
+ },
+ "73": {
+  "name": "Elected village councils",
+  "line": "Every State must have elected village and district councils, called Panchayats, with five-year terms and seats reserved for Scheduled Castes, Scheduled Tribes and women.",
+  "more": "Panchayats existed before, but often went years without elections, money or real powers. Independent State Election Commissions now run their polls and State Finance Commissions review their funding. Some tribal areas and north-eastern States are exempt."
+ },
+ "74": {
+  "name": "Elected city and town councils",
+  "line": "Every State must have elected councils for its towns and cities, with five-year terms and seats reserved for Scheduled Castes, Scheduled Tribes and women.",
+  "more": "Many urban bodies had grown weak through missed elections, long takeovers by State governments and few powers. The law also requires ward committees in larger towns and planning committees for districts and metropolitan areas."
+ },
+ "75": {
+  "name": "Tribunals for rent disputes",
+  "line": "Legislatures can set up special tribunals to decide disputes between landlords and tenants.",
+  "more": "Rent control and tenancy rights join the list of subjects, such as tax and land reform, that tribunals can handle in place of ordinary courts."
+ },
+ "76": {
+  "name": "Tamil Nadu's 69 percent quota",
+  "line": "Tamil Nadu's law reserving 69 percent of college seats and State jobs gets constitutional protection against legal challenge.",
+  "more": "The Supreme Court had ruled in 1992 that reservations should not exceed 50 percent. The State's law was placed in the Ninth Schedule, a list meant to shield laws from challenges based on fundamental rights."
+ },
+ "77": {
+  "name": "Reservation in promotions",
+  "line": "Governments can reserve promotions, not just first appointments, for Scheduled Castes and Scheduled Tribes who are underrepresented in public jobs.",
+  "more": "Such reservation had existed since 1955, but the Supreme Court said in the 1992 Indra Sawhney case that quotas could apply only at initial hiring. The change lets the earlier policy continue."
+ },
+ "78": {
+  "name": "Shielding land reform laws",
+  "line": "More State land reform laws are protected from being challenged in court for violating fundamental rights.",
+  "more": "The laws come from Bihar, Karnataka, Kerala, Orissa, Rajasthan, Tamil Nadu and West Bengal. They include changes to laws already on the protected list, called the Ninth Schedule, because later changes were not covered automatically."
+ },
+ "79": {
+  "name": "Reserved seats until 2010",
+  "line": "Reserved seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and State Assemblies continue for another ten years, until 2010.",
+  "more": "The arrangement was due to end 50 years after the Constitution began, and the limit becomes 60 years. The nomination of Anglo-Indian members to these houses is extended for the same period."
+ },
+ "80": {
+  "name": "Sharing central taxes with States",
+  "line": "States become entitled to a share of nearly all central taxes, instead of a share of only certain ones such as income tax.",
+  "more": "The change follows a proposal by the Tenth Finance Commission, which suggested giving States 29 percent in all. Surcharges and special-purpose levies called cesses stay outside the shared pool."
+ },
+ "81": {
+  "name": "Carrying forward unfilled reserved jobs",
+  "line": "Governments can carry unfilled reserved jobs into later years without counting them towards that year's 50 percent limit on reservations.",
+  "more": "After the Supreme Court's Indra Sawhney ruling, a 1997 order had put old and new vacancies under one 50 percent cap. That made it hard to fill posts left vacant for Scheduled Castes and Scheduled Tribes."
+ },
+ "82": {
+  "name": "Relaxed marks for reserved promotions",
+  "line": "Governments can lower qualifying marks or assessment standards for Scheduled Caste and Scheduled Tribe employees seeking reserved promotions.",
+  "more": "Such relaxations were withdrawn in 1997 after the Supreme Court held in 1996 that the Constitution did not allow them. The change makes room for them to be restored."
+ },
+ "83": {
+  "name": "Arunachal Pradesh village councils",
+  "line": "Arunachal Pradesh no longer has to reserve seats for Scheduled Castes in its village and district councils.",
+  "more": "The government said the State's people are indigenous tribes, with no Scheduled Castes among them. The general rule requiring such seats in every Panchayat therefore did not fit."
+ },
+ "84": {
+  "name": "Seat freeze extended to 2026",
+  "line": "Each State's number of Lok Sabha and Assembly seats stays frozen until the first census after 2026, instead of the first after 2000.",
+  "more": "The freeze, based on the 1971 census, was meant to encourage States to pursue family planning. Constituency boundaries within each State could still be redrawn using the 1991 census, to even out their populations."
+ },
+ "85": {
+  "name": "Seniority after reserved promotions",
+  "line": "Scheduled Caste and Scheduled Tribe employees promoted through reservation can also keep the seniority that comes with the earlier promotion.",
+  "more": "Supreme Court rulings in the 1990s had led the government to restrict this benefit in 1997. The change was backdated to 17 June 1995, when reservation in promotions was written into the Constitution."
+ },
+ "86": {
+  "name": "Right to education",
+  "line": "Children aged six to fourteen gain a fundamental right to free and compulsory education.",
+  "more": "Free schooling had been only a goal, which the Constitution first hoped to meet within ten years. Parents and guardians now have a duty to provide education opportunities, and the State must aim to provide early childhood care for under-sixes."
+ },
+ "87": {
+  "name": "Constituencies use 2001 census",
+  "line": "Constituency boundaries within each State are to be redrawn using the 2001 census instead of the 1991 one.",
+  "more": "The previous change to these rules had chosen 1991 figures. The total number of seats for each State stays frozen on the basis of the 1971 census."
+ },
+ "88": {
+  "name": "Service tax, never in force",
+  "line": "The Act sets out a tax on services, imposed by the Centre and shared with the States, but it never came into force.",
+  "more": "It would have let Parliament decide how the Centre and States collected and divided the money. It needed a government notification to start, which was never issued, and the later Goods and Services Tax changes dropped the plan."
+ },
+ "89": {
+  "name": "Separate Scheduled Tribes commission",
+  "line": "Scheduled Tribes get their own national commission, separate from the one for Scheduled Castes.",
+  "more": "A single commission had served both groups. Each new body has a Chairperson, a Vice-Chairperson and three other members."
+ },
+ "90": {
+  "name": "Bodoland seats in Assam",
+  "line": "The existing balance of tribal and non-tribal representation in Assam's Assembly is preserved for constituencies in the Bodoland area.",
+  "more": "It follows a February 2003 peace settlement between the Centre, Assam and the Bodo Liberation Tigers. Without it, non-tribal people could have been barred from standing there, because seats in Assam's autonomous districts are limited to local tribes."
+ },
+ "91": {
+  "name": "Limits on ministers and defectors",
+  "line": "Central and State governments can have ministers numbering no more than 15 percent of the lower house, and disqualified defectors cannot become ministers.",
+  "more": "Small States may still have up to twelve ministers. Legislators disqualified for switching parties are also kept out of paid political posts until their term would have ended or they are elected again."
+ },
+ "92": {
+  "name": "Four more recognised languages",
+  "line": "Bodo, Dogri, Maithili and Santhali join the Constitution's list of recognised languages.",
+  "more": "The list, called the Eighth Schedule, grows from 18 languages to 22."
+ },
+ "93": {
+  "name": "Quotas in private colleges",
+  "line": "Governments can make laws reserving places for backward classes, Scheduled Castes and Scheduled Tribes in educational institutions, including private ones.",
+  "more": "It covers private institutions whether or not they receive government money, but not those run by minorities. It followed a 2005 Supreme Court ruling, in the Inamdar case, against imposing State quotas on private colleges without government aid."
+ },
+ "94": {
+  "name": "Tribal welfare ministers",
+  "line": "Chhattisgarh and Jharkhand must each have a minister for tribal welfare, while Bihar no longer needs one.",
+  "more": "Both States were created in 2000, Jharkhand out of Bihar and Chhattisgarh out of Madhya Pradesh. The duty continues for Madhya Pradesh and Orissa."
+ },
+ "95": {
+  "name": "Reserved seats until 2020",
+  "line": "Reserved seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and State Assemblies continue for another ten years, until 2020.",
+  "more": "The time limit, counted from the start of the Constitution in 1950, goes from 60 years to 70. The nomination of Anglo-Indian members to these houses is extended for the same period."
+ },
+ "96": {
+  "name": "Oriya becomes Odia",
+  "line": "The Constitution's list of recognised languages now uses the name \"Odia\" instead of \"Oriya\".",
+  "more": "Only the English spelling of the name changes. The language was already on the list, called the Eighth Schedule, and its status stays the same."
+ },
+ "97": {
+  "name": "Rights and rules for co-operatives",
+  "line": "Citizens gain a fundamental right to form co-operative societies, which must follow new rules on elections, audits and management.",
+  "more": "Boards are limited to 21 directors, with seats reserved for women and for Scheduled Castes or Tribes. In 2021 the Supreme Court struck down the detailed rules for societies within a single State, because the States had not ratified them."
+ },
+ "98": {
+  "name": "Special provisions for Hyderabad-Karnataka",
+  "line": "The President can give Karnataka's Governor special responsibility for developing the State's Hyderabad-Karnataka region.",
+  "more": "This can include a separate development board, a fair share of development money, and fair access to education and government jobs for local people. The board's work must be reported to the State Assembly every year."
+ },
+ "99": {
+  "name": "Judicial appointments commission",
+  "line": "A new commission of judges, the Law Minister and two eminent persons is to recommend who becomes a Supreme Court or High Court judge.",
+  "more": "It was meant to replace the collegium system, in which senior judges effectively choose new judges. The Supreme Court struck the change down in October 2015, saying it harmed judicial independence, and the collegium returned."
+ },
+ "100": {
+  "name": "Land swap with Bangladesh",
+  "line": "India and Bangladesh exchange agreed pieces of land along their border, and the description of India's territory changes to match.",
+  "more": "The land, much of it small pockets of one country surrounded by the other, changes hands under an agreement and protocol between the two governments. No article changes, only the Schedule describing state territories."
+ },
+ "101": {
+  "name": "Goods and services tax",
+  "line": "Parliament and the states both gain power to charge a single goods and services tax, replacing many separate taxes on goods and services.",
+  "more": "A council chaired by the Union Finance Minister, with state representation, recommends how the tax works, and alcohol for drinking stays outside it. The Union collects the tax on trade between states and shares the proceeds."
+ },
+ "102": {
+  "name": "Backward classes commission",
+  "line": "The National Commission for Backward Classes gains constitutional status, and the President gains power to list backward classes for each state and Union territory.",
+  "more": "The commission has a chairperson, a vice-chairperson and three other members. Backward classes had previously come under the commission that looks after Scheduled Castes, which loses that role."
+ },
+ "103": {
+  "name": "Quota for economically weaker",
+  "line": "Governments may reserve up to ten per cent of public jobs and college places for economically weaker people not covered by existing quotas.",
+  "more": "The earlier provisions covered socially and educationally backward classes, Scheduled Castes and Scheduled Tribes. The new quota comes on top of those and rests on economic disadvantage."
+ },
+ "104": {
+  "name": "Reserved seats extended",
+  "line": "Reserved seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha and state assemblies continue for ten more years, until January 2030.",
+  "more": "The time limit goes from seventy to eighty years after the Constitution began. Special representation for the Anglo-Indian community, through nominated members, is not extended and ends after seventy years."
+ },
+ "105": {
+  "name": "States' own backward lists",
+  "line": "States and Union territories may keep their own lists of backward classes, separate from the list kept by the central government.",
+  "more": "In 2021 the Supreme Court had read the 2018 changes as leaving only the President able to identify these classes. State lists may differ from the central one, and states need not consult the national commission about them."
+ },
+ "106": {
+  "name": "One-third seats for women",
+  "line": "One-third of seats in the Lok Sabha, state assemblies and Delhi's assembly are to be reserved for women.",
+  "more": "The share also applies within seats already reserved for Scheduled Castes and Scheduled Tribes. The reservation takes effect only after constituencies are redrawn using figures from a new census."
+ },
+ "Andhra Pradesh Legislative Council (Abolition) Act, 1985 (34 of 1985)": {
+  "name": "Andhra Pradesh council abolished",
+  "line": "Andhra Pradesh loses the upper house of its legislature and is left with only its directly elected assembly.",
+  "more": "The state's name comes off the list of states with two houses. It returns to the list in 2007, when the council is revived."
+ },
+ "Andhra Pradesh Legislative Council Act, 2005 (1 of 2006)": {
+  "name": "Andhra Pradesh council revived",
+  "line": "Andhra Pradesh gets back an upper house in its legislature, about twenty-two years after the earlier one was abolished.",
+  "more": "The state's name returns to the list of states with two houses in March 2007. The earlier council was abolished in 1985."
+ },
+ "Andhra Pradesh Reorganisation Act, 2014 (6 of 2014)": {
+  "name": "Telangana is created",
+  "line": "Telangana becomes a state separate from Andhra Pradesh, with its own two-house legislature.",
+  "more": "Special rules on fair access to government jobs and education for people from different parts of Andhra Pradesh now cover both states. The change takes effect on 2 June 2014."
+ },
+ "Bombay Reorganisation Act, 1960 (11 of 1960)": {
+  "name": "Bombay state is divided",
+  "line": "The state of Bombay is split into Maharashtra and Gujarat, and the Constitution replaces Bombay's name accordingly.",
+  "more": "Maharashtra takes Bombay's place on the list of states with two houses, while Gujarat is not listed. Special arrangements for the development of regions within Bombay now refer to the two new states."
+ },
+ "C.O. 272": {
+  "name": "Kashmir clause reinterpreted",
+  "line": "A presidential order lets Jammu and Kashmir's Legislative Assembly stand in for its former Constituent Assembly in decisions about the state's special status.",
+  "more": "The Constituent Assembly, whose recommendation was needed to end that status, had dissolved in the 1950s. In 2023 the Supreme Court held this rewording invalid, but upheld the next day's order ending the special status."
+ },
+ "C.O. 273": {
+  "name": "Kashmir's special status ends",
+  "line": "A presidential order ends Jammu and Kashmir's special status, so the whole Constitution applies there as it does elsewhere in India.",
+  "more": "The old wording of article 370 had limited Parliament's power to make laws for the state. The new wording overrides anything to the contrary, including the state's own constitution, and the Supreme Court upheld the order in 2023."
+ },
+ "C.O. 3": {
+  "name": "United Provinces becomes Uttar Pradesh",
+  "line": "The state called the United Provinces appears in the Constitution as Uttar Pradesh from the day the Constitution takes effect.",
+  "more": "The new name replaces the old one in the list of states whose legislatures have two houses. Only the name changes."
+ },
+ "C.O. 44": {
+  "name": "Kashmir's Maharaja replaced",
+  "line": "The head of Jammu and Kashmir is now the Sadar-i-Riyasat, recommended by the state's legislature, instead of the Maharaja.",
+  "more": "The President recognises the office holder, who acts on the advice of the state's ministers. The change follows the end of hereditary rule in the state and updates who counts as its government under article 370."
+ },
+ "Constitutiton (Seventh Amendment) Act, 1956": {
+  "name": "Scheduled Caste lists, Union territories",
+  "line": "The rule on which communities count as Scheduled Castes now covers Union territories as well as states.",
+  "more": "The wording is adjusted to fit the 1956 reorganisation, which sorted the country into states and Union territories. This entry covers one phrase in article 341."
+ },
+ "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019)": {
+  "name": "Two Union territories merge",
+  "line": "Dadra and Nagar Haveli joins with Daman and Diu to form a single Union territory from 26 January 2020.",
+  "more": "The two had been listed separately among the territories for which the President can make regulations. They now share one entry, and the old entry for Daman and Diu is left blank."
+ },
+ "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987)": {
+  "name": "Goa becomes a state",
+  "line": "Goa becomes a full state, while Daman and Diu remains a Union territory.",
+  "more": "The maximum number of Lok Sabha members chosen from the states rises from 525 to 530. Goa's legislature is also given a longer period in which English can be used for its business."
+ },
+ "Laccadive, Minicoy and Amindivi Islands (Alteration of Name) Act, 1973 (34 of 1973)": {
+  "name": "Islands renamed Lakshadweep",
+  "line": "The Union territory of the Laccadive, Minicoy and Amindivi Islands is renamed Lakshadweep.",
+  "more": "The new name replaces the old one in the list of territories for which the President can make regulations. The way the islands are governed does not change."
+ },
+ "Legislative Councils Act, 1957 (37 of 1957)": {
+  "name": "Andhra Pradesh gets council",
+  "line": "Andhra Pradesh gains an upper house, the Legislative Council, alongside its directly elected assembly.",
+  "more": "The state's name joins the list of states with two houses from July 1958. This council is later abolished in 1985 and revived in 2007."
+ },
+ "Madras State (Alteration of Name) Act, 1968 (53 of 1968)": {
+  "name": "Madras becomes Tamil Nadu",
+  "line": "The state of Madras is renamed Tamil Nadu from 14 January 1969.",
+  "more": "The new name replaces the old one in three articles: on land reform laws, on states with two-house legislatures, and on a yearly payment to a temple fund. Only the name changes."
+ },
+ "Mysore State (Alteration of Name) Act, 1973 (31 of 1973)": {
+  "name": "Mysore becomes Karnataka",
+  "line": "The state of Mysore is renamed Karnataka from 1 November 1973.",
+  "more": "The new name replaces the old one in the list of states whose legislatures have two houses. Only the name changes."
+ },
+ "North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971)": {
+  "name": "New states in the north-east",
+  "line": "Manipur, Tripura and Meghalaya become full states, and Mizoram becomes a Union territory.",
+  "more": "Manipur and Tripura had been Union territories, while Meghalaya and Mizoram were carved out of Assam. Special rules for governing tribal areas, until then written for Assam alone, now name Meghalaya and Mizoram too."
+ },
+ "Orissa (Alteration of Name) Act, 2011 (15 of 2011)": {
+  "name": "Orissa becomes Odisha",
+  "line": "The state of Orissa is renamed Odisha from 1 November 2011.",
+  "more": "The new spelling appears in the rule on state ministers, which names states that must have a minister for tribal welfare, and in an old provision on jute export duty grants. Only the name changes."
+ },
+ "PRINT": {
+  "name": "Slips in the 2026 print",
+  "line": "The official 2026 print differs in 26 places from the wording the Acts and orders produce, without any law making those changes.",
+  "more": "Most are small slips, such as a bill that has \"elapsed\" instead of \"lapsed\", or words missing from a sentence on Public Service Commissions. A few are larger: article 370 appears in its older wording."
+ },
+ "Pondicherry (Alteration of Name) Act, 2006 (44 of 2006)": {
+  "name": "Pondicherry becomes Puducherry",
+  "line": "The Union territory of Pondicherry is renamed Puducherry from 1 October 2006.",
+  "more": "The new name replaces the old one in the articles on how Union territories are governed, including those on its local legislature and the President's regulations. Its powers stay the same."
+ },
+ "Punjab Legislative Council (Abolition) Act, 1969 (46 of 1969)": {
+  "name": "Punjab council abolished",
+  "line": "Punjab loses the upper house of its legislature and is left with only its directly elected assembly.",
+  "more": "The state's name comes off the list of states with two houses in January 1970. West Bengal had given up its upper house a few months earlier."
+ },
+ "Punjab Reorganisation Act, 1966 (31 of 1966)": {
+  "name": "Punjab is divided",
+  "line": "Punjab is split up, creating the state of Haryana, and loses its special arrangement for regional committees in the state assembly.",
+  "more": "The committees had given different regions of the undivided state a voice in its assembly. Punjab's name is removed from the article that allowed them."
+ },
+ "State of Arunachal Pradesh Act, 1986 (69 of 1986)": {
+  "name": "Arunachal Pradesh becomes a state",
+  "line": "Arunachal Pradesh changes from a Union territory into a full state on 20 February 1987.",
+  "more": "Its name is removed from the rules on Union territories, including the President's power to make regulations for it. Its legislature may use English for forty years, instead of the usual fifteen."
+ },
+ "State of Himachal Pradesh Act, 1970 (53 of 1970)": {
+  "name": "Himachal Pradesh becomes a state",
+  "line": "Himachal Pradesh changes from a Union territory into a full state on 25 January 1971.",
+  "more": "Its name is removed from the article on local legislatures for Union territories. Its state legislature may use English for twenty-five years, instead of the usual fifteen."
+ },
+ "State of Mizoram Act, 1986 (34 of 1986)": {
+  "name": "Mizoram becomes a state",
+  "line": "Mizoram changes from a Union territory into a full state on 20 February 1987.",
+  "more": "It leaves the rules for Union territories but keeps the special system for governing tribal areas, now as a state. Its legislature may use English for forty years, instead of the usual fifteen."
+ },
+ "Tamil Nadu Legislative Council (Abolition) Act, 1986 (40 of 1986)": {
+  "name": "Tamil Nadu council abolished",
+  "line": "Tamil Nadu loses the upper house of its legislature and is left with only its directly elected assembly.",
+  "more": "The state's name comes off the list of states with two houses from 1 November 1986. The state had been on that list since the Constitution began, at first under the name Madras."
+ },
+ "West Bengal Legislative Council (Abolition) Act, 1969 (20 of 1969)": {
+  "name": "West Bengal council abolished",
+  "line": "West Bengal loses the upper house of its legislature and is left with only its directly elected assembly.",
+  "more": "The state's name comes off the list of states with two houses from 1 August 1969. Punjab follows a few months later."
+ }
+}
