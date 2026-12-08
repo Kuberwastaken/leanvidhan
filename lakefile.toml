@@ -1,0 +1,5 @@
+name = "Leanvidhan"
+defaultTargets = ["Leanvidhan"]
+
+[[lean_lib]]
+name = "Leanvidhan"
