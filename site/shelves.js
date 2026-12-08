@@ -57,7 +57,6 @@ function room(i) {
   }
   const t = el('p', 'lbt'), n = el('nav', 'pn'), door = (j, l) => { const a = el('a'); a.href = `#room=${R[j].k}`; a.append(el('span', 'k', l), R[j].n); return a; };
   t.id = 'lbt';
-  t.append(el('span', 'hintt', matchMedia('(hover:none)').matches ? 'Tap a book to open it' : 'Point at a book to see what it is, and click to open it'));
   n.append(door((i + R.length - 1) % R.length, 'Through the left door'), door((i + 1) % R.length, 'Through the right door'));
   S.replaceChildren(el('h2', 'rmh', r.n), el('p', 'lede', r.d), t, W, n);
 }
