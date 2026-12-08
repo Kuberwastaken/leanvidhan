@@ -1,19 +1,29 @@
-# Publishes the site to GitHub Pages at leanvidhan.kuber.studio. Runs only when started by hand.
+# Publishes the site at leanvidhan.kuber.studio after the build has passed, or by hand.
 name: site
-on: workflow_dispatch
+on:
+  workflow_run:
+    workflows: [build]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: site
 permissions:
   contents: read
   pages: write
   id-token: write
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.go.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - env:
+          LEANVIDHAN_OPEN: ${{ !github.event.repository.private }}
+        run: |
           mkdir -p build
           python3 tools/gen_lean.py
           python3 site/build.py

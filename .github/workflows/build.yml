@@ -31,3 +31,7 @@ jobs:
           python3 site/build.py
           node tools/standalone.mjs build/alone
           for f in build/alone/*.lean; do lake env lean "$f" > /dev/null || exit 1; done
+      - name: Check the theorems that the Ask page writes
+        run: |
+          node tools/asked.mjs build/Asked.lean
+          lake env lean build/Asked.lean
