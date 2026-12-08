@@ -1,0 +1,21 @@
+name: build
+on:
+  push:
+    paths: ["Leanvidhan/**", "Leanvidhan.lean", "Audit.lean", "lean-toolchain", "lakefile.toml", "tools/audit.sh"]
+  workflow_dispatch:
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake build
+      - run: bash tools/audit.sh
+      - name: Replay in Python too
+        run: |
+          python3 tools/replay.py | tee /dev/stderr | grep -q "differ: 0; broken: 0"
+          python3 tools/complete.py
