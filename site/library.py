@@ -73,7 +73,7 @@ def shelves(page, s):
             if m := re.match(r"def (\w+) : Article", l):
                 where[m[1]] = f"docs/lean/Const/{f.stem}/#L{i}"
     wrap = lambda t: re.sub(r'(law!"(?:[^"\\]|\\.){1,}?")', lambda m: m[0], t)
-    G1, G2, G3, G4 = "The Constitution", "The amendments", "The rules we noted", "Everything else"
+    G1, G2, G3, G4 = "The Constitution", "The amendments", "The rules we noted", "Proofs and tools"
     era = lambda v: 0 if not v["ops"] else max((6 if not isinstance(o["e"]["act"], int) else 1 if o["e"]["act"] <= 36 else 2 if o["e"]["act"] <= 42 else 3 if o["e"]["act"] <= 44 else 4 if o["e"]["act"] <= 79 else 5, o["e"]["date"])[::-1] for o in v["ops"])[1]
     part = None
     for a, v in s.V.items():
@@ -103,16 +103,29 @@ def shelves(page, s):
         for f in fs:
             src, m = f.read_text("utf8"), mod(f)
             t = re.search(r"^# (.+)$", src, re.M)
-            book(m, t[1] if t else f.stem, f.stem[:9], "", src, f"docs/lean/{m}/", f"docs/lean/{m}/", 0)
+            book(m, re.sub(r"^Case: (.)", lambda z: z[1].upper(), t[1]) if t else f.stem, f.stem[:9], "", src, f"docs/lean/{m}/", f"docs/lean/{m}/", 0)
     rooms[:] = [r for r in rooms if r["b"]]
     for i, r in enumerate(rooms):
         for j in r["b"]:
             books[j]["r"] = i
     out = ROOT / "site" / "dist"
     w = lambda n, x: (out / n).write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf8", newline="\n")
-    w("library.json", {"rooms": rooms, "books": books, "groups": {G1: "One room for each part. One book for each article.", G2: "One room for each decade. One book for each amendment.", G3: "What every line of the Constitution lets, makes or forbids someone to do.", G4: "The tools, the case studies and the checks."}})
+    # every theorem that says in words what it proves, with its own lines and no others
+    key, files, proofs = {b["k"]: i for i, b in enumerate(books)}, {}, []
+    for t in s.thm:
+        m = t["f"][len("Leanvidhan/"):-5]
+        if t["k"] != "theorem" or not t["d"] or m not in key or m.startswith(("Kernel", "Tests")) or "_accounted" in t["n"]:
+            continue
+        L2 = files.setdefault(t["f"], (ROOT / t["f"]).read_text("utf8").split("\n"))
+        i = j = t["l"] - 1
+        while j + 1 < len(L2) and L2[j + 1].strip() and not re.match(r"(/--|theorem|def|end|cite|@|/-!)", L2[j + 1]):
+            j += 1
+        d = re.sub(r"\s+", " ", re.sub(r"[*`]", "", t["d"])).strip()
+        if len(d) > 34 and not d.startswith("...") and not d.endswith("..."):
+            proofs.append({"n": t["n"], "d": d, "c": "\n".join(L2[i:j + 1]), "b": m, "l": t["l"]})
+    w("library.json", {"proofs": proofs, "rooms": rooms, "books": books, "groups": {G1: "One room for each part. One book for each article.", G2: "One room for each decade. One book for each amendment.", G3: "What every line of the Constitution lets, makes or forbids someone to do.", G4: "Proofs about how the law behaves, the mistakes we found, and the tools."}})
     w("library-text.json", text)
-    page("library", "Library", (ROOT / "site" / "library.html").read_text("utf8"), "Browse and search all the Lean code behind the Constitution of India, in a library of hexagonal rooms.", "shelves.js", cls="libp")
+    page("library", "Library", (ROOT / "site" / "library.html").read_text("utf8"), "Browse and search all the Lean code behind the Constitution of India, by subject, with a random proof to start from.", "shelves.js", cls="libp")
 
 
 def inline(s):
