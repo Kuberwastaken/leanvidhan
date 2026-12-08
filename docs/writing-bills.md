@@ -1,6 +1,6 @@
 # Writing a bill, a test or a statute
 
-The quickest way is the workbench on the site, which checks as you type. To state theorems as well, write a file here.
+The quickest way is “Write a law” on the site, which checks as you type. To state theorems as well, write a file here.
 
 ```lean
 import Leanvidhan.Lang.Lint

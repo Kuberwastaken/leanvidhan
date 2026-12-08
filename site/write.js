@@ -1,6 +1,7 @@
 import * as E from './engine.js';
 import {el, get, up} from './viz.js';
-import {leanFile, q} from './leanfile.js';
+import {leanFile} from './leanfile.js';
+import {pane} from './play.js';
 import {painter} from './editor.js';
 
 const $ = i => document.getElementById(i);
@@ -33,7 +34,7 @@ let last = null, marks = [];
 
 const block = (title, kids, cls = '') => { const d = el('section', cls); d.append(el('h3', '', title), ...kids); return d; };
 
-function check() {
+function check(typed) {
   const V = $('verdict'), O = $('out'), s = ta.value;
   V.textContent = O.textContent = '';
   marks = [];
@@ -46,6 +47,7 @@ function check() {
     return paint();
   }
   const run = E.enact(bill, L.law), bad = run.steps.filter(x => !x.ok);
+  if (!bad.length && typed !== true) P.sync(run);
   if (bad.length) {
     marks = bad.map(x => x.at);
     V.className = 'no';
@@ -78,7 +80,7 @@ function check() {
 let tm = 0;
 ta.oninput = () => { paint(); clearTimeout(tm); tm = setTimeout(check, 160); };
 for (const k in EX) { const o = el('option', '', EX[k][0]); o.value = k; $('ex').append(o); }
-async function load(k) { $('ex').value = k; ta.value = EX[k][1] || (await fetch(`${up}src/${k}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill )/m, '').replace(/\n#lint[\s\S]*$/, ''); check(); }
+async function load(k) { $('ex').value = k; ta.value = EX[k][1] || (await fetch(`${up}src/${k}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill \w+ ")/m, '').replace(/\n#lint[\s\S]*$/, ''); check(); }
 $('ex').onchange = () => { history.replaceState(null, '', location.pathname); load($('ex').value); };
 const said = m => { $('said').textContent = m; };
 const need = () => { if (last) return true; said('The bill has to fit first.'); return false; };
@@ -87,23 +89,9 @@ $('save').onclick = async e => { if (e.isTrusted) { e.preventDefault(); if (!nee
 $('live').onclick = async e => { e.preventDefault(); if (!need()) return; const w = open('', '_blank'), url = 'https://live.lean-lang.org/#code=' + encodeURIComponent(leanFile(last, await kernel, L)); if (w) w.location = url; else location.href = url; };
 $('share').onclick = async () => { const u = location.origin + location.pathname + '#b=' + btoa(String.fromCharCode(...new TextEncoder().encode(ta.value))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); history.replaceState(null, '', u); try { await navigator.clipboard.writeText(u); $('share').textContent = 'Copied'; } catch { $('share').textContent = 'It is in the address bar'; } setTimeout(() => { $('share').textContent = 'Copy a link to this bill'; }, 1800); };
 
-const fa = $('fa'), ftx = $('ft');
-for (const i in L.law) if (L.law[i]) { const o = el('option'); o.value = i; o.label = L.titles[i]; $('al').append(o); }
-const show = i => { const t = L.law[i]; ftx.textContent = t || ''; ftx.dataset.id = t ? i : ''; };
-fa.onchange = () => show(fa.value.trim().toUpperCase());
-document.addEventListener('selectionchange', () => { const s = getSelection(); $('fb').hidden = !(s.rangeCount && !s.isCollapsed && ftx.contains(s.anchorNode) && ftx.contains(s.focusNode)); });
-$('fb').onmousedown = e => {
-  const op = e.target.dataset.op;
-  if (!op) return;
-  e.preventDefault();
-  const w = q(getSelection().toString()), id = ftx.dataset.id, n = (ta.value.match(/clause "/g) || []).length + 2;
-  ta.value = ta.value.replace(/\s*clause "\d+" in a\s*$/, '').trimEnd() + `\n  clause "${n}" in a${id} ` + (op === 'replace' ? `replace ${w} with ""` : op === 'strike' ? `strike ${w}` : `after ${w} insert ""`);
-  check();
-  ta.focus();
-  if (op !== 'strike') ta.setSelectionRange(ta.value.length - 1, ta.value.length - 1);
-};
+const P = pane(L, {tx: $('ptx'), art: $('part'), list: $('plist8'), name: $('pname'), ta, changed: () => check(true)});
 
 const h = location.hash.slice(1);
 if (h.startsWith('b=')) { try { ta.value = new TextDecoder().decode(Uint8Array.from(atob(h.slice(2).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0))); check(); } catch { load('sixteen'); } }
-else if (h.startsWith('amend-')) { const i = h.slice(6); ta.value = `bill MyBill "An amendment of article ${i}" at 20270101 where\n  clause "2" in a${i} `; fa.value = i; show(i); document.querySelector('.tool').open = true; check(); }
+else if (h.startsWith('amend-')) { const i = h.slice(6); ta.value = `bill MyBill "An amendment of article ${i}" at 20270101 where`; P.go(i); paint(); $('verdict').append(el('b', '', 'Nothing changed yet'), el('p', '', 'Change some words on the left.')); $('ptx').focus(); }
 else load(EX[h] ? h : 'sixteen');

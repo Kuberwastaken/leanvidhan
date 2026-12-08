@@ -50,12 +50,12 @@ function go(k) {
   i = k;
   $('lt').textContent = S[k].t;
   $('lx').replaceChildren(...S[k].x.map(p => el('p', '', p)));
-  $('lnext').textContent = k < S.length - 1 ? 'Next step' : 'Open the workbench';
+  $('lnext').textContent = k < S.length - 1 ? 'Next step' : 'Write your own';
   ta.value = S[k].s;
   tabs();
   check();
 }
-$('lnext').onclick = () => { if (i < S.length - 1) { go(i + 1); scrollTo({top: 0}); } else location.href = '../workbench/'; };
+$('lnext').onclick = () => { if (i < S.length - 1) { go(i + 1); scrollTo({top: 0}); } else location.href = '../../write/'; };
 $('lhint').onclick = () => { ta.value = S[i].a; check(); };
 $('lreset').onclick = () => go(i);
 ta.oninput = check;

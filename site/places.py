@@ -1,15 +1,17 @@
 """Where things live. Three places: the home page, /explore/ and /docs/. Templates may use the short names on the left."""
 import posixpath, re
 
-MOVE = {"write": "docs/workbench", "learn": "docs/learn", "ask": "docs/ask", "proofs": "docs/proofs", "sources": "docs/sources", "faults": "docs/faults", "cases": "docs/cases", "lean": "docs/lean", "bills": "explore"}
+MOVE = {"docs/workbench": "write", "learn": "docs/learn", "ask": "docs/ask", "proofs": "docs/proofs", "sources": "docs/sources", "faults": "docs/faults", "cases": "docs/cases", "lean": "docs/lean", "bills": "explore"}
 DOCS = [("Start", [("docs", "How to use this site"), ("docs/learn", "Write law in six steps")]),
-        ("Write", [("docs/workbench", "The workbench"), ("docs/writing-bills", "Bills, tests and statutes in Lean"), ("docs/ask", "Find when a phrase was used")]),
+        ("Write", [("write", "Write a law"), ("docs/writing-bills", "Bills, tests and statutes in Lean"), ("docs/ask", "Find when a phrase was used")]),
         ("What we found", [("docs/cases", "Case studies"), ("docs/faults", "Mistakes in the Constitution"), ("docs/checkup", "Problems in 802 other laws")]),
         ("How we know", [("docs/proofs", "How it is checked"), ("docs/lean", "Plain list of code files"), ("docs/reading-rules", "How the rules were read"), ("docs/writing-histories", "How a history is written"), ("docs/sources", "Sources")])]
 
 
 def move(p):
     """'cases/the-raise' -> 'docs/cases/the-raise'"""
+    if p == "docs/workbench":
+        return "write"
     head, _, rest = p.partition("/")
     return MOVE[head] + ("/" + rest if rest else "") if head in MOVE else p
 

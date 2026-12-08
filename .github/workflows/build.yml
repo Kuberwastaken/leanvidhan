@@ -31,6 +31,7 @@ jobs:
       - name: Build the site, and check what the workbench hands to Lean
         run: |
           python3 site/build.py
+          node tools/words.mjs
           node tools/standalone.mjs build/alone
           for f in build/alone/*.lean; do lake env lean "$f" > /dev/null || exit 1; done
       - name: Check the theorems that the Ask page writes
