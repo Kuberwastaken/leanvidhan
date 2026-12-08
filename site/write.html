@@ -1,0 +1,33 @@
+<div class="w head"><h1>The workbench</h1><p class="lede">Write an amendment to the Constitution of India. It is checked against the official text as you type, here in your browser.</p>
+<div class="row"><label class="find">Start from <select id="ex"></select></label><button class="btn" id="share">Copy a link to this bill</button></div></div>
+<div class="w bench">
+  <div class="ed"><div class="edw"><pre id="hl" aria-hidden="true"></pre><textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Your bill"></textarea></div>
+    <details class="tool"><summary>Find words to quote</summary><div class="row"><label>Article <input id="fa" list="al" autocomplete="off"></label><datalist id="al"></datalist></div><p class="k">Select some words and choose what to do with them.</p><div id="ft" class="law"></div><div class="row" id="fb" hidden><button class="btn" data-op="replace">Replace them</button><button class="btn" data-op="strike">Strike them</button><button class="btn" data-op="after">Insert after them</button></div></details>
+    <details class="tool"><summary>The language</summary><pre class="lean"><code>clause "2" in a326 replace "eighteen" with "sixteen"
+clause "3" in a75 after "cease to be a Minister.\n" insert "(5A) ...\n"
+clause "4" in a19 strike "or co-operative societies"
+clause "5" in a51A add "(l) to vote.\n"
+clause "6" in a130 substitute "The whole new text.\n"
+clause "7" create a21B "Right to health" "The State shall ...\n"
+clause "8" strike a370
+clause "9" in a82 within "Provided also" replace "..." with "..."</code></pre><p>Article 21 is <code>a21</code>. The words must be exactly those of the article. <code>within</code> looks only after the words you give, for a phrase that appears more than once. <code>\n</code> is a new line, <code>\"</code> a quotation mark.</p></details></div>
+  <div class="res" aria-live="polite"><div id="verdict"></div><div id="out"></div></div>
+</div>
+<div class="band"><div class="w two"><div><h2>Have the kernel check it</h2><p>What you see above is a JavaScript program. To have your bill checked by Lean itself, take this file. It holds your bill, the articles it touches and the foundations, and needs nothing else.</p><div class="row"><button class="btn solid" id="copy">Copy the Lean file</button><a class="btn" id="save" download="bill.lean">Save it</a><a class="btn" id="live" target="_blank" rel="noopener">Open in Lean's web editor</a></div><p class="k" id="said" aria-live="polite"></p><p class="k">The last button sends the file to live.lean-lang.org, which is run by the Lean project.</p></div>
+<div><h2>Or add it to the project</h2><p>A bill in the repository is one file. It can quote any article on any date, state its own theorems, and is run against all {TESTS} tests whenever it changes.</p><pre class="lean"><code>import Leanvidhan.Lang.Lint
+import Leanvidhan.Charter
+namespace Vidhan
+
+bill MyBill "..." at 20270101 where
+  clause "2" ...
+
+#lint MyBill
+#test MyBill
+
+/-- Inside the bill, a326 is article 326 as amended. -/
+theorem mine : MyBill.a326.speaks MyBill.now law!"sixteen years" = true := by
+  decide +kernel</code></pre><h3>Other laws</h3><p>The same works for any statute. Enter its words, its date and its source, and quote it like an article.</p><pre class="lean"><code>statute ita156 "Income-tax Act, 2025, s. 156(2)" at 20260401
+  source "https://egazette.gov.in/..." page 186 sha "7acfb16f..."
+  text "Where the total income of a resident individual ..."
+
+cite relief : ita156 at 20260401 says "exceeds twelve lakh rupees"</code></pre><p><a href="{REPO}Leanvidhan/Cases/TheRaise.lean">A whole case written this way</a></p></div></div></div>
