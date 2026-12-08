@@ -7,7 +7,8 @@ def act89 : Text := law!"theconstitution(eightyninthamendment)act2003theconstitu
 
 /-- Where in the Act each inserted passage stands. -/
 def act89_quotes : List (Nat × Text) := [
-  (635, nthNew a338.edits 2)]
+  (635, nthNew a338.edits 2),
+  (1232, nthNew a338A.edits 0)]
 
 /-- Every passage listed is in the Act, letter for letter. -/
 theorem act89_wrote : act89_quotes.all (fun q => act89.has q.1 q.2.fold) = true := by decide +kernel

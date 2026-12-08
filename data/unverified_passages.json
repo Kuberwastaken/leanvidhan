@@ -105,13 +105,6 @@
 "grade": "text"
 },
 {
-"act": 28,
-"art": "312A",
-"edit": 0,
-"share": 0.989,
-"grade": "text"
-},
-{
 "act": 32,
 "art": "371D",
 "edit": 0,
@@ -214,13 +207,6 @@
 "art": "358",
 "edit": 2,
 "share": 1.0,
-"grade": "text"
-},
-{
-"act": 50,
-"art": "33",
-"edit": 0,
-"share": 0.957,
 "grade": "text"
 },
 {
@@ -343,13 +329,6 @@
 "grade": "text"
 },
 {
-"act": 89,
-"art": "338A",
-"edit": 0,
-"share": 0.992,
-"grade": "text"
-},
-{
 "act": 91,
 "art": "75",
 "edit": 0,
@@ -388,7 +367,7 @@
 "act": 97,
 "art": "243ZJ",
 "edit": 0,
-"share": 0.893,
+"share": 0.909,
 "grade": "ocr"
 },
 {
@@ -444,7 +423,7 @@
 "act": 98,
 "art": "371J",
 "edit": 0,
-"share": 0.915,
+"share": 0.936,
 "grade": "ocr"
 },
 {
@@ -521,7 +500,7 @@
 "act": 102,
 "art": "338B",
 "edit": 0,
-"share": 0.976,
+"share": 0.984,
 "grade": "ocr"
 },
 {
