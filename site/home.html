@@ -1,44 +1,61 @@
-<section class="w hero">
-  <div class="hh"><h1>Law that compiles</h1>
-  <p class="lede">The Constitution of India as checked code: every article on every day since 1950, every amendment, every cross-reference. And a language in which anyone can write new law and see what it would change.</p></div>
-  <div class="run" id="run">
-    <div class="rb"><label for="pick">Running</label> <select id="pick">{BILLS}</select><button id="again" class="btn">Run again</button></div>
-    <div class="rc"><pre id="src" tabindex="0" aria-label="The bill, clause by clause"></pre>
-    <div class="rr"><div class="big"><b id="fit">0</b><span id="fitof">clauses fit the official text</span></div>
-      <div><p class="rt"><b id="hold">0</b> of {TESTS} tests of the Constitution still hold</p><div id="dots" class="dots lg"></div><ul id="fell"></ul></div>
-      <p id="rat" class="rat"></p></div></div>
-    <p class="k" id="status"></p>
+<div id="story" class="story">
+<div class="stage">
+  <div class="caps">
+    <header class="cap on" data-c="hero"><h1>Every word of India's Constitution, and who put it there</h1><div><p>The plain threads are from 1949. The colours came after. Drag the line below, or scroll.</p></div></header>
+    <section class="cap" data-c="time"><div class="clock"><b id="sday">26 January 1950</b><span id="scount"></span></div><div class="ev" id="ev"></div></section>
+    <section class="cap" data-c="piles"><h2>Half of the biggest amendment is gone</h2><div><p>The same words, piled on the year they were written. Above the line they are still law. Below it they have been removed.</p><p>The 42nd Amendment, made in the Emergency, wrote 5,198 words, more than any other. 2,601 are left. Of today's text, 58% is from 1949.</p></div></section>
+    <section class="cap" data-c="refs"><h2>330 references land. Nine point at nothing.</h2><div><p>Every article in a line, and an arc for each time one names another. The red ones name articles that have been removed, some as long ago as 1956.</p><p id="refsay" class="say" aria-live="polite">Point at the line to follow one article.</p></div></section>
+    <section class="cap" data-c="rules"><h2>678 powers, 471 duties, 82 rights</h2><div><p>Each line was read into rules: who may, must or must not do what. The colour is now the kind of rule. A constitution turns out to be mostly about who may do things.</p><p><a href="cases/who-holds-what/">See who holds them</a></p></div></section>
+    <section class="cap" data-c="faults"><h2>In 23 articles the official print is wrong</h2><div><p>Replay every Act and you should arrive at the Government's 2026 edition. In these places you do not. Article 320 has lost its verb. Bills in article 108 “elapse” where they used to lapse.</p><p><a href="faults/">See all 142 faults</a></p></div></section>
+    <section class="cap" data-c="proof"><h2>507 provisions, replayed and proved</h2><div><p>Lean, a proof checker, starts from the 1949 text, makes all {EDITS} edits, and arrives at today's, word for word. Spoil the edits 2,974 ways and it rejects 2,955. The other 19 are in articles that no longer exist.</p><p><a href="proofs/">How it is checked</a></p></div></section>
+    <section class="cap" data-c="bill"><h2>And this is what Parliament wants to change next</h2><div><p>The 132nd Amendment Bill, passed this month and now before the States, as it would land on the text. Red words go. It adds seats, and asks 19 places for half of one.</p><p><a href="bills/132/">Run the bill</a></p></div></section>
   </div>
+  <div class="pic" id="pic"><canvas id="loom" aria-label="The Constitution drawn as coloured threads"></canvas><svg id="over" aria-hidden="true"></svg><div id="tip" hidden></div></div>
+  <div class="deck"><div class="tl" id="tl"><svg id="strip" aria-hidden="true"></svg><input id="t" type="range" aria-label="Date" step="1"><div id="hand"><span id="hday"></span></div></div><div class="keys" id="keys"></div></div>
+</div>
+</div>
+
+<section class="w sec intro"><p>That was the Constitution as data. Once law is written so that a machine can check it, you can count things nobody has counted, and prove what used to be argued. This is what we found: first in the Constitution, then in 802 Acts of Parliament.</p></section>
+
+<section class="w sec" id="meaning"><header class="fh"><h2>What it means to formalise a law</h2><p>You say exactly what each phrase means, in a language a machine can check. The colours show which words became which code.</p></header>
+<div class="tabs" id="mtabs" role="group" aria-label="Examples"></div>
+<div class="mean" data-m="An amendment"><blockquote>In article <i class="m2">352</i> of the Constitution … for the words <i class="m1">“internal disturbance”</i>, the words <i class="m3">“armed rebellion”</i> shall be substituted<cite>44th Amendment, section 37, in force <i class="m4">20 June 1979</i></cite></blockquote>
+<div class="mcode"><pre><code>⟨.amendment 44, "37", <i class="m4">19790620</i>,
+  .splice <i class="m2">190</i> law!<i class="m1">"internal disturbance, "</i>
+             law!<i class="m3">"armed rebellion, "</i>⟩</code></pre></div>
+<div class="mplain"><h3>In plain words</h3><p>On this day, at this place in the article, find these words and put those in. If they are not there, stop.</p><h3>What you get</h3><p>Run all 710 edits from the text of 1949 and you must arrive at today's Constitution, word for word. You do. Where you do not, the official print is wrong.</p></div></div>
+<div class="mean" data-m="A rule" hidden><blockquote>A Minister, who for any period of <i class="m1">thirty consecutive days</i> … is <i class="m3">arrested and detained in custody</i> … shall be <i class="m2">removed from his office</i><cite>130th Amendment Bill, clause 2</cite></blockquote>
+<div class="mcode"><pre><code>def <i class="m2">Removed</i> (c : Diary) : Prop :=
+  <i class="m1">∃ s, ∀ k, k &lt; 30</i> → <i class="m3">c (s + k) = true</i></code></pre></div>
+<div class="mplain"><h3>In plain words</h3><p>Somewhere in the diary there is a day from which thirty days in a row were all spent in custody.</p><h3>What you get</h3><p>A question with a certain answer. Can someone spend nearly all their time in custody and keep office? Yes: 29 days of every 30, for ever. <a href="cases/thirty-days/">The proof</a></p></div></div>
+<div class="mean" data-m="A demand" hidden><blockquote>the delimitation so undertaken shall provide for an increase of <i class="m1">fifty per cent.</i> in … <i class="m3">the number of seats allocated to each State and Union territory</i><cite>132nd Amendment Bill, clause 9</cite></blockquote>
+<div class="mcode"><pre><code>def Half (<i class="m3">old new</i> : Nat) : Prop := <i class="m1">2 * new = 3 * old</i>
+
+theorem odd_is_impossible (h : s % 2 = 1) :
+    ¬ ∃ n, Half s n</code></pre></div>
+<div class="mplain"><h3>In plain words</h3><p>Twice the new number is three times the old one. Seats are whole numbers.</p><h3>What you get</h3><p>An odd number cannot rise by half. Nineteen of the 36 States and Union territories have an odd number of seats, so nobody can obey this. <a href="cases/half-a-seat/">The proof</a></p></div></div></section>
+
+<section class="w sec gr"><header class="fh side"><h2>The Constitution grows like a tree</h2><p>Each article is a thin slice. The middle is 1950, the edge is today. A slice changes colour on the day its words did.</p><p>219 slices have no colour at all: never touched in 76 years. The wide bright fans are Parts added whole, such as the ones on villages and towns.</p><p class="say" id="rsay" aria-live="polite"></p><p class="how">Proved: every slice replays to today's text. <a href="law/">See every article on one clock</a></p></header><div class="ringbox"><canvas id="ring" aria-label="Every article as a slice, every year as a ring"></canvas></div></section>
+
+<section class="w sec"><header class="fh"><h2>Words written in a hurry die young</h2><p>Doctors draw a curve of how many patients are alive after each year. This is the same curve for the words of each amendment. Most are flat: what Parliament writes, it keeps. The Emergency's fall off a cliff. Of the 777 words of the 39th, passed in 1975, six are left.</p></header><div id="life" class="fig life"></div><p class="say" id="lsay" aria-live="polite"></p><p class="how">From the replay of all 710 edits. <a href="explore/">See what became of each amendment</a></p></section>
+
+<section class="w sec" id="machine"><header class="fh"><h2>Who can do what to whom</h2><p>917 of the Constitution's rules name both sides. Draw them all and the State appears as a machine. Each line is thick at the one who acts and thin at the one acted upon.</p></header>
+<div class="tabs" id="mk" role="group" aria-label="Kinds of rule"></div><div id="mac" class="mac"></div><div class="macsay"><p class="say" id="msay" aria-live="polite"></p><ul id="mlist"></ul></div><p class="how">Proved: each rule quotes its article exactly. Read, not proved: who it binds. <a href="docs/reading-rules/">How the rules were read</a></p></section>
+
+<section class="w sec" id="errors"><header class="fh"><h2>What is wrong with the law, and since when</h2><p>Each line is one error. It starts on the day the law went wrong and runs until today, and it is thicker the more places it touches. Most were right when written. Then something they point to was moved, renamed or repealed, and nobody went back.</p></header><div id="brk" class="fig brk"></div><p class="say" id="bsay" aria-live="polite"></p><p class="how">{PROVED} proved in Lean. The rest found by a script or by reading, and marked so. <a href="faults/">Every error, with its page and its proof</a></p></section>
+
+<section class="w sec"><header class="fh"><h2>Small laws are sloppier. Big laws are never clean.</h2><p>Each dot is an Act of Parliament. Sort them by length into five equal groups. <b>The share with at least one problem</b> climbs from {ANY0} to {ANY4}. But <b class="r">problems per thousand words</b> fall from {PER0} to {PER4}.</p></header><div id="size" class="fig"></div><p class="say" id="zsay" aria-live="polite"></p><p class="how">802 principal Acts, {STSEC} sections, checked by script for four things: repealed laws, missing sections, offices that no longer exist, and old names. The corpus is a copy of India Code up to 2023. <a href="docs/checkup/">The method</a></p></section>
+
+<section class="w sec"><header class="fh"><h2>The price of a crime, frozen on the day it was written</h2><p>Every fine in those Acts, by the year of the Act. In 2023, {LOW} of them were still ₹100 or less. Beating an animal costs at least ten rupees and at most fifty for a first offence, as it did in 1960.</p></header><div id="fines" class="fig"></div><p class="say" id="nsay" aria-live="polite"></p><p class="how">{FINES} fines in {FACTS} Acts, as they stood in 2023. A fine may have been raised since its Act was passed; the year is the Act's. <a href="docs/checkup/">The method</a></p></section>
+
+<section class="w sec"><header class="fh"><h2>How the law's voice has changed since 1860</h2><p>Parliament now leaves far more to be “prescribed” by officials than its colonial predecessor did. Rules that override other rules have multiplied. The person in the law is still a man.</p></header><div id="voice" class="voice"></div><p class="how">Each point covers the Acts passed within twelve years of it. <a href="docs/checkup/">The method</a></p></section>
+
+<section class="w sec" id="do"><header class="fh"><h2>What you can do with it</h2></header>
+<div class="verb"><div class="vh"><h3>Ask when it said something</h3><p>Any words, on every day since 1950.</p></div><div><form class="askbox" id="haf"><input id="haq" type="search" aria-label="Words to look for" autocomplete="off" spellcheck="false"></form><div class="tabs" id="htry"></div><p id="hsay" class="say" aria-live="polite"></p><div id="hrib" class="rib"></div><p><a id="hmore" href="ask/">Open with dates and proofs</a></p></div></div>
+<div class="verb"><div class="vh"><h3>Try a law before passing it</h3><p>An amendment is applied to the official text, then run against {TESTS} tests of what the Constitution says today.</p><p class="go"><a class="btn" href="learn/">Write one, in six steps</a></p></div><div><div class="tabs" id="wtry"></div><h4 id="wt"></h4><p id="wd" class="law df"></p><p id="wv" class="say"></p><div id="wdots" class="dots lg"></div><ul id="wf" class="fell"></ul></div></div>
+<div class="verb"><div class="vh"><h3>Follow a rule to its end</h3><p>Once a rule is exact you can ask about every case at once, and find the ones nobody thought of.</p><p><a href="cases/">All nine case studies</a></p></div><div><div class="tabs" id="ftry"></div><div id="ffig" class="fig"></div><p class="say" id="fsay" aria-live="polite"></p></div></div>
 </section>
 
-<section class="band"><div class="w"><div class="sh"><h2>What it has found</h2><a href="cases/">All cases</a></div>
-  <div class="wall">
-    <a class="case wide" href="cases/the-raise/"><div class="mini tall" data-mini="the-raise"></div><div><h3>Earn ₹100 more, pay ₹104 more</h3><p>Above ₹12 lakh, a relief is meant to see that nobody loses by a raise. A cess is added after it. Proved for every income: there are 13,21,528 at which one more rupee leaves you poorer.</p></div></a>
-    <a class="case" href="cases/half-a-seat/"><div class="mini" data-mini="half-a-seat"></div><h3>Half of one seat</h3><p>An amendment now before the States requires fifty per cent more seats for each. In 19 of 36 places that is not a number.</p></a>
-    <a class="case" href="cases/five-years/"><div class="mini" data-mini="five-years"></div><h3>The House that never gets five years again</h3><p>What the simultaneous elections bill says, as opposed to what it means.</p></a>
-    <a class="case" href="faults/"><div class="mini" data-mini="verb"></div><h3>The official edition has lost a verb</h3><p>In 23 articles the Government's 2026 print differs from the law, and no Act explains why.</p></a>
-  </div></div></section>
+<section class="w sec two8 last8"><div><h2>Latest</h2><ol class="news">{NEWS}</ol></div><div><h2>State of the proof</h2><dl class="state">{STATE}</dl></div></section>
 
-<section class="w pad"><div class="sh"><h2>Ask what it said, on any day</h2><a href="ask/">Ask more</a></div>
-  <form class="askbox" id="haf"><input id="haq" type="search" aria-label="Words to look for" autocomplete="off" spellcheck="false" value="internal disturbance"><button class="btn solid">Ask</button></form>
-  <p class="lede" id="hsay">In 1975 these two words were enough to declare an Emergency. They left article 352 in 1979, and came back for Punjab in 1988.</p><div id="hrib" class="rib"></div></section>
-
-<section class="band"><div class="w"><div class="sh"><h2>Seventy-six years in one picture</h2><a href="time/">Open it and drag</a></div>
-  <p>Every article in a fixed place, coloured by who wrote the words. This is 1 February 1977, with the 42nd Amendment in red.</p>
-  <a href="time/#359@1977-02-01" class="clothlink" aria-label="Open the time machine"><canvas id="cloth"></canvas></a><div class="legend" id="legend"></div></div></section>
-
-<section class="w pad"><h2>How a law becomes checkable</h2>
-  <ol class="how">
-    <li><h3>Words</h3><p>The text is data with a history. {EDITS} edits lead from the Constitution of 1949 to today's official edition, and Lean's kernel has run every one.</p><a href="law/359/">See an article</a></li>
-    <li><h3>Rules</h3><p>Each line is read into rules: who must, may or must not do what. All 2,623 quote the words they rest on, and no line was skipped.</p><a href="cases/who-holds-what/">See who holds what</a></li>
-    <li><h3>Theorems</h3><p>Questions about the law become statements with proofs. A model that misquotes its article does not compile.</p><a href="proofs/">See the proofs</a></li>
-    <li><h3>Tests</h3><p>Properties the Constitution has today become a test suite. Every bill is run against it, like a change to a program.</p><a href="bills/">See the bills</a></li>
-  </ol></section>
-
-<section class="band"><div class="w two ask"><div><h2>Write some law</h2><p class="lede">Change an article. Add one. Try to abolish elections. The workbench tells you whether your clauses fit, what they leave dangling, which tests fall, and whether you would need the States.</p><div class="row"><a class="btn solid" href="learn/">Learn in six steps</a><a class="btn" href="write/">Open the workbench</a></div></div>
-<pre class="lean"><code>bill MyBill "My first amendment" at 20270101 where
-  clause "2" in a326
-    replace "eighteen years" with "sixteen years"
-
-#lint MyBill
-#test MyBill</code></pre></div></section>
+<section class="w sec doors"><a href="explore/"><h2>Explore</h2><p>Every amendment and every law here, year by year, in plain words and in Lean.</p></a><a href="docs/"><h2>Docs</h2><p>Find your way around, and write laws of your own.</p></a></section>
