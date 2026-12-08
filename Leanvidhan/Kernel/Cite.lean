@@ -3,7 +3,7 @@ import Leanvidhan.Kernel.History
 /-!
 # Quotations that cannot be wrong
 
-    cite half_the_states : a368 on 19500126 says "not less than one-half of the States"
+    cite half_the_states : a368 at 19500126 says "not less than one-half of the States"
 
 defines a theorem saying those words stood in article 368 on that day. If they
 did not, the file does not compile. Every modelling decision in this project
@@ -44,10 +44,10 @@ unsafe def evalWordsUnsafe (a d : Expr) : MetaM (Option String) := do
 
 @[implemented_by evalWordsUnsafe] opaque evalWords (a d : Expr) : MetaM (Option String)
 
-syntax (name := citeCmd) (docComment)? "cite " ident " : " term:max " on " term:max " says " str : command
+syntax (name := citeCmd) (docComment)? "cite " ident " : " term:max " at " term:max " says " str : command
 
 elab_rules : command
-  | `($[$doc:docComment]? cite $n : $a on $d says $q) => do
+  | `($[$doc:docComment]? cite $n : $a at $d says $q) => do
     let (pos, txt) ← liftTermElabM do
       let ae ← elabTermEnsuringType a (mkConst ``Article)
       let de ← elabTermEnsuringType d (mkConst ``Nat)
