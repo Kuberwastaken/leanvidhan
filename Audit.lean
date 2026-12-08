@@ -19,3 +19,12 @@ open Vidhan
 #print axioms Federation.no_gap
 #print axioms Restored.six_year_house
 #print axioms Restored.there_and_back
+#print axioms Article.follows_sound
+#print axioms Days.property
+#print axioms Cases.TheRaise.four_paise_poorer
+#print axioms Cases.TheRaise.nowhere_else
+#print axioms Cases.FiftyPerCent.no_lawful_allocation
+#print axioms Cases.FiftyPerCent.twelve_states_cannot
+#print axioms Cases.UnexpiredTerm.never_five_years_again
+#print axioms Cases.ThirtyDays.never_removed
+#print axioms Tests.nineteen_survive

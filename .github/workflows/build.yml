@@ -1,7 +1,7 @@
 name: build
 on:
   push:
-    paths: ["Leanvidhan/**", "Leanvidhan.lean", "Audit.lean", "lean-toolchain", "lakefile.toml", "tools/audit.sh"]
+    paths: ["Leanvidhan/**", "Leanvidhan.lean", "Audit.lean", "lean-toolchain", "lakefile.toml", "tools/**", "data/**", "site/**", ".github/workflows/build.yml"]
   workflow_dispatch:
 jobs:
   lean:
@@ -19,3 +19,15 @@ jobs:
         run: |
           python3 tools/replay.py | tee /dev/stderr | grep -q "differ: 0; broken: 0"
           python3 tools/complete.py
+      - name: Generated files are up to date
+        run: |
+          mkdir -p build
+          python3 tools/gen_lean.py
+          git diff --exit-code -- Leanvidhan
+      - name: The browser's engine agrees with Lean
+        run: node tools/agree.mjs
+      - name: Build the site, and check what the workbench hands to Lean
+        run: |
+          python3 site/build.py
+          node tools/standalone.mjs build/alone
+          for f in build/alone/*.lean; do lake env lean "$f" > /dev/null || exit 1; done

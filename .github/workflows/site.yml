@@ -1,0 +1,25 @@
+# Publishes the site to GitHub Pages at leanvidhan.kuber.studio. Runs only when started by hand.
+name: site
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.go.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p build
+          python3 tools/gen_lean.py
+          python3 site/build.py
+          echo leanvidhan.kuber.studio > site/dist/CNAME
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+      - id: go
+        uses: actions/deploy-pages@v4
