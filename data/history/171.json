@@ -1,0 +1,22 @@
+{
+ "art": "171",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "10",
+   "date": "1956-11-01",
+   "old": "one-fourth",
+   "new": "one-third"
+  }
+ ],
+ "notes": [
+  "The edition's footnote gives no date. The 7th Amendment came into force on 1 November 1956."
+ ],
+ "base_fix": [
+  [
+   "Council of a State- - {a)",
+   "Council of a State- (a)"
+  ]
+ ]
+}

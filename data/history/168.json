@@ -1,0 +1,127 @@
+{
+ "art": "168",
+ "by": "reader",
+ "edits": [
+  {
+   "act": "C.O. 3",
+   "sec": "",
+   "date": "1950-01-26",
+   "old": "the United Provinces",
+   "new": "Uttar Pradesh"
+  },
+  {
+   "act": 7,
+   "sec": "8(1)",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "Mysore,",
+   "after": "Bombay, Madras,"
+  },
+  {
+   "act": "Legislative Councils Act, 1957 (37 of 1957)",
+   "sec": "3",
+   "date": "1958-07-01",
+   "old": "",
+   "new": "Andhra Pradesh,",
+   "after": "in the States of"
+  },
+  {
+   "act": "Bombay Reorganisation Act, 1960 (11 of 1960)",
+   "sec": "20",
+   "date": "1960-05-01",
+   "old": "Bombay,",
+   "new": ""
+  },
+  {
+   "act": "Bombay Reorganisation Act, 1960 (11 of 1960)",
+   "sec": "20",
+   "date": "1960-05-01",
+   "old": "",
+   "new": "Maharashtra,",
+   "after": "Madras,"
+  },
+  {
+   "act": "Madras State (Alteration of Name) Act, 1968 (53 of 1968)",
+   "sec": "4",
+   "date": "1969-01-14",
+   "old": "Madras",
+   "new": "Tamil Nadu"
+  },
+  {
+   "act": "West Bengal Legislative Council (Abolition) Act, 1969 (20 of 1969)",
+   "sec": "4",
+   "date": "1969-08-01",
+   "old": "Uttar Pradesh and West Bengal",
+   "new": "and Uttar Pradesh"
+  },
+  {
+   "act": "Punjab Legislative Council (Abolition) Act, 1969 (46 of 1969)",
+   "sec": "4",
+   "date": "1970-01-07",
+   "old": "Punjab,",
+   "new": ""
+  },
+  {
+   "act": "Mysore State (Alteration of Name) Act, 1973 (31 of 1973)",
+   "sec": "4",
+   "date": "1973-11-01",
+   "old": "Mysore",
+   "new": "Karnataka"
+  },
+  {
+   "act": "Andhra Pradesh Legislative Council (Abolition) Act, 1985 (34 of 1985)",
+   "sec": "4",
+   "date": "1985-06-01",
+   "old": "Andhra Pradesh,",
+   "new": ""
+  },
+  {
+   "act": "Tamil Nadu Legislative Council (Abolition) Act, 1986 (40 of 1986)",
+   "sec": "4",
+   "date": "1986-11-01",
+   "old": "Tamil Nadu,",
+   "new": ""
+  },
+  {
+   "act": "Andhra Pradesh Legislative Council Act, 2005 (1 of 2006)",
+   "sec": "3",
+   "date": "2007-03-30",
+   "old": "",
+   "new": "Andhra Pradesh,",
+   "after": "in the States of"
+  },
+  {
+   "act": "Andhra Pradesh Reorganisation Act, 2014 (6 of 2014)",
+   "sec": "96",
+   "date": "2014-06-02",
+   "old": "",
+   "new": "Telangana",
+   "after": "Karnataka,"
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "",
+   "new": "Madhya Pradesh,",
+   "after": "Bihar,"
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "",
+   "new": "Tamil Nadu,",
+   "after": "Karnataka,"
+  }
+ ],
+ "notes": [
+  "Never in force: the 7th Amendment, s. 8(2), was to insert \"Madhya Pradesh\" from a date to be notified. An official edition of about 2007 says \"No date has been appointed under s. 8(2)\". The 2026 edition prints the words, and its footnote 105:5 dates them 1-11-1956, against the Act. Entered as PRINT.",
+  "Never in force: the Tamil Nadu Legislative Council Act, 2010 (16 of 2010), s. 3, was to insert \"Tamil Nadu\" after \"Karnataka\" from a date to be appointed. The edition's own footnote says \"date to be notified\", yet the words are printed. Entered as PRINT.",
+  "The Andhra Pradesh Reorganisation Act, 2014, s. 96, substitutes \"Tamil Nadu, Telangana\" for \"Tamil Nadu\", words that were not in force in the article. Only its effect, the addition of Telangana, is recorded.",
+  "Footnote 106:2 dates s. 96 to 1-6-2014. The appointed day was 2-6-2014, as the edition itself says for the other provisions of that Act (article 371D, First and Fourth Schedules).",
+  "\"The United Provinces\" became \"Uttar Pradesh\" by the Constitution (Amendment of the First and Fourth Schedules) Order, 1950 (C.O. 3, dated 25 January 1950), according to the footnote in the 1951 edition. Today's edition has no footnote for it. It is dated here to the day the article came into force.",
+  "Two steps have no footnote today because later Acts removed the words. \"Andhra Pradesh\" was first inserted by the Legislative Councils Act, 1957, s. 3, from a day appointed by the President; 1 July 1958 is the date secondary sources give for the Council, and the order itself was not seen. \"Madras\" became \"Tamil Nadu\" by the Act the edition cites for the same change in articles 31A and 290A.",
+  "The texts of the ordinary Acts are not in the repository. The place of \"Maharashtra\", after \"Madras\", was checked against a published text of s. 20 of the 1960 Act."
+ ]
+}

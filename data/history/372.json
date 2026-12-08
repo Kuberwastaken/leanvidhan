@@ -1,12 +1,6 @@
 {
  "art": "372",
  "by": "reader",
- "base_fix": [
-  [
-   "after the expiration of three years",
-   "after the expiration of two years"
-  ]
- ],
  "edits": [
   {
    "act": 1,
@@ -17,6 +11,13 @@
   }
  ],
  "notes": [
-  "The Seventh Amendment only inserts article 372A after this article."
+  "The Seventh Amendment only inserts article 372A after this article.",
+  "A line is missing from the transcription; the Gazette and the Delhi print both have it, with \"two years\"."
+ ],
+ "base_fix": [
+  [
+   "after the expiration of two from repealing",
+   "after the expiration of two years from the commencement of this Constitution; or (b) to prevent any competent Legislature or other competent authority from repealing"
+  ]
  ]
 }

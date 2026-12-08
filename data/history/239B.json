@@ -1,0 +1,48 @@
+{
+ "art": "239B",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 27,
+   "sec": "3",
+   "date": "1971-12-30",
+   "old": null,
+   "new": "(1) If at any time, except when the Legislature of a Union territory referred to in clause (1) of article 239A is in session, the administrator thereof is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require: Provided that no such Ordinance shall be promulgated by the administrator except after obtaining instructions from the President in that behalf: Provided further that whenever the said Legislature is dissolved, or its functioning remains suspended on account of any action taken under any such law as is referred to in clause (1) of article 239A, the administrator shall not promulgate any Ordinance during the period of such dissolution or suspension. (2) An Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the Union territory which has been duly enacted after complying with the provisions in that behalf contained in any such law as is referred to in clause (1) of article 239A, but every such Ordinance- (a) shall be laid before the Legislature of the Union territory and shall cease to operate at the expiration of six weeks from the reassembly of the Legislature or if, before the expiration of that period, a resolution disapproving it is passed by the Legislature, upon the passing of the resolution; and (b) may be withdrawn at any time by the administrator after obtaining instructions from the President in that behalf. (3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the Union territory made after complying with the provisions in that behalf contained in any such law as is referred to in clause (1) of article 239A, it shall be void."
+  },
+  {
+   "act": 38,
+   "sec": "4",
+   "date": "1975-08-01",
+   "old": "",
+   "new": "(4) Notwithstanding anything in this Constitution, the satisfaction of the administrator mentioned in clause (1) shall be final and conclusive and shall not be questioned in any court on any ground.",
+   "after": "it shall be void.",
+   "retro": "1971-12-30"
+  },
+  {
+   "act": 44,
+   "sec": "32",
+   "date": "1979-06-20",
+   "old": "(4) Notwithstanding ... on any ground.",
+   "new": "(4)"
+  },
+  {
+   "act": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987)",
+   "sec": "63",
+   "date": "1987-05-30",
+   "old": "a Union territory referred to in clause (1) of article 239A",
+   "new": "the Union territory of Pondicherry"
+  },
+  {
+   "act": "Pondicherry (Alteration of Name) Act, 2006 (44 of 2006)",
+   "sec": "4",
+   "date": "2006-10-01",
+   "old": "Pondicherry",
+   "new": "Puducherry"
+  }
+ ],
+ "notes": [
+  "The 38th Amendment deems clause (4) \"always to have been inserted\", that is, from the day the article itself came into force.",
+  "The Act omits the whole of clause (4). The edition still prints its number before asterisks, so the number is kept.",
+  "Footnote 146:2 quotes the replaced words without \"of\" (\"clause (1) article 239A\")."
+ ]
+}

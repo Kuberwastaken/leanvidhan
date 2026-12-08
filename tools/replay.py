@@ -123,7 +123,7 @@ class Book:
 
     def target(self, a):
         w = self.today[a]["words"]
-        if len(w) < 600 and re.search(r"Omitted by|Rep\. by|[Oo]mitted\b", w[-330:]) and a != "238" or a == "238":
+        if len(w) < 600 and re.search(r"Omitted by|Rep\. by|[Oo]mitted\b", w[-330:]) and a not in ("238", "232") or a in ("238", "232"):
             return None
         return BODY.sub("", w, count=1).strip()
 

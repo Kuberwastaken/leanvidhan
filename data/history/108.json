@@ -1,0 +1,16 @@
+{
+ "art": "108",
+ "by": "reader",
+ "edits": [
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "unless the Bill has lapsed",
+   "new": "unless the Bill has elapsed"
+  }
+ ],
+ "notes": [
+  "All four early witnesses read \"lapsed\", which is also the sense: clause (5) of article 107 says when a Bill shall \"lapse\". No Act changes the word. Today's print has \"elapsed\"."
+ ]
+}

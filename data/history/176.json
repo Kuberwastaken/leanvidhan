@@ -1,0 +1,23 @@
+{
+ "art": "176",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 1,
+   "sec": "9(1)",
+   "date": "1951-06-18",
+   "old": "every session",
+   "new": "the first session after each general election to the Legislative Assembly and at the commencement of the first session of each year"
+  },
+  {
+   "act": 1,
+   "sec": "9(2)",
+   "date": "1951-06-18",
+   "old": "and for the precedence of such discussion over other business of the House",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "base_fix: the collation took \"the first\" from the 1951 edition, which already carries the First Amendment. The transcription of the original, the Gazette of 1949 and the Delhi University print all read \"every session\", as does the First Amendment when it replaces those words."
+ ]
+}

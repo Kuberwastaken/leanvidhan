@@ -1,0 +1,60 @@
+{
+ "art": "145",
+ "by": "reader",
+ "base_fix": [
+  [
+   "Part Ill",
+   "Part III"
+  ]
+ ],
+ "edits": [
+  {
+   "act": 42,
+   "sec": "26(a)",
+   "date": "1977-02-01",
+   "old": "",
+   "new": "(cc) rules as to the proceedings in the Court under articles 131A and 139A;",
+   "after": "conferred by Part III;"
+  },
+  {
+   "act": 42,
+   "sec": "26(b)",
+   "date": "1977-02-01",
+   "old": "provisions of clause (3)",
+   "new": "provisions of article 144A and of clause (3)"
+  },
+  {
+   "act": 42,
+   "sec": "26(c)",
+   "date": "1977-02-01",
+   "old": "The minimum number",
+   "new": "Subject to the provisions of article 144A, the minimum number",
+   "after": "Division Courts. (3)"
+  },
+  {
+   "act": 43,
+   "sec": "6(a)",
+   "date": "1978-04-13",
+   "old": "articles 131A and 139A",
+   "new": "article 139A"
+  },
+  {
+   "act": 43,
+   "sec": "6(b)",
+   "date": "1978-04-13",
+   "old": "article 144A and of",
+   "new": ""
+  },
+  {
+   "act": 43,
+   "sec": "6(c)",
+   "date": "1978-04-13",
+   "old": "Subject to the provisions of article 144A,",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "Clauses (2) and (3) were changed by the 42nd Amendment and restored to their 1949 words by the 43rd.",
+  "base_fix: \"Part Ill\" is a scanning error for \"Part III\"."
+ ]
+}

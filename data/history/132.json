@@ -1,0 +1,38 @@
+{
+ "art": "132",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 44,
+   "sec": "17(a)",
+   "date": "1979-08-01",
+   "old": "if the High Court certifies",
+   "new": "if the High Court certifies under article 134A"
+  },
+  {
+   "act": 44,
+   "sec": "17(b)",
+   "date": "1979-08-01",
+   "old": "(2) Where the High Court has refused ... final order.",
+   "new": "(2)"
+  },
+  {
+   "act": 44,
+   "sec": "17(c)",
+   "date": "1979-08-01",
+   "old": "or such leave is granted,",
+   "new": ""
+  },
+  {
+   "act": 44,
+   "sec": "17(c)",
+   "date": "1979-08-01",
+   "old": "and, with the leave of the Supreme Court, on any other ground",
+   "new": ""
+  }
+ ],
+ "notes": [
+  "The Act omits the whole of clause (2). The edition still prints its number before asterisks, so the number is kept.",
+  "Footnote 92:1 on clause (2) wrongly repeats the words 'for \"if the High Court certifies\"' from the note before it; clause (2) was simply omitted."
+ ]
+}

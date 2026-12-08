@@ -1,0 +1,27 @@
+{
+ "art": "213",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 38,
+   "sec": "3",
+   "date": "1975-08-01",
+   "old": "",
+   "new": "(4) Notwithstanding anything in this Constitution, the satisfaction of the Governor mentioned in clause (1) shall be final and conclusive and shall not be questioned in any court on any ground.",
+   "after": "reserved for the consideration of the President and assented to by him.",
+   "retro": "1950-01-26"
+  },
+  {
+   "act": 44,
+   "sec": "27",
+   "date": "1979-06-20",
+   "old": "(4) Notwithstanding ... on any ground.",
+   "new": "(4)"
+  }
+ ],
+ "notes": [
+  "The 38th Amendment deems clause (4) \"always to have been inserted\".",
+  "The Act omits the whole of clause (4). The edition still prints its number before asterisks, so the number is kept.",
+  "Apart from that number the article is back to its 1949 words."
+ ]
+}

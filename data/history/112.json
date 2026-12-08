@@ -1,6 +1,6 @@
 {
  "art": "112",
- "by": "footnotes",
+ "by": "reader",
  "edits": [
   {
    "act": 7,
@@ -10,5 +10,11 @@
    "new": "a Governor's Province of the Dominion of India",
    "after": "Constitution exercised jurisdiction in relation to any area included in"
   }
+ ],
+ "base_fix": [
+  [
+   "separately- - (а)",
+   "separately- (a)"
+  ]
  ]
 }

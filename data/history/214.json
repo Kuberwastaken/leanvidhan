@@ -1,0 +1,31 @@
+{
+ "art": "214",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "(1)",
+   "new": "",
+   "after": "^"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "(2) For the purposes of this Constitution ... corresponding State.",
+   "new": "(2)"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "(3) The provisions of this Chapter ... in this article.",
+   "new": "(3)"
+  }
+ ],
+ "notes": [
+  "The Act omits clauses (2) and (3). The edition still prints their numbers before asterisks, so the numbers are kept."
+ ]
+}

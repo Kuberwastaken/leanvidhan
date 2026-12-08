@@ -1,0 +1,47 @@
+{
+ "art": "210",
+ "by": "reader",
+ "edits": [
+  {
+   "act": "State of Himachal Pradesh Act, 1970 (53 of 1970)",
+   "sec": "46",
+   "date": "1971-01-25",
+   "old": "",
+   "new": "Provided that in relation to the Legislature of the State of Himachal Pradesh this clause shall have effect as if for the words \"fifteen years\" occurring therein, the words \"twenty-five years\" were substituted.",
+   "after": "\"or in English\" were omitted therefrom"
+  },
+  {
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971)",
+   "sec": "71",
+   "date": "1972-01-21",
+   "old": "Legislature of the State of Himachal Pradesh",
+   "new": "Legislatures of the States of Himachal Pradesh, Manipur, Meghalaya and Tripura"
+  },
+  {
+   "act": "State of Mizoram Act, 1986 (34 of 1986)",
+   "sec": "39",
+   "date": "1987-02-20",
+   "old": "",
+   "new": "Provided further that in relation to the Legislature of the State of Mizoram, this clause shall have effect as if for the words \"fifteen years\" occurring therein, the words \"forty years\" were substituted.",
+   "after": "the words \"twenty-five years\" were substituted"
+  },
+  {
+   "act": "State of Arunachal Pradesh Act, 1986 (69 of 1986)",
+   "sec": "42",
+   "date": "1987-02-20",
+   "old": "Legislature of the State of Mizoram",
+   "new": "Legislatures of the States of Arunachal Pradesh and Mizoram"
+  },
+  {
+   "act": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987)",
+   "sec": "63",
+   "date": "1987-05-30",
+   "old": "Arunachal Pradesh and Mizoram",
+   "new": "Arunachal Pradesh, Goa and Mizoram"
+  }
+ ],
+ "notes": [
+  "Changed only by ordinary Acts, whose texts are not in the repository. The words come from today's print and the footnotes; the 1970 and 1971 Acts were also checked against published texts.",
+  "The Mizoram proviso as first enacted is rebuilt from today's proviso and the words the Arunachal Pradesh Act replaced (\"Legislature of the State of Mizoram\")."
+ ]
+}

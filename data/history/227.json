@@ -1,0 +1,39 @@
+{
+ "art": "227",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "40(a)",
+   "date": "1977-02-01",
+   "old": "(1) Every High Court shall have superintendence over all courts and tribunals throughout the territories in relation to which it exercises jurisdiction.",
+   "new": "(1) Every High Court shall have superintendence over all courts subject to its appellate jurisdiction."
+  },
+  {
+   "act": 42,
+   "sec": "40(b)",
+   "date": "1977-02-01",
+   "old": "",
+   "new": "(5) Nothing in this article shall be construed as giving to a High Court any jurisdiction to question any judgment of any inferior court which is not otherwise subject to appeal or revision.",
+   "after": "any law relating to the Armed Forces."
+  },
+  {
+   "act": 44,
+   "sec": "31(a)",
+   "date": "1979-06-20",
+   "old": "(1) Every High Court shall have superintendence over all courts subject to its appellate jurisdiction.",
+   "new": "(1) Every High Court shall have superintendence over all courts and tribunals throughout the territories in relation to which it exercises jurisdiction."
+  },
+  {
+   "act": 44,
+   "sec": "31(b)",
+   "date": "1979-06-20",
+   "old": "(5) Nothing in this article ... appeal or revision.",
+   "new": "(5)"
+  }
+ ],
+ "notes": [
+  "The Act omits the whole of clause (5). The edition still prints its number before asterisks, so the number is kept.",
+  "Apart from that number the article is back to its 1949 words."
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "art": "239A",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 14,
+   "sec": "4",
+   "date": "1962-12-28",
+   "old": null,
+   "new": "(1) Parliament may by law create for any of the Union territories of Himachal Pradesh, Manipur, Tripura, Goa, Daman and Diu, and Pondicherry- (a) a body, whether elected or partly nominated and partly elected, to function as a Legislature for the Union territory, or (b) a Council of Ministers, or both with such constitution, powers and functions, in each case, as may be specified in the law. (2) Any such law as is referred to in clause (1) shall not be deemed to be an amendment of this Constitution for the purposes of article 368 notwithstanding that it contains any provision which amends or has the effect of amending this Constitution."
+  },
+  {
+   "act": "State of Himachal Pradesh Act, 1970 (53 of 1970)",
+   "sec": "46",
+   "date": "1971-01-25",
+   "old": "Himachal Pradesh,",
+   "new": ""
+  },
+  {
+   "act": "North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971)",
+   "sec": "71",
+   "date": "1972-01-21",
+   "old": "Manipur, Tripura,",
+   "new": ""
+  },
+  {
+   "act": 27,
+   "sec": "2",
+   "date": "1972-02-15",
+   "old": "Goa, Daman and Diu, and Pondicherry",
+   "new": "Goa, Daman and Diu, Pondicherry and Mizoram"
+  },
+  {
+   "act": 37,
+   "sec": "2",
+   "date": "1975-05-03",
+   "old": "Pondicherry and Mizoram",
+   "new": "Pondicherry, Mizoram and Arunachal Pradesh"
+  },
+  {
+   "act": "State of Mizoram Act, 1986 (34 of 1986)",
+   "sec": "39",
+   "date": "1987-02-20",
+   "old": "Pondicherry, Mizoram and Arunachal Pradesh",
+   "new": "Pondicherry and Arunachal Pradesh"
+  },
+  {
+   "act": "State of Arunachal Pradesh Act, 1986 (69 of 1986)",
+   "sec": "42",
+   "date": "1987-02-20",
+   "old": ", Pondicherry and Arunachal Pradesh",
+   "new": " and Pondicherry"
+  },
+  {
+   "act": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987)",
+   "sec": "63",
+   "date": "1987-05-30",
+   "old": "for any of the Union territories of Goa, Daman and Diu and Pondicherry",
+   "new": "for the Union territory of Pondicherry"
+  },
+  {
+   "act": "Pondicherry (Alteration of Name) Act, 2006 (44 of 2006)",
+   "sec": "4",
+   "date": "2006-10-01",
+   "old": "Pondicherry",
+   "new": "Puducherry"
+  }
+ ],
+ "notes": [
+  "The edition footnotes only the insertion and the last two changes (1987, Goa; 2006). The six steps between, by which Himachal Pradesh, Manipur and Tripura left and Mizoram and Arunachal Pradesh joined and left, have no footnote today.",
+  "The 1970 Act, s. 46(b), and the 1971 Act, s. 71(b), were checked against published texts. The State of Arunachal Pradesh Act, s. 42, was seen only as quoted in a search result. The text of the State of Mizoram Act, s. 39, was not found; its result is inferred from the words the Arunachal Pradesh Act then replaced (\", Pondicherry and Arunachal Pradesh\")."
+ ]
+}

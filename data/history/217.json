@@ -1,0 +1,112 @@
+{
+ "art": "217",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "12",
+   "date": "1956-11-01",
+   "old": "shall hold office until he attains the age of sixty years",
+   "new": "shall hold office, in the case of an additional or acting Judge, as provided in article 224, and in any other case, until he attains the age of sixty years"
+  },
+  {
+   "act": 7,
+   "sec": "29 and Sch.",
+   "date": "1956-11-01",
+   "old": "in any State specified in the First Schedule",
+   "new": ""
+  },
+  {
+   "act": 15,
+   "sec": "4(a)",
+   "date": "1963-10-05",
+   "old": "sixty years",
+   "new": "sixty-two years"
+  },
+  {
+   "act": 15,
+   "sec": "4(b)",
+   "date": "1963-10-05",
+   "old": "",
+   "new": "(3) If any question arises as to the age of a Judge of a High Court, the question shall be decided by the President after consultation with the Chief Justice of India and the decision of the President shall be final.",
+   "after": "in any such area, as the case may be.",
+   "retro": "1950-01-26"
+  },
+  {
+   "act": 42,
+   "sec": "36(a)",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "or",
+   "after": "two or more such Courts in succession"
+  },
+  {
+   "act": 42,
+   "sec": "36(b)",
+   "date": "1977-01-03",
+   "old": "",
+   "new": "(c) is, in the opinion of the President, a distinguished jurist.",
+   "after": "such Courts in succession or"
+  },
+  {
+   "act": 42,
+   "sec": "36(c)",
+   "date": "1977-01-03",
+   "old": "has held judicial office",
+   "new": "has held judicial office or the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law",
+   "after": "included any period during which the person"
+  },
+  {
+   "act": 44,
+   "sec": "28(a)",
+   "date": "1979-06-20",
+   "old": "or",
+   "new": "",
+   "after": "such Courts in succession"
+  },
+  {
+   "act": 44,
+   "sec": "28(b)",
+   "date": "1979-06-20",
+   "old": "(c) is, in the opinion of the President, a distinguished jurist.",
+   "new": "(c)"
+  },
+  {
+   "act": 44,
+   "sec": "28(c)",
+   "date": "1979-06-20",
+   "old": "(a)",
+   "new": "(aa)",
+   "after": "Explanation -For the purposes of this clause-"
+  },
+  {
+   "act": 44,
+   "sec": "28(c)",
+   "date": "1979-06-20",
+   "old": "",
+   "new": "(a) in computing the period during which a person has held judicial office in the territory of India, there shall be included any period, after he has held any judicial office, during which the person has been an advocate of a High Court or has held the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law;",
+   "after": "Explanation -For the purposes of this clause-"
+  },
+  {
+   "act": 99,
+   "sec": "6",
+   "date": "2015-04-13",
+   "old": "after consultation with the Chief Justice of India, the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court",
+   "new": "on the recommendation of the National Judicial Appointments Commission referred to in article 124A"
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "and",
+   "new": "and the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court,",
+   "after": "referred to in article 124A,"
+  }
+ ],
+ "notes": [
+  "The 99th Amendment was struck down by the Supreme Court on 16 October 2015 (Supreme Court Advocates-on-Record Association v. Union of India, AIR 2016 SC 117). The edition still prints the struck-down wording in the text and says so only in a footnote, so the edit stands here and no COURT edit is recorded.",
+  "PRINT: the 99th Amendment, s. 6, replaced everything from \"after consultation\" to \"the High Court\", so clause (1) should read \"referred to in article 124A, and shall hold office\". The edition prints \"referred to in article 124A, and the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court, shall hold office\". Its own footnote 129:4 lists those words as replaced.",
+  "The 44th Amendment omits the whole of clause (2)(c). The edition still prints the letter before asterisks, so the letter is kept.",
+  "The 15th Amendment deems clause (3) \"always to have been inserted\". Its scan misreads the number as \"(8)\"."
+ ]
+}

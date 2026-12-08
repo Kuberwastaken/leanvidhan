@@ -1,0 +1,167 @@
+{
+ "art": "240",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "17(b)",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "(1) The President may make regulations for the peace, progress and good government of the Union territory of- (a) the Andaman and Nicobar Islands; (b) the Laccadive, Minicoy and Amindivi Islands. (2) Any regulation so made may repeal or amend any Act made by Parliament or any existing law which is for the time being applicable to the Union territory and, when promulgated by the President, shall have the same force and effect as an Act of Parliament which applies to that territory.",
+   "whole": true
+  },
+  {
+   "act": 10,
+   "sec": "3",
+   "date": "1961-08-16",
+   "old": "",
+   "new": "(c) Dadra and Nagar Haveli",
+   "after": "(b) the Laccadive, Minicoy and Amindivi Islands",
+   "retro": "1961-08-11"
+  },
+  {
+   "act": 12,
+   "sec": "3",
+   "date": "1962-03-27",
+   "old": "",
+   "new": "(d) Goa, Daman and Diu",
+   "after": "(c) Dadra and Nagar Haveli",
+   "retro": "1961-12-20"
+  },
+  {
+   "act": 14,
+   "sec": "5(a)",
+   "date": "1962-12-28",
+   "old": "",
+   "new": "(e) Pondicherry:",
+   "after": "(d) Goa, Daman and Diu",
+   "retro": "1962-08-16"
+  },
+  {
+   "act": 14,
+   "sec": "5(b)",
+   "date": "1962-12-28",
+   "old": "",
+   "new": "Provided that when any body is created under article 239A to function as a Legislature for the Union territory of Goa, Daman and Diu or Pondicherry, the President shall not make any regulation for the peace, progress and good government of that Union territory with effect from the date appointed for the first meeting of the Legislature.",
+   "after": "(e) Pondicherry"
+  },
+  {
+   "act": 27,
+   "sec": "4(a)(i)",
+   "date": "1972-02-15",
+   "old": "",
+   "new": "(f) Mizoram; (g) Arunachal Pradesh:",
+   "after": "(e) Pondicherry"
+  },
+  {
+   "act": 27,
+   "sec": "4(a)(ii)",
+   "date": "1972-02-15",
+   "old": "Union territory of Goa, Daman and Diu or Pondicherry",
+   "new": "Union territory of Goa, Daman and Diu, Pondicherry or Mizoram"
+  },
+  {
+   "act": 27,
+   "sec": "4(a)(iii)",
+   "date": "1972-02-15",
+   "old": "",
+   "new": "Provided further that whenever the body functioning as a Legislature for the Union territory of Goa, Daman and Diu, Pondicherry or Mizoram is dissolved, or the functioning of that body as such Legislature remains suspended on account of any action taken under any such law as is referred to in clause (1) of article 239A, the President may, during the period of such dissolution or suspension, make regulations for the peace, progress and good government of that Union territory.",
+   "after": "first meeting of the Legislature"
+  },
+  {
+   "act": 27,
+   "sec": "4(b)",
+   "date": "1972-02-15",
+   "old": "any existing law",
+   "new": "any other law"
+  },
+  {
+   "act": "Laccadive, Minicoy and Amindivi Islands (Alteration of Name) Act, 1973 (34 of 1973)",
+   "sec": "4",
+   "date": "1973-11-01",
+   "old": "(b) the Laccadive, Minicoy and Amindivi Islands",
+   "new": "(b) Lakshadweep"
+  },
+  {
+   "act": 37,
+   "sec": "3",
+   "date": "1975-05-03",
+   "old": "Pondicherry or Mizoram",
+   "new": "Pondicherry, Mizoram or Arunachal Pradesh",
+   "nth": "all"
+  },
+  {
+   "act": "State of Mizoram Act, 1986 (34 of 1986)",
+   "sec": "39",
+   "date": "1987-02-20",
+   "old": "(f) Mizoram;",
+   "new": "(f)"
+  },
+  {
+   "act": "State of Mizoram Act, 1986 (34 of 1986)",
+   "sec": "39",
+   "date": "1987-02-20",
+   "old": "Pondicherry, Mizoram or Arunachal Pradesh",
+   "new": "Pondicherry or Arunachal Pradesh",
+   "nth": "all"
+  },
+  {
+   "act": "State of Arunachal Pradesh Act, 1986 (69 of 1986)",
+   "sec": "42",
+   "date": "1987-02-20",
+   "old": "(g) Arunachal Pradesh:",
+   "new": "(g)"
+  },
+  {
+   "act": "State of Arunachal Pradesh Act, 1986 (69 of 1986)",
+   "sec": "42",
+   "date": "1987-02-20",
+   "old": ", Pondicherry or Arunachal Pradesh",
+   "new": " or Pondicherry",
+   "nth": "all"
+  },
+  {
+   "act": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987)",
+   "sec": "63",
+   "date": "1987-05-30",
+   "old": "(d) Goa, Daman and Diu",
+   "new": "(d) Daman and Diu"
+  },
+  {
+   "act": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987)",
+   "sec": "63",
+   "date": "1987-05-30",
+   "old": "Goa, Daman and Diu or Pondicherry",
+   "new": "Pondicherry",
+   "nth": "all"
+  },
+  {
+   "act": "Pondicherry (Alteration of Name) Act, 2006 (44 of 2006)",
+   "sec": "4",
+   "date": "2006-10-01",
+   "old": "Pondicherry",
+   "new": "Puducherry",
+   "nth": "all"
+  },
+  {
+   "act": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019)",
+   "sec": "4(i)",
+   "date": "2020-01-26",
+   "old": "(c) Dadra and Nagar Haveli",
+   "new": "(c) Dadra and Nagar Haveli and Daman and Diu"
+  },
+  {
+   "act": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019)",
+   "sec": "4(ii)",
+   "date": "2020-01-26",
+   "old": "(d) Daman and Diu",
+   "new": "(d)"
+  }
+ ],
+ "notes": [
+  "The Acts omit the whole of entries (d), (f) and (g). The edition still prints the letters before asterisks, so the letters are kept.",
+  "Steps with no footnote today: entry (d) inserted by the 12th Amendment, s. 3; entry (d) changed to \"Daman and Diu\" by the Goa, Daman and Diu Reorganisation Act, 1987, s. 63 (an official edition of about 2007 footnotes both); the 37th Amendment, s. 3, which added Arunachal Pradesh to both provisos; and the changes of 1987 to the provisos.",
+  "The texts of the ordinary Acts are not in the repository. The State of Arunachal Pradesh Act, s. 42, was seen only as quoted in a search result: it replaced \"Pondicherry or Arunachal Pradesh\" in the provisos by \"or Pondicherry\". The sections of the Mizoram and Goa Acts were not found; what they did to the provisos is inferred from the text before and after.",
+  "The 10th Amendment is deemed in force from 11 August 1961, the 12th from 20 December 1961, and s. 5(a) of the 14th from 16 August 1962."
+ ]
+}

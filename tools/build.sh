@@ -8,7 +8,7 @@ one() { f=$1; o="build/lib/${f%.lean}.olean"; mkdir -p "$(dirname "$o")"
   elan run "leanprover/lean4:$V" lean "$f" -o "$o" || { echo "FAILED $f"; return 1; }; }
 export -f one; export V
 K=build/lib/Leanvidhan/Kernel/Cite.olean
-for f in Text Syntax History Cite; do one Leanvidhan/Kernel/$f.lean || exit 1; done
+for f in Text Syntax History Cite Search; do one Leanvidhan/Kernel/$f.lean || exit 1; done
 ls Leanvidhan/Const/*.lean | xargs -P ${JOBS:-3} -I{} bash -c 'one {} build/lib/Leanvidhan/Kernel/History.olean' || exit 1
 one Leanvidhan/Const.lean || exit 1
 ls Leanvidhan/Acts/*.lean 2>/dev/null | xargs -P ${JOBS:-3} -I{} bash -c 'one {} build/lib/Leanvidhan/Const.olean' || exit 1

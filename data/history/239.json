@@ -1,14 +1,25 @@
 {
  "art": "239",
- "by": "footnotes",
+ "by": "reader",
+ "base_fix": [
+  [
+   "(i) Subject to the other",
+   "(1) Subject to the other"
+  ]
+ ],
  "edits": [
   {
-   "act": 20,
-   "sec": "17",
+   "act": 7,
+   "sec": "17(b)",
    "date": "1956-11-01",
-   "new": "(1) Save as otherwise provided by Parliament by law, every Union territory shall be administered by the President acting, to such extent as he thinks fit, through an administrator to be appointed by him with such designation as he may specify. (2) Notwithstanding anything contained in Part VI, the President may appoint the Governor of a State as the administrator of an adjoining Union territory, and where a Governor is so appointed, he shall exercise his functions as such administrator independently of his Council of Ministers.",
    "old": "",
+   "new": "(1) Save as otherwise provided by Parliament by law, every Union territory shall be administered by the President acting, to such extent as he thinks fit, through an administrator to be appointed by him with such designation as he may specify. (2) Notwithstanding anything contained in Part VI, the President may appoint the Governor of a State as the administrator of an adjoining Union territory, and where a Governor is so appointed, he shall exercise his functions as such administrator independently of his Council of Ministers.",
    "whole": true
   }
+ ],
+ "notes": [
+  "The footnote reads \"Subs. by s. 17, ibid.\"; the Act meant is the 7th Amendment, named in the note before it on the same page, not the 20th.",
+  "The 14th Amendment only names this article: it inserts article 239A after it.",
+  "base_fix: \"(i)\" is a scanning error for \"(1)\"."
  ]
 }

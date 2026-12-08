@@ -1,0 +1,29 @@
+{
+ "art": "190",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 33,
+   "sec": "3(1)",
+   "date": "1974-05-19",
+   "old": "(b) resigns his seat by writing ... as the case may be,",
+   "new": "(b) resigns his seat by writing under his hand addressed to the Speaker or the Chairman, as the case may be, and his resignation is accepted by the Speaker or the Chairman, as the case may be,"
+  },
+  {
+   "act": 33,
+   "sec": "3(2)",
+   "date": "1974-05-19",
+   "old": "",
+   "new": "Provided that in the case of any resignation referred to in subclause (b), if from information received or otherwise and after making such inquiry as he thinks fit, the speaker or the chairman, as the case may be, is satisfied that such resignation is not voluntary or genuine, he shall not accept such resignation.",
+   "after": "his seat shall thereupon become vacant"
+  },
+  {
+   "act": 52,
+   "sec": "4",
+   "date": "1985-03-01",
+   "old": "clause (1) of article 191",
+   "new": "clause (1) or clause (2) of article 191"
+  }
+ ],
+ "notes": []
+}

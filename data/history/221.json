@@ -1,0 +1,26 @@
+{
+ "art": "221",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 54,
+   "sec": "3",
+   "date": "1987-03-14",
+   "old": "(1) There shall be paid to the Judges of each High Court such salaries as are specified in the Second Schedule.",
+   "new": "(1) There shall be paid to the Judges of each High Court such salaries as may be determined by Parliament by law and, until provision in that behalf is so made, such salaries as are specified in the Second Schedule.",
+   "retro": "1986-04-01"
+  },
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "in respect of leave of absence or pension",
+   "new": "in respect to leave of absence or pension"
+  }
+ ],
+ "notes": [
+  "PRINT: the proviso to clause (2) reads \"his rights in respect of leave of absence or pension\" in the 1949 witnesses, the 1951 edition and an official edition of about 2007. The 2026 edition prints \"in respect to leave\". No Act changed it.",
+  "The repository's transcription of the 54th Amendment, s. 3, has the word \"such\" out of place (\"by such law and, until provision in that behalf is so made, salaries as\"). Section 2 of the same Act has the formula in the right order for article 125, and the official edition of about 2007 agrees with today's, so the edition's wording is used. Provenance is below 1 for that reason.",
+  "The 54th Amendment received assent on 14 March 1987 and is deemed to have come into force on 1 April 1986. The footnote gives no date."
+ ]
+}

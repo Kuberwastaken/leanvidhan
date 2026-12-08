@@ -4,5 +4,11 @@
  "edits": [],
  "notes": [
   "The 26th Amendment only inserts article 363A after this article."
+ ],
+ "base_fix": [
+  [
+   "In this article- - {a)",
+   "In this article- (a)"
+  ]
  ]
 }

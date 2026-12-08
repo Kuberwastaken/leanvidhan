@@ -140,6 +140,9 @@ def near(a, b):
     return SequenceMatcher(None, key(a.replace(" ", "")), key(b.replace(" ", "")), autojunk=False).ratio()
 
 
+FIRST_AMENDMENT = {15, 19, 31, 85, 87, 174, 176, 341, 342, 372, 376}
+# how the scanners misread an italic letter or a roman figure in brackets
+MISREAD = {"(6)": "(b)", "(&)": "(b)", "()": "(b)", "(/)": "(f)", "(i)": "(1)", "(fl)": "(a)", "{a)": "(a)", "a)": "(a)", "(il)": "(ii)", "(it)": "(ii)", "(h)": "(b)", "(1)": "(i)"}
 ENUM = re.compile(r"^\W{0,2}\(?[\w&/{]{1,4}\)?[,;.]?$")
 
 
@@ -181,15 +184,21 @@ def second_pass(body, T, wit, log):
             fold = lambda z: key(z.replace(" ", ""))
             vd = sum(fold(v) == kd for v in reads.values())
             vn = sum(fold(v) == kn for v in reads.values())
+            # the 1951 edition already carries the First Amendment: no vote on the articles that Act changed
+            if int(n) in FIRST_AMENDMENT:
+                reads.pop("E", None); vd = sum(fold(v) == kd for v in reads.values()); vn = sum(fold(v) == kn for v in reads.values())
             debris = any(key(w) not in vocab for w in a[i:j]) or not re.search("[a-z]{3}", D)
             take, why = D, ""
-            if vn and vn >= vd:
-                take, why = N, f"{vn} witness(es) for, {vd} against"
-            elif len(a[i:j]) == len(b[k:l]) and all(ENUM.match(x) and ENUM.match(y) for x, y in zip(a[i:j], b[k:l])) and vn >= vd:
+            enum = len(a[i:j]) == len(b[k:l]) and all(MISREAD.get(key(x) or x.strip("- .,;:"), "") == key(y) for x, y in zip(a[i:j], b[k:l]))
+            if vn and vn > vd + (0 if debris else 1) or vn and vd == 0 and debris:
+                take, why = N, f"{vn} witness(es) for, {vd} and the base against"
+            elif enum:
                 take, why = N, "misread enumerator"
+            elif vd >= 2:
+                pass                         # two independent scans confirm the base: never overrule them
             elif debris and i != j and (near(D, N) > 0.6 or any(near(v, N) > 0.8 for v in reads.values())):
                 take, why = N, "not a word in any form; nearest reading"
-            elif len(N) > 20 and any(near(v, N) > 0.85 for v in reads.values()) and vd == 0:
+            elif len(N) > 20 and vd == 0 and not D.strip() and any(near(v, N) > 0.85 for v in reads.values()):
                 take, why = N, "line lost in the base, present in a witness"
             if take != D:
                 log.append({"art": int(n), "before": " ".join(out[-4:]), "base": D, "taken": take, "why": why, "readings": reads})
@@ -215,6 +224,7 @@ def settle(body, T, log):
         if t in b:
             b = b[:b.rindex(t) + len(t)] if n not in (263,) else b[:b.index(t) + len(t)]
             body[str(n)] = b
+    body["108"] = re.sub(r"\s*\d+ THE CONSTITUTION OF INDIA Part .{0,40}?Arts\. 108-109\.", "", body["108"])
     i = body["155"].find("(1) The Governor shall hold office")
     if i > 0:
         put(156, body["155"][i:], "article number lost in the scan"); body["155"] = body["155"][:i].strip()
@@ -224,7 +234,7 @@ def settle(body, T, log):
 
 # Never amended, and no witness has a different word: only damage ("bom" for born, "in" for 111, "no" for 110),
 # an oath set as a fraction, or the transcriber's eye-skip (186 repeats a line the Gazette has once).
-READ_AS_TODAY = [2, 5, 6, 8, 32, 60, 64, 69, 90, 108, 110, 117, 156, 159, 167, 178, 186, 364]
+READ_AS_TODAY = [2, 5, 6, 8, 32, 60, 64, 69, 90, 110, 117, 156, 159, 167, 178, 186, 364]
 
 
 def main():
@@ -268,6 +278,8 @@ def main():
             b = maps[W][j] if j < N else None
             if a is not None and b is not None and 0 <= b - a - 1 <= (j - i) + 60:
                 reads[W] = " ".join(wit[W][a + 1:b])
+        if owner[min(i, N - 1)] in FIRST_AMENDMENT:
+            reads.pop("E", None)
         votes = Counter(key(v.replace(" ", "")) for k, v in reads.items() if k in "GUE")
         top = votes.most_common(1)[0] if votes else ("", 0)
         dk = key(reads["D"].replace(" ", ""))

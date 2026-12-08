@@ -1,0 +1,40 @@
+{
+ "art": "222",
+ "by": "reader",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "14(a)",
+   "date": "1956-11-01",
+   "old": "within the territory of India",
+   "new": ""
+  },
+  {
+   "act": 7,
+   "sec": "14(b)",
+   "date": "1956-11-01",
+   "old": "(2) When a Judge is so transferred ... by order fix.",
+   "new": ""
+  },
+  {
+   "act": 15,
+   "sec": "5",
+   "date": "1963-10-05",
+   "old": "",
+   "new": "(2) When a Judge has been or is so transferred, he shall, during the period he serves, after the commencement of the Constitution (Fifteenth Amendment) Act, 1963, as a Judge of the other High Court, be entitled to receive in addition to his salary such compensatory allowance as may be determined by Parliament by law and, until so determined, such compensatory allowance as the President may by order fix.",
+   "after": "to any other High Court"
+  },
+  {
+   "act": 99,
+   "sec": "7",
+   "date": "2015-04-13",
+   "old": "after consultation with the Chief Justice of India",
+   "new": "on the recommendation of the National Judicial Appointments Commission referred to in article 124A"
+  }
+ ],
+ "notes": [
+  "The 99th Amendment was struck down by the Supreme Court on 16 October 2015 (Supreme Court Advocates-on-Record Association v. Union of India, AIR 2016 SC 117). The edition still prints the struck-down wording in the text and says so only in a footnote, so the edit stands here and no COURT edit is recorded.",
+  "Between 1 November 1956 and 5 October 1963 the article had no clause (2). The clause inserted in 1963 is not in the same words as the original one.",
+  "The scan of the 15th Amendment is damaged in two words (\"s0\", \"aerves\"); the edition's spelling is used."
+ ]
+}
