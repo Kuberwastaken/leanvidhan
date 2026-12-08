@@ -146,6 +146,19 @@ class Site:
         s.fin = fin
         acts = [{"t": C["acts"][i]["t"], "y": C["acts"][i]["y"], "s": C["acts"][i]["s"], "w": C["acts"][i]["w"], "v": C["acts"][i]["v"], "e": tot(C["acts"][i])} for i in ids]
         w("statutes.json", {"voice": C["voice"], "acts": acts, "fines": fin})
+        rep = {i: [] for i in ids}
+        st0 = lambda v: " ".join(x.capitalize() if x not in ("of", "and", "to", "in", "the", "for") else x for x in v.split())
+        for r in s.central["stale"]:
+            for a, k in r["where"]:
+                if a in rep:
+                    rep[a].append(["dead", k, f"{st0(r['act'])}, {r['year']}"])
+        for kind in ("fossil", "oldname"):
+            for n, d, why, v in C[kind]:
+                for a, k in v:
+                    rep[a].append([kind, k, n[0].upper() + n[1:]])
+        for a, k, c, why, q in C["missing"]:
+            rep[a].append(["missing", k, f"Section {c}"])
+        w("report.json", {str(j): rep[i] for j, i in enumerate(ids) if rep[i]})
         S = sorted((a for a in acts if a["w"] > 60), key=lambda a: a["w"])
         q = [S[i * len(S) // 5:(i + 1) * len(S) // 5] for i in range(5)]
         s.any = [f"{round(100 * sum(a['e'] > 0 for a in g) / len(g))}%" for g in q]
