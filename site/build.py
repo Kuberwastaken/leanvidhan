@@ -457,7 +457,8 @@ def main():
         for q in olds:
             t = "/" + (places.move(q) + "/" if n else "")
             (OUT / q).mkdir(parents=True, exist_ok=True)
-            (OUT / q / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE.rstrip("/")}{t}"><meta name="robots" content="noindex"><script>{"var m=/^#([0-9A-Z]+)(?:@(.+))?$/.exec(location.hash);location.replace(m?'/law/'+m[1]+'/'+(m[2]?'#'+m[2]:''):'/')" if o == "time" else f'location.replace("{t}"+location.hash)'}</script><meta http-equiv="refresh" content="0;url={t}"><a href="{t}">Moved here</a>\n', "utf8")
+            js = f'location.replace("{t}"+location.hash)' if o != "time" else """var m=/^#([0-9A-Z]+)(?:@(.+))?$/.exec(location.hash);location.replace(m?"/law/"+m[1]+"/"+(m[2]?"#"+m[2]:""):"/")"""
+            (OUT / q / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE.rstrip("/")}{t}"><meta name="robots" content="noindex"><script>{js}</script><noscript><meta http-equiv="refresh" content="0;url={t}"></noscript><a href="{t}">Moved here</a>\n', "utf8")
     library.sitemap(OUT, BASE)
     n = len(list(OUT.rglob("index.html")))
     print(f"site/dist: {n} pages, {sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) // 1024} KB")
