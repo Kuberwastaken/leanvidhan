@@ -139,6 +139,7 @@ footer{border-top:1px solid var(--line);margin-top:0;padding-block:26px 44px;col
 .fig.short{height:170px;margin-block:8px 26px}
 .fig svg,.mini svg{display:block;position:absolute;inset:0}
 svg text{font:400 14px Mukta,sans-serif;fill:var(--mute)}
+h2.gap:not(:first-child){margin-top:1.3em}
 svg .grid{stroke:var(--line)}
 svg .axis{stroke:var(--ink)}
 svg .dash{stroke:var(--ink);stroke-dasharray:4 4}
