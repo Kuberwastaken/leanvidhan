@@ -128,7 +128,7 @@ const P3 = picture('kindp', (w, h, {k}) => { key(k, [['e1', 'may'], ['e4', 'must
 G.tabs($('kt'), KT.map(k => k[0]), i => { kk = i; $('kindsay').textContent = KT[i][2]; P3.go(700); });
 tips($('kindp'), () => P3.L);
 
-const FP = FA.faults.filter(f => f.family === 'Print' && f.law && f.print);
+const FP = FA.faults.filter(f => f.law && f.print);
 let shown = '320';
 const compare = f => {
   shown = f.art;

@@ -190,7 +190,7 @@ class Site:
             spans[a] = {"k": sorted([*find(t, r["q"]), r["k"]] for r in rs), "f": []}
             mach += [[r["who"], r["to"], r["k"], a, r["what"]] for r in rs if r.get("who") and r.get("to") and "Other" not in (r["who"], r["to"])]
         for f in s.faults["faults"]:
-            if f["family"] == "Print" and f.get("print") and f["art"] in spans:
+            if f.get("law") and f.get("print") and f["art"] in spans:
                 t, q = s.V[f["art"]]["today"], f["print"].strip("… ")
                 p = t.find(q)
                 p = p if p >= 0 else t.find(q[:40])
