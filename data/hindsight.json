@@ -1,0 +1,327 @@
+{
+ "tests": [
+  {
+   "k": "em",
+   "t": "A court can question why an Emergency was declared",
+   "a": "352",
+   "q": "shall be final and conclusive and shall not be questioned in any court on any ground",
+   "off": [
+    [
+     "1975-08-01",
+     "1979-06-20",
+     38,
+     44
+    ]
+   ]
+  },
+  {
+   "k": "or",
+   "t": "A court can question a law the President makes without Parliament",
+   "a": "123",
+   "q": "shall be final and conclusive",
+   "off": [
+    [
+     "1975-08-01",
+     "1979-06-20",
+     38,
+     44
+    ]
+   ],
+   "s": "A court can question a law made by the President"
+  },
+  {
+   "k": "pr",
+   "t": "A court can question why a State's government was taken over",
+   "a": "356",
+   "q": "shall be final and conclusive",
+   "off": [
+    [
+     "1975-08-01",
+     "1979-06-20",
+     38,
+     44
+    ]
+   ],
+   "s": "A court can question a State takeover"
+  },
+  {
+   "k": "pm",
+   "t": "The Prime Minister's election can be challenged like anyone else's",
+   "a": "329A",
+   "q": "holds the office of Prime Minister at the time of such election",
+   "off": [
+    [
+     "1975-08-10",
+     "1979-06-20",
+     39,
+     44
+    ]
+   ],
+   "s": "The Prime Minister's election can be challenged"
+  },
+  {
+   "k": "fi",
+   "t": "A general election is due every five years",
+   "a": "83",
+   "q": "six years from the date appointed",
+   "off": [
+    [
+     "1977-01-03",
+     "1979-06-20",
+     42,
+     44
+    ]
+   ]
+  },
+  {
+   "k": "hc",
+   "t": "High Courts can strike down a national law",
+   "a": "226A",
+   "q": "the High Court shall not consider the constitutional validity of any Central law",
+   "off": [
+    [
+     "1977-02-01",
+     "1978-04-13",
+     42,
+     43
+    ]
+   ]
+  },
+  {
+   "k": "an",
+   "t": "A law against “anti-national activities” must still respect free speech",
+   "a": "31D",
+   "q": "the prevention or prohibition of anti-national activities",
+   "off": [
+    [
+     "1977-01-03",
+     "1978-04-13",
+     42,
+     43
+    ]
+   ],
+   "s": "“Anti-national” laws must respect free speech"
+  },
+  {
+   "k": "ec",
+   "t": "The President must follow the Election Commission on which MPs are disqualified",
+   "a": "103",
+   "q": "the President shall consult the Election Commission",
+   "off": [
+    [
+     "1977-01-03",
+     "1979-06-20",
+     42,
+     44
+    ]
+   ],
+   "s": "The Election Commission decides who is disqualified"
+  },
+  {
+   "k": "am",
+   "t": "A court can question an amendment to the Constitution",
+   "a": "368",
+   "q": "shall be called in question in any court on any ground",
+   "off": [
+    [
+     "1977-01-03",
+     "1980-07-31",
+     42,
+     "The Supreme Court"
+    ]
+   ],
+   "s": "A court can question an amendment"
+  },
+  {
+   "k": "un",
+   "t": "Unrest inside the country is not enough for a national Emergency",
+   "a": "352",
+   "q": "internal disturbance",
+   "off": [
+    [
+     "1950-01-26",
+     "1979-06-20",
+     0,
+     44
+    ],
+    [
+     "1988-03-30",
+     "1990-01-06",
+     59,
+     63
+    ]
+   ],
+   "s": "Unrest alone is not enough for an Emergency"
+  },
+  {
+   "k": "li",
+   "t": "An Emergency cannot suspend the right to life",
+   "a": "359",
+   "q": "",
+   "off": [
+    [
+     "1950-01-26",
+     "1979-06-20",
+     0,
+     44
+    ],
+    [
+     "1988-03-30",
+     "1990-01-06",
+     59,
+     63
+    ]
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "t": "Headlights that are always on",
+   "f": "2017-04-01",
+   "to": null,
+   "g": "life",
+   "what": "Every scooter and motorbike made since April 2017 turns its headlight on with the engine, and most have no off switch. The idea is that other drivers will see you. Many riders dislike it: they can't turn it off, even in bright sun.",
+   "q": "Does it say what happens in every case?",
+   "caught": "The rule says the light must be on, but not which beam. High beam all day, in everyone's eyes, follows the rule perfectly. Adding the words “on low beam” would have fixed it.",
+   "next": "In August 2026 the Government proposed exactly that: low beam only, for bikes made from April 2028. That is eleven years after the rule began.",
+   "law": "shall automatically switch on when the engine is running",
+   "src": [
+    "The proposed change",
+    "https://dailypioneer.com/news/two-wheelers-to-have-low-beam-auto-headlamps-from-april-2028"
+   ],
+   "n": null
+  },
+  {
+   "t": "A drug law that pointed at the wrong paragraph",
+   "f": "2014-05-01",
+   "to": "2021-09-30",
+   "g": "life",
+   "what": "Paying for the drug trade carries at least ten years in prison. The law lists what counts in another paragraph, (viiia). In 2014 Parliament moved that list to (viiib), and forgot to update the crime that relied on it.",
+   "q": "Does everything it points to exist?",
+   "caught": "The crime now pointed at a paragraph with no list in it. A computer finds this in under a second, and changing one letter fixes it.",
+   "next": "Nobody fixed it for seven years. In 2021 the Tripura High Court told the Government to correct it, and Parliament changed the one letter.",
+   "law": "sub-clauses (i) to (v) of clause (viiia) of section 2",
+   "src": [
+    "The 2021 correction",
+    "https://prsindia.org/files/bills_acts/bills_parliament/2021/Narcotic%20Drugs%20and%20Psychotropic%20Substances%20(Amendment)%20Bill,%202021.pdf"
+   ],
+   "n": null
+  },
+  {
+   "t": "Adoption leave almost nobody could use",
+   "f": "2017-04-01",
+   "to": "2026-03-17",
+   "g": "life",
+   "what": "Mothers who adopt were given twelve weeks of paid leave, but only if the baby was under three months old.",
+   "q": "Can the people it is for ever use it?",
+   "caught": "Another law gives parents who give up a child two months to change their mind. That leaves one month for everything else. If the baby was a month old when given up, the leave is impossible to get, however fast everyone works.",
+   "next": "In March 2026 the Supreme Court called the age limit “illusory” and removed it. It had lasted nearly nine years.",
+   "law": "a child below the age of three months",
+   "src": [
+    "The judgment",
+    "https://www.supremecourtcases.com/hamsaanandini-nanduri-v-union-of-india-and-others/"
+   ],
+   "n": null
+  },
+  {
+   "t": "A crime that vanished in a rewrite",
+   "f": "2024-07-01",
+   "to": null,
+   "g": "life",
+   "what": "In 2024 India replaced its 1860 criminal code. The old section 377 was the one that covered the rape of a man. The new code left it out, and defines rape as something done to a woman.",
+   "q": "When a law is replaced, is anything lost?",
+   "caught": "Compare who each code protects and two are missing from the new one: men and animals. A parliamentary committee had pointed this out before the law was passed.",
+   "next": "It is still missing. In August 2026 the Delhi High Court said only Parliament can put it back. Other crimes, such as causing hurt, still apply.",
+   "law": "with any man, woman or animal",
+   "src": [
+    "What the court said",
+    "https://lawbeat.in/news-updates/delhi-hc-courts-cant-create-a-new-offence-to-replace-section-377-after-parliament-omitted-it-from-bns-1621891"
+   ],
+   "n": null
+  },
+  {
+   "t": "Jail for an “offensive” message",
+   "f": "2009-10-27",
+   "to": "2015-03-24",
+   "g": "life",
+   "what": "Section 66A made it a crime to send anything online that was “grossly offensive”, with up to three years in prison. People were arrested over Facebook posts.",
+   "q": "Would two careful readers agree on what it forbids?",
+   "caught": "The Act never says what “grossly offensive” means. Any message at all can be a crime to one reader and fine to another, and the text can't settle it.",
+   "next": "The Supreme Court struck it down in 2015 for being too vague. Police went on using it, and in 2022 the Court had to order them to stop.",
+   "law": "any information that is grossly offensive or has menacing character",
+   "src": [
+    "The case",
+    "https://globalfreedomofexpression.columbia.edu/cases/shreya-singhal-v-union-of-india/"
+   ],
+   "n": null
+  },
+  {
+   "t": "Three different taxes on popcorn",
+   "f": "2024-12-21",
+   "to": "2025-09-22",
+   "g": "life",
+   "what": "In December 2024 the GST Council explained how popcorn is taxed: 5% if sold loose, 12% in a labelled pack, and 18% if it is caramel.",
+   "q": "Are identical things treated alike?",
+   "caught": "Take the same salted popcorn and seal the bag, and the tax goes from 5% to 12%. A check that compares similar cases flags this straight away.",
+   "next": "After months of jokes and disputes, all popcorn moved to 5% in September 2025.",
+   "law": null,
+   "src": [
+    "The change",
+    "https://www.businesstoday.in/latest/economy/story/we-decided-to-simplify-classification-now-all-popcorn-attracts-5-gst-fm-nirmala-sitharaman-492766-2025-09-05"
+   ],
+   "n": null
+  },
+  {
+   "t": "Put the Prime Minister's election beyond the courts",
+   "f": "1975-08-10",
+   "to": "1979-06-20",
+   "g": "con",
+   "what": "In June 1975 a court cancelled Prime Minister Indira Gandhi's election. This amendment was in force by August. It said no ordinary court could question the election of a Prime Minister, not even one already held.",
+   "q": "Can everyone still be challenged in court?",
+   "caught": "Before the vote, the test “the Prime Minister's election can be challenged like anyone else's” turns from true to false. Every MP would have seen in one line what the amendment was for.",
+   "next": "The Supreme Court struck down its key clause in November 1975. Parliament removed the rest in 1979.",
+   "law": null,
+   "src": null,
+   "n": 39
+  },
+  {
+   "t": "Stopped courts from questioning an Emergency",
+   "f": "1975-08-01",
+   "to": "1979-06-20",
+   "g": "con",
+   "what": "Passed weeks after the Emergency was declared. It made the Government's decision “final and conclusive” on three things: declaring an Emergency, taking over a State, and making laws without Parliament.",
+   "q": "Can a court still check the Government?",
+   "caught": "Three tests fail at once, all for the same reason: a court can no longer ask why. That is a warning to stop and debate, weeks into an Emergency.",
+   "next": "Parliament removed all three in 1979, after the Government that passed it had lost power.",
+   "law": null,
+   "src": null,
+   "n": 38
+  },
+  {
+   "t": "Weakened courts, rights and elections at once",
+   "f": "1977-01-03",
+   "to": "1980-07-31",
+   "g": "con",
+   "what": "The longest amendment ever made. Among much else it gave Parliament an extra year between elections, let laws against “anti-national activities” override free speech, and said no court could question an amendment, including this one.",
+   "q": "Which basic protections does it change?",
+   "caught": "The amendment had 59 sections, so it was easy to miss what any one of them did. A check lists the five protections it removes on a single page.",
+   "next": "Parliament undid four of these in 1978 and 1979. The Supreme Court struck down the fifth in 1980, though it is still printed in the Constitution.",
+   "law": null,
+   "src": null,
+   "n": 42
+  },
+  {
+   "t": "Let the right to life be suspended in Punjab",
+   "f": "1988-03-30",
+   "to": "1990-01-06",
+   "g": "con",
+   "what": "After the Emergency, India made sure the right to life could never be suspended again. Nine years later this amendment made an exception for one State, Punjab, and allowed an Emergency there because of unrest alone.",
+   "q": "Does it undo a protection we added on purpose?",
+   "caught": "The right to life had been protected from an Emergency since 1979. This test would have failed again, and shown that the new exception brought back what Parliament had fixed.",
+   "next": "Parliament removed it in January 1990, less than two years later.",
+   "law": null,
+   "src": null,
+   "n": 59
+  }
+ ]
+}

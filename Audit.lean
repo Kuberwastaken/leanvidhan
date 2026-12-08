@@ -28,3 +28,6 @@ open Vidhan
 #print axioms Cases.UnexpiredTerm.never_five_years_again
 #print axioms Cases.ThirtyDays.never_removed
 #print axioms Tests.nineteen_survive
+#print axioms Hindsight.prime_minister_beyond_courts
+#print axioms Hindsight.amendments_beyond_courts
+#print axioms Cases.CaughtEarly.no_leave_after_one_month

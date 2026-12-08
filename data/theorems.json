@@ -1,5 +1,195 @@
 [
 {
+"n": "Cases.CaughtEarly.points_at_viiia",
+"k": "cite",
+"d": "",
+"st": "ndps27A at 20140501 says \"sub-clauses (i) to (v) of clause (viiia) of section 2\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 32,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.viiia_moved",
+"k": "cite",
+"d": "",
+"st": "ndps2014 at 20140501 says \"clause (viiia) shall be relettered as clause (viiib)\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 33,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.landed_before",
+"k": "theorem",
+"d": "",
+"st": "lands before2014 \"viiia\" = true",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 43,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.pointed_at_nothing",
+"k": "theorem",
+"d": "",
+"st": "lands after2014 \"viiia\" = false",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 44,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.one_letter_mends_it",
+"k": "theorem",
+"d": "",
+"st": "lands after2014 \"viiib\" = true",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 45,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.under_three_months",
+"k": "cite",
+"d": "",
+"st": "mba5_4 at 20170401 says \"a child below the age of three months\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 60,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.two_months_to_reconsider",
+"k": "cite",
+"d": "",
+"st": "jja35_3 at 20170401 says \"shall be given two months time to reconsider their decision\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 61,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.no_leave_after_one_month",
+"k": "theorem",
+"d": "If the child was a month old or more when given up, the mother can never get the leave, however fast everyone works.",
+"st": "(start rest : Nat) (h : 1 ≤ start) : ¬ getsLeave (ageWhenAdopted start rest)",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 68,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.no_leave_if_the_rest_takes_a_month",
+"k": "theorem",
+"d": "Even for a child given up on the day of birth, one month for all the remaining steps is already too long.",
+"st": "(start rest : Nat) (h : 1 ≤ rest) : ¬ getsLeave (ageWhenAdopted start rest)",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 72,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.any_man_woman_or_animal",
+"k": "cite",
+"d": "",
+"st": "ipc377 at 20240630 says \"with any man, woman or animal\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 85,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.who_was_dropped",
+"k": "theorem",
+"d": "Exactly whom the rewrite dropped.",
+"st": "(v : Victim) : (oldCode v = true ∧ newCode v = false) ↔ v = .man ∨ v = .animal",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 93,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.grossly_offensive",
+"k": "cite",
+"d": "",
+"st": "ita66A at 20091027 says \"any information that is grossly offensive or has menacing character\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 103,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.any_message_either_way",
+"k": "theorem",
+"d": "For any message at all there is a reading that makes it a crime and one that does not. The text rules out neither.",
+"st": "(m : M) : ∃ r s : Reading M, crime r m = true ∧ crime s m = false := ⟨⟨fun _ => true, fun _ => true⟩, ⟨fun _ => false, fun _ => false⟩, rfl, rfl⟩",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 113,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.on_with_the_engine",
+"k": "cite",
+"d": "",
+"st": "cmvr105bb at 20170401 says \"which shall automatically switch on when the engine is running\"",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 125,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.no_switch",
+"k": "theorem",
+"d": "",
+"st": "(h : 20170401 ≤ made) : rule2017 made .off = false",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 133,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.high_beam_allowed",
+"k": "theorem",
+"d": "Nothing in the rule keeps the lamp off high beam.",
+"st": "rule2017 made .high = true",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 135,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.draft_mends_it",
+"k": "theorem",
+"d": "",
+"st": "(h : 20280401 ≤ made) : draft2026 made .high = false",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 136,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.the_bag_matters",
+"k": "theorem",
+"d": "Seal the bag and the tax more than doubles.",
+"st": "gst2024 ⟨false, false⟩ = 5 ∧ gst2024 ⟨false, true⟩ = 12",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 150,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.CaughtEarly.one_rate_now",
+"k": "theorem",
+"d": "",
+"st": "(p q : Popcorn) : gst2025 p = gst2025 q",
+"f": "Leanvidhan/Cases/CaughtEarly.lean",
+"l": 151,
+"a": [],
+"g": "Cases"
+},
+{
 "n": "Cases.FiftyPerCent.each_state",
 "k": "cite",
 "d": "",
@@ -2933,7 +3123,7 @@
 {
 "n": "Days.internal_disturbance",
 "k": "theorem",
-"d": "\"Internal disturbance\" was a ground for an Emergency from the first day to 19 June 1979.",
+"d": "\"Internal disturbance\" was a ground in article 352 from the first day to 19 June 1979. (For Punjab it came back: see below.)",
 "st": "(h : 19500126 ≤ d) : a352.speaks d law!\"internal disturbance\" = lit [19500126, 19790620] d := Article.follows_sound (P",
 "f": "Leanvidhan/Model/Days.lean",
 "l": 77,
@@ -2993,7 +3183,7 @@
 {
 "n": "Days.life_spared",
 "k": "theorem",
-"d": "Articles 20 and 21 have been out of reach of an order under article 359 since 20 June 1979, and not before.",
+"d": "Article 359 has spared articles 20 and 21 since 20 June 1979, and not before.",
 "st": "(h : 19500126 ≤ d) : a359.speaks d law!\"(except articles 20 and 21)\" = lit [19790620] d := Article.follows_sound (P",
 "f": "Leanvidhan/Model/Days.lean",
 "l": 97,
@@ -3015,12 +3205,34 @@
 "g": "Model"
 },
 {
+"n": "Days.punjab_window",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a359A.speaks d onlyArticle20 = lit [19880330, 19900106] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 113,
+"a": [
+"359A"
+],
+"g": "Model"
+},
+{
+"n": "Days.courts_can_be_shut",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : Emergency.courtsCanBeShut d = lit [19500126] d := Article.follows_sound (a",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 116,
+"a": [],
+"g": "Model"
+},
+{
 "n": "Days.lit_two",
 "k": "theorem",
 "d": "What a ribbon with two ends says, in plain terms.",
 "st": "{p q : Nat} (h : p ≤ q) : lit [p, q] d = true ↔ p ≤ d ∧ d < q",
 "f": "Leanvidhan/Model/Days.lean",
-"l": 105,
+"l": 120,
 "a": [],
 "g": "Model"
 },
@@ -3030,17 +3242,27 @@
 "d": "And with one.",
 "st": "{p : Nat} : lit [p] d = true ↔ p ≤ d",
 "f": "Leanvidhan/Model/Days.lean",
-"l": 112,
+"l": 127,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Days.life_in_punjab",
+"k": "theorem",
+"d": "**In Punjab the right to life could be suspended until 19 June 1979, and again from 30 March 1988 to 5 January 1990.**",
+"st": "(h : 19500126 ≤ d) : lifeSuspendableInPunjab d = true ↔ d < 19790620 ∨ (19880330 ≤ d ∧ d < 19900106)",
+"f": "Leanvidhan/Model/Days.lean",
+"l": 133,
 "a": [],
 "g": "Model"
 },
 {
 "n": "Emergency.life_suspendable_iff",
 "k": "theorem",
-"d": "**For twenty-nine years the right to life could be suspended; since 20 June 1979 it cannot.** A statement about every day from 26 January 1950 on.",
+"d": "**For twenty-nine years article 359 let the right to life be suspended; since 20 June 1979 its words do not.** A statement about every day from 26 January 1950 on. It is about article 359 alone. From 1988 to 1990 article 359A changed how article 359 was to be read in Punjab: see `Days.life_in_punjab`.",
 "st": "{d : Nat} (h : 19500126 ≤ d) : lifeSuspendable d = true ↔ d < 19790620",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 33,
+"l": 34,
 "a": [],
 "g": "Model"
 },
@@ -3050,7 +3272,7 @@
 "d": "The ground used in 1975 was in the text on 25 June 1975...",
 "st": "forInternalDisturbance 19750625 = true",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 58,
+"l": 59,
 "a": [],
 "g": "Model"
 },
@@ -3060,7 +3282,7 @@
 "d": "...and has been gone since the 44th Amendment, which put a narrower one in its place.",
 "st": "{d : Nat} (h : 19790620 ≤ d) : forInternalDisturbance d = false ∧ forArmedRebellion d = true",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 61,
+"l": 62,
 "a": [],
 "g": "Model"
 },
@@ -3070,7 +3292,7 @@
 "d": "",
 "st": "{d : Nat} (h : 19500126 ≤ d) : beyondCourts d = true ↔ 19750801 ≤ d ∧ d < 19790620",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 74,
+"l": 75,
 "a": [],
 "g": "Model"
 },
@@ -3080,7 +3302,7 @@
 "d": "",
 "st": "a352 at 19500126 says \"shall cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 95,
+"l": 96,
 "a": [
 "352"
 ],
@@ -3092,7 +3314,7 @@
 "d": "",
 "st": "a352 at 20260501 says \"cease to operate at the expiration of one month unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 96,
+"l": 97,
 "a": [
 "352"
 ],
@@ -3104,7 +3326,7 @@
 "d": "",
 "st": "a352 at 20260501 says \"A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of the passing of the second of the resolutions approving the Proclamation\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 97,
+"l": 98,
 "a": [
 "352"
 ],
@@ -3116,7 +3338,7 @@
 "d": "",
 "st": "a352 at 20260501 says \"only by a majority of the total membership of that House and by a majority of not less than two-thirds of the Members of that House present and voting\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 98,
+"l": 99,
 "a": [
 "352"
 ],
@@ -3128,7 +3350,7 @@
 "d": "",
 "st": "a352 at 20260501 says \"unless the decision of the Union Cabinet (that is to say, the Council consisting of the Prime Minister and other Ministers of Cabinet rank appointed under article 75) that such a Proclamation may be issued has been communicated to him in writing\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 99,
+"l": 100,
 "a": [
 "352"
 ],
@@ -3140,7 +3362,7 @@
 "d": "In 1950 nothing in article 352 made an approved Proclamation end: the words \"six months\" are nowhere in it.",
 "st": "a352.speaks 19500126 law!\"six months\" = false",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 102,
+"l": 103,
 "a": [
 "352"
 ],
@@ -3152,7 +3374,7 @@
 "d": "One approval, and the 1950 Emergency never has to come back to Parliament.",
 "st": "(m : Nat) : clock1950.alive 0 0 m",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 118,
+"l": 119,
 "a": [],
 "g": "Model"
 },
@@ -3162,7 +3384,7 @@
 "d": "Now `k` renewals buy at most `6(k+1)` months after the approval, whatever anyone intends.",
 "st": "{a k m : Nat} (h : clock1979.alive a k m) : m < 1 + 6 * (k + 1)",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 121,
+"l": 122,
 "a": [],
 "g": "Model"
 },
@@ -3172,7 +3394,7 @@
 "d": "So an Emergency as long as the last one (21 months, June 1975 to March 1977) would need at least three renewals, each by two-thirds of both Houses.",
 "st": "{a k : Nat} (h : clock1979.alive a k 20) : 3 ≤ k",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 128,
+"l": 129,
 "a": [],
 "g": "Model"
 },
@@ -3182,7 +3404,7 @@
 "d": "",
 "st": "a356 at 20260501 says \"cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 134,
+"l": 135,
 "a": [
 "356"
 ],
@@ -3194,7 +3416,7 @@
 "d": "",
 "st": "a356 at 20260501 says \"but no such Proclamation shall in any case remain in force for more than three years\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 135,
+"l": 136,
 "a": [
 "356"
 ],
@@ -3206,7 +3428,7 @@
 "d": "",
 "st": "a356 at 20260501 says \"for any period beyond the expiration of one year from the date of issue of such Proclamation shall not be passed by either House of Parliament unless\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 136,
+"l": 137,
 "a": [
 "356"
 ],
@@ -3218,7 +3440,7 @@
 "d": "",
 "st": "a356 at 20260501 says \"in the case of the Proclamation issued under clause (1) on the 11th day of May, 1987 with respect to the State of Punjab, the reference in the first proviso to this clause to \\\"three years\\\" shall be construed as a reference to five years\"",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 137,
+"l": 138,
 "a": [
 "356"
 ],
@@ -3230,7 +3452,7 @@
 "d": "",
 "st": "[19900106, 19900416, 19901004, 19910312].map punjabCeiling = [36, 42, 48, 60]",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 146,
+"l": 147,
 "a": [],
 "g": "Model"
 },
@@ -3240,7 +3462,7 @@
 "d": "The proviso is still printed, nearly thirty-nine years after the Proclamation it names. It can apply to no other.",
 "st": "punjabCeiling 20260501 = 60",
 "f": "Leanvidhan/Model/Emergency.lean",
-"l": 150,
+"l": 151,
 "a": [],
 "g": "Model"
 },
@@ -3436,6 +3658,138 @@
 "f": "Leanvidhan/Model/Federation.lean",
 "l": 76,
 "a": [],
+"g": "Model"
+},
+{
+"n": "Hindsight.emergency_beyond_courts",
+"k": "theorem",
+"d": "No court may question why an Emergency was declared.",
+"st": "(h : 19500126 ≤ d) : a352.speaks d law!\"shall be final and conclusive and shall not be questioned in any court on any ground\" = lit [19750801, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 18,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.ordinance_beyond_courts",
+"k": "theorem",
+"d": "No court may question why the President made an Ordinance.",
+"st": "(h : 19500126 ≤ d) : a123.speaks d law!\"shall be final and conclusive\" = lit [19750801, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 22,
+"a": [
+"123"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.takeover_beyond_courts",
+"k": "theorem",
+"d": "No court may question why a State was put under President's rule.",
+"st": "(h : 19500126 ≤ d) : a356.speaks d law!\"shall be final and conclusive\" = lit [19750801, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 26,
+"a": [
+"356"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.prime_minister_beyond_courts",
+"k": "theorem",
+"d": "The Prime Minister's own election is beyond the ordinary courts.",
+"st": "(h : 19500126 ≤ d) : a329A.speaks d law!\"holds the office of Prime Minister at the time of such election\" = lit [19750810, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 30,
+"a": [
+"329A"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.six_years",
+"k": "theorem",
+"d": "The Lok Sabha has six years between elections.",
+"st": "(h : 19500126 ≤ d) : a83.speaks d law!\"six years from the date appointed\" = lit [19770103, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 34,
+"a": [
+"83"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.high_courts_barred",
+"k": "theorem",
+"d": "High Courts may not strike down a national law.",
+"st": "(h : 19500126 ≤ d) : a226A.speaks d law!\"the High Court shall not consider the constitutional validity of any Central law\" = lit [19770201, 19780413] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 38,
+"a": [
+"226A"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.anti_national",
+"k": "theorem",
+"d": "A law against \"anti-national activities\" may override equality and free speech.",
+"st": "(h : 19500126 ≤ d) : a31D.speaks d law!\"the prevention or prohibition of anti-national activities\" = lit [19770103, 19780413] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 42,
+"a": [
+"31D"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.commission_only_consulted",
+"k": "theorem",
+"d": "The President need not follow the Election Commission on who is disqualified.",
+"st": "(h : 19500126 ≤ d) : a103.speaks d law!\"the President shall consult the Election Commission\" = lit [19770103, 19790620] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 46,
+"a": [
+"103"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.amendments_beyond_courts",
+"k": "theorem",
+"d": "No court may question an amendment. Struck down in 1980, still printed.",
+"st": "(h : 19500126 ≤ d) : a368.speaks d law!\"shall be called in question in any court on any ground\" = lit [19770103] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 50,
+"a": [
+"368"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.unrest_is_enough",
+"k": "theorem",
+"d": "Unrest inside the country was enough for a national Emergency until 1979...",
+"st": "(h : 19500126 ≤ d) : a352.speaks d law!\"internal disturbance\" = lit [19500126, 19790620] d",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 54,
+"a": [
+"352"
+],
+"g": "Model"
+},
+{
+"n": "Hindsight.unrest_is_enough_in_punjab",
+"k": "theorem",
+"d": "...and again, for Punjab, from 1988 to 1990. The right to life has the same history: `Days.life_in_punjab`.",
+"st": "(h : 19500126 ≤ d) : a359A.speaks d law!\"internal disturbance\" = lit [19880330, 19900106] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Hindsight.lean",
+"l": 57,
+"a": [
+"359A"
+],
 "g": "Model"
 },
 {
