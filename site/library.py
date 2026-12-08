@@ -55,6 +55,66 @@ def lean(page):
     page("lean", "The Lean", f'<div class="w head"><h1>All of the Lean</h1><p class="lede">{len(files)} files, {n:,} lines, and nothing imported but Lean itself. Start with <a href="Cases/ThirtyDays/">a short case</a> or <a href="Kernel/Text/">the foundation</a>.</p></div><div class="w pad">{out}</div>', "Every Lean file behind the site.", here="proofs")
 
 
+def shelves(page, s):
+    """The library: every article, Act and file as a book in a room."""
+    import explore
+    from gen_lean import article
+    L = ROOT / "Leanvidhan"
+    rooms, books, text = [], [], []
+    def room(k, n, short, d, g, c):
+        rooms.append({"k": k, "n": n, "s": short, "d": d, "g": g, "c": c, "b": []})
+    def book(k, t, short, d, src, u, f, c):
+        rooms[-1]["b"].append(len(books))
+        books.append({"k": k, "t": t, "s": short, "d": d, "l": src.count("\n") + 1, "u": u, "f": f, "c": c, "r": len(rooms) - 1})
+        text.append(src)
+    where = {}
+    for f in (L / "Const").glob("*.lean"):
+        for i, l in enumerate(f.read_text("utf8").split("\n"), 1):
+            if m := re.match(r"def (\w+) : Article", l):
+                where[m[1]] = f"docs/lean/Const/{f.stem}/#L{i}"
+    wrap = lambda t: re.sub(r'(law!"(?:[^"\\]|\\.){1,}?")', lambda m: m[0], t)
+    G1, G2, G3, G4 = "The Constitution", "The amendments", "The rules we noted", "Everything else"
+    era = lambda v: 0 if not v["ops"] else max((6 if not isinstance(o["e"]["act"], int) else 1 if o["e"]["act"] <= 36 else 2 if o["e"]["act"] <= 42 else 3 if o["e"]["act"] <= 44 else 4 if o["e"]["act"] <= 79 else 5, o["e"]["date"])[::-1] for o in v["ops"])[1]
+    part = None
+    for a, v in s.V.items():
+        if v["part"] != part:
+            part = v["part"]
+            pre = a == "PREAMBLE"
+            room("preamble" if pre else part, "The Preamble" if pre else f"Part {part}", "Pre" if pre else part, "We, the people of India" if pre else s.part.get(part, ""), G1, 0)
+        n = "preamble" if a == "PREAMBLE" else "a" + a
+        book(n, "The Preamble" if a == "PREAMBLE" else f"Article {a}", "P" if a == "PREAMBLE" else a, v["title"] if a != "PREAMBLE" else "", article(v), f"law/{a}/", where[n], era(v))
+    dec = None
+    for n in range(1, 107):
+        f = L / "Acts" / f"A{n:03d}.lean"
+        y = s.acts[n]["y"]
+        if y // 10 * 10 != dec:
+            dec = y // 10 * 10
+            room(f"{dec}s", f"Amendments of the {dec}s", f"{dec}s", "One book for each amendment, with the words it added", G2, 0)
+        if f.exists():
+            g = explore.GIST[str(n)]
+            book(f"act{n}", f"{n}{'th' if 10 < n % 100 < 14 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')} Amendment, {y}", str(n), g["name"], f.read_text("utf8"), f"explore/{n}/", f"docs/lean/Acts/A{n:03d}/", 1 if n <= 36 else 2 if n <= 42 else 3 if n <= 44 else 4 if n <= 79 else 5)
+    room("rules", "The rules", "Rules", "Who must, may or must not do what, part by part", G3, 0)
+    for f in sorted((L / "Rules").glob("*.lean")):
+        p = f.stem.replace("Part", "").replace("_", " from ")
+        book(f"Rules/{f.stem}", f"Rules in Part {p}" if f.stem.startswith("Part") else "Rules in the Preamble", p.split(" ")[0] if f.stem.startswith("Part") else "P", "", f.read_text("utf8"), f"docs/lean/Rules/{f.stem}/", f"docs/lean/Rules/{f.stem}/", 0)
+    for k, n, short, d in (("Kernel", "How text works", "Text", "What a text is, and how to cut, compare and quote it"), ("Lang", "The language for bills", "Bills", "How to write an amendment as code"), ("Cases", "Case studies", "Cases", "What happens when you follow a rule to the letter"), ("Model", "How the Constitution works", "Models", "Emergencies, elections, amendments and speech, as mathematics"), ("Drafts", "Bills before Parliament", "Drafts", "Four amendments that are not law yet"), ("Central", "Other laws", "Laws", "Where other laws mention the old criminal codes"), ("Checks", "Mistakes and tests", "Checks", "The mistakes we proved, and tests of the checker itself")):
+        room(k, n, short, d, G4, 0)
+        fs = {"Drafts": sorted((L / "Bills").glob("*.lean")), "Checks": [L / "Findings.lean", L / "Refs.lean", L / "Charter.lean", L / "Tests" / "Mutation.lean"]}.get(k) or sorted((L / k).glob("*.lean"))
+        for f in fs:
+            src, m = f.read_text("utf8"), mod(f)
+            t = re.search(r"^# (.+)$", src, re.M)
+            book(m, t[1] if t else f.stem, f.stem[:9], "", src, f"docs/lean/{m}/", f"docs/lean/{m}/", 0)
+    rooms[:] = [r for r in rooms if r["b"]]
+    for i, r in enumerate(rooms):
+        for j in r["b"]:
+            books[j]["r"] = i
+    out = ROOT / "site" / "dist"
+    w = lambda n, x: (out / n).write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf8", newline="\n")
+    w("library.json", {"rooms": rooms, "books": books, "groups": {G1: "One room for each part. One book for each article.", G2: "One room for each decade. One book for each amendment.", G3: "What every line of the Constitution lets, makes or forbids someone to do.", G4: "The tools, the case studies and the checks."}})
+    w("library-text.json", text)
+    page("library", "Library", (ROOT / "site" / "library.html").read_text("utf8"), "Browse and search all the Lean code behind the Constitution of India, in a library of hexagonal rooms.", "shelves.js", cls="libp")
+
+
 def inline(s):
     s = re.sub(r"`([^`]+)`", lambda m: f"<code>{m[1]}</code>", E(s, quote=False))
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
@@ -108,7 +168,7 @@ def guides(page):
 
 def index(s, cases, out):
     """[kind, name, what, address]: everything on the site that has an address, except the words of the articles."""
-    X = [["Page", n, d, u] for n, d, u in (("Ask the Constitution", "every day it said some words", "ask/"), ("Workbench", "write a bill", "write/"), ("Learn", "write law in six steps", "learn/"), ("By year", "every amendment and law", "explore/"), ("By article", "every article, every version", "law/"), ("Faults", "everything found wrong", "faults/"), ("Sources", "where every word came from", "sources/"), ("Proofs", "how it is checked", "proofs/"), ("The Lean", "all the files", "lean/"))]
+    X = [["Page", n, d, u] for n, d, u in (("Ask the Constitution", "every day it said some words", "ask/"), ("Workbench", "write a bill", "write/"), ("Learn", "write law in six steps", "learn/"), ("By year", "every amendment and law", "explore/"), ("By article", "every article, every version", "law/"), ("Faults", "everything found wrong", "faults/"), ("Sources", "where every word came from", "sources/"), ("Proofs", "how it is checked", "proofs/"), ("Library", "browse and search all the code", "library/"))]
     X += [["Case", t, d, f"cases/{k}/"] for k, t, d in cases]
     X += [["Article", "Preamble" if a == "PREAMBLE" else a, v["title"] if a != "PREAMBLE" else "We, the people of India", f"law/{a}/"] for a, v in s.V.items()]
     X += [["Bill", f"{b[1:]}", s.agree["bills"][b]["title"], f"explore/{b[1:]}/"] for b in s.agree["bills"]]
