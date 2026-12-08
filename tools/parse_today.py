@@ -136,7 +136,7 @@ def main():
 # ---------------------------------------------------------------- articles
 
 M = 0xE000                                   # marker digit d travels as chr(M+d)
-HEAD = re.compile(r"(PART [IVX]+[AB]?|CHAPTER [IVX]+|THE (%s) SCHEDULE|\[?(%s) SCHEDULE|APPENDIX I+)" % ("|".join(ORD), "|".join(ORD)))
+HEAD = re.compile(r"\[?(PART [IVX]+[AB]?|CHAPTER [IVX]+|THE (%s) SCHEDULE|\[?(%s) SCHEDULE|APPENDIX I+)" % ("|".join(ORD), "|".join(ORD)))
 
 
 def paragraphs(stream):
@@ -237,7 +237,7 @@ def records(stream, notes, doc):
         m = HEAD.match(s)
         if any("APPENDIX" in r.get("title0", "") for r in recs[-1:]):
             recs[-1]["paras"].append(p); continue
-        if m and len(s) < 60 and "Schedule" not in s:
+        if m and len(s) < 120 and "Schedule" not in s:
             h = m[0].lstrip("[")
             if "SCHEDULE" in h or "APPENDIX" in h:
                 sched = True
@@ -324,6 +324,9 @@ def records(stream, notes, doc):
                     "gaps": [[d, at(a), pg] for d, a, pg in gaps],
                     "notes": {u: notes[u] for u in sorted(used) if u in notes}})
     (ROOT / "data").mkdir(exist_ok=True)
+    for r in out:                       # the headings of these two Parts are broken up by footnote marks
+        if r["id"] in ("238", "239", "239A", "239AA", "239AB", "239B", "240", "241", "242"):
+            r["part"], r["chapter"], r["group"] = ("VII" if r["id"] == "238" else "VIII"), "", ""
     with open(ROOT / "data" / "today.jsonl", "w", encoding="utf8", newline="\n") as f:
         for r in out:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")

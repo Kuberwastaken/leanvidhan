@@ -1,6 +1,6 @@
 {
  "art": "238",
- "by": "footnotes",
+ "by": "reader",
  "edits": [
   {
    "act": 7,
@@ -8,5 +8,14 @@
    "date": "1956-11-01",
    "new": null
   }
+ ],
+ "base_fix": [
+  [
+   "in clause (6) of article 232",
+   "in clause (b) of article 232"
+  ]
+ ],
+ "notes": [
+  "The scans read \"(6)\". Article 232 as adopted had clauses (a), (b) and (c) and no clause (6); \"(6)\" is the usual misreading of an italic (b)."
  ]
 }

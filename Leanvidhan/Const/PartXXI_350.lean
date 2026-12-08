@@ -374,44 +374,7 @@ def a392 : Article where
   edits := []
   today := some law!"(1) The President may, for the purpose of removing any difficulties, particularly in relation to the transition from the provisions of the Government of India Act, 1935, to the provisions of this Constitution, by order direct that this Constitution shall, during such period as may be specified in the order, have effect subject to such adaptations, whether by way of modification, addition or omission, as he may deem to be necessary or expedient:\nProvided that no such order shall be made after the first meeting of Parliament duly constituted under Chapter II of Part V.\n(2) Every order made under clause (1) shall be laid before Parliament.\n(3) The powers conferred on the President by this article, by article 324, by clause (3) of article 367 and by article 391 shall, before the commencement of this Constitution, be exercisable by the Governor-General of the Dominion of India.\n"
 
-/-- Article 393. Short title -/
-def a393 : Article where
-  id := "393"
-  title := "Short title"
-  part := "XXI"
-  adopted := some law!"This Constitution may be called the Constitution of India.\n"
-  edits := []
-  today := some law!"This Constitution may be called the Constitution of India.\n"
-
-/-- Article 394. Commencement -/
-def a394 : Article where
-  id := "394"
-  title := "Commencement"
-  part := "XXI"
-  adopted := some law!"This article and articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393 shall come into force at once, and the remaining provisions of this Constitution shall come into force on the twenty- sixth day of January, 1950, which day is referred to in this Constitution as the commencement of this Constitution.\n"
-  edits := []
-  today := some law!"This article and articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393 shall come into force at once, and the remaining provisions of this Constitution shall come into force on the twenty- sixth day of January, 1950, which day is referred to in this Constitution as the commencement of this Constitution.\n"
-
-/-- Article 394A. Authoritative text in the Hindi language -/
-def a394A : Article where
-  id := "394A"
-  title := "Authoritative text in the Hindi language"
-  part := "XXI"
-  adopted := none
-  edits := [
-    ⟨.amendment 58, "3", 19871209, .create law!"(1) The President shall cause to be published under his authority,-\n(a) the translation of this Constitution in the Hindi language, signed by the members of the Constituent Assembly, with such modifications as may be necessary to bring it in conformity with the language, style and terminology adopted in the authoritative texts of Central Acts in the Hindi language, and incorporating therein all the amendments of this Constitution made before such publication; and\n(b) the translation in the Hindi language of every amendment of this Constitution made in the English language.\n(2) The translation of this Constitution and of every amendment thereof published under clause (1) shall be construed to have the same meaning as the original thereof and if any difficulty arises in so construing any part of such translation, the President shall cause the same to be revised suitably.\n(3) The translation of this Constitution and of every amendment thereof published under this article shall be deemed to be, for all purposes, the authoritative text thereof in the Hindi language.\n"⟩]
-  today := some law!"(1) The President shall cause to be published under his authority,-\n(a) the translation of this Constitution in the Hindi language, signed by the members of the Constituent Assembly, with such modifications as may be necessary to bring it in conformity with the language, style and terminology adopted in the authoritative texts of Central Acts in the Hindi language, and incorporating therein all the amendments of this Constitution made before such publication; and\n(b) the translation in the Hindi language of every amendment of this Constitution made in the English language.\n(2) The translation of this Constitution and of every amendment thereof published under clause (1) shall be construed to have the same meaning as the original thereof and if any difficulty arises in so construing any part of such translation, the President shall cause the same to be revised suitably.\n(3) The translation of this Constitution and of every amendment thereof published under this article shall be deemed to be, for all purposes, the authoritative text thereof in the Hindi language.\n"
-
-/-- Article 395. Repeals -/
-def a395 : Article where
-  id := "395"
-  title := "Repeals"
-  part := "XXI"
-  adopted := some law!"The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed.\n"
-  edits := []
-  today := some law!"The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed.\n"
-
-def partXXI_350 : List Article := [a369, a370, a371, a371A, a371B, a371C, a371D, a371E, a371F, a371G, a371H, a371I, a371J, a372, a372A, a373, a374, a375, a376, a377, a378, a378A, a379, a380, a381, a382, a383, a384, a385, a386, a387, a388, a389, a390, a391, a392, a393, a394, a394A, a395]
+def partXXI_350 : List Article := [a369, a370, a371, a371A, a371B, a371C, a371D, a371E, a371F, a371G, a371H, a371I, a371J, a372, a372A, a373, a374, a375, a376, a377, a378, a378A, a379, a380, a381, a382, a383, a384, a385, a386, a387, a388, a389, a390, a391, a392]
 
 /-- Each article here: the 1949 text, put through every edit in order, is today's official text. -/
 theorem partXXI_350_ok : partXXI_350.all Article.ok = true := by decide +kernel

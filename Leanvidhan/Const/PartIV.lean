@@ -192,18 +192,7 @@ def a51 : Article where
   edits := []
   today := some law!"The State shall endeavour to-\n(a) promote international peace and security;\n(b) maintain just and honourable relations between nations;\n(c) foster respect for international law and treaty obligations in the dealings of organised peoples with one another; and\n(d) encourage settlement of international disputes by arbitration.\n"
 
-/-- Article 51A. Fundamental duties -/
-def a51A : Article where
-  id := "51A"
-  title := "Fundamental duties"
-  part := "IV"
-  adopted := none
-  edits := [
-    ⟨.amendment 42, "11", 19770103, .create law!"It shall be the duty of every citizen of India-\n(a) to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;\n(b) to cherish and follow the noble ideals which inspired our national struggle for freedom;\n(c) to uphold and protect the sovereignty, unity and integrity of India;\n(d) to defend the country and render national service when called upon to do so;\n(e) to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women;\n(f) to value and preserve the rich heritage of our composite culture;\n(g) to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;\n(h) to develop the scientific temper, humanism and the spirit of inquiry and reform;\n(i) to safeguard public property and to abjure violence;\n(j) to strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement;\n"⟩,
-    ⟨.amendment 86, "4", 20100401, .splice 1161 law!"" law!"(k) who is a parent or guardian to provide opportunities for education to his child or, as the case may be, ward between the age of six and fourteen years.\n"⟩]
-  today := some law!"It shall be the duty of every citizen of India-\n(a) to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;\n(b) to cherish and follow the noble ideals which inspired our national struggle for freedom;\n(c) to uphold and protect the sovereignty, unity and integrity of India;\n(d) to defend the country and render national service when called upon to do so;\n(e) to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women;\n(f) to value and preserve the rich heritage of our composite culture;\n(g) to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;\n(h) to develop the scientific temper, humanism and the spirit of inquiry and reform;\n(i) to safeguard public property and to abjure violence;\n(j) to strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement;\n(k) who is a parent or guardian to provide opportunities for education to his child or, as the case may be, ward between the age of six and fourteen years.\n"
-
-def partIV : List Article := [a36, a37, a38, a39, a39A, a40, a41, a42, a43, a43A, a43B, a44, a45, a46, a47, a48, a48A, a49, a50, a51, a51A]
+def partIV : List Article := [a36, a37, a38, a39, a39A, a40, a41, a42, a43, a43A, a43B, a44, a45, a46, a47, a48, a48A, a49, a50, a51]
 
 /-- Each article here: the 1949 text, put through every edit in order, is today's official text. -/
 theorem partIV_ok : partIV.all Article.ok = true := by decide +kernel
