@@ -1,0 +1,2776 @@
+{
+"resolved_today": [
+{
+"from": "4",
+"words": "article 2 or article 3",
+"pos": 27,
+"to": "2",
+"clause": null,
+"at": 0
+},
+{
+"from": "4",
+"words": "article 2 or article 3",
+"pos": 27,
+"to": "3",
+"clause": null,
+"at": 0
+},
+{
+"from": "4",
+"words": "article 368",
+"pos": 568,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "6",
+"words": "article 5",
+"pos": 28,
+"to": "5",
+"clause": null,
+"at": 0
+},
+{
+"from": "7",
+"words": "articles 5 and 6",
+"pos": 28,
+"to": "5",
+"clause": null,
+"at": 0
+},
+{
+"from": "7",
+"words": "articles 5 and 6",
+"pos": 28,
+"to": "6",
+"clause": null,
+"at": 0
+},
+{
+"from": "7",
+"words": "article 6",
+"pos": 556,
+"to": "6",
+"clause": null,
+"at": 0
+},
+{
+"from": "8",
+"words": "article 5",
+"pos": 28,
+"to": "5",
+"clause": null,
+"at": 0
+},
+{
+"from": "9",
+"words": "article 5",
+"pos": 51,
+"to": "5",
+"clause": null,
+"at": 0
+},
+{
+"from": "9",
+"words": "article 6 or article 8",
+"pos": 113,
+"to": "6",
+"clause": null,
+"at": 0
+},
+{
+"from": "9",
+"words": "article 6 or article 8",
+"pos": 113,
+"to": "8",
+"clause": null,
+"at": 0
+},
+{
+"from": "13",
+"words": "article 368",
+"pos": 1044,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "15",
+"words": "clause (2) of article 29",
+"pos": 720,
+"to": "29",
+"clause": "2",
+"at": 187
+},
+{
+"from": "15",
+"words": "clause (1) of article 19",
+"pos": 992,
+"to": "19",
+"clause": "1",
+"at": 434
+},
+{
+"from": "15",
+"words": "clause (1) of article 30",
+"pos": 1457,
+"to": "30",
+"clause": "1",
+"at": 326
+},
+{
+"from": "15",
+"words": "clause (1) of article 19",
+"pos": 1532,
+"to": "19",
+"clause": "1",
+"at": 434
+},
+{
+"from": "15",
+"words": "clause (2) of article 29",
+"pos": 1560,
+"to": "29",
+"clause": "2",
+"at": 187
+},
+{
+"from": "15",
+"words": "clause (1) of article 30",
+"pos": 2166,
+"to": "30",
+"clause": "1",
+"at": 326
+},
+{
+"from": "15",
+"words": "article 16",
+"pos": 2404,
+"to": "16",
+"clause": null,
+"at": 0
+},
+{
+"from": "31A",
+"words": "article 13",
+"pos": 42,
+"to": "13",
+"clause": null,
+"at": 0
+},
+{
+"from": "31A",
+"words": "article 14 or article 19",
+"pos": 1152,
+"to": "14",
+"clause": null,
+"at": 0
+},
+{
+"from": "31A",
+"words": "article 14 or article 19",
+"pos": 1152,
+"to": "19",
+"clause": null,
+"at": 0
+},
+{
+"from": "31B",
+"words": "article 31A",
+"pos": 67,
+"to": "31A",
+"clause": null,
+"at": 0
+},
+{
+"from": "31C",
+"words": "article 13",
+"pos": 38,
+"to": "13",
+"clause": null,
+"at": 0
+},
+{
+"from": "31C",
+"words": "article 14 or article 19",
+"pos": 293,
+"to": "14",
+"clause": null,
+"at": 0
+},
+{
+"from": "31C",
+"words": "article 14 or article 19",
+"pos": 293,
+"to": "19",
+"clause": null,
+"at": 0
+},
+{
+"from": "35",
+"words": "clause (3) of article 16",
+"pos": 193,
+"to": "16",
+"clause": "3",
+"at": 361
+},
+{
+"from": "35",
+"words": "clause (3) of article 32, article 33 and article 34",
+"pos": 219,
+"to": "32",
+"clause": "3",
+"at": 413
+},
+{
+"from": "35",
+"words": "clause (3) of article 32, article 33 and article 34",
+"pos": 219,
+"to": "33",
+"clause": null,
+"at": 0
+},
+{
+"from": "35",
+"words": "clause (3) of article 32, article 33 and article 34",
+"pos": 219,
+"to": "34",
+"clause": null,
+"at": 0
+},
+{
+"from": "35",
+"words": "article 372",
+"pos": 964,
+"to": "372",
+"clause": null,
+"at": 0
+},
+{
+"from": "35",
+"words": "article 372",
+"pos": 1135,
+"to": "372",
+"clause": null,
+"at": 0
+},
+{
+"from": "54",
+"words": "article 55",
+"pos": 248,
+"to": "55",
+"clause": null,
+"at": 0
+},
+{
+"from": "56",
+"words": "article 61",
+"pos": 349,
+"to": "61",
+"clause": null,
+"at": 0
+},
+{
+"from": "62",
+"words": "article 56",
+"pos": 482,
+"to": "56",
+"clause": null,
+"at": 0
+},
+{
+"from": "64",
+"words": "article 65",
+"pos": 249,
+"to": "65",
+"clause": null,
+"at": 0
+},
+{
+"from": "64",
+"words": "article 97",
+"pos": 452,
+"to": "97",
+"clause": null,
+"at": 0
+},
+{
+"from": "68",
+"words": "article 67",
+"pos": 440,
+"to": "67",
+"clause": null,
+"at": 0
+},
+{
+"from": "81",
+"words": "article 331",
+"pos": 33,
+"to": "331",
+"clause": null,
+"at": 0
+},
+{
+"from": "92",
+"words": "clause (2) of article 91",
+"pos": 347,
+"to": "91",
+"clause": "2",
+"at": 354
+},
+{
+"from": "92",
+"words": "article 100",
+"pos": 808,
+"to": "100",
+"clause": null,
+"at": 0
+},
+{
+"from": "96",
+"words": "clause (2) of article 95",
+"pos": 338,
+"to": "95",
+"clause": "2",
+"at": 249
+},
+{
+"from": "96",
+"words": "article 100",
+"pos": 775,
+"to": "100",
+"clause": null,
+"at": 0
+},
+{
+"from": "101",
+"words": "clause (2) of article 102",
+"pos": 761,
+"to": "102",
+"clause": "2",
+"at": 893
+},
+{
+"from": "103",
+"words": "clause (1) of article 102",
+"pos": 144,
+"to": "102",
+"clause": "1",
+"at": 0
+},
+{
+"from": "104",
+"words": "article 99",
+"pos": 116,
+"to": "99",
+"clause": null,
+"at": 0
+},
+{
+"from": "107",
+"words": "articles 109 and 117",
+"pos": 33,
+"to": "109",
+"clause": null,
+"at": 0
+},
+{
+"from": "107",
+"words": "articles 109 and 117",
+"pos": 33,
+"to": "117",
+"clause": null,
+"at": 0
+},
+{
+"from": "107",
+"words": "articles 108 and 109",
+"pos": 194,
+"to": "108",
+"clause": null,
+"at": 0
+},
+{
+"from": "107",
+"words": "articles 108 and 109",
+"pos": 194,
+"to": "109",
+"clause": null,
+"at": 0
+},
+{
+"from": "107",
+"words": "article 108",
+"pos": 858,
+"to": "108",
+"clause": null,
+"at": 0
+},
+{
+"from": "110",
+"words": "article 109",
+"pos": 1768,
+"to": "109",
+"clause": null,
+"at": 0
+},
+{
+"from": "110",
+"words": "article 111",
+"pos": 1840,
+"to": "111",
+"clause": null,
+"at": 0
+},
+{
+"from": "114",
+"words": "article 113",
+"pos": 45,
+"to": "113",
+"clause": null,
+"at": 0
+},
+{
+"from": "114",
+"words": "articles 115 and 116",
+"pos": 870,
+"to": "115",
+"clause": null,
+"at": 0
+},
+{
+"from": "114",
+"words": "articles 115 and 116",
+"pos": 870,
+"to": "116",
+"clause": null,
+"at": 0
+},
+{
+"from": "115",
+"words": "article 114",
+"pos": 107,
+"to": "114",
+"clause": null,
+"at": 0
+},
+{
+"from": "115",
+"words": "articles 112, 113 and 114",
+"pos": 823,
+"to": "112",
+"clause": null,
+"at": 0
+},
+{
+"from": "115",
+"words": "articles 112, 113 and 114",
+"pos": 823,
+"to": "113",
+"clause": null,
+"at": 0
+},
+{
+"from": "115",
+"words": "articles 112, 113 and 114",
+"pos": 823,
+"to": "114",
+"clause": null,
+"at": 0
+},
+{
+"from": "116",
+"words": "article 113",
+"pos": 276,
+"to": "113",
+"clause": null,
+"at": 0
+},
+{
+"from": "116",
+"words": "article 114",
+"pos": 381,
+"to": "114",
+"clause": null,
+"at": 0
+},
+{
+"from": "116",
+"words": "articles 113 and 114",
+"pos": 966,
+"to": "113",
+"clause": null,
+"at": 0
+},
+{
+"from": "116",
+"words": "articles 113 and 114",
+"pos": 966,
+"to": "114",
+"clause": null,
+"at": 0
+},
+{
+"from": "117",
+"words": "clause (1) of article 110",
+"pos": 103,
+"to": "110",
+"clause": "1",
+"at": 0
+},
+{
+"from": "119",
+"words": "clause (1) of article 118",
+"pos": 414,
+"to": "118",
+"clause": "1",
+"at": 193
+},
+{
+"from": "120",
+"words": "article 348",
+"pos": 76,
+"to": "348",
+"clause": null,
+"at": 0
+},
+{
+"from": "124",
+"words": "article 124A",
+"pos": 371,
+"to": "124A",
+"clause": null,
+"at": 0
+},
+{
+"from": "132",
+"words": "article 134A",
+"pos": 213,
+"to": "134A",
+"clause": null,
+"at": 0
+},
+{
+"from": "133",
+"words": "article 134A",
+"pos": 184,
+"to": "134A",
+"clause": null,
+"at": 0
+},
+{
+"from": "133",
+"words": "article 132",
+"pos": 416,
+"to": "132",
+"clause": null,
+"at": 0
+},
+{
+"from": "134",
+"words": "article 134A",
+"pos": 472,
+"to": "134A",
+"clause": null,
+"at": 0
+},
+{
+"from": "134",
+"words": "clause (1) of article 145",
+"pos": 663,
+"to": "145",
+"clause": "1",
+"at": 1399
+},
+{
+"from": "134A",
+"words": "clause (1) of article 132",
+"pos": 97,
+"to": "132",
+"clause": "1",
+"at": 0
+},
+{
+"from": "134A",
+"words": "clause (1) of article 133",
+"pos": 126,
+"to": "133",
+"clause": "1",
+"at": 483
+},
+{
+"from": "134A",
+"words": "clause (1) of article 134",
+"pos": 156,
+"to": "134",
+"clause": "1",
+"at": 670
+},
+{
+"from": "134A",
+"words": "clause (1) of article 132",
+"pos": 539,
+"to": "132",
+"clause": "1",
+"at": 0
+},
+{
+"from": "134A",
+"words": "clause (1) of article 133",
+"pos": 569,
+"to": "133",
+"clause": "1",
+"at": 483
+},
+{
+"from": "134A",
+"words": "clause (1) of article 134",
+"pos": 637,
+"to": "134",
+"clause": "1",
+"at": 670
+},
+{
+"from": "135",
+"words": "article 133 or article 134",
+"pos": 156,
+"to": "133",
+"clause": null,
+"at": 0
+},
+{
+"from": "135",
+"words": "article 133 or article 134",
+"pos": 156,
+"to": "134",
+"clause": null,
+"at": 0
+},
+{
+"from": "137",
+"words": "article 145",
+"pos": 80,
+"to": "145",
+"clause": null,
+"at": 0
+},
+{
+"from": "139",
+"words": "clause (2) of article 32",
+"pos": 257,
+"to": "32",
+"clause": "2",
+"at": 677
+},
+{
+"from": "143",
+"words": "article 131",
+"pos": 467,
+"to": "131",
+"clause": null,
+"at": 0
+},
+{
+"from": "145",
+"words": "article 139A",
+"pos": 605,
+"to": "139A",
+"clause": null,
+"at": 0
+},
+{
+"from": "145",
+"words": "clause (1) of article 134",
+"pos": 688,
+"to": "134",
+"clause": "1",
+"at": 670
+},
+{
+"from": "145",
+"words": "clause (1) of article 317",
+"pos": 1392,
+"to": "317",
+"clause": "1",
+"at": 1781
+},
+{
+"from": "145",
+"words": "article 143",
+"pos": 1853,
+"to": "143",
+"clause": null,
+"at": 0
+},
+{
+"from": "145",
+"words": "article 132",
+"pos": 1984,
+"to": "132",
+"clause": null,
+"at": 0
+},
+{
+"from": "145",
+"words": "article 143",
+"pos": 2635,
+"to": "143",
+"clause": null,
+"at": 0
+},
+{
+"from": "169",
+"words": "article 168",
+"pos": 32,
+"to": "168",
+"clause": null,
+"at": 0
+},
+{
+"from": "169",
+"words": "article 368",
+"pos": 843,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "170",
+"words": "article 333",
+"pos": 33,
+"to": "333",
+"clause": null,
+"at": 0
+},
+{
+"from": "181",
+"words": "clause (2) of article 180",
+"pos": 339,
+"to": "180",
+"clause": "2",
+"at": 237
+},
+{
+"from": "181",
+"words": "article 189",
+"pos": 780,
+"to": "189",
+"clause": null,
+"at": 0
+},
+{
+"from": "185",
+"words": "clause (2) of article 184",
+"pos": 342,
+"to": "184",
+"clause": "2",
+"at": 239
+},
+{
+"from": "185",
+"words": "article 189",
+"pos": 783,
+"to": "189",
+"clause": null,
+"at": 0
+},
+{
+"from": "190",
+"words": "clause (2) of article 191",
+"pos": 839,
+"to": "191",
+"clause": "2",
+"at": 1008
+},
+{
+"from": "192",
+"words": "clause (1) of article 191",
+"pos": 155,
+"to": "191",
+"clause": "1",
+"at": 0
+},
+{
+"from": "193",
+"words": "article 188",
+"pos": 152,
+"to": "188",
+"clause": null,
+"at": 0
+},
+{
+"from": "196",
+"words": "articles 198 and 207",
+"pos": 33,
+"to": "198",
+"clause": null,
+"at": 0
+},
+{
+"from": "196",
+"words": "articles 198 and 207",
+"pos": 33,
+"to": "207",
+"clause": null,
+"at": 0
+},
+{
+"from": "196",
+"words": "articles 197 and 198",
+"pos": 242,
+"to": "197",
+"clause": null,
+"at": 0
+},
+{
+"from": "196",
+"words": "articles 197 and 198",
+"pos": 242,
+"to": "198",
+"clause": null,
+"at": 0
+},
+{
+"from": "199",
+"words": "article 198",
+"pos": 1795,
+"to": "198",
+"clause": null,
+"at": 0
+},
+{
+"from": "199",
+"words": "article 200",
+"pos": 1866,
+"to": "200",
+"clause": null,
+"at": 0
+},
+{
+"from": "201",
+"words": "article 200",
+"pos": 437,
+"to": "200",
+"clause": null,
+"at": 0
+},
+{
+"from": "204",
+"words": "article 203",
+"pos": 45,
+"to": "203",
+"clause": null,
+"at": 0
+},
+{
+"from": "204",
+"words": "articles 205 and 206",
+"pos": 900,
+"to": "205",
+"clause": null,
+"at": 0
+},
+{
+"from": "204",
+"words": "articles 205 and 206",
+"pos": 900,
+"to": "206",
+"clause": null,
+"at": 0
+},
+{
+"from": "205",
+"words": "article 204",
+"pos": 106,
+"to": "204",
+"clause": null,
+"at": 0
+},
+{
+"from": "205",
+"words": "articles 202, 203 and 204",
+"pos": 862,
+"to": "202",
+"clause": null,
+"at": 0
+},
+{
+"from": "205",
+"words": "articles 202, 203 and 204",
+"pos": 862,
+"to": "203",
+"clause": null,
+"at": 0
+},
+{
+"from": "205",
+"words": "articles 202, 203 and 204",
+"pos": 862,
+"to": "204",
+"clause": null,
+"at": 0
+},
+{
+"from": "206",
+"words": "article 203",
+"pos": 288,
+"to": "203",
+"clause": null,
+"at": 0
+},
+{
+"from": "206",
+"words": "article 204",
+"pos": 393,
+"to": "204",
+"clause": null,
+"at": 0
+},
+{
+"from": "206",
+"words": "articles 203 and 204",
+"pos": 1004,
+"to": "203",
+"clause": null,
+"at": 0
+},
+{
+"from": "206",
+"words": "articles 203 and 204",
+"pos": 1004,
+"to": "204",
+"clause": null,
+"at": 0
+},
+{
+"from": "207",
+"words": "clause (1) of article 199",
+"pos": 103,
+"to": "199",
+"clause": "1",
+"at": 0
+},
+{
+"from": "209",
+"words": "clause (1) of article 208",
+"pos": 497,
+"to": "208",
+"clause": "1",
+"at": 206
+},
+{
+"from": "210",
+"words": "article 348",
+"pos": 76,
+"to": "348",
+"clause": null,
+"at": 0
+},
+{
+"from": "217",
+"words": "article 124A",
+"pos": 189,
+"to": "124A",
+"clause": null,
+"at": 0
+},
+{
+"from": "217",
+"words": "article 224",
+"pos": 424,
+"to": "224",
+"clause": null,
+"at": 0
+},
+{
+"from": "217",
+"words": "clause (4) of article 124",
+"pos": 696,
+"to": "124",
+"clause": "4",
+"at": 2268
+},
+{
+"from": "218",
+"words": "clauses (4) and (5) of article 124",
+"pos": 18,
+"to": "124",
+"clause": "4",
+"at": 2268
+},
+{
+"from": "222",
+"words": "article 124A",
+"pos": 109,
+"to": "124A",
+"clause": null,
+"at": 0
+},
+{
+"from": "226",
+"words": "article 32",
+"pos": 32,
+"to": "32",
+"clause": null,
+"at": 0
+},
+{
+"from": "226",
+"words": "clause (2) of article 32",
+"pos": 2149,
+"to": "32",
+"clause": "2",
+"at": 677
+},
+{
+"from": "230",
+"words": "article 227",
+"pos": 407,
+"to": "227",
+"clause": null,
+"at": 0
+},
+{
+"from": "231",
+"words": "article 227",
+"pos": 274,
+"to": "227",
+"clause": null,
+"at": 0
+},
+{
+"from": "231",
+"words": "articles 219 and 229",
+"pos": 503,
+"to": "219",
+"clause": null,
+"at": 0
+},
+{
+"from": "231",
+"words": "articles 219 and 229",
+"pos": 503,
+"to": "229",
+"clause": null,
+"at": 0
+},
+{
+"from": "231",
+"words": "articles 219 and 229",
+"pos": 712,
+"to": "219",
+"clause": null,
+"at": 0
+},
+{
+"from": "231",
+"words": "articles 219 and 229",
+"pos": 712,
+"to": "229",
+"clause": null,
+"at": 0
+},
+{
+"from": "233A",
+"words": "article 233 or article 235",
+"pos": 494,
+"to": "233",
+"clause": null,
+"at": 0
+},
+{
+"from": "233A",
+"words": "article 233 or article 235",
+"pos": 494,
+"to": "235",
+"clause": null,
+"at": 0
+},
+{
+"from": "233A",
+"words": "article 233 or article 235",
+"pos": 1094,
+"to": "233",
+"clause": null,
+"at": 0
+},
+{
+"from": "233A",
+"words": "article 233 or article 235",
+"pos": 1094,
+"to": "235",
+"clause": null,
+"at": 0
+},
+{
+"from": "239A",
+"words": "article 368",
+"pos": 454,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "article 239",
+"pos": 294,
+"to": "239",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 324 to 327 and 329",
+"pos": 1587,
+"to": "324",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 324 to 327 and 329",
+"pos": 1587,
+"to": "325",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 324 to 327 and 329",
+"pos": 1587,
+"to": "326",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 324 to 327 and 329",
+"pos": 1587,
+"to": "327",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 324 to 327 and 329",
+"pos": 1587,
+"to": "329",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 326 and 329",
+"pos": 1891,
+"to": "326",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "articles 326 and 329",
+"pos": 1891,
+"to": "329",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "article 368",
+"pos": 5234,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "article 239B",
+"pos": 5378,
+"to": "239B",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AA",
+"words": "clause (1) of article 239A",
+"pos": 5678,
+"to": "239A",
+"clause": "1",
+"at": 370
+},
+{
+"from": "239AA",
+"words": "article 239AB",
+"pos": 5759,
+"to": "239AB",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AB",
+"words": "article 239AA",
+"pos": 250,
+"to": "239AA",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AB",
+"words": "article 239AA",
+"pos": 497,
+"to": "239AA",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AB",
+"words": "article 239 and article 239AA",
+"pos": 860,
+"to": "239",
+"clause": null,
+"at": 0
+},
+{
+"from": "239AB",
+"words": "article 239 and article 239AA",
+"pos": 860,
+"to": "239AA",
+"clause": null,
+"at": 0
+},
+{
+"from": "239B",
+"words": "clause (1) of article 239A",
+"pos": 624,
+"to": "239A",
+"clause": "1",
+"at": 370
+},
+{
+"from": "239B",
+"words": "clause (1) of article 239A",
+"pos": 1051,
+"to": "239A",
+"clause": "1",
+"at": 370
+},
+{
+"from": "239B",
+"words": "clause (1) of article 239A",
+"pos": 1792,
+"to": "239A",
+"clause": "1",
+"at": 370
+},
+{
+"from": "240",
+"words": "article 239A",
+"pos": 286,
+"to": "239A",
+"clause": null,
+"at": 0
+},
+{
+"from": "240",
+"words": "clause (1) of article 239A",
+"pos": 819,
+"to": "239A",
+"clause": "1",
+"at": 370
+},
+{
+"from": "241",
+"words": "article 214",
+"pos": 357,
+"to": "214",
+"clause": null,
+"at": 0
+},
+{
+"from": "243",
+"words": "article 243B",
+"pos": 566,
+"to": "243B",
+"clause": null,
+"at": 0
+},
+{
+"from": "243D",
+"words": "article 334",
+"pos": 2212,
+"to": "334",
+"clause": null,
+"at": 0
+},
+{
+"from": "243L",
+"words": "article 239",
+"pos": 255,
+"to": "239",
+"clause": null,
+"at": 0
+},
+{
+"from": "243M",
+"words": "article 244",
+"pos": 138,
+"to": "244",
+"clause": null,
+"at": 0
+},
+{
+"from": "243M",
+"words": "article 243D",
+"pos": 757,
+"to": "243D",
+"clause": null,
+"at": 0
+},
+{
+"from": "243M",
+"words": "article 368",
+"pos": 1629,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "243O",
+"words": "article 243K",
+"pos": 209,
+"to": "243K",
+"clause": null,
+"at": 0
+},
+{
+"from": "243P",
+"words": "article 243S",
+"pos": 106,
+"to": "243S",
+"clause": null,
+"at": 0
+},
+{
+"from": "243P",
+"words": "article 243Q",
+"pos": 646,
+"to": "243Q",
+"clause": null,
+"at": 0
+},
+{
+"from": "243P",
+"words": "article 243B",
+"pos": 712,
+"to": "243B",
+"clause": null,
+"at": 0
+},
+{
+"from": "243R",
+"words": "clause (5) of article 243S",
+"pos": 861,
+"to": "243S",
+"clause": "5",
+"at": 816
+},
+{
+"from": "243T",
+"words": "article 334",
+"pos": 1473,
+"to": "334",
+"clause": null,
+"at": 0
+},
+{
+"from": "243Y",
+"words": "article 243I",
+"pos": 45,
+"to": "243I",
+"clause": null,
+"at": 0
+},
+{
+"from": "243ZA",
+"words": "article 243K",
+"pos": 210,
+"to": "243K",
+"clause": null,
+"at": 0
+},
+{
+"from": "243ZB",
+"words": "article 239",
+"pos": 255,
+"to": "239",
+"clause": null,
+"at": 0
+},
+{
+"from": "243ZC",
+"words": "clause (2) of article 244",
+"pos": 123,
+"to": "244",
+"clause": "2",
+"at": 210
+},
+{
+"from": "243ZC",
+"words": "article 368",
+"pos": 749,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "243ZG",
+"words": "article 243ZA",
+"pos": 209,
+"to": "243ZA",
+"clause": null,
+"at": 0
+},
+{
+"from": "243ZH",
+"words": "article 243ZQ",
+"pos": 116,
+"to": "243ZQ",
+"clause": null,
+"at": 0
+},
+{
+"from": "243ZL",
+"words": "clause (2) of article 243ZK",
+"pos": 607,
+"to": "243ZK",
+"clause": "2",
+"at": 320
+},
+{
+"from": "243ZS",
+"words": "article 239",
+"pos": 263,
+"to": "239",
+"clause": null,
+"at": 0
+},
+{
+"from": "244A",
+"words": "article 368",
+"pos": 1865,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "246A",
+"words": "articles 246 and 254",
+"pos": 42,
+"to": "246",
+"clause": null,
+"at": 0
+},
+{
+"from": "246A",
+"words": "articles 246 and 254",
+"pos": 42,
+"to": "254",
+"clause": null,
+"at": 0
+},
+{
+"from": "246A",
+"words": "clause (5) of article 279A",
+"pos": 540,
+"to": "279A",
+"clause": "5",
+"at": 1942
+},
+{
+"from": "248",
+"words": "article 246A",
+"pos": 15,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "249",
+"words": "article 246A",
+"pos": 344,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "250",
+"words": "article 246A",
+"pos": 245,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "251",
+"words": "articles 249 and 250",
+"pos": 11,
+"to": "249",
+"clause": null,
+"at": 0
+},
+{
+"from": "251",
+"words": "articles 249 and 250",
+"pos": 11,
+"to": "250",
+"clause": null,
+"at": 0
+},
+{
+"from": "252",
+"words": "articles 249 and 250",
+"pos": 196,
+"to": "249",
+"clause": null,
+"at": 0
+},
+{
+"from": "252",
+"words": "articles 249 and 250",
+"pos": 196,
+"to": "250",
+"clause": null,
+"at": 0
+},
+{
+"from": "264",
+"words": "article 280",
+"pos": 80,
+"to": "280",
+"clause": null,
+"at": 0
+},
+{
+"from": "266",
+"words": "article 267",
+"pos": 33,
+"to": "267",
+"clause": null,
+"at": 0
+},
+{
+"from": "267",
+"words": "article 115 or article 116",
+"pos": 458,
+"to": "115",
+"clause": null,
+"at": 0
+},
+{
+"from": "267",
+"words": "article 115 or article 116",
+"pos": 458,
+"to": "116",
+"clause": null,
+"at": 0
+},
+{
+"from": "267",
+"words": "article 205 or article 206",
+"pos": 994,
+"to": "205",
+"clause": null,
+"at": 0
+},
+{
+"from": "267",
+"words": "article 205 or article 206",
+"pos": 994,
+"to": "206",
+"clause": null,
+"at": 0
+},
+{
+"from": "269",
+"words": "article 269A",
+"pos": 103,
+"to": "269A",
+"clause": null,
+"at": 0
+},
+{
+"from": "269A",
+"words": "article 246A",
+"pos": 808,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "269A",
+"words": "article 246A",
+"pos": 950,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "270",
+"words": "articles 268, 269 and 269A",
+"pos": 99,
+"to": "268",
+"clause": null,
+"at": 0
+},
+{
+"from": "270",
+"words": "articles 268, 269 and 269A",
+"pos": 99,
+"to": "269",
+"clause": null,
+"at": 0
+},
+{
+"from": "270",
+"words": "articles 268, 269 and 269A",
+"pos": 99,
+"to": "269A",
+"clause": null,
+"at": 0
+},
+{
+"from": "270",
+"words": "article 271",
+"pos": 186,
+"to": "271",
+"clause": null,
+"at": 0
+},
+{
+"from": "270",
+"words": "clause (1) of article 246A",
+"pos": 468,
+"to": "246A",
+"clause": "1",
+"at": 0
+},
+{
+"from": "270",
+"words": "clause (2) of article 246A and article 269A",
+"pos": 645,
+"to": "246A",
+"clause": "2",
+"at": 238
+},
+{
+"from": "270",
+"words": "clause (2) of article 246A and article 269A",
+"pos": 645,
+"to": "269A",
+"clause": null,
+"at": 0
+},
+{
+"from": "270",
+"words": "clause (1) of article 246A",
+"pos": 759,
+"to": "246A",
+"clause": "1",
+"at": 0
+},
+{
+"from": "270",
+"words": "clause (1) of article 269A",
+"pos": 833,
+"to": "269A",
+"clause": "1",
+"at": 1020
+},
+{
+"from": "271",
+"words": "articles 269 and 270",
+"pos": 28,
+"to": "269",
+"clause": null,
+"at": 0
+},
+{
+"from": "271",
+"words": "articles 269 and 270",
+"pos": 28,
+"to": "270",
+"clause": null,
+"at": 0
+},
+{
+"from": "271",
+"words": "article 246A",
+"pos": 183,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "273",
+"words": "article 270",
+"pos": 691,
+"to": "270",
+"clause": null,
+"at": 0
+},
+{
+"from": "275",
+"words": "article 244A",
+"pos": 1589,
+"to": "244A",
+"clause": null,
+"at": 0
+},
+{
+"from": "276",
+"words": "article 246",
+"pos": 32,
+"to": "246",
+"clause": null,
+"at": 0
+},
+{
+"from": "279A",
+"words": "article 269A",
+"pos": 1287,
+"to": "269A",
+"clause": null,
+"at": 0
+},
+{
+"from": "293",
+"words": "article 292",
+"pos": 549,
+"to": "292",
+"clause": null,
+"at": 0
+},
+{
+"from": "296",
+"words": "article 363",
+"pos": 876,
+"to": "363",
+"clause": null,
+"at": 0
+},
+{
+"from": "303",
+"words": "article 302",
+"pos": 32,
+"to": "302",
+"clause": null,
+"at": 0
+},
+{
+"from": "304",
+"words": "article 301 or article 303",
+"pos": 28,
+"to": "301",
+"clause": null,
+"at": 0
+},
+{
+"from": "304",
+"words": "article 301 or article 303",
+"pos": 28,
+"to": "303",
+"clause": null,
+"at": 0
+},
+{
+"from": "305",
+"words": "articles 301 and 303",
+"pos": 11,
+"to": "301",
+"clause": null,
+"at": 0
+},
+{
+"from": "305",
+"words": "articles 301 and 303",
+"pos": 11,
+"to": "303",
+"clause": null,
+"at": 0
+},
+{
+"from": "305",
+"words": "article 301",
+"pos": 160,
+"to": "301",
+"clause": null,
+"at": 0
+},
+{
+"from": "305",
+"words": "clause (6) of article 19",
+"pos": 458,
+"to": "19",
+"clause": "6",
+"at": 1950
+},
+{
+"from": "307",
+"words": "articles 301, 302, 303 and 304",
+"pos": 106,
+"to": "301",
+"clause": null,
+"at": 0
+},
+{
+"from": "307",
+"words": "articles 301, 302, 303 and 304",
+"pos": 106,
+"to": "302",
+"clause": null,
+"at": 0
+},
+{
+"from": "307",
+"words": "articles 301, 302, 303 and 304",
+"pos": 106,
+"to": "303",
+"clause": null,
+"at": 0
+},
+{
+"from": "307",
+"words": "articles 301, 302, 303 and 304",
+"pos": 106,
+"to": "304",
+"clause": null,
+"at": 0
+},
+{
+"from": "312",
+"words": "article 236",
+"pos": 915,
+"to": "236",
+"clause": null,
+"at": 0
+},
+{
+"from": "312",
+"words": "article 368",
+"pos": 1242,
+"to": "368",
+"clause": null,
+"at": 0
+},
+{
+"from": "316",
+"words": "clause (3) of article 317",
+"pos": 2052,
+"to": "317",
+"clause": "3",
+"at": 875
+},
+{
+"from": "317",
+"words": "article 145",
+"pos": 362,
+"to": "145",
+"clause": null,
+"at": 0
+},
+{
+"from": "320",
+"words": "clause (4) of article 16",
+"pos": 2723,
+"to": "16",
+"clause": "4",
+"at": 2467
+},
+{
+"from": "320",
+"words": "article 335",
+"pos": 2836,
+"to": "335",
+"clause": null,
+"at": 0
+},
+{
+"from": "323A",
+"words": "article 136",
+"pos": 1030,
+"to": "136",
+"clause": null,
+"at": 0
+},
+{
+"from": "323A",
+"words": "clause (3) of article 371D",
+"pos": 1514,
+"to": "371D",
+"clause": "3",
+"at": 3529
+},
+{
+"from": "323B",
+"words": "article 31A",
+"pos": 579,
+"to": "31A",
+"clause": null,
+"at": 0
+},
+{
+"from": "323B",
+"words": "article 329 and article 329A",
+"pos": 912,
+"to": "329",
+"clause": null,
+"at": 0
+},
+{
+"from": "323B",
+"words": "article 136",
+"pos": 2038,
+"to": "136",
+"clause": null,
+"at": 0
+},
+{
+"from": "329",
+"words": "article 327 or article 328",
+"pos": 209,
+"to": "327",
+"clause": null,
+"at": 0
+},
+{
+"from": "329",
+"words": "article 327 or article 328",
+"pos": 209,
+"to": "328",
+"clause": null,
+"at": 0
+},
+{
+"from": "330",
+"words": "article 332",
+"pos": 1241,
+"to": "332",
+"clause": null,
+"at": 0
+},
+{
+"from": "330A",
+"words": "clause (2) of article 330",
+"pos": 145,
+"to": "330",
+"clause": "2",
+"at": 876
+},
+{
+"from": "331",
+"words": "article 81",
+"pos": 28,
+"to": "81",
+"clause": null,
+"at": 0
+},
+{
+"from": "332",
+"words": "article 170",
+"pos": 851,
+"to": "170",
+"clause": null,
+"at": 0
+},
+{
+"from": "332",
+"words": "article 170",
+"pos": 1840,
+"to": "170",
+"clause": null,
+"at": 0
+},
+{
+"from": "332A",
+"words": "clause (3) of article 332",
+"pos": 161,
+"to": "332",
+"clause": "3",
+"at": 1803
+},
+{
+"from": "333",
+"words": "article 170",
+"pos": 28,
+"to": "170",
+"clause": null,
+"at": 0
+},
+{
+"from": "334A",
+"words": "articles 239AA, 330A and 332A",
+"pos": 681,
+"to": "239AA",
+"clause": null,
+"at": 0
+},
+{
+"from": "334A",
+"words": "articles 239AA, 330A and 332A",
+"pos": 681,
+"to": "330A",
+"clause": null,
+"at": 0
+},
+{
+"from": "334A",
+"words": "articles 239AA, 330A and 332A",
+"pos": 681,
+"to": "332A",
+"clause": null,
+"at": 0
+},
+{
+"from": "338B",
+"words": "clause (3) of article 342A",
+"pos": 3745,
+"to": "342A",
+"clause": "3",
+"at": 959
+},
+{
+"from": "344",
+"words": "article 348",
+"pos": 790,
+"to": "348",
+"clause": null,
+"at": 0
+},
+{
+"from": "344",
+"words": "article 343",
+"pos": 1999,
+"to": "343",
+"clause": null,
+"at": 0
+},
+{
+"from": "345",
+"words": "articles 346 and 347",
+"pos": 29,
+"to": "346",
+"clause": null,
+"at": 0
+},
+{
+"from": "345",
+"words": "articles 346 and 347",
+"pos": 29,
+"to": "347",
+"clause": null,
+"at": 0
+},
+{
+"from": "349",
+"words": "clause (1) of article 348",
+"pos": 182,
+"to": "348",
+"clause": "1",
+"at": 1198
+},
+{
+"from": "349",
+"words": "clause (1) of article 344",
+"pos": 535,
+"to": "344",
+"clause": "1",
+"at": 1909
+},
+{
+"from": "352",
+"words": "article 75",
+"pos": 1085,
+"to": "75",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "268",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "269",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "269A",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "270",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "271",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "273",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "274",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "275",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "276",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "277",
+"clause": null,
+"at": 0
+},
+{
+"from": "354",
+"words": "articles 268 to 279",
+"pos": 127,
+"to": "279",
+"clause": null,
+"at": 0
+},
+{
+"from": "357",
+"words": "clause (1) of article 356",
+"pos": 41,
+"to": "356",
+"clause": "1",
+"at": 4823
+},
+{
+"from": "357",
+"words": "article 356",
+"pos": 1279,
+"to": "356",
+"clause": null,
+"at": 0
+},
+{
+"from": "358",
+"words": "article 19",
+"pos": 187,
+"to": "19",
+"clause": null,
+"at": 0
+},
+{
+"from": "359",
+"words": "articles 20 and 21",
+"pos": 195,
+"to": "20",
+"clause": null,
+"at": 0
+},
+{
+"from": "359",
+"words": "articles 20 and 21",
+"pos": 195,
+"to": "21",
+"clause": null,
+"at": 0
+},
+{
+"from": "359",
+"words": "articles 20 and 21",
+"pos": 578,
+"to": "20",
+"clause": null,
+"at": 0
+},
+{
+"from": "359",
+"words": "articles 20 and 21",
+"pos": 578,
+"to": "21",
+"clause": null,
+"at": 0
+},
+{
+"from": "360",
+"words": "article 207",
+"pos": 2007,
+"to": "207",
+"clause": null,
+"at": 0
+},
+{
+"from": "361",
+"words": "article 61",
+"pos": 478,
+"to": "61",
+"clause": null,
+"at": 0
+},
+{
+"from": "363",
+"words": "article 143",
+"pos": 83,
+"to": "143",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "clause (1) of article 352",
+"pos": 4163,
+"to": "352",
+"clause": "1",
+"at": 5173
+},
+{
+"from": "366",
+"words": "article 341",
+"pos": 5053,
+"to": "341",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "article 342",
+"pos": 5274,
+"to": "342",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "articles 246A, 268, 269, 269A and article 279A",
+"pos": 5464,
+"to": "246A",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "articles 246A, 268, 269, 269A and article 279A",
+"pos": 5464,
+"to": "268",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "articles 246A, 268, 269, 269A and article 279A",
+"pos": 5464,
+"to": "269",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "articles 246A, 268, 269, 269A and article 279A",
+"pos": 5464,
+"to": "269A",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "articles 246A, 268, 269, 269A and article 279A",
+"pos": 5464,
+"to": "279A",
+"clause": null,
+"at": 0
+},
+{
+"from": "366",
+"words": "article 342A",
+"pos": 5659,
+"to": "342A",
+"clause": null,
+"at": 0
+},
+{
+"from": "367",
+"words": "article 372",
+"pos": 157,
+"to": "372",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 54, article 55, article 73, article 162, article 241 or article 279A",
+"pos": 805,
+"to": "54",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 54, article 55, article 73, article 162, article 241 or article 279A",
+"pos": 805,
+"to": "55",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 54, article 55, article 73, article 162, article 241 or article 279A",
+"pos": 805,
+"to": "73",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 54, article 55, article 73, article 162, article 241 or article 279A",
+"pos": 805,
+"to": "162",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 54, article 55, article 73, article 162, article 241 or article 279A",
+"pos": 805,
+"to": "241",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 54, article 55, article 73, article 162, article 241 or article 279A",
+"pos": 805,
+"to": "279A",
+"clause": null,
+"at": 0
+},
+{
+"from": "368",
+"words": "article 13",
+"pos": 1374,
+"to": "13",
+"clause": null,
+"at": 0
+},
+{
+"from": "370",
+"words": "article 1",
+"pos": 1082,
+"to": "1",
+"clause": null,
+"at": 0
+},
+{
+"from": "371A",
+"words": "articles 54 and 55",
+"pos": 5498,
+"to": "54",
+"clause": null,
+"at": 0
+},
+{
+"from": "371A",
+"words": "articles 54 and 55",
+"pos": 5498,
+"to": "55",
+"clause": null,
+"at": 0
+},
+{
+"from": "371A",
+"words": "clause (4) of article 80",
+"pos": 5521,
+"to": "80",
+"clause": "4",
+"at": 733
+},
+{
+"from": "371A",
+"words": "article 170",
+"pos": 5804,
+"to": "170",
+"clause": null,
+"at": 0
+},
+{
+"from": "371F",
+"words": "clause (1) of article 172",
+"pos": 1096,
+"to": "172",
+"clause": "1",
+"at": 0
+},
+{
+"from": "371F",
+"words": "article 143",
+"pos": 4839,
+"to": "143",
+"clause": null,
+"at": 0
+},
+{
+"from": "372",
+"words": "article 395",
+"pos": 85,
+"to": "395",
+"clause": null,
+"at": 0
+},
+{
+"from": "373",
+"words": "clause (7) of article 22",
+"pos": 44,
+"to": "22",
+"clause": "7",
+"at": 2075
+},
+{
+"from": "374",
+"words": "article 125",
+"pos": 363,
+"to": "125",
+"clause": null,
+"at": 0
+},
+{
+"from": "376",
+"words": "clause (2) of article 217",
+"pos": 32,
+"to": "217",
+"clause": "2",
+"at": 989
+},
+{
+"from": "376",
+"words": "article 221",
+"pos": 454,
+"to": "221",
+"clause": null,
+"at": 0
+},
+{
+"from": "376",
+"words": "clauses (1) and (2) of article 217",
+"pos": 1066,
+"to": "217",
+"clause": "1",
+"at": 0
+},
+{
+"from": "377",
+"words": "clause (3) of article 148",
+"pos": 351,
+"to": "148",
+"clause": "3",
+"at": 547
+},
+{
+"from": "378",
+"words": "clauses (1) and (2) of article 316",
+"pos": 316,
+"to": "316",
+"clause": "1",
+"at": 2045
+},
+{
+"from": "378",
+"words": "clauses (1) and (2) of article 316",
+"pos": 1103,
+"to": "316",
+"clause": "1",
+"at": 2045
+},
+{
+"from": "378A",
+"words": "article 172",
+"pos": 38,
+"to": "172",
+"clause": null,
+"at": 0
+},
+{
+"from": "392",
+"words": "article 324",
+"pos": 707,
+"to": "324",
+"clause": null,
+"at": 0
+},
+{
+"from": "392",
+"words": "clause (3) of article 367",
+"pos": 723,
+"to": "367",
+"clause": "3",
+"at": 602
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "5",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "6",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "7",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "8",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "9",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "60",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "324",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "366",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "367",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "392",
+"clause": null,
+"at": 0
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"pos": 17,
+"to": "393",
+"clause": null,
+"at": 0
+}
+],
+"broken": [
+{
+"from": "372",
+"words": "clause (1) of article 382",
+"to": "382",
+"clause": "1",
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": null,
+"act": "7"
+},
+{
+"from": "392",
+"words": "article 391",
+"to": "391",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": null,
+"act": "7"
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"to": "379",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": null,
+"act": "7"
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"to": "380",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": null,
+"act": "7"
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"to": "388",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": null,
+"act": "7"
+},
+{
+"from": "394",
+"words": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393",
+"to": "391",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": null,
+"act": "7"
+},
+{
+"from": "312A",
+"words": "article 314",
+"to": "314",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1972-08-29",
+"until": null,
+"act": "28"
+},
+{
+"from": "323B",
+"words": "article 329 and article 329A",
+"to": "329A",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1979-06-20",
+"until": null,
+"act": "44"
+},
+{
+"from": "370",
+"words": "article 238",
+"to": "238",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "2026-05-01",
+"until": null,
+"act": "PRINT"
+},
+{
+"from": "291",
+"words": "clause (1) of article 278",
+"to": "278",
+"clause": "1",
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": "1971-12-28",
+"act": "7"
+},
+{
+"from": "370",
+"words": "article 238",
+"to": "238",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "1956-11-01",
+"until": "2019-08-06",
+"act": "7"
+},
+{
+"from": "279A",
+"words": "article 269A",
+"to": "269A",
+"clause": null,
+"why": "article not in the Constitution",
+"since": "2016-09-12",
+"until": "2016-09-16",
+"act": "101"
+},
+{
+"from": "367",
+"words": "clause (3) of article 370",
+"to": "370",
+"clause": "3",
+"why": "no clause (3)",
+"since": "2019-08-06",
+"until": "2026-05-01",
+"act": "C.O. 273"
+}
+]
+}
