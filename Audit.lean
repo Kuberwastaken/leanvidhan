@@ -17,3 +17,5 @@ open Vidhan
 #print axioms Parliament.ordinance_at_most
 #print axioms Speech.public_interest_never
 #print axioms Federation.no_gap
+#print axioms Restored.six_year_house
+#print axioms Restored.there_and_back

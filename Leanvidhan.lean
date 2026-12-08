@@ -13,3 +13,4 @@ import Leanvidhan.Model.President
 import Leanvidhan.Model.Parliament
 import Leanvidhan.Model.Speech
 import Leanvidhan.Model.Federation
+import Leanvidhan.Model.Restored
