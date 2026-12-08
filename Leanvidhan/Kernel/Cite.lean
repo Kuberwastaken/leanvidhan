@@ -39,7 +39,7 @@ def findBytes (hay needle : ByteArray) : Option Nat := Id.run do
   return none
 
 unsafe def evalWordsUnsafe (a d : Expr) : MetaM (Option String) := do
-  let e ← mkAppM ``Option.map #[mkConst ``Text.toString, ← mkAppM ``Article.on #[a, d]]
+  let e ← mkAppM ``Option.map #[mkConst ``Text.words, ← mkAppM ``Article.on #[a, d]]
   evalExpr (Option String) (← mkAppM ``Option #[mkConst ``String]) e
 
 @[implemented_by evalWordsUnsafe] opaque evalWords (a d : Expr) : MetaM (Option String)

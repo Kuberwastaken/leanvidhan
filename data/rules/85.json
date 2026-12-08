@@ -1,0 +1,47 @@
+{
+ "art": "85",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Parliament",
+   "what": "summon each House to meet",
+   "when": "from time to time",
+   "q": "The President shall from time to time summon each House of Parliament to meet at such time and place as he thinks fit"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "to": "Parliament",
+   "what": "leave no more than six months between sessions",
+   "num": [
+    6,
+    "months"
+   ],
+   "q": "six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "act on the sessions and life of the Houses",
+   "when": "from time to time",
+   "q": "The President may from time to time"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Parliament",
+   "what": "prorogue the Houses or either House",
+   "q": "prorogue the Houses or either House"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Lok Sabha",
+   "what": "dissolve the House of the People",
+   "q": "dissolve the House of the People"
+  }
+ ],
+ "doubts": []
+}
