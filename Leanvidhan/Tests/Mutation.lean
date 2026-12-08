@@ -45,8 +45,8 @@ def survivors (a : Article) : List (Nat × Mutation) := (mutants a).filterMap fu
 
 def count (f : Article → Nat) : Nat := (constitution.map f).foldl (· + ·) 0
 
-/-- 2,944 mutants of 704 edits. -/
-theorem how_many : count (fun a => (mutants a).length) = 2944 := by decide +kernel
+/-- 2,974 mutants of 710 edits. -/
+theorem how_many : count (fun a => (mutants a).length) = 2974 := by decide +kernel
 
 /-- **In an article that is in force today, the checker rejects every mutant.** No edit can be dropped, moved, misquoted or repeated
 without the replay failing. -/

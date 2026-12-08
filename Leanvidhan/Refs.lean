@@ -371,7 +371,7 @@ def dangling : List (Day × Ref) := [
   (19561101, ⟨a394, 17, law!"articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393", a380, 0, Text.empty⟩),
   (19561101, ⟨a394, 17, law!"articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393", a388, 0, Text.empty⟩),
   (19561101, ⟨a394, 17, law!"articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393", a391, 0, Text.empty⟩),
-  (19720829, ⟨a312A, 2579, law!"article 314", a314, 0, Text.empty⟩),
+  (19720829, ⟨a312A, 2578, law!"article 314", a314, 0, Text.empty⟩),
   (19790620, ⟨a323B, 912, law!"article 329 and article 329A", a329A, 0, Text.empty⟩),
   (20260501, ⟨a370, 74, law!"article 238", a238, 0, Text.empty⟩),
   (19561101, ⟨a370, 74, law!"article 238", a238, 0, Text.empty⟩),

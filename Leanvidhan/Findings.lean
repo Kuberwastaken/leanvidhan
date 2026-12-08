@@ -1,5 +1,6 @@
 import Leanvidhan.Kernel.Search
 import Leanvidhan.Const.PartIII
+import Leanvidhan.Const.PartIXB
 import Leanvidhan.Const.PartVI_150
 import Leanvidhan.Const.PartVI_200
 import Leanvidhan.Const.PartV_100
@@ -66,5 +67,35 @@ theorem gone_247 : a247.speaks 20260501 (law!"of any existing law with respect t
 cite law_284 : a284 at 20260430 says "the public account of India or the public account of the State"
 cite print_284 : a284 at 20260501 says "the public account of India or the public account of State"
 theorem gone_284 : a284.speaks 20260501 (law!"the public account of India or the public account of the State") = false := by decide +kernel
+
+/-- Article 243ZJ, p. 169 of the PDF. "Class or category" became "class of category". The Gazette of the 97th Amendment has "class or category". -/
+cite law_243ZJ : a243ZJ at 20260430 says "having members from such class or category of persons"
+cite print_243ZJ : a243ZJ at 20260501 says "having members from such class of category of persons"
+theorem gone_243ZJ : a243ZJ.speaks 20260501 (law!"having members from such class or category of persons") = false := by decide +kernel
+
+/-- Article 371J, p. 276 of the PDF. A lost "in". The Gazette of the 98th Amendment has "seats in educational". -/
+cite law_371J : a371J at 20260430 says "reservation of a proportion of seats in educational and vocational training institutions"
+cite print_371J : a371J at 20260501 says "reservation of a proportion of seats educational and vocational training institutions"
+theorem gone_371J : a371J.speaks 20260501 (law!"reservation of a proportion of seats in educational and vocational training institutions") = false := by decide +kernel
+
+/-- Article 33, p. 50 of the PDF. One person, or persons. The 50th Amendment has "persons", as the clause before it still does. -/
+cite law_33 : a33 at 20260430 says "persons employed in, or in connection with, the telecommunication systems"
+cite print_33 : a33 at 20260501 says "person employed in, or in connection with, the telecommunication systems"
+theorem gone_33 : a33.speaks 20260501 (law!"persons employed in, or in connection with, the telecommunication systems") = false := by decide +kernel
+
+/-- Article 312A, p. 206 of the PDF. "Service" became "services". The 28th Amendment has "conditions of service". -/
+cite law_312A : a312A at 20260430 says "the conditions of service as respects remuneration, leave and pension"
+cite print_312A : a312A at 20260501 says "the conditions of services as respects remuneration, leave and pension"
+theorem gone_312A : a312A.speaks 20260501 (law!"the conditions of service as respects remuneration, leave and pension") = false := by decide +kernel
+
+/-- Article 338A, p. 228 of the PDF. "Any of such" became "any such". The 89th Amendment has "of any of such recommendations". -/
+cite law_338A : a338A at 20260430 says "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations"
+cite print_338A : a338A at 20260501 says "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations"
+theorem gone_338A : a338A.speaks 20260501 (law!"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations") = false := by decide +kernel
+
+/-- Article 338B, p. 230 of the PDF. The same slip again. The Gazette of the 102nd Amendment has "of any of such recommendations". -/
+cite law_338B : a338B at 20260430 says "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations"
+cite print_338B : a338B at 20260501 says "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations"
+theorem gone_338B : a338B.speaks 20260501 (law!"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations") = false := by decide +kernel
 
 end Vidhan.Findings

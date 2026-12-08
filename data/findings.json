@@ -88,5 +88,59 @@
   "print": "the public account of India or the public account of State",
   "why": "Never amended.",
   "weight": 1
+ },
+ {
+  "art": "243ZJ",
+  "page": 169,
+  "head": "\"Class or category\" became \"class of category\"",
+  "law": "having members from such class or category of persons",
+  "print": "having members from such class of category of persons",
+  "why": "The Gazette of the 97th Amendment has \"class or category\".",
+  "weight": 2
+ },
+ {
+  "art": "371J",
+  "page": 276,
+  "head": "A lost \"in\"",
+  "law": "reservation of a proportion of seats in educational and vocational training institutions",
+  "print": "reservation of a proportion of seats educational and vocational training institutions",
+  "why": "The Gazette of the 98th Amendment has \"seats in educational\".",
+  "weight": 2
+ },
+ {
+  "art": "33",
+  "page": 50,
+  "head": "One person, or persons",
+  "law": "persons employed in, or in connection with, the telecommunication systems",
+  "print": "person employed in, or in connection with, the telecommunication systems",
+  "why": "The 50th Amendment has \"persons\", as the clause before it still does.",
+  "weight": 1
+ },
+ {
+  "art": "312A",
+  "page": 206,
+  "head": "\"Service\" became \"services\"",
+  "law": "the conditions of service as respects remuneration, leave and pension",
+  "print": "the conditions of services as respects remuneration, leave and pension",
+  "why": "The 28th Amendment has \"conditions of service\".",
+  "weight": 1
+ },
+ {
+  "art": "338A",
+  "page": 228,
+  "head": "\"Any of such\" became \"any such\"",
+  "law": "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations",
+  "print": "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations",
+  "why": "The 89th Amendment has \"of any of such recommendations\".",
+  "weight": 1
+ },
+ {
+  "art": "338B",
+  "page": 230,
+  "head": "The same slip again",
+  "law": "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations",
+  "print": "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations",
+  "why": "The Gazette of the 102nd Amendment has \"of any of such recommendations\".",
+  "weight": 1
  }
 ]
