@@ -13,4 +13,7 @@ ls Leanvidhan/Const/*.lean | xargs -P ${JOBS:-3} -I{} bash -c 'one {} build/lib/
 one Leanvidhan/Const.lean || exit 1
 ls Leanvidhan/Acts/*.lean 2>/dev/null | xargs -P ${JOBS:-3} -I{} bash -c 'one {} build/lib/Leanvidhan/Const.olean' || exit 1
 one Leanvidhan/Acts.lean || exit 1
-echo "data layers built"
+one Leanvidhan/Refs.lean build/lib/Leanvidhan/Const.olean || exit 1
+for f in Emergency Amendment President Parliament Speech Federation; do one Leanvidhan/Model/$f.lean build/lib/Leanvidhan/Const.olean || exit 1; done
+one Leanvidhan/Findings.lean build/lib/Leanvidhan/Const.olean || exit 1
+echo "all layers built"

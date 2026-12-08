@@ -1,0 +1,19 @@
+import Leanvidhan
+/-! Prints what the main theorems rest on. tools/audit.sh fails if anything but Lean's standard axioms appears. -/
+open Vidhan
+#print axioms Text.splice_bytes
+#print axioms Article.ok_sound
+#print axioms Article.always_sound
+#print axioms partIII_ok
+#print axioms partIII_accounted
+#print axioms act42_wrote
+#print axioms references_land
+#print axioms dangling_dangle
+#print axioms Findings.law_320
+#print axioms Findings.gone_320
+#print axioms Emergency.life_suspendable_iff
+#print axioms Amendment.stands_iff
+#print axioms President.parity
+#print axioms Parliament.ordinance_at_most
+#print axioms Speech.public_interest_never
+#print axioms Federation.no_gap
