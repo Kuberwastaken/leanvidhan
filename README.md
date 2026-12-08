@@ -1,6 +1,6 @@
 # Leanvidhan
 
-*Lean* + *Samvidhan*. The Constitution of India as checked code, and a language in which anyone can write law and see what it would change.
+*Lean* + *Samvidhan*. The Constitution of India as checked code, and a language in which anyone can write law and see what it would change. **[leanvidhan.kuber.studio](https://leanvidhan.kuber.studio)**
 
 ```lean
 bill Sixteen "Votes at sixteen" at 20270101 where
