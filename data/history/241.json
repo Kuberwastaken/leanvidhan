@@ -1,0 +1,30 @@
+{
+ "art": "241",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "State specified in Part C of the First Schedule",
+   "new": "Union territory",
+   "after": "(1) Parliament may by law constitute a High Court for a"
+  },
+  {
+   "act": 7,
+   "sec": "29",
+   "date": "1956-11-01",
+   "old": "such State",
+   "new": "such territory",
+   "after": "High Court for a Union territory or declare any court in any"
+  },
+  {
+   "act": 7,
+   "sec": "29",
+   "date": "1956-11-01",
+   "old": "(3) Subject to the provisions of this Constitution and to the provisions of any law of the appropriate Legislature made by virtue of powers conferred on that Legislature by or under this Constitution, every High Court exercising jurisdiction immediately before the commencement of this Constitution in relation to any State specified in Part C of the First Schedule or any area included therein shall continue to exercise such jurisdiction in relation to that State or area after such commencement. (4) Nothing in this article derogates from the power of Parliament to extend or exclude the jurisdiction of a High Court in any State specified in Part A or Part B of the First Schedule to, or from, any State specified in Part C of that Schedule or any area included within that State",
+   "new": "(3) Subject to the provisions of this Constitution and to the provisions of any law of the appropriate Legislature made by virtue of powers conferred on that Legislature by or under this Constitution, every High Court exercising jurisdiction immediately before the commencement of the Constitution (Seventh Amendment) Act, 1956, in relation to any Union territory shall continue to exercise such jurisdiction in relation to that territory after such commencement. (4) Nothing in this article derogates from the power of Parliament to extend or exclude the jurisdiction of a High Court for a State to, or from, any Union territory or part thereof.",
+   "after": "modifications or exceptions as Parliament may by law provide."
+  }
+ ]
+}

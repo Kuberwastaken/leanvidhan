@@ -1,0 +1,22 @@
+{
+ "art": "PREAMBLE",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 42,
+   "sec": "2",
+   "date": "1977-01-03",
+   "old": "SOVEREIGN DEMOCRATIC REPUBLIC",
+   "new": "SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC",
+   "after": "OF INDIA, having solemnly resolved to constitute India into a"
+  },
+  {
+   "act": 42,
+   "sec": "2",
+   "date": "1977-01-03",
+   "old": "Unity of the Nation",
+   "new": "unity and integrity of the Nation",
+   "after": "all FRATERNITY assuring the dignity of the individual and the"
+  }
+ ]
+}

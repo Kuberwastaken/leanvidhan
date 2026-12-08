@@ -1,0 +1,30 @@
+{
+ "art": "246",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": "",
+   "after": "Parliament, and, subject to clause (1), the Legislature of any State"
+  },
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": "",
+   "after": "Subject to clauses (1) and (2), the Legislature of any State"
+  },
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "in Part A or Part B of the First Schedule",
+   "new": "in a State",
+   "after": "any matter for any part of the territory of India not included"
+  }
+ ]
+}

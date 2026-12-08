@@ -1,0 +1,46 @@
+{
+ "art": "341",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 1,
+   "sec": "10",
+   "date": "1951-06-18",
+   "old": "may, after consultation with the Governor or Rajpramukh of a State",
+   "new": "may with respect to any State, and where it is a State specified in Part A or Part B of the First Schedule, after consultation with the Governor or Rajpramukh thereof",
+   "after": "(1) The President"
+  },
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "or Union territory",
+   "after": "(1) The President may with respect to any State"
+  },
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "specified in Part A or Part B of the First Schedule",
+   "new": "",
+   "after": "respect to any State or Union territory, and where it is a State"
+  },
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh",
+   "new": "",
+   "after": "and where it is a State, after consultation with the Governor"
+  },
+  {
+   "act": "Constitutiton (Seventh Amendment) Act, 1956",
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "",
+   "new": "or Union territory, as the case may be.",
+   "after": "Constitution be deemed to be Scheduled Castes in relation to that State"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "art": "66",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 11,
+   "sec": "2",
+   "date": "1961-12-19",
+   "old": "members of both Houses of Parliament assembled at a joint meeting",
+   "new": "members of an electoral college consisting of the members of both Houses of Parliament",
+   "after": "(1) The Vice-President shall be elected by the"
+  },
+  {
+   "act": 7,
+   "sec": "29andSch.",
+   "date": "1956-11-01",
+   "old": "or Rajpramukh or Uparajpramukh",
+   "new": "",
+   "after": "the President or Vice-President of the Union or the Governor"
+  }
+ ]
+}

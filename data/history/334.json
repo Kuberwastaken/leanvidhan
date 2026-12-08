@@ -1,0 +1,22 @@
+{
+ "art": "334",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 104,
+   "sec": "2",
+   "date": "2020-01-25",
+   "old": "",
+   "new": "",
+   "after": "^"
+  },
+  {
+   "act": 104,
+   "sec": "2",
+   "date": "2020-01-25",
+   "old": "ten years",
+   "new": "eighty years in respect of clause (a) and seventy years in respect of clause (b)",
+   "after": "nomination, shall cease to have effect on the expiration of a period of"
+  }
+ ]
+}

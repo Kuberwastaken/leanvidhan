@@ -1,0 +1,22 @@
+{
+ "art": "87",
+ "by": "footnotes",
+ "edits": [
+  {
+   "act": 1,
+   "sec": "7",
+   "date": "1951-06-18",
+   "old": "every session",
+   "new": "the first session after each general election to the House of the People and at the commencement of the first session of each year",
+   "after": "(1) At the commencement of"
+  },
+  {
+   "act": 1,
+   "sec": "7",
+   "date": "1951-06-18",
+   "old": "and for the precedence of such discussion over other business of the House",
+   "new": "",
+   "after": "time for discussion of the matters referred to in such address"
+  }
+ ]
+}
