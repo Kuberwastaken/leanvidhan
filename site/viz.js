@@ -113,5 +113,5 @@ export async function cloth(c, leg, date) {
   };
   go();
   new ResizeObserver(go).observe(c.parentElement);
-  matchMedia('(prefers-color-scheme:dark)').addEventListener('change', go);
+  addEventListener('theme', go);
 }

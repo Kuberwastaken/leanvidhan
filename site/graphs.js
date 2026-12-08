@@ -41,18 +41,18 @@ export function rings(D) {
   };
   const say = () => {
     const s = $('rsay');
-    if (!pick) { s.textContent = 'Point at a slice.'; return; }
+    if (!pick) { s.textContent = ''; return; }
     const [i, t] = pick, a = A[i], v = V[i].filter(x => x[0] <= t).pop(), l = el('a', '', `${a.id}. ${a.t}`);
     l.href = `${up}law/${a.id}/`;
     s.replaceChildren(l, el('br'), `${long(t)}: ${!v ? 'not yet written' : v[1] == null ? 'removed' : v[1] === 0 ? 'the words of 1949' : `as left by the ${who(v[1], D.acts).replace(/^The /, '')}`}. ${V[i].length - 1 + (a.a ? 0 : 1)} change${V[i].length - 1 + (a.a ? 0 : 1) === 1 ? '' : 's'} in all.`);
   };
   const at = e => { const b = c.getBoundingClientRect(), x = e.clientX - b.left - w / 2, y = e.clientY - b.top - w / 2, r = Math.hypot(x, y); let th = Math.atan2(y, x) - A0; if (th < 0) th += Math.PI * 2; const i = Math.floor(th / SP); return r < R0 * .9 || r > R1 + 4 || i >= N || i < 0 ? null : [i, Math.min(T1, Math.max(T0, T0 + (r - R0) / (R1 - R0) * (T1 - T0)))]; };
   let q = 0;
-  c.onpointermove = e => { const p = at(e); if ((p?.[0]) !== pick?.[0] || p) { pick = p; c.style.cursor = p ? 'pointer' : ''; if (!q) q = requestAnimationFrame(() => { q = 0; draw(); say(); }); } };
+  c.onpointermove = e => { const p = at(e), moved = p?.[0] !== pick?.[0]; pick = p; c.style.cursor = p ? 'pointer' : ''; say(); if (moved && !q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
   c.onpointerleave = e => { if (e.pointerType === 'touch') return; pick = null; draw(); };
-  c.onclick = e => { const p = at(e); if (p && e.pointerType !== 'touch') location.href = `${up}law/${A[p[0]].id}/`; };
+  c.addEventListener('click', e => { pick = at(e); draw(); say(); });
   new ResizeObserver(draw).observe(c);
-  matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { C = ink(); draw(); });
+  addEventListener('theme', () => { C = ink(); draw(); });
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
   say();
   new IntersectionObserver((e, o) => { if (!e[0].isIntersecting) return; o.disconnect(); if (calm) { grown = 1; draw(); return; } const s = performance.now(), f = n => { const k = Math.min(1, (n - s) / 2400); grown = 1 - (1 - k) ** 2.2; draw(); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); }, {threshold: .2}).observe(c);
@@ -68,8 +68,8 @@ export async function machine() {
   let kinds = null, cur = 'President', held = false, F;
   const list = a => {
     const X = R.filter(r => (!kinds || kinds.includes(r[2])) && (r[0] === a || r[1] === a)), o = X.filter(r => r[0] === a), i = X.length - o.length, sm = $('mlist');
-    $('msay').replaceChildren(el('b', '', a), `: acts in ${o.length} rule${o.length === 1 ? '' : 's'}, acted upon in ${i}.`);
-    sm.replaceChildren(...[...o, ...X.filter(r => r[0] !== a)].slice(0, 9).map(r => { const li = el('li'), l = el('a', '', `art. ${r[3]}`), k = el('i', '', VERB[r[2]]); k.style.color = `var(--${KC(r[2])})`; l.href = `${up}law/${r[3]}/`; li.append(`${r[0]} `, k, ` ${r[4]} `, el('span', 'k', `(${r[1]}) `), l); return li; }));
+    $('msay').replaceChildren(el('b', '', a), `: ${o.length} rule${o.length === 1 ? '' : 's'} where it acts on someone else, ${i} where someone acts on it.`);
+    sm.replaceChildren(...[...o, ...X.filter(r => r[0] !== a)].slice(0, 12).map(r => { const li = el('li'), l = el('a', '', `art. ${r[3]}`), k = el('i', '', VERB[r[2]]); k.style.color = `var(--${KC(r[2])})`; l.href = `${up}law/${r[3]}/`; li.append(`${r[0]} `, k, ` ${r[4]} `, el('span', 'k', `(${r[1]}) `), l); return li; }));
   };
   F = fig($('mac'), (s, W, H) => {
     const sm = W < 760, P = a => sm ? [8 + AT[a][0] * (W - 16), 10 + AT[a][1] * (H - 30)] : [70 + AT[a][0] * (W - 170), 18 + AT[a][1] * (H - 44)], E = {};
@@ -104,7 +104,7 @@ export function lives(W, D) {
   L.forEach(g => { g.d.sort((a, b) => a[0] - b[0]); g.left = 1 - g.d.reduce((s, d) => s + d[1], 0) / g.n; g.end = (T1 - g.b) / Y; });
   const LAB = {0: 'The words of 1949', 42: '42nd, 1976', 39: '39th, 1975', 38: '38th, 1975', 59: '59th, 1988', 1: '1st, 1951', 44: '44th, the repair'};
   let cur = null;
-  const tell = () => { const g = cur; if (!g) { $('lsay').textContent = 'Point at a line.'; return; } const p = Math.round(g.left * 100), l = el('a', '', who(g.act, D.acts)), five = 1 - g.d.filter(d => d[0] <= 5).reduce((s, d) => s + d[1], 0) / g.n; l.href = g.act === 0 ? `${up}law/` : `${up}explore/${g.act}/`; $('lsay').replaceChildren(l, `: after five years ${Math.round(five * 100)}% of its words still stood. Today ${p === 0 ? 'almost none do' : p + '% do'}.`); };
+  const tell = () => { const g = cur; if (!g) { $('lsay').textContent = ''; return; } const p = Math.round(g.left * 100), l = el('a', '', who(g.act, D.acts)), five = 1 - g.d.filter(d => d[0] <= 5).reduce((s, d) => s + d[1], 0) / g.n; l.href = g.act === 0 ? `${up}law/` : `${up}explore/${g.act}/`; $('lsay').replaceChildren(l, `: after five years ${Math.round(five * 100)}% of its words still stood. Today ${p === 0 ? 'almost none do' : p + '% do'}.`); };
   const F = fig($('life'), (s, w, h) => {
     const sm = w < 700, m = {l: sm ? 38 : 48, r: sm ? 4 : 10, t: 14, b: 30}, X = a => m.l + a / 77 * (w - m.l - m.r), P = v => m.t + (1 - v) * (h - m.t - m.b);
     [0, .25, .5, .75, 1].forEach(v => s.append(svg('line', {x1: m.l, x2: w, y1: P(v), y2: P(v), class: v ? 'hair' : 'axis'}), svg('text', {x: 0, y: P(v) + 5, class: 'tick'}, `${v * 100}%`)));
@@ -135,14 +135,14 @@ export function follow() {
       s.append(svg('text', {x: X(12e5) + 6, y: H - 8, class: 'tick'}, 'earn ₹12,00,000'), svg('text', {x: X(1273933), y: H - 8, class: 'tick', 'text-anchor': 'end'}, '₹12,73,933'), svg('line', {x1: X(12e5), x2: X(12e5), y1: Y(12e5), y2: H - 24, class: 'hair'}), svg('line', {x1: X(1273933), x2: X(1273933), y1: Y(12e5), y2: H - 24, class: 'hair'}));
       const t = tax(v), d = t.kept - 12e5;
       s.append(svg('line', {x1: X(v), x2: X(v), y1: Y(12e5), y2: Y(t.kept), class: 'gapl'}), svg('circle', {cx: X(v), cy: Y(t.kept), r: 7, class: 'dot'}));
-      say(`Earn ${inr(v)} and you keep ${inr(Math.round(t.kept))}. `, v <= 12e5 ? 'Every rupee up to the line is worth having.' : d < 0 ? `That is ${inr(Math.round(-d))} less than if you had stopped at ₹12,00,000. ` : `That is ${inr(Math.round(d))} more than stopping at ₹12,00,000. `, link('Proved for every income', 'docs/cases/the-raise/'), '.');
+      say(`Income tax, 2026-27. Someone who earns ${inr(v)} takes home ${inr(Math.round(t.kept))}. `, v <= 12e5 ? 'Up to ₹12,00,000 there is no tax. ' : d < 0 ? `That is ${inr(Math.round(-d))} less than someone who earns ₹12,00,000. ` : `That is ${inr(Math.round(d))} more than someone who earns ₹12,00,000. `, link('Why this happens', 'docs/cases/the-raise/'));
       s.onpointermove = e => { v = Math.round((a + (e.clientX - s.getBoundingClientRect().left) / W * (b - a)) / 100) * 100; F.go(); };
     },
     (s, W, H) => {
       const c = W < 600 ? 6 : 12, r = Math.ceil(36 / c), g = Math.min(W / c, (H - 6) / r), R = g * .4;
       SEATS.forEach((n, i) => { const x = (i % c) * g + g / 2, y = Math.floor(i / c) * g + g / 2, odd = n % 2, G = svg('g', {class: 'seat' + (i === pl ? ' on' : '')}); G.append(svg('circle', {cx: x, cy: y, r: R, class: odd ? 'hol' : 'sol'})); if (odd) G.append(svg('path', {d: `M${x},${y - R}a${R},${R} 0 0 1 0,${2 * R}z`, class: 'hot'})); G.append(svg('text', {x, y: y + 6, 'text-anchor': 'middle', class: odd ? 'num' : 'num in'}, odd ? '' : n * 1.5)); G.onpointerenter = G.onclick = () => { if (pl !== i) { pl = i; F.go(); } }; s.append(G); });
       const n = SEATS[pl];
-      say(`${PLN[pl]} has ${n} seat${n > 1 ? 's' : ''}. Half as many again is ${n * 1.5}${n % 2 ? ', which is not a number of seats. ' : '. '}`, link('No allocation can obey it', 'docs/cases/half-a-seat/'), '.');
+      say(`A bill passed this month gives every State 50% more seats. ${PLN[pl]} has ${n}, so it would get ${n * 1.5}${n % 2 ? '. There is no such thing as half a seat. ' : '. '}`, link('Why nobody can follow this rule', 'docs/cases/half-a-seat/'));
       s.onpointermove = null;
     },
     (s, W, H) => {
@@ -151,12 +151,12 @@ export function follow() {
       for (let i = 0; i < 6; i++) m.push(60);
       s.append(svg('text', {x: 0, y: 20}, 'What the bill says'), svg('text', {x: 0, y: H * .5 + 14}, 'What it must mean'));
       bar(w, 32, i => i ? 'hot' : 'sol'); bar(m, H * .5 + 26, (i, t) => i === 0 ? 'sol' : t === 60 ? 'ok' : 'dim');
-      say(`One House falls after ${fall % 12 ? (fall / 12).toFixed(1) : fall / 12} years. On the words of the 129th Bill, no House after it ever gets five. `, link('The proof', 'docs/cases/five-years/'), '. Move across to change when it falls.');
+      say(`Under the “one nation, one election” bill, suppose one Lok Sabha is dissolved after ${fall % 12 ? (fall / 12).toFixed(1) : fall / 12} years. Read literally, the bill never lets any later one have a full five years. `, link('Why this happens', 'docs/cases/five-years/'));
       s.onpointermove = e => { fall = Math.max(6, Math.min(54, Math.round((e.clientX - s.getBoundingClientRect().left) / W * 60))); F.go(); };
     },
   ];
   const F = fig($('ffig'), (s, W, H) => D[k](s, W, H));
-  tabs($('ftry'), ['A raise that costs you money', 'Half of one seat', 'A House that never gets five years'], i => { k = i; F.go(); });
+  tabs($('ftry'), ['A pay rise that leaves you poorer', 'Half a seat in Parliament', 'A Parliament that never gets its five years'], i => { k = i; F.go(); });
 }
 
 /* ---------------------------------------------------------------- how long it has been broken */
@@ -228,7 +228,7 @@ export async function fines() {
 export async function voice() {
   const D = await stat(), A = D.acts.filter(a => a.w > 300), V = D.voice, ix = k => V.indexOf(k), box = $('voice');
   const at = (y, f) => { const g = A.filter(a => Math.abs(a.y - y) <= 12); const w = g.reduce((s, a) => s + a.w, 0); return g.length < 6 ? null : f(g, w); }, rate = k => (g, w) => 1000 * g.reduce((s, a) => s + a.v[ix(k)], 0) / w;
-  const P = [['“As may be prescribed”', 'Details left for officials to fill in, per 1,000 words', [[rate('prescribed'), 'e1', '']]], ['“Notwithstanding”', 'One rule overriding others, per 1,000 words', [[rate('notwith'), 'e2', '']]], ['He and she', 'Times each is said, per 1,000 words', [[rate('he'), 'k', 'he'], [rate('she'), 'e5', 'she']]], ['The length of a section', 'Words, on average', [[(g, w) => w / g.reduce((s, a) => s + a.s, 0), 'k', '']]]];
+  const P = [['More is left for officials to decide', 'How often laws say “as may be prescribed”, which means an official will fill in the details later. Per 1,000 words', [[rate('prescribed'), 'e1', '']]], ['More rules override other rules', 'How often laws say “notwithstanding”, which means “this rule wins”. Per 1,000 words', [[rate('notwith'), 'e2', '']]], ['Laws still say “he”, hardly ever “she”', 'How often each word is used. Per 1,000 words', [[rate('he'), 'k', 'he'], [rate('she'), 'e5', 'she']]], ['Sections are almost twice as long', 'Average number of words in a section', [[(g, w) => w / g.reduce((s, a) => s + a.s, 0), 'k', '']]]];
   P.forEach(([t, d, L]) => {
     const f = el('figure'), b = el('div', 'fig vo');
     f.append(el('h3', '', t), el('p', 'k', d), b);

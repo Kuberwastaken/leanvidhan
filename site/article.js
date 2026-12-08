@@ -25,7 +25,7 @@ function show() {
   document.querySelectorAll('#vt button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === cur));
   const M = ['Rules', 'Words', 'Changes', 'Lean'].filter(m => (m !== 'Rules' || last) && (m !== 'Changes' || (cur > 0 && v[4] >= 0)));
   if (!M.includes(mode)) mode = M.includes('Changes') ? 'Changes' : 'Words';
-  $('vm').replaceChildren(...M.map(m => { const b = el('button', '', {Rules: 'Its rules', Words: 'Who wrote it', Changes: 'What changed', Lean: 'Lean'}[m]); b.setAttribute('aria-pressed', m === mode); b.onclick = () => { mode = m; show(); }; return b; }));
+  $('vm').replaceChildren(...M.map(m => { const b = el('button', '', {Rules: 'What it does', Words: 'Who wrote it', Changes: 'What changed', Lean: 'Code'}[m]); b.setAttribute('aria-pressed', m === mode); b.onclick = () => { mode = m; show(); }; return b; }));
   if (v) {
     const k = real.indexOf(cur) + 1, s = $('vsay');
     s.replaceChildren(el('b', '', real.length > 1 ? `Version ${k} of ${real.length}` : 'One version'), el('span', '', ` ${long(v[0])} to ${v[1] === '2026-05-01' ? 'today' : long(v[1])}. `));
