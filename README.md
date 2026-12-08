@@ -50,7 +50,8 @@ All 142 faults, sorted by kind and by how each is known, are in [`data/faults.js
 | Theorem | In words |
 |---|---|
 | [`Amendment.stands_iff`](Leanvidhan/Model/Amendment.lean) | A doctrine that protects features of the Constitution survives every sequence of lawful amendments **if and only if** it protects the limit on amendment itself. This is Gödel's loophole, and why *Minerva Mills* (1980) had to follow *Kesavananda* (1973). |
-| [`Emergency.life_suspendable_iff`](Leanvidhan/Model/Emergency.lean) | On a day `d` since the commencement, the text let the President shut the courts to a claim for life and liberty exactly when `d` is before 20 June 1979. |
+| [`Emergency.life_suspendable_iff`](Leanvidhan/Model/Emergency.lean) | On a day `d` since the commencement, article 359 let the President shut the courts to a claim for life and liberty exactly when `d` is before 20 June 1979. That is article 359. |
+| [`Days.life_in_punjab`](Leanvidhan/Model/Days.lean) | In Punjab it could be done again from 30 March 1988 to 5 January 1990, through an article since removed, 359A. |
 | `Emergency.twenty_one_months_needs_three` | Today an Emergency as long as that of 1975–77 would need three renewals by two-thirds of both Houses. In 1950, none. |
 | [`Restored.six_year_house`](Leanvidhan/Model/Restored.lean) | The text gave the Lok Sabha a six-year term from 3 January 1977 to 19 June 1979, and on no other day. |
 | [`Speech.public_interest_never`](Leanvidhan/Model/Speech.lean) | On no day since 1950 has "the interests of the general public" been a ground for restricting speech. |

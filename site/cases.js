@@ -111,16 +111,16 @@ P['the-two-step'] = () => {
 
 /* ---------------------------------------------------------------- days */
 P['what-the-days-allowed'] = () => {
-  const R = [['The right to life could be suspended', [['1950-01-26', '1979-06-20']], '359', 'hot'], ['“Internal disturbance” was enough for an Emergency', [['1950-01-26', '1979-06-20']], '352', 'hot'], ['No court could question the declaration', [['1975-08-01', '1979-06-20']], '352', 'hot'],
+  const R = [['The right to life could be suspended', [['1950-01-26', '1979-06-20']], '359', 'hot'], ['“Internal disturbance” was enough for an Emergency, and again in Punjab', [['1950-01-26', '1979-06-20'], ['1988-03-30', '1990-01-06']], '352', 'hot'], ['No court could question the declaration', [['1975-08-01', '1979-06-20']], '352', 'hot'],
     ['The Lok Sabha had a six-year term', [['1977-01-03', '1979-06-20']], '83', 'hot'], ['The President need only consult the Election Commission', [['1977-01-03', '1979-06-20']], '103', 'hot'], ['Property was a fundamental right', [['1950-01-26', '1979-06-20']], '19', 'sol'],
-    ['Restrictions on speech must be reasonable', [['1951-06-18', '2026-05-01']], '19', 'ok'], ['“Sovereignty and integrity” can limit speech', [['1963-10-05', '2026-05-01']], '19', 'sol'], ['Articles 20 and 21 survive an Emergency', [['1979-06-20', '2026-05-01']], '359', 'ok'], ['Punjab could be ruled from Delhi for five years', [['1991-03-12', '2026-05-01']], '356', 'sol']];
+    ['Restrictions on speech must be reasonable', [['1951-06-18', '2026-05-01']], '19', 'ok'], ['“Sovereignty and integrity” can limit speech', [['1963-10-05', '2026-05-01']], '19', 'sol'], ['Article 359 spares articles 20 and 21', [['1979-06-20', '2026-05-01']], '359', 'ok'], ['But in Punjab it spared only article 20', [['1988-03-30', '1990-01-06']], '359A', 'hot'], ['Punjab could be ruled from Delhi for five years', [['1991-03-12', '2026-05-01']], '356', 'sol']];
   const T = d => +d.slice(0, 4) + (+d.slice(5, 7) - 1) / 12 + +d.slice(8) / 365;
   fig($('gantt'), (s, W, H) => {
     const X = y => (y - 1950) / 76.4 * W, h = (H - 30) / R.length;
     for (let y = 1950; y <= 2020; y += W < 600 ? 20 : 10) s.append(svg('line', {x1: X(y), x2: X(y), y1: 0, y2: H - 24, class: 'grid'}), svg('text', {x: X(y), y: H - 6, 'text-anchor': y === 1950 ? 'start' : 'middle'}, y));
     R.forEach(([t, sp, a, c], i) => sp.forEach(([p, q]) => {
-      const g = svg('a', {href: `${up}time/#${a}@${p}`}), x = X(T(p)), w = Math.max(3, X(T(q)) - x), right = x > W * .55 && x + w < W - 10;
-      g.append(svg('rect', {x, y: i * h + 18, width: w, height: h - 24, class: c}), svg('text', {x: right ? x : Math.min(x, W - 290 > 0 ? Math.max(0, Math.min(x, W - 340)) : 0), y: i * h + 13}, `${t}`));
+      const first = p === sp[0][0], g = svg('a', {href: `${up}time/#${first ? a : '359A'}@${p}`}), x = X(T(p)), w = Math.max(3, X(T(q)) - x), right = x > W * .55 && x + w < W - 10;
+      g.append(svg('rect', {x, y: i * h + 18, width: w, height: h - 24, class: c}), svg('text', {x: right ? x : Math.min(x, W - 290 > 0 ? Math.max(0, Math.min(x, W - 340)) : 0), y: i * h + 13}, first ? t : ''));
       g.append(svg('title', {}, `Article ${a}, ${p} to ${q}`));
       s.append(g);
     }));

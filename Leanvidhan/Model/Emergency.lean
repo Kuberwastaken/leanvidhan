@@ -28,8 +28,9 @@ def lifeIsSpared (d : Day) : Bool := a359.speaks d law!"(except articles 20 and 
 /-- On day `d` the text let the President shut the courts to a claim for life and liberty. -/
 def lifeSuspendable (d : Day) : Bool := courtsCanBeShut d && !lifeIsSpared d
 
-/-- **For twenty-nine years the right to life could be suspended; since 20 June 1979 it cannot.**
-A statement about every day from 26 January 1950 on. -/
+/-- **For twenty-nine years article 359 let the right to life be suspended; since 20 June 1979 its words do not.**
+A statement about every day from 26 January 1950 on. It is about article 359 alone. From 1988 to 1990 article 359A changed how
+article 359 was to be read in Punjab: see `Days.life_in_punjab`. -/
 theorem life_suspendable_iff {d : Nat} (h : 19500126 ≤ d) : lifeSuspendable d = true ↔ d < 19790620 := by
   have key : ∀ x y : Nat, a359.quiet x y = true → x ≤ d → d ≤ y → lifeSuspendable d = lifeSuspendable x := by
     intro x y q h1 h2

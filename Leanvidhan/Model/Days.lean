@@ -73,7 +73,7 @@ namespace Days
 
 variable {d : Nat}
 
-/-- "Internal disturbance" was a ground for an Emergency from the first day to 19 June 1979. -/
+/-- "Internal disturbance" was a ground in article 352 from the first day to 19 June 1979. (For Punjab it came back: see below.) -/
 theorem internal_disturbance (h : 19500126 ≤ d) : a352.speaks d law!"internal disturbance" = lit [19500126, 19790620] d :=
   Article.follows_sound (P := fun t => hears t law!"internal disturbance") (by decide +kernel) h
 
@@ -93,13 +93,28 @@ theorem reasonable (h : 19500126 ≤ d) : (Speech.limits (a19.on d)).contains la
 theorem sovereignty (h : 19500126 ≤ d) : (Speech.limits (a19.on d)).contains law!"sovereignty and integrity of India" = lit [19631005] d :=
   Article.follows_sound (P := fun t => (Speech.limits t).contains law!"sovereignty and integrity of India") (by decide +kernel) h
 
-/-- Articles 20 and 21 have been out of reach of an order under article 359 since 20 June 1979, and not before. -/
+/-- Article 359 has spared articles 20 and 21 since 20 June 1979, and not before. -/
 theorem life_spared (h : 19500126 ≤ d) : a359.speaks d law!"(except articles 20 and 21)" = lit [19790620] d :=
   Article.follows_sound (P := fun t => hears t law!"(except articles 20 and 21)") (by decide +kernel) h
 
 /-- Five years of President's rule in Punjab has been allowed by the words of article 356 since 12 March 1991, and not before. -/
 theorem punjab (h : 19500126 ≤ d) : a356.speaks d law!"shall be construed as a reference to five years" = lit [19910312] d :=
   Article.follows_sound (P := fun t => hears t law!"shall be construed as a reference to five years") (by decide +kernel) h
+
+/-! ### The exception
+
+Article 359 has not changed since 1979, so nothing in it shows this. The 59th Amendment put the change in an article of its own, 359A,
+which said how Part XVIII was to be read in Punjab. The 63rd took it out again. It was found by asking every article, and not only
+article 352, for the words "internal disturbance". -/
+
+/-- Article 359A: in Punjab, read "article 20" where article 359 says "articles 20 and 21". -/
+def onlyArticle20 : Text := law!"(c) in article 359, for the words and figures \"articles 20 and 21\", at both the places where they occur, the word and figures \"article 20\" shall be substituted"
+
+theorem punjab_window (h : 19500126 ≤ d) : a359A.speaks d onlyArticle20 = lit [19880330, 19900106] d :=
+  Article.follows_sound (P := fun t => hears t onlyArticle20) (by decide +kernel) h
+
+theorem courts_can_be_shut (h : 19500126 ≤ d) : Emergency.courtsCanBeShut d = lit [19500126] d :=
+  Article.follows_sound (a := a359) (P := fun t => hears t law!"the President may by order declare that the right to move any court for the enforcement of such of the rights conferred by Part III") (by decide +kernel) h
 
 /-- What a ribbon with two ends says, in plain terms. -/
 theorem lit_two {p q : Nat} (h : p ≤ q) : lit [p, q] d = true ↔ p ≤ d ∧ d < q := by
@@ -110,6 +125,15 @@ theorem lit_two {p q : Nat} (h : p ≤ q) : lit [p, q] d = true ↔ p ≤ d ∧ 
 
 /-- And with one. -/
 theorem lit_one {p : Nat} : lit [p] d = true ↔ p ≤ d := by simp [lit]
+
+/-- On day `d` the text let the President shut the courts of Punjab to a claim for life and liberty. -/
+def lifeSuspendableInPunjab (d : Day) : Bool := Emergency.lifeSuspendable d || (Emergency.courtsCanBeShut d && a359A.speaks d onlyArticle20)
+
+/-- **In Punjab the right to life could be suspended until 19 June 1979, and again from 30 March 1988 to 5 January 1990.** -/
+theorem life_in_punjab (h : 19500126 ≤ d) :
+    lifeSuspendableInPunjab d = true ↔ d < 19790620 ∨ (19880330 ≤ d ∧ d < 19900106) := by
+  have c : Emergency.courtsCanBeShut d = true := (courts_can_be_shut h).trans (lit_one.mpr h)
+  rw [lifeSuspendableInPunjab, c, Bool.true_and, Bool.or_eq_true, Emergency.life_suspendable_iff h, punjab_window h, lit_two (by decide)]
 
 end Days
 end Vidhan
