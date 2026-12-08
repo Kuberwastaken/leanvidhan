@@ -27,7 +27,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 H = ROOT / "data" / "history"
-BODY = re.compile(r"^\d+-?[A-Z]*\. ?(.*?)\.? ?\.- ?", re.S)
+BODY = re.compile(r"^\d+[- ]?[A-Z]*\. ?(.*?)\.? ?\. ?- ?", re.S)
 CORE = re.compile(r"[a-z0-9()]")
 
 
@@ -144,6 +144,10 @@ class Book:
         f = H / f"{a}.json"
         h = json.load(open(f, encoding="utf8")) if f.exists() else {"art": a, "edits": []}
         base = self.adopted.get(a)
+        for wrong, right in h.get("base_fix", []):
+            if base.count(wrong) != 1:
+                raise Bad(f"{a}: base_fix must match exactly once: {wrong[:60]!r}")
+            base = base.replace(wrong, right)
         st = cells(base)[0] if base else None
         steps = [(None, st)]
         edits = sorted(h["edits"], key=lambda e: (e["date"], e["act"] if isinstance(e["act"], int) else 500))

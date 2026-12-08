@@ -224,7 +224,7 @@ def settle(body, T, log):
 
 # Never amended, and no witness has a different word: only damage ("bom" for born, "in" for 111, "no" for 110),
 # an oath set as a fraction, or the transcriber's eye-skip (186 repeats a line the Gazette has once).
-READ_AS_TODAY = [2, 5, 6, 8, 32, 60, 64, 69, 90, 108, 110, 117, 159, 167, 178, 186, 364]
+READ_AS_TODAY = [2, 5, 6, 8, 32, 60, 64, 69, 90, 108, 110, 117, 156, 159, 167, 178, 186, 364]
 
 
 def main():
