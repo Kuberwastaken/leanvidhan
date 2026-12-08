@@ -2,10 +2,10 @@
 import posixpath, re
 
 MOVE = {"write": "docs/workbench", "learn": "docs/learn", "ask": "docs/ask", "proofs": "docs/proofs", "sources": "docs/sources", "faults": "docs/faults", "cases": "docs/cases", "lean": "docs/lean", "bills": "explore"}
-DOCS = [("Start", [("docs", "Find your way"), ("docs/learn", "Write law in six steps")]),
-        ("Write", [("docs/workbench", "The workbench"), ("docs/writing-bills", "Bills, tests and statutes in Lean"), ("docs/ask", "Ask when it said something")]),
-        ("Findings", [("docs/cases", "Case studies"), ("docs/faults", "Every error in the Constitution"), ("docs/checkup", "The check-up of 802 Acts")]),
-        ("Trust", [("docs/proofs", "How it is checked"), ("docs/lean", "All of the Lean"), ("docs/reading-rules", "How the rules were read"), ("docs/writing-histories", "How a history is written"), ("docs/sources", "Where every word came from")])]
+DOCS = [("Start", [("docs", "How to use this site"), ("docs/learn", "Write law in six steps")]),
+        ("Write", [("docs/workbench", "The workbench"), ("docs/writing-bills", "Bills, tests and statutes in Lean"), ("docs/ask", "Find when a phrase was used")]),
+        ("What we found", [("docs/cases", "Case studies"), ("docs/faults", "Mistakes in the Constitution"), ("docs/checkup", "Problems in 802 other laws")]),
+        ("How we know", [("docs/proofs", "How it is checked"), ("docs/lean", "Plain list of code files"), ("docs/reading-rules", "How the rules were read"), ("docs/writing-histories", "How a history is written"), ("docs/sources", "Sources")])]
 
 
 def move(p):

@@ -31,7 +31,7 @@ def rule_head(r):
     return f'<i class="m m-{r["k"]}">{NAMED[r["k"]]}{"" if who else ":"}</i>' + (f' <b>{E(who)}:</b>' if who else "")
 
 
-NAV = [("explore", "Explore"), ("docs", "Docs")]
+NAV = [("explore", "Explore"), ("library", "Library"), ("docs", "Docs")]
 RUN = """<h3>Run it yourself</h3><pre class="lean"><code>git clone https://github.com/Kuberwastaken/leanvidhan &amp;&amp; cd leanvidhan
 lake build            # everything; core Lean, no Mathlib
 bash tools/audit.sh   # no sorry, only the standard axioms</code></pre>"""
@@ -64,25 +64,28 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{{if(localStorage.theme==="dark")document.documentElement.dataset.theme="dark"}}catch{{}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{BASE}card.png">
-<link rel="icon" href="{up}icon.svg">
+<link rel="icon" href="{up}icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{up}icon.png">
+<meta name="theme-color" content="#faf6ee">
 <link rel="preload" href="{up}fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body class="{cls} p-{top or 'home'}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">संविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="sb">Search</button></div>
+<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">लीनविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="sb">Search</button><button id="th" class="sb" aria-label="Switch between light and dark">Dark</button></div>
 <main id="main">
 {body}
 </main>
-<footer class="foot"><p>Not an official text and not legal advice. The official text is at <a href="https://www.legislative.gov.in">legislative.gov.in</a>. A proof here is about words. It does not say what a court would hold.</p>
-<p><a href="{up}explore/">Explore</a><a href="{up}docs/">Docs</a><a href="{up}docs/sources/">Sources</a>{'<a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}<span>Apache 2.0</span></p></footer>
+<footer class="foot"><p class="made">Made with &lt;3, coffee and Claude by <a href="https://x.com/kuberwastaken">Kuber Mehta</a></p><p><a href="{up}explore/">Explore</a><a href="{up}library/">Library</a><a href="{up}docs/">Docs</a><a href="{up}docs/sources/">Sources</a>{'<a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}</p>
+<p class="legal">This is not the official text of the Constitution, and it is not legal advice. For the official text, see <a href="https://www.legislative.gov.in">legislative.gov.in</a>. Code under the Apache 2.0 licence.</p></footer>
 {''.join(f'<script type="module" src="{up}{x}"></script>' for x in script.split() + ["search.js"])}
 </body>
 </html>
@@ -167,13 +170,14 @@ class Site:
         st = lambda v: " ".join(x.capitalize() if x not in ("of", "and", "to", "in", "the", "for") else x for x in v.split())
         F = s.faults["faults"]
         row = lambda f: {"s": f.get("since") if f.get("since") and not f.get("until") else None, "n": 1, "t": f["head"], "w": f["why"], "u": f"docs/faults/#f{f['id']}"}
-        dead = [{"s": f"{r['by_year']}-06-01", "n": r["sections"], "t": f"{st(r['act'])}, {r['year']}", "w": f"Repealed in {r['by_year']}, and still cited in {r['sections']} section{'s' if r['sections'] > 1 else ''} of {r['acts']} Act{'s' if r['acts'] > 1 else ''}", "u": "docs/cases/the-old-codes/"} for r in s.central["stale"]]
+        dead = [{"s": f"{r['by_year']}-06-01", "n": r["sections"], "t": f"{st(r['act'])}, {r['year']}", "w": f"Repealed in {r['by_year']}, and still mentioned in {r['sections']} section{'s' if r['sections'] > 1 else ''} of {r['acts']} Act{'s' if r['acts'] > 1 else ''}", "u": "docs/cases/the-old-codes/"} for r in s.central["stale"]]
         fos = [{"s": d, "n": len(v), "t": n[0].upper() + n[1:], "w": f"Gone since {d[:4]} ({why}), but {len(v)} sections of {len({a for a, _ in v})} Acts still speak of it, such as section {v[0][1].upper()} of {T(v[0][0]).replace('The ', 'the ', 1)}", "u": "docs/checkup/"} for n, d, why, v in C["fossil"] if len(v) > 1]
         old = [{"s": d, "n": len(v), "t": n[0].upper() + n[1:], "w": f"Called {new} since {d[:4]}. {len(v)} sections of {len({a for a, _ in v})} Acts still use the old name", "u": "docs/checkup/"} for n, d, new, v in C["oldname"]]
         mis = [{"s": None, "n": 1, "t": f"{T(a)}, section {sec.upper()}", "w": why, "u": "docs/checkup/"} for a, sec, c, why, quote in C["missing"]]
         fam = lambda *k: [row(f) for f in F if f["family"] in k and f["kind"] != "repealed law cited"]
-        G = [("Points at a repealed law", "Acts that cite an Act which no longer exists", "e2", dead), ("Points at nothing", "a section or article that is not there", "e2", [r for r in fam("Reference")] + mis), ("Speaks of the past", "offices, money and States that are gone", "e4", fos), ("Uses an old name", "the State has changed its name since", "e4", old),
-             ("Dead but printed", "struck down, spent or never in force", "e6", fam("Status")), ("Cannot be obeyed", "impossible, or undoes itself", "e5", fam("Logic", "Alignment", "Grammar")), ("Misprinted", "the 2026 edition does not say what the law says", "e1", fam("Print", "Apparatus"))]
+        G = [("Mentions a repealed law", "the law it refers to is no longer in force", "e2", dead), ("Mentions something missing", "a section or article that does not exist", "e2", [r for r in fam("Reference")] + mis), ("Out of date", "mentions offices, coins or kinds of State that no longer exist", "e4", fos), ("Old names", "the State has been renamed since", "e4", old),
+             ("No longer valid", "struck down, expired or never in force, but still printed", "e6", fam("Status")), ("Impossible or contradictory", "cannot be followed as written", "e5", fam("Logic", "Alignment", "Grammar")), ("Printing mistakes", "in the 2026 edition of the Constitution", "e1", fam("Print", "Apparatus"))]
+        s.broken = sum(r["n"] for *_, R in G for r in R)
         w("broken.json", [{"k": k, "d": d, "c": c, "n": sum(r["n"] for r in R), "r": sorted(R, key=lambda r: (r["s"] or "9", -r["n"]))} for k, d, c, R in G])
 
     # ------------------------------------------------------------ data for the scripts
@@ -198,6 +202,21 @@ class Site:
         w("spans.json", spans)
         w("machine.json", mach)
         s.statutes(w)
+        hs = J("hindsight.json")
+        for t in hs["tests"]:                                             # the dates must be those of the text
+            if not t["q"] or t["k"] in ("un", "am"):
+                continue
+            v, on, win = s.V[t["a"]], False, []
+            days = {}
+            for o, x in zip(v["ops"], v["snaps"]):
+                days[o["e"]["date"]] = (x, o["e"]["act"])
+            for d, (x, act) in days.items():
+                n = bool(x) and t["q"] in x
+                if n != on:
+                    win += [d, act]; on = n
+            o = t["off"][0]
+            assert win == [o[0], o[2], o[1], o[3]], (t["k"], win, o)
+        w("hindsight.json", hs)
         ids = [a for a in s.V if a != "PREAMBLE"]
         parts = []
         for i, a in enumerate(ids):
@@ -219,7 +238,7 @@ class Site:
 
     # ------------------------------------------------------------ bills
     STATUS = {
-        "B132": ("Before the States", "Passed by the Lok Sabha on 1 December 2026, 363 to 166, and by the Rajya Sabha on 3 December, 177 to 65. It needs 14 of the 28 State legislatures; six were reported to have ratified by 8 December.",
+        "B132": ("Waiting for the States", "Passed by the Lok Sabha on 1 December 2026, 363 to 166, and by the Rajya Sabha on 3 December, 177 to 65. It needs 14 of the 28 State legislatures; six were reported to have ratified by 8 December.",
                  [("Bill as passed by the Lok Sabha", "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation"), ("Ratification tracker", "https://delimitation.in/bills/132nd-amendment/")], "More seats, shared as they are now, and one-third of them for women", ["half-a-seat"]),
         "B131": ("Defeated", "Negatived in the Lok Sabha on 17 April 2026, 298 to 230. Two-thirds of those voting would have been 352.", [("Bill as introduced", "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS%20INTRO416202612944PM.pdf?source=legislation")], "The April attempt at more seats and women's reservation", ["half-a-seat"]),
         "B130": ("Before a Joint Committee", "Introduced in the Lok Sabha on 20 August 2025.", [("Bill as introduced", "https://prsindia.org/files/bills_acts/bills_parliament/2025/Constitution_(130th_Amendment)_Bill,2025.pdf")], "Ministers held in custody for thirty days lose office", ["thirty-days"]),
@@ -283,7 +302,7 @@ class Site:
                 "Alignment": "two provisions meant as mirrors differ", "Grammar": "the sentence does not parse", "Status": "void, spent or never in force, and still printed", "Apparatus": "the footnotes are wrong or missing"}
         rej = "".join(f"<li>Article {r['art']}, {E(r['kind'])}: {E(r['why'])}</li>" for r in s.faults["rejected"])
         stale = sum(f.get("count", 0) for f in F)
-        body = f"""<div class="w head"><h1>Everything found wrong</h1><p class="lede">{len(F)} faults in the Constitution, in bills to amend it, and in the Acts around it. Each says how it is known, when it began, and where to see it.</p></div>
+        body = f"""<div class="w head"><h1>All the mistakes we found</h1><p class="lede">{len(F)} faults in the Constitution, in bills to amend it, and in the Acts around it. Each says how it is known, when it began, and where to see it.</p></div>
 <div class="w"><div id="stack" class="stack" aria-hidden="true"></div>
 <div class="filters" id="filters"></div><p class="k" id="count" aria-live="polite"></p><div id="when-chart" class="fig short"></div></div>
 <div class="w flist" id="flist">{items}</div>
@@ -293,20 +312,20 @@ class Site:
 
     # ------------------------------------------------------------ cases
     CASES = {
-        "half-a-seat": ("Half of one seat", "The 132nd Amendment Bill gives every State and Union territory fifty per cent more seats. In 19 of the 36 that is not a whole number."),
-        "the-raise": ("The raise that costs you money", "Earn ₹100 more than ₹12 lakh and pay ₹104 more tax. Proved for every income, along with the 13,21,528 at which it happens."),
-        "five-years": ("The House that never gets five years again", "One early dissolution, and on the literal words of the simultaneous elections bill every later House is cut short too."),
-        "thirty-days": ("Twenty-nine days in", "A Minister can spend 29 days of every 30 in custody, for ever, and never lose office under the 130th Amendment Bill."),
-        "the-two-step": ("The two-step", "Gödel's way to undo a constitution was tried twice in India. A theorem says why the second answer had to be what it was."),
-        "what-the-days-allowed": ("What the days allowed", "Claims about every day since 1950: when the right to life could be suspended, and when the Lok Sabha had six years."),
-        "who-holds-what": ("Who holds what", "2,623 rules, sorted by who they bind and who they empower, and by which Parliament wrote them."),
-        "1129-tries": ("1,129 tries", "Private members have brought 1,129 bills to amend the Constitution. None became law."),
-        "the-old-codes": ("Laws that cite the dead", "1,668 sections of central Acts still point at laws that have been repealed."),
+        "half-a-seat": ("Half a seat in Parliament", "The 132nd Amendment Bill gives every State and Union territory fifty per cent more seats. In 19 of the 36 that is not a whole number."),
+        "the-raise": ("A pay rise that leaves you poorer", "Earn ₹100 more than ₹12 lakh and pay ₹104 more tax. Proved for every income, along with the 13,21,528 at which it happens."),
+        "five-years": ("A Parliament that never gets its five years", "One early dissolution, and on the literal words of the simultaneous elections bill every later House is cut short too."),
+        "thirty-days": ("29 days in custody, still a Minister", "A Minister can spend 29 days of every 30 in custody, for ever, and never lose office under the 130th Amendment Bill."),
+        "the-two-step": ("How to undo a constitution in two steps", "Gödel's way to undo a constitution was tried twice in India. A theorem says why the second answer had to be what it was."),
+        "what-the-days-allowed": ("When rights could be suspended", "Claims about every day since 1950: when the right to life could be suspended, and when the Lok Sabha had six years."),
+        "who-holds-what": ("Who holds which powers", "2,623 rules, sorted by who they bind and who they empower, and by which Parliament wrote them."),
+        "1129-tries": ("1,129 failed amendments", "Private members have brought 1,129 bills to amend the Constitution. None became law."),
+        "the-old-codes": ("Laws that mention repealed laws", "1,668 sections of central Acts still point at laws that have been repealed."),
     }
 
     def cases(s):
         cards = "".join(f'<a class="case" href="{k}/"><div class="mini" data-mini="{k}"></div><div><h2>{E(t)}</h2><p>{E(d)}</p></div></a>' for k, (t, d) in s.CASES.items())
-        page("cases", "Cases", f'<div class="w head"><h1>Case studies</h1><p class="lede">Questions that can be settled, settled. Each starts from quoted law, says what it assumes, and ends in theorems you can check.</p></div><div class="w cases">{cards}</div>',
+        page("cases", "Cases", f'<div class="w head"><h1>Case studies</h1><p class="lede">Nine laws or bills, followed to the letter to see what happens. Each page shows the wording, what we assumed, and the proof.</p></div><div class="w cases">{cards}</div>',
              "Case studies in formal law: tax, elections, custody, amendment and more.", "mini.js")
         frag = SITE / "cases"
         pts = {}
@@ -361,11 +380,11 @@ class Site:
             li = "".join(f'<li><a href="{REPO}{x["f"]}#L{x["l"]}"><code>{E(x["n"])}</code></a><span>{E(x["d"]) or "<code class=st>" + E(x["st"][:150]) + "</code>"}</span></li>' for x in xs)
             out += f'<details{" open" if g in ("Cases", "Tests") else ""}><summary><h3>{t}</h3><span class="k">{len(xs)}</span></summary><ul class="thms">{li}</ul></details>'
         S = s.sum
-        body = f"""<div class="w head"><h1>How it is checked</h1><p class="lede">A proof assistant is a program that accepts only valid arguments. Here it is asked about law. This page says what was asked, how the checker itself was tested, and what is left to trust.</p></div>
+        body = f"""<div class="w head"><h1>How it is checked</h1><p class="lede">We use Lean, a program that checks every step of an argument and rejects it if one step is wrong. This page says what we checked, how we tested the checker, and what you still have to trust us on.</p></div>
 <div class="w stats four"><div><b>{S['edits']}</b>edits replayed, from the 1949 text to the edition of 2026, in {S['provisions']} provisions</div><div><b>2,623</b>rules, each quoting its article, with no line skipped</div><div><b>{S['passages_proved_verbatim']}</b>inserted passages proved to be the words of the Act credited with them</div><div><b>{S['references_land']}</b>references proved to land</div></div>
-<div class="band"><div class="w"><h2>Does the checker notice?</h2><p class="lede">A checker that accepts everything also accepts the truth. So each of the 710 edits was spoiled in up to five ways, and the kernel was asked about the result.</p><div id="mut" class="mut"></div>
+<div class="band"><div class="w"><h2>Would it notice a mistake?</h2><p class="lede">We tested it by adding mistakes on purpose. We spoiled each of the 710 changes in up to five ways and asked Lean to check the result.</p><div id="mut" class="mut"></div>
 <div class="two"><div><h3>2,955 of 2,974 rejected</h3><p>For every article in force, the kernel rejects every mutant. That is a theorem, <code>none_survive_in_force</code>.</p></div><div><h3>19 survived, and why</h3><p>All are in articles that have been omitted. There is no text of today to compare the end with, so a slip after the last cut goes unseen by the replay. Words an Act inserted are checked a second way, against the Act.</p></div></div></div></div>
-<div class="w pad two"><div><h2>Two programs, one answer</h2><p>The bill language was written twice: in Lean, and in JavaScript for the <a href="../write/">workbench</a>. On all four bills here they accept the same clauses, report the same findings and fail the same tests. The JavaScript replay of all {s.agree['replayed']} edits ends at the same texts.</p><p>Then each clause was misquoted by one letter, {s.agree['spoiled']} ways in all. Every one was refused.</p></div>
+<div class="w pad two"><div><h2>We wrote it twice to be sure</h2><p>The bill language was written twice: in Lean, and in JavaScript for the <a href="../write/">workbench</a>. On all four bills here they accept the same clauses, report the same findings and fail the same tests. The JavaScript replay of all {s.agree['replayed']} edits ends at the same texts.</p><p>Then each clause was misquoted by one letter, {s.agree['spoiled']} ways in all. Every one was refused.</p></div>
 <div><h2>What is proved, and what is not</h2><p>Proved: that the edits fit and lead where they should, that quotations are exact, that the stated consequences follow.</p><p>Not proved: that a date in the middle is right (it is as good as the footnote or Act it came from), or that a rule is a fair reading of its words.</p><p>The proofs use Lean's three standard axioms at most, and many use none. There is no <code>sorry</code> and no <code>native_decide</code>.</p></div></div>
 <div class="band"><div class="w"><h2>Why it is fast</h2><div class="two"><div><p>A provision is stored as one natural number: its bytes, read in base 256. Lean's kernel does arithmetic on numbers of any size natively, so cutting a clause out of an article, or checking a quotation, is a division and a comparison.</p><p>One theorem, proved once, says that this arithmetic is text editing.</p></div><pre class="lean"><code>theorem splice_bytes (h : i + n ≤ t.len) (hn : new.Wf) :
     (t.splice i n new).bytes
@@ -387,7 +406,7 @@ class Site:
             rows = "".join(f'<tr><td><a href="{E(m["url"])}">{E(m["what"])}</a>{" <b class=k>read</b>" if m["file"].split("/")[-1] in used else ""}</td><td class="nw">{m["bytes"] // 1024:,} KB</td><td><code title="{m["sha256"]}">{m["sha256"][:16]}</code></td></tr>' for m in grp[g])
             t = f'<div class="scroll"><table><thead><tr><th>Document</th><th>Size</th><th>sha256</th></tr></thead><tbody>{rows}</tbody></table></div>'
             out += f'<h2 class="gap">{g}</h2>' + (f"<details><summary>{len(grp[g])} files. The Department holds several copies of some Acts, in different languages; <b>read</b> marks the one used.</summary>{t}</details>" if g == "Amendment Acts" else t)
-        body = f"""<div class="w head"><h1>Where every word came from</h1><p class="lede">Each file was fetched from the address linked here and fingerprinted. If one is changed, the fingerprint will say so.</p></div><div class="w pad">{out}
+        body = f"""<div class="w head"><h1>Our sources</h1><p class="lede">Each file was fetched from the address linked here and fingerprinted. If one is changed, the fingerprint will say so.</p></div><div class="w pad">{out}
 <h2>What was not available</h2><p>The 37th Amendment is not in the Department's catalogue and was read from a mirror. The 103rd is there only in Malayalam, so its words come from today's print. The central Acts come from an open corpus built from India Code, which is a copy and stops at 2023.</p></div>"""
         page("sources", "Sources", body, "Every source document, with its publisher's address and fingerprint.")
 
@@ -395,7 +414,7 @@ class Site:
     def docs(s):
         rows = [("See the whole Constitution and how it changed", "the home page", ""), ("Find an amendment, by year", "Explore, by year", "explore/"), ("Read an article as it stood on some day", "Explore, by article", "law/"), ("Find when some words came or went", "Ask", "ask/"), ("Write an amendment and test it", "the workbench", "write/"), ("Learn to do that", "six steps", "learn/"), ("Write one in Lean, with theorems", "the language", "docs/writing-bills/"), ("See what follows from a law", "case studies", "cases/"), ("Find a mistake in the law", "every error", "faults/"), ("Decide whether to believe any of this", "how it is checked", "proofs/")]
         words = [("Formalise", "To write something so exactly that a machine can check it."), ("Lean", "A programming language whose compiler checks proofs. If a proof has a gap, the file does not compile."), ("Kernel", "The small part of Lean that has the last word. Everything else could be wrong and it would still catch a bad proof."), ("Theorem", "A statement with a proof the kernel has accepted. Here it is usually about words: what an article said on a day, or what follows from a clause."), ("Replay", "Start from the text of 1949, make every edit in order, and compare the end with the official text of today."), ("Rule", "One line of law read as who must, may or must not do what. A rule is a reading. Only its quotation is checked."), ("Test", "A fact about the Constitution today that a bill might undo. A bill that makes one fall is not wrong, but you would want to know."), ("Fault", "A place where the law, or its official print, does not work as written. Each says how it is known.")]
-        page("docs", "Docs", f"""<div class="head"><h1>Find your way</h1><p class="lede">This is the Constitution of India, and some law around it, written so that a machine can check it. You can read it, question it, and change it to see what would happen.</p></div>
+        page("docs", "Docs", f"""<div class="head"><h1>How to use this site</h1><p class="lede">This site has the whole Constitution of India as code, along with parts of other laws. You can read it, search it, or change something and see what happens.</p></div>
 <table class="way"><thead><tr><th>If you want to</th><th>Go to</th></tr></thead><tbody>{''.join(f'<tr><td>{a}</td><td><a href="{("../" + u) if not u.startswith("docs/") else u[5:]}">{b}</a></td></tr>' for a, b, u in rows)}</tbody></table>
 <h2>Reading an article's page</h2><p>The bar under the title runs from 1950 to 2026. Each colour is a version. Press one to read it, and then choose how: <b>its rules</b>, <b>who wrote it</b>, <b>what changed</b>, or <b>Lean</b>. The arrow keys step through the versions. <a href="../law/19/">Try article 19</a>.</p>
 <h2>The colours</h2><p class="keys">{''.join(f'<span><i class="e{i}"></i>{t}</span>' for i, t in enumerate(("1949, as adopted", "1951 to 1974", "1975 to 1977, the Emergency", "1977 to 1979, the repair", "1980 to 1999", "2000 to 2023", "orders, ordinary Acts, and slips of the print")))}</p>
@@ -410,7 +429,7 @@ class Site:
         tidy = lambda q: re.sub(r"\s+", " ", re.sub(r"\d+\[|[\[\]]|\d*\*{3}", "", q)).strip()
         mis = "".join(f'<tr><td>{E(T(a))}, s. {E(k.upper())}</td><td>section {E(c)}</td><td>{E(y)}<br><span class="k">“{E(tidy(q))}”</span></td></tr>' for a, k, c, y, q in C["missing"])
         low = "".join(f'<tr><td>₹{f[2]}</td><td>{E(f[3]) if len(f) > 3 else ""}</td><td>{E(T(list(C["acts"])[f[0]]))}, s. {E(f[1].upper())}</td></tr>' for f in sorted(s.fin, key=lambda f: f[2]) if f[2] <= 50)
-        page("docs/checkup", "The check-up of 802 Acts", f"""<div class="head"><h1>The check-up of {len(C['acts'])} Acts</h1><p class="lede">Four tests, run by a script on every section of every principal Act of Parliament in an open copy of the statute book.</p></div>
+        page("docs/checkup", "The check-up of 802 Acts", f"""<div class="head"><h1>The check-up of {len(C['acts'])} Acts</h1><p class="lede">We ran four simple tests on 802 Acts of Parliament, using an open copy of India's laws.</p></div>
 <h2>What was checked</h2><p>The text is <a href="https://github.com/kanoonhq/open-laws">open-laws</a>, built from India Code and the Gazette. It is a copy and it stops at 2023, so some of these Acts have been amended or replaced since. Amending Acts are left out, because they talk about the sections of other Acts. So are Acts that another Act in the collection repeals. State amendments printed inside a section are ignored. That leaves {len(C['acts'])} Acts and {C['sections']:,} sections.</p>
 <h2>1. Does it cite a law that has been repealed?</h2><p>{sum(a.get('dead', 0) for a in C['acts'].values()):,} sections do. Each repeal is quoted from the Act that made it. The General Clauses Act usually carries such a reference over to the new law, so this is a trap for readers more than for courts. <a href="../../cases/the-old-codes/">The laws they cite</a></p>
 <h2>2. Does it cite a section of its own that is not there?</h2><p>A script found 72 places that looked like it. Each was then read against the whole Act, and {len(C['missing'])} were kept.</p><div class="scroll"><table><thead><tr><th>Where</th><th>Cites</th><th>Why it is broken</th></tr></thead><tbody>{mis}</tbody></table></div>
@@ -427,11 +446,11 @@ class Site:
         src = [f.read_text("utf8") for f in (ROOT / "Leanvidhan").rglob("*.lean")]
         n = lambda p: sum(len(re.findall(p, x, re.M)) for x in src)
         news = "".join(f'<li><time datetime="{d}">{day(d)}</time><p>{E(t)} <a href="{u}">More</a></p></li>' for d, t, u in J("updates.json"))
-        state = [(f"{n(r'^theorem '):,}", "theorems, all checked by Lean's kernel"), (str(n(r"\bsorry\b")), "<code>sorry</code>, which is how Lean marks a gap in a proof"), ("3", "axioms at most, the standard ones"), (f"{s.sum['edits']}", "edits from 1949 to today, replayed"), ("2,623", "rules, each quoting its article"), ("2,955 of 2,974", "spoiled edits caught"), (f"{len(src)}", f"files, {sum(x.count(chr(10)) for x in src):,} lines, nothing imported but Lean")]
+        state = [(f"{n(r'^theorem '):,}", "statements proved, each checked by Lean"), (str(n(r"\bsorry\b")), "gaps left in the proofs. Lean calls a gap <code>sorry</code>"), ("3", "basic assumptions, the standard ones in Lean"), (f"{s.sum['edits']}", "changes made to the 1949 text, all re-run"), ("2,623", "rules noted, each with a checked quote"), ("2,955 of 2,974", "deliberate mistakes caught, when we tested the checker"), (f"{len(src)}", f"files, {sum(x.count(chr(10)) for x in src):,} lines of code")]
         assert state[1][0] == "0"
         pr = sum(f["grade"] == "proved" for f in s.faults["faults"])
         from explore import atoms
-        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
+        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{BROKEN}": f"{s.broken:,}", "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
                 "{THREADS}": f"{sum(len(atoms(v)) for v in s.V.values()):,}"}
         for path, f, t, d, js, cls in (("", "home", "Leanvidhan", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
                                   ("ask", "ask", "Ask the Constitution", "Type any words and see every day since 1950 on which the Constitution of India said them.", "ask.js", "askp"),
@@ -449,7 +468,7 @@ def main():
         shutil.rmtree(f) if f.is_dir() else f.unlink()
     s = Site()
     s.data()
-    for f in list(SITE.glob("*.js")) + [SITE / "style.css", SITE / "fonts.css", SITE / "icon.svg"]:
+    for f in list(SITE.glob("*.js")) + [SITE / "style.css", SITE / "fonts.css", SITE / "icon.svg", SITE / "icon.png"]:
         shutil.copy(f, OUT / f.name)
     shutil.copytree(SITE / "fonts", OUT / "fonts")
     shutil.copy(SITE / "card.png", OUT / "card.png")
@@ -458,7 +477,7 @@ def main():
         shutil.copy(ROOT / "Leanvidhan" / "Bills" / f"{b}.lean", OUT / "src" / f"{b}.lean")
     explore.Explore(s, page, day, nth, ERA, PDF).build()
     s.bills(); s.fault_page(); s.cases(); s.proofs(); s.sources(); s.fixed()
-    library.lean(page); library.guides(page); s.docs(); s.checkup()
+    library.lean(page); library.shelves(page, s); library.guides(page); s.docs(); s.checkup()
     library.index(s, [(k, v[0], v[1]) for k, v in s.CASES.items()], OUT)
     for d in ("history", "rules"):
         shutil.copytree(DATA / d, OUT / "data" / d)

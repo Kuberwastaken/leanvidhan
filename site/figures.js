@@ -14,11 +14,11 @@ export function primer(law) {
   one();
   $('p1k').textContent = `Article 21, on life and liberty, is a number of ${String(big(law.law['21'])).length} digits. Article 19 has ${num(String(big(law.law['19'])).length)}.`;
   const Q = ['life or personal liberty', 'life and personal liberty'];
-  tabs($('p2t'), ['Quote it right', 'Quote it wrong'], i => {
+  tabs($('p2t'), ['A correct quote', 'A wrong quote'], i => {
     $('p2c').textContent = `cite liberty : a21 at 20260501 says\n  "${Q[i]}"`;
     const ok = law.law['21'].includes(Q[i]), r = $('p2r');
     r.className = 'res8 ' + (ok ? 'ok' : 'no');
-    r.replaceChildren(el('b', '', ok ? 'Accepted' : 'Refused'), ok ? ' Lean says nothing. Silence means it is proved.' : ' Lean says: ', ok ? '' : el('q', '', `these words are not in the article on that day. It reads: ${law.law['21'].trim()}`));
+    r.replaceChildren(el('b', '', ok ? 'Accepted' : 'Refused'), ok ? ' The quote is correct, so Lean carries on.' : ' Lean says: ', ok ? '' : el('q', '', `these words are not in the article on that day. It reads: ${law.law['21'].trim()}`));
   });
   const day = Array(60).fill(false), B = day.map((_, i) => { const b = el('button', '', i + 1); b.onclick = () => { day[i] = !day[i]; draw(); }; $('p3d').append(b); return b; });
   const draw = () => { let run = 0, best = 0, end = -1; day.forEach((d, i) => { run = d ? run + 1 : 0; if (run > best) best = run; if (run === 30 && end < 0) end = i; }); B.forEach((b, i) => { b.className = day[i] ? (end >= 0 && i <= end && i > end - 30 ? 'in hit' : 'in') : ''; b.setAttribute('aria-pressed', day[i]); }); const r = $('p3r'), n = day.filter(Boolean).length; r.className = 'res8 ' + (end >= 0 ? 'no' : 'ok'); r.replaceChildren(el('b', '', end >= 0 ? 'Yes, removed.' : 'No, still a Minister.'), ` ${n} of 60 days in custody, and at most ${best} in a row.`); };
@@ -87,7 +87,7 @@ export function heat(D) {
 export async function report() {
   const [S, R] = await Promise.all([get('statutes.json'), get('report.json')]), A = S.acts.map((a, i) => ({...a, i, p: 1000 * a.e / a.w, r: R[i] || []})), f = {};
   S.fines.forEach(([i, sec, v, q]) => (f[i] ??= []).push([v, sec, q]));
-  const SORT = [['Most problems', (a, b) => b.e - a.e], ['Most for its size', (a, b) => b.p - a.p, a => a.w > 800], ['Oldest', (a, b) => a.y - b.y], ['Longest', (a, b) => b.w - a.w], ['Clean', (a, b) => b.w - a.w, a => !a.e]], KN = {dead: 'cites a repealed law', missing: 'cites a section that is not there', fossil: 'speaks of something gone', oldname: 'uses an old name'}, short = v => v >= 1e7 ? `₹${v / 1e7} crore` : v >= 1e5 ? `₹${v / 1e5} lakh` : `₹${num(v)}`;
+  const SORT = [['Most problems', (a, b) => b.e - a.e], ['Most for their length', (a, b) => b.p - a.p, a => a.w > 800], ['Oldest', (a, b) => a.y - b.y], ['Longest', (a, b) => b.w - a.w], ['No problems', (a, b) => b.w - a.w, a => !a.e]], KN = {dead: 'mentions a repealed law', missing: 'mentions a section that does not exist', fossil: 'mentions something that no longer exists', oldname: 'uses an old name for a State'}, short = v => v >= 1e7 ? `₹${v / 1e7} crore` : v >= 1e5 ? `₹${v / 1e5} lakh` : `₹${num(v)}`;
   let k = 0, n = 14, cur = null;
   const show = a => {
     cur = a;
@@ -98,9 +98,11 @@ export async function report() {
     Object.entries(by).forEach(([kind, W]) => { const u = el('ul'); Object.entries(W).sort((x, y) => y[1].length - x[1].length).forEach(([what, secs]) => { const li = el('li'); li.append(el('b', '', what), ` in section${secs.length > 1 ? 's' : ''} ${secs.slice(0, 24).join(', ')}${secs.length > 24 ? ` and ${secs.length - 24} more` : ''}`); u.append(li); }); box.append(el('h4', '', `It ${KN[kind]}`), u); });
     if (fs.length) box.append(el('h4', '', 'Its fines'), el('p', '', fs.length === 1 ? `One, of ${short(fs[0][0])}, in section ${fs[0][1].toUpperCase()}.` : `${fs.length}, from ${short(fs[0][0])} (section ${fs[0][1].toUpperCase()}) to ${short(fs[fs.length - 1][0])} (section ${fs[fs.length - 1][1].toUpperCase()}).`));
     [...$('al8').querySelectorAll('button[data-i]')].forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === a.i));
+    if (innerWidth < 760) $('al8').querySelector(`button[data-i="${a.i}"]`)?.after(box); else $('al8').after(box);
   };
   const list = () => {
     const q = $('aq8').value.trim().toLowerCase(), [, by, only] = SORT[k], L = A.filter(a => (!only || only(a)) && (!q || a.t.toLowerCase().includes(q))).sort(by), m = Math.max(1, ...A.map(a => a.e));
+    $('al8').after($('ar8'));
     $('al8').replaceChildren(...L.slice(0, n).map(a => { const b = el('button'), x = el('i'); b.dataset.i = a.i; x.style.width = Math.sqrt(a.e / m) * 100 + '%'; const w = el('span', 'bw8'); w.append(x); b.append(el('span', 'an8', a.t.replace(/^The /, '')), w, el('em', '', k === 1 ? a.p.toFixed(1) : k === 2 ? a.y : k === 3 || k === 4 ? num(a.w) : a.e)); b.onclick = () => show(a); return b; }));
     if (!L.length) $('al8').append(el('p', 'k', 'No Act has that in its name.'));
     if (L.length > n) { const b = el('button', 'more8', `Show more of ${num(L.length)}`); b.onclick = () => { n += 30; list(); }; $('al8').append(b); }
@@ -114,9 +116,9 @@ export async function report() {
 export async function cites() {
   const D = await get('central.json'), A = D.acts, dead = new Set(), crim = new Set(), n = s => s.toLowerCase().replace(/[^a-z]+/g, ' ').replace(/\bthe /g, ' ').trim();
   for (const k in A) { const t = n(A[k][0].replace(/,?\s*\d{4}.*$/, '')); if (D.stale.some(s => s.act === t && s.year === A[k][1])) dead.add(k); if (/penal code|indian evidence|code of criminal procedure/.test(t) && !/amend|extension/.test(t) && A[k][1] < 1980) crim.add(k); }
-  const seed = (a, b) => { let h = 7; for (const c of a + b) h = h * 31 + c.charCodeAt(0) | 0; return ((h >>> 0) % 1000) / 1000 - .5; }, ED = D.edges.filter(e => !crim.has(e[0])).map(([a, b, k]) => ({a, b, k, c: crim.has(b) ? 2 : dead.has(b) ? 1 : 0, x: A[a][1] + seed(a, b) * 1.6, y: A[b][1] + seed(b, a) * 1.6})).sort((p, q) => p.c - q.c), T = [['Every citation', () => true], ['The old criminal codes', e => e.c === 2], ['Any repealed law', e => e.c > 0], ['Laws still alive', e => e.c === 0]];
+  const seed = (a, b) => { let h = 7; for (const c of a + b) h = h * 31 + c.charCodeAt(0) | 0; return ((h >>> 0) % 1000) / 1000 - .5; }, ED = D.edges.filter(e => !crim.has(e[0])).map(([a, b, k]) => ({a, b, k, c: crim.has(b) ? 2 : dead.has(b) ? 1 : 0, x: A[a][1] + seed(a, b) * 1.6, y: A[b][1] + seed(b, a) * 1.6})).sort((p, q) => p.c - q.c), T = [['All of them', () => true], ['The old criminal codes', e => e.c === 2], ['Any repealed law', e => e.c > 0], ['Laws not repealed', e => e.c === 0]];
   let f = 0, cur = null;
-  const tell = () => { const s = $('cits'); if (cur) { s.replaceChildren(el('b', '', A[cur.a][0]), ` cites ${A[cur.b][0].replace(/^The /, 'the ')}${cur.k > 1 ? ` in ${cur.k} sections` : ' once'}${cur.c ? ', which has been repealed' : ''}.`); return; } const X = ED.filter(T[f][1]), by = {}; X.forEach(e => { by[e.b] = (by[e.b] || 0) + 1; }); s.textContent = `${num(X.length)} pairs of Acts. Cited by the most Acts: ${Object.entries(by).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([i, c]) => `${A[i][0].replace(/^The /, 'the ')} (${c})`).join(', ')}.`; };
+  const tell = () => { const s = $('cits'); if (cur) { s.replaceChildren(el('b', '', A[cur.a][0]), ` mentions ${A[cur.b][0].replace(/^The /, 'the ')}${cur.k > 1 ? ` in ${cur.k} sections` : ' once'}${cur.c ? ', which has been repealed' : ''}.`); return; } const X = ED.filter(T[f][1]), by = {}; X.forEach(e => { by[e.b] = (by[e.b] || 0) + 1; }); s.textContent = `${num(X.length)} mentions. Mentioned by the most laws: ${Object.entries(by).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([i, c]) => `${A[i][0].replace(/^The /, 'the ')} (${c})`).join(', ')}.`; };
   const F = fig($('cit'), (s, W, H) => {
     const m = {l: 46, r: 6, t: 10, b: 28}, X = y => m.l + (y - 1835) / 190 * (W - m.l - m.r), Y = y => H - m.b - (y - 1835) / 190 * (H - m.t - m.b);
     for (let y = 1850; y <= 2000; y += 50) s.append(svg('line', {x1: X(y), x2: X(y), y1: m.t, y2: H - m.b, class: 'hair'}), svg('line', {x1: m.l, x2: W, y1: Y(y), y2: Y(y), class: 'hair'}), svg('text', {x: X(y), y: H - 6, class: 'tick', 'text-anchor': 'middle'}, y), svg('text', {x: 0, y: Y(y) + 5, class: 'tick'}, y));
@@ -156,15 +158,76 @@ export async function asking(law) {
   let tm;
   $('haq').oninput = () => { [...$('htry').children].forEach(b => b.setAttribute('aria-pressed', false)); clearTimeout(tm); tm = setTimeout(() => askd($('haq').value), 200); };
   $('haf').onsubmit = e => { e.preventDefault(); askd($('haq').value); };
-  const TRY = [['Votes at sixteen', '326', 'clause "2" in a326 replace "eighteen years" with "sixteen years"'], ['A six-year Lok Sabha', '83', 'clause "2" in a83 replace "five years from the date appointed" with "six years from the date appointed"'], ['Abolish the Election Commission', '324', 'clause "2" strike a324'], ['A right to health', '21B', 'clause "2" create a21B "Right to health" "The State shall provide health care to every person.\\n"'], ['Let an Emergency suspend life', '359', 'clause "2" in a359 within "(1) Where a Proclamation" replace "(except articles 20 and 21) as may be" with "as may be"']];
-  tabs($('wtry'), TRY.map(t => t[0]), k => {
-    const [, id, c] = TRY[k], r = E.enact(E.parse(`bill X "x" at 20270101 where\n  ${c}`), law.law), t = E.test(law.tests, r, law.law), f = t.filter(x => !x.ok), loose = E.lint(r, law.law).filter(x => x.kind === 'dangling').length, was = law.law[id], d = $('wd');
-    $('wt').textContent = `Article ${id}, ${r.titles[id] || law.titles[id]}`;
+}
+
+/* on a phone, an answer opens under the button that asked for it */
+function under(b, box) {
+  const home = box.home ||= box.parentNode;
+  if (innerWidth > 760) { if (box.parentNode !== home) home.append(box); return; }
+  const was = b.getBoundingClientRect().top;
+  b.after(box);
+  if (b === document.activeElement || b.matches(':hover')) scrollBy({top: b.getBoundingClientRect().top - was, behavior: 'instant'});
+}
+
+/* ------------------------------------------------------------------ test a new law */
+export async function tryit(law, B) {
+  const one = c => `bill X "x" at 20270101 where\n  ${c}`, real = async b => (await fetch(`${up}src/${b}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill )/m, '').replace(/\n#lint[\s\S]*$/, '');
+  const TRY = [
+    ['Let people vote at sixteen', '326', one('clause "2" in a326 replace "eighteen years" with "sixteen years"'), 'This failure is expected. Lowering the voting age is the whole point of the change, and nothing else is affected.'],
+    ['Let Parliament sit for six years', '83', one('clause "2" in a83 replace "five years from the date appointed" with "six years from the date appointed"'), 'Parliament really did this. From 1977 to 1979 the Lok Sabha had a six-year term, until a later amendment changed it back.'],
+    ['Abolish the Election Commission', '324', one('clause "2" strike a324'), 'Deleting one article is enough to leave nobody in charge of elections. Three other articles would also still mention a Commission that no longer exists.'],
+    ['Add a right to health', '21B', one('clause "2" create a21B "Right to health" "The State shall provide health care to every person.\\n"'), 'Nothing fails. This change only adds something, and doesn\'t disturb anything already there.'],
+    ['Let an Emergency suspend the right to life', '359', one('clause "2" in a359 within "(1) Where a Proclamation" replace "(except articles 20 and 21) as may be" with "as may be"'), 'Five words in brackets, added in 1979, are what protect the right to life during an Emergency. Take them out of this clause and the protection goes.'],
+    ['The real one: the 132nd Amendment', null, 'B132', 'Parliament passed this in December 2026, and it now needs half the States to agree. It adds seats to the Lok Sabha, so some of these are the point. But it also ends the rule that seats wait for a new census.'],
+  ];
+  const show = async k => {
+    const [, id, c, why] = TRY[k], r = E.enact(E.parse(c === 'B132' ? await real('B132') : c), law.law), t = E.test(law.tests, r, law.law), bad = t.filter(x => !x.ok), d = $('wd'), ids = Object.keys(r.after);
+    $('wv').className = 'vd8 ' + (bad.length ? 'no' : 'ok');
+    $('wv').textContent = bad.length ? `${bad.length} of ${t.length} tests fail` : `All ${t.length} tests pass`;
+    $('wm').textContent = why;
+    const a = id || ids.find(i => i === '81') || ids[0], was = law.law[a], cut = (w, first, last) => w.length < 300 ? w : (first ? '' : w.slice(0, 110).replace(/\S*$/, '')) + '… ' + (last ? '' : w.slice(-130).replace(/^\S*\s/, ''));
+    $('wt').textContent = id ? `What changes: article ${a}, ${(r.titles[a] || law.titles[a]).replace(/^./, x => x.toLowerCase())}` : `What changes: ${ids.length} articles. Here is article ${a}, on the size of the Lok Sabha`;
     d.textContent = '';
-    const cut = (w, first, last) => w.length < 420 ? w : (first ? '' : w.slice(0, 150).replace(/\S*$/, '')) + '… ' + (last ? '' : w.slice(-190).replace(/^\S*\s/, ''));
-    if (r.after[id] == null) d.append(el('del', '', was.slice(0, 520).replace(/\S*$/, '…'))); else if (!was) d.append(el('ins', '', r.after[id])); else { const X = E.diff(was, r.after[id]); X.forEach(([w, x], i) => d.append(x === 'same' ? cut(w, i === 0, i === X.length - 1) : el(x === 'old' ? 'del' : 'ins', '', w))); }
-    $('wv').textContent = `It fits. ${f.length ? `${f.length} of ${t.length} tests would no longer hold` : `All ${t.length} tests still hold`}${loose ? `, and ${loose} other article${loose > 1 ? 's' : ''} would point at nothing` : ''}.`;
-    $('wdots').replaceChildren(...t.map(x => { const i = el('i', x.ok ? 'ok' : 'x'); i.title = x.d; return i; }));
-    $('wf').replaceChildren(...f.map(x => el('li', '', x.d)));
+    if (r.after[a] == null) d.append(el('del', '', was.slice(0, 300).replace(/\S*$/, '…'))); else if (!was) d.append(el('ins', '', r.after[a])); else { const X = E.diff(was, r.after[a]); X.slice(0, 9).forEach(([w, x], i) => d.append(x === 'same' ? cut(w, i === 0, i === X.length - 1) : el(x === 'old' ? 'del' : 'ins', '', w))); }
+    $('wth').textContent = `The ${t.length} tests`;
+    $('wtests').replaceChildren(...[...bad, ...t.filter(x => x.ok)].map(x => { const p = el('p', x.ok ? 'ok' : 'no'); p.append(el('b', '', x.ok ? 'True' : 'No longer true'), x.d); return p; }));
+  };
+  tabs($('wtry'), TRY.map(t => t[0]), k => { const b = $('wtry').querySelectorAll('button')[k]; under(b, $('wv').closest('.tryb')); return show(k); });
+}
+
+/* ------------------------------------------------------------------ amendments that should have failed */
+export async function past() {
+  const D = await get('hindsight.json'), long2 = d => long(ms(d)), nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'), by = n => typeof n === 'number' ? `the ${nth(n)} Amendment` : n.replace(/^The/, 'the');
+  let cur = null, hov = null;
+  const F = fig($('pch'), (s, w, h) => {
+    const sm = w < 760, l = sm ? 0 : Math.min(560, w * .4), X = d => l + (ms(d) - T0) / (T1 - T0) * (w - l), rh = (h - 26) / D.tests.length;
+    for (let y = 1950; y <= 2020; y += sm ? 20 : 10) s.append(svg('text', {x: X(y === 1950 ? '1950-01-26' : `${y}-01-01`), y: h - 5, class: 'tick', 'text-anchor': y === 1950 ? 'start' : 'middle'}, y));
+    D.tests.forEach((t, i) => {
+      const y = i * rh, bh = sm ? 10 : rh * .56, by0 = sm ? y + rh - 15 : y + (rh - bh) / 2;
+      s.append(svg('text', {x: 0, y: sm ? y + rh - 21 : y + rh / 2 + 5, class: 'ptx'}, sm ? t.s || t.t : t.t), svg('rect', {x: l, y: by0, width: w - l, height: bh, class: 'ok'}));
+      t.off.forEach(o => { const on = cur && o[2] === cur.n, r = svg('rect', {x: X(o[0]), y: by0 - (on ? 3 : 0), width: Math.max(4, X(o[1]) - X(o[0])), height: bh + (on ? 6 : 0), class: 'hot' + (on ? ' pon' : '')}), g = svg('rect', {x: X(o[0]) - 6, y, width: Math.max(16, X(o[1]) - X(o[0]) + 12), height: rh, class: 'grab'}); g.onpointerenter = g.onclick = () => { hov = [t, o]; tell(); }; g.onpointerleave = e => { if (e.pointerType === 'mouse') { hov = null; tell(); } }; s.append(r, g); });
+    });
   });
+  const tell = () => { const s = $('psay'); if (!hov) { s.textContent = ''; return; } const [t, o] = hov; s.replaceChildren(el('b', '', t.t), `: not true from ${long2(o[0])} to ${long2(o[1])}. ${o[2] ? `Taken away by ${by(o[2])}` : 'The Constitution did not protect this at first'}, ${o[2] ? 'restored' : 'and it was added'} by ${by(o[3])}.`); };
+  const P = D.laws, B = P.map((a, i) => { const b = el('button', '', a.t); b.onclick = () => { show(i); under(b, $('pv').closest('.tryb')); }; $(a.g === 'life' ? 'ptry' : 'ptry2').append(b); return b; });
+  const span = a => { const m = Math.round(((a.to ? ms(a.to) : T1) - ms(a.f)) / 2629800000); return m < 12 ? `${m} months` : `about ${Math.round(m / 12)} years`; };
+  const show = i => {
+    const a = P[i], T = a.n ? D.tests.filter(t => t.off.some(o => o[2] === a.n)) : [];
+    cur = a.n ? a : null;
+    B.forEach((b, j) => b.setAttribute('aria-pressed', i === j));
+    $('pv').textContent = a.t;
+    $('pd').textContent = `${a.n ? `${nth(a.n)} Amendment. ` : ''}${a.to ? `Lasted ${span(a)}, from ${long2(a.f)} to ${long2(a.to)}` : `Since ${long2(a.f)}, and still not fixed`}`;
+    $('pw').textContent = a.what;
+    $('pq').hidden = !a.law; $('pq').textContent = a.law ? `“… ${a.law} …”` : '';
+    $('pk').textContent = a.q;
+    $('pc').textContent = a.caught;
+    $('pt').replaceChildren(...T.map(t => { const o = t.off.find(o => o[2] === a.n), p = el('p', 'no'); p.append(t.t, el('b', '', `Not true from ${long2(o[0])} to ${long2(o[1])}`)); return p; }));
+    $('pn').textContent = a.next;
+    $('pl').textContent = a.n ? 'Read the whole amendment' : a.src[0];
+    $('pl').href = a.n ? `${up}explore/${a.n}/` : a.src[1];
+    $('pf').href = `${up}docs/lean/${a.n ? 'Model/Hindsight' : 'Cases/CaughtEarly'}/`;
+    F.go();
+  };
+  show(0);
+  under(B[0], $('pv').closest('.tryb'));
 }

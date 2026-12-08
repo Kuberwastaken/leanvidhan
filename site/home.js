@@ -3,6 +3,7 @@ import {thread, ink, Loom, cloth, piles, line, ms, T0, T1} from './weave.js';
 import {strip, long, who} from './strip.js';
 import * as G from './graphs.js';
 import * as F from './figures.js';
+import {beside, card, away, sheet, touch} from './float.js';
 
 const $ = i => document.getElementById(i);
 const [D, S, R, B, FA, law] = await Promise.all(['data.json', 'spans.json', 'refs.json', 'bills.json', 'faults.json', 'law.json'].map(get));
@@ -15,25 +16,14 @@ const ERK = () => ERAS.map((e, i) => [e[2].slice(2), i === 0 ? '1949' : small() 
 /* ---- the words of a thread, out to whole words ---- */
 const same = (a, b) => b && a.a === b.a && a.act === b.act && a.b === b.b && a.d === b.d;
 const words = i => { const q = W.th[i], p = W.th[i - 1], n = W.th[i + 1], l = same(q, p) ? p.w : '', r = same(q, n) ? n.w : ''; return (l ? '… ' + /\S*$/.exec(l)[0] : '') + q.w.trimEnd() + (r ? /^\S*/.exec(q.w.endsWith(' ') ? ' ' : r)[0] + ' …' : ''); };
-const tip = el('div');
-tip.id = 'tip';
-tip.hidden = true;
+/* what a thread says, beside the pointer; on a touch screen, in the sheet */
 function tips(box, L) {
-  box.addEventListener('pointermove', e => {
-    if (e.target.closest('a')) { tip.hidden = true; return; }
-    const r = box.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, i = L().hit(x, y), q = i < 0 ? null : W.th[i];
-    if (tip.parentElement !== box) box.append(tip);
-    tip.hidden = !q;
-    box.style.cursor = q ? 'pointer' : '';
-    if (!q) return;
-    const a = W.A[q.a];
-    tip.replaceChildren(el('b', '', a.id === 'PREAMBLE' ? 'Preamble' : `${a.id}. ${a.t}`), el('q', '', words(i)), el('span', '', `${who(q.act, D.acts)}${q.d < Infinity ? `, removed ${long(q.d)}` : ''}`));
-    tip.style.left = Math.max(0, Math.min(r.width - 290, x + 14)) + 'px';
-    tip.style.top = (y > r.height - 130 ? y - 122 : y + 16) + 'px';
-    tip.dataset.u = a.id;
-  });
-  box.addEventListener('pointerleave', () => { tip.hidden = true; });
-  box.addEventListener('click', e => { if (!tip.hidden && e.pointerType !== 'touch' && !e.target.closest('a,button')) location.href = `${up}law/${tip.dataset.u}/`; });
+  const of = e => { const r = box.getBoundingClientRect(), i = L()?.hit(e.clientX - r.left, e.clientY - r.top, touch ? 9 : 4) ?? -1; return i < 0 ? null : i; };
+  const nodes = i => { const q = W.th[i], a = W.A[q.a], l = el('a', '', 'Open this article'); l.href = `${up}law/${a.id}/`; return [el('b', '', a.id === 'PREAMBLE' ? 'The Preamble' : `Article ${a.id}. ${a.t}`), el('q', '', words(i)), el('span', 'k', `${q.act === 0 ? 'Written in 1949' : `Added by the ${who(q.act, D.acts)}`}${q.d < Infinity ? `, removed ${long(q.d)}` : ''}`), ...(touch ? [l] : [])]; };
+  if (touch) { box.addEventListener('click', e => { if (e.target.closest('.flagg')) return; const i = of(e); if (i != null) sheet(nodes(i)); }); return; }
+  box.addEventListener('pointermove', e => { if (e.target.closest('.flagg')) return; const i = of(e); box.style.cursor = i == null ? '' : 'pointer'; if (i == null) away(); else card(e, nodes(i)); });
+  box.addEventListener('pointerleave', away);
+  box.addEventListener('click', e => { if (e.target.closest('.flagg')) return; const i = of(e); if (i != null) location.href = `${up}law/${W.A[W.th[i].a].id}/`; });
 }
 
 /* ------------------------------------------------------------------ the hero */
@@ -104,10 +94,10 @@ const tell = a => {
   const out = new Set(), inn = new Set(), s = $('refsay'), i = W.ids[a], l = el('a', '', `${a}. ${W.A[i].t}`);
   R.good.forEach(([p, q]) => { if (p === a && q !== a) out.add(q); if (q === a && p !== a) inn.add(p); });
   l.href = `${up}law/${a}/`;
-  s.replaceChildren(l, `. ${out.size ? `Names ${[...out].join(', ')}. ` : ''}${inn.size ? `Named by ${[...inn].join(', ')}.` : ''}${!out.size && !inn.size ? 'Names no other, and no other names it.' : ''}`);
+  s.replaceChildren(l, `. ${out.size ? `Mentions articles ${[...out].join(', ')}. ` : ''}${inn.size ? `Mentioned by ${[...inn].join(', ')}.` : ''}${!out.size && !inn.size ? 'It mentions no other article, and none mentions it.' : ''}`);
 };
 const P2 = picture('refp', (w, h, {o, k}) => {
-  key(k, [['k', 'a reference that lands'], ['e2', 'one that does not']]);
+  key(k, [['k', 'mentions an article that exists'], ['e2', 'mentions one that was deleted']]);
   const base = h - 46, l = line(W, w, base, 22, q => C.era[q.era]), mid = id => { const i = W.ids[id]; return i == null ? null : (l.X[i][0] + l.X[i][1]) / 2; };
   arcs = {l, els: []};
   const arc = (a, b, bad) => { const p = mid(a), q = bad ? null : mid(b); if (p == null || (!bad && (q == null || a === b))) return; const r = Math.abs((q ?? p) - p) / 2, hh = Math.max(4, r * Math.min(1, (base - 10) / (w / 2))), e = bad ? svg('path', {d: `M${p},${base - 3}v${-Math.min(90, h * .2)}`, class: 'arc bad'}) : svg('path', {d: `M${p},${base - 3}A${r},${hh} 0 0 ${q > p ? 1 : 0} ${q},${base - 3}`, class: 'arc'}); o.append(e); arcs.els.push([e, a, b]); };
@@ -121,25 +111,22 @@ P2.box.addEventListener('pointermove', follow);
 P2.box.addEventListener('click', follow);
 P2.box.addEventListener('pointerleave', () => P2.o.classList.remove('pick'));
 tell('359');
+beside($('refp'), $('refsay'));
 
-const KIND = {power: 'e1', duty: 'e4', ban: 'e2', limit: 'e2', right: 'e3', immunity: 'e3'}, KT = [['All', null, 'Blue may, gold must, red must not, green has a right. The rest is meanings and procedure.'], ['May', 'e1', '678 powers. The President holds 175 of them and Parliament 161, though most of the President\'s are used on the advice of Ministers.'], ['Must', 'e4', '471 duties.'], ['Must not', 'e2', '139 bans and 195 limits.'], ['Rights', 'e3', '82 rights and 65 immunities. Most are in Part III, near the top. The rest protect people who hold office.']];
+const KIND = {power: 'e1', duty: 'e4', ban: 'e2', limit: 'e2', right: 'e3', immunity: 'e3'}, KT = [['All', null, 'Grey lines are definitions, procedure and other details.'], ['May', 'e1', '678 powers. The President holds 175 of them and Parliament 161, though most of the President\'s are used on the advice of Ministers.'], ['Must', 'e4', '471 things that someone must do.'], ['Must not', 'e2', '139 things that are forbidden, and 195 limits on how far someone may go.'], ['Rights', 'e3', '82 rights and 65 immunities. Most are in Part III, near the top. The rest protect people who hold office.']];
 let kk = 0;
 const P3 = picture('kindp', (w, h, {k}) => { key(k, [['e1', 'may'], ['e4', 'must'], ['e2', 'must not, or only so far'], ['e3', 'rights and immunities'], ['e6', 'the rest']]); return cloth(W, w, h, T1, (q, i, a, ai) => { const c = KIND[q.k], on = c && (!KT[kk][1] || KT[kk][1] === c); return [on ? C[c] : C.e6, on ? 1 : KT[kk][1] ? .2 : .38, ai / 507]; }); });
 G.tabs($('kt'), KT.map(k => k[0]), i => { kk = i; $('kindsay').textContent = KT[i][2]; P3.go(700); });
 tips($('kindp'), () => P3.L);
 
 const FP = FA.faults.filter(f => f.law && f.print);
-let shown = '320';
 const compare = f => {
-  shown = f.art;
-  const p = (t, q, other, c) => { const d = el('div'), x = el('q', c); let i = 0, j = 0; while (i < q.length && q[i] === other[i]) i++; while (j < q.length - i && j < other.length - i && q[q.length - 1 - j] === other[other.length - 1 - j]) j++; while (i && /\S/.test(q[i - 1])) i--; while (j && /\S/.test(q[q.length - j])) j--; x.append(q.slice(0, i), el('b', '', q.slice(i, q.length - j)), q.slice(q.length - j)); d.append(el('span', 'k', t), x); return d; }, h = el('p', 'cmph'), a = el('a', '', `Article ${f.art}`);
-  a.href = `${up}law/${f.art}/`;
-  h.append(a, `. ${f.why}`);
-  $('cmp').replaceChildren(p('The law', f.law, f.print, 'l'), p('The 2026 print', f.print, f.law, ''), h);
-  P4.o.querySelectorAll('.flagg').forEach(g => g.classList.toggle('on', g.dataset.a === f.art));
+  const p = (t, q, other, c) => { const d = el('div'), x = el('q', c); let i = 0, j = 0; while (i < q.length && q[i] === other[i]) i++; while (j < q.length - i && j < other.length - i && q[q.length - 1 - j] === other[other.length - 1 - j]) j++; while (i && /\S/.test(q[i - 1])) i--; while (j && /\S/.test(q[q.length - j])) j--; const a = q.slice(0, i), z = q.slice(q.length - j); x.append(a.length > 130 ? '… ' + a.slice(-120).replace(/^\S*\s/, '') : a, el('b', '', q.slice(i, q.length - j)), z.length > 130 ? z.slice(0, 120).replace(/\S*$/, '') + '…' : z); d.append(el('span', 'k', t), x); return d; };
+  return [p('What the law says', f.law, f.print, 'l'), p('What was printed in 2026', f.print, f.law, '')];
 };
+$('cmp').append(...compare(FP.find(f => f.art === '320')));
 const P4 = picture('faultp', (w, h, {o, k}) => {
-  key(k, [['faint', 'as the law has it'], ['e2', 'not what any Act says']]);
+  key(k, [['faint', 'printed correctly'], ['e2', 'printed wrongly']]);
   const lay = cloth(W, w, h, T1, q => [q.f ? C.e2 : faded(C.k)]), pos = {}, used = [];
   lay((i, x, y) => { const q = W.th[i]; if (q.f && !(q.a in pos)) pos[q.a] = [x, y]; });
   Object.entries(pos).forEach(([a, [x, y]]) => {
@@ -149,17 +136,21 @@ const P4 = picture('faultp', (w, h, {o, k}) => {
     used.push([lx, ly, tw]);
     const g = svg('g', {class: 'flagg', tabindex: 0, role: 'button', 'aria-label': `Article ${id}`});
     g.dataset.a = id;
-    g.classList.toggle('on', id === shown);
     g.append(svg('rect', {x: lx, y: ly, width: tw, height: 21, rx: 2, class: 'flag'}), svg('text', {x: lx + tw / 2, y: ly + 15.5, 'text-anchor': 'middle', class: 'flagt'}, id));
-    if (f) { g.onclick = e => { e.stopPropagation(); compare(f); }; g.onkeydown = e => { if (e.key === 'Enter') compare(f); }; }
+    if (f) {
+      const l = el('a', '', 'Open this article'), N = () => [el('b', '', `Article ${id}. ${law.titles[id]}`), ...compare(f), el('p', '', f.why), ...(touch ? [l] : [])];
+      l.href = `${up}law/${id}/`;
+      if (!touch) { g.onpointermove = e => { e.stopPropagation(); card(e, N(), true); }; g.onpointerleave = away; }
+      g.onclick = e => { e.stopPropagation(); if (touch) sheet(N()); else location.href = l.href; };
+      g.onkeydown = e => { if (e.key === 'Enter') location.href = l.href; };
+    }
     o.append(g);
   });
   return lay;
 });
-compare(FP.find(f => f.art === '320'));
 
 /* ---- the bills ---- */
-const BN = ['132', '131', '130', '129'], BW = {132: 'More seats, shared as they are now, and one-third of them for women. Before the States.', 131: 'The April attempt at the same thing. Defeated in the Lok Sabha, 298 to 230.', 130: 'Ministers held in custody for thirty days lose office. Before a Joint Committee.', 129: 'Elections to the Lok Sabha and every Assembly at the same time. Before a Joint Committee.'};
+const BN = ['132', '131', '130', '129'], BW = {132: 'More seats, shared as they are now, and one-third of them for women. Parliament has passed it, and it now needs half the States to agree.', 131: 'The April attempt at the same thing. Defeated in the Lok Sabha, 298 to 230.', 130: 'Ministers held in custody for thirty days lose office. Before a Joint Committee.', 129: 'Elections to the Lok Sabha and every Assembly at the same time. Before a Joint Committee.'};
 let bn = '132';
 const P5 = picture('billp', (w, h, {k}) => {
   key(k, [['faint', 'untouched'], ['k', 'in an article it amends'], ['e2', 'words it removes']]);
@@ -170,7 +161,7 @@ const P5 = picture('billp', (w, h, {k}) => {
 G.tabs($('bt'), BN.map(b => `${b}${{131: 'st', 132: 'nd'}[b] || 'th'}`), i => {
   bn = BN[i];
   const b = B['B' + bn], f = new Set(b.fell);
-  $('bls').textContent = `${BW[bn]} ${b.steps.length} clauses, and all of them fit the text. ${f.size} of ${law.tests.length} tests would no longer hold.`;
+  $('bls').textContent = `${BW[bn]} If it became law, ${f.size} of our ${law.tests.length} tests would fail. These would stop being true:`;
   $('bld').replaceChildren(...law.tests.map(t => { const e = el('i', f.has(t.n) ? 'x' : 'ok'); e.title = t.d; return e; }));
   $('blf').replaceChildren(...law.tests.filter(t => f.has(t.n)).map(t => el('li', '', t.d)));
   $('bll').href = `${up}explore/${bn}/`;
@@ -178,12 +169,16 @@ G.tabs($('bt'), BN.map(b => `${b}${{131: 'st', 132: 'nd'}[b] || 'th'}`), i => {
 });
 tips($('billp'), () => P5.L);
 
-matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { C = ink(); at(now); T.draw(); pics.forEach(p => p.go(0)); });
+addEventListener('theme', () => { C = ink(); at(now); T.draw(); pics.forEach(p => p.go(0)); });
 /* woven once, from 1949 to today */
 if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
 
 /* ------------------------------------------------------------------ everything else */
 /* each on its own, so that one failure cannot blank the page */
-const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => F.count(D, law), () => F.heat(D), () => G.machine(), () => G.broken(), () => G.size(), () => F.report(), () => F.cites(), () => G.fines(), () => G.voice(), () => F.tries(law), () => F.asking(law), () => G.follow(), async () => (await import('./cases.js')).P['what-the-days-allowed']()];
+const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => F.count(D, law), () => F.heat(D), () => G.machine(), () => G.broken(), () => G.size(), () => F.report(), () => F.cites(), () => G.fines(), () => G.voice(), () => F.tries(law), () => F.tryit(law, B), () => F.past(), () => F.asking(law)];
+const near = [['brk', 'bsay'], ['life', 'lsay'], ['heat', 'hts'], ['size', 'zsay'], ['cit', 'cits', {keep: true}], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
+near.push(['pch', 'psay']);
+near.forEach(([a, b, o]) => beside($(a), $(b), o));
+if (touch) $('mac').addEventListener('click', e => { if (e.target.closest('.node')) setTimeout(() => sheet([$('msay').cloneNode(true), $('mlist').cloneNode(true)]), 30); });
 for (const f of each) (async () => f())().catch(e => console.error(e));
 if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();

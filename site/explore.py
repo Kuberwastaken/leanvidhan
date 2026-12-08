@@ -182,8 +182,8 @@ class Explore:
                 r = f'''<a class="act e0" data-t="other" href="../law/"><span class="no wd">1949</span><span class="ab"><b>The Constitution is adopted</b><span class="pl">A Preamble and 395 articles, in force from 26 January 1950. 56,380 words, of which 45,160 are still there.</span><code class="ln8">{chr(10).join(paint('def a21 : Article where' + chr(10) + '  adopted := some law!"No person shall be deprived of his life or personal liberty except according to procedure established by law. "'))}</code><span class="k">396 provisions</span></span><span class="io"></span></a>''' + r
             if r:
                 out += f'<section class="yr" id="y{y}"><h2>{y}</h2><div>{r}</div></section>'
-        body = f'''<div class="w xh"><h1>Every law, year by year</h1><p class="lede">All 106 amendments, the ordinary Acts and orders that also changed the text, and the bills now pending. Every change to an article is written in Lean, and runs.</p>{x.nav("year")}
-<div class="ctl"><div class="tabs" id="xm" role="group" aria-label="Show"><button data-m="plain" aria-pressed="true">In plain words</button><button data-m="lean" aria-pressed="false">In Lean</button></div><label>Find <input id="xq" type="search" placeholder="panchayat, 1976, article 19" autocomplete="off"></label></div></div>
+        body = f'''<div class="w xh"><h1>Every amendment, year by year</h1><p class="lede">What each of the 106 amendments did, in plain words. Switch to “code” to see the same change as we wrote it for the computer.</p>{x.nav("year")}
+<div class="ctl"><div class="tabs" id="xm" role="group" aria-label="Show"><button data-m="plain" aria-pressed="true">Plain words</button><button data-m="lean" aria-pressed="false">Code</button></div><label>Find <input id="xq" type="search" placeholder="panchayat, 1976, article 19" autocomplete="off"></label></div></div>
 <div class="w years"><nav class="rail" aria-label="Years">{rail}</nav><div id="xl">{out}</div></div>'''
         x.page("explore", "Explore", body, "Every amendment to the Constitution of India, year by year, in plain words and in Lean 4.", "explore.js", here="explore", cls="xp")
 
@@ -219,7 +219,7 @@ class Explore:
         lab = lambda m: f"{m}" if isinstance(m, int) else x.name(m)
         body = f'''<div class="w ah"><p class="crumb"><a href="../">Explore</a> <a href="../#y{l["y"]}">{l["y"]}</a></p><div class="big8"><span class="no e{x.ERA(n)}">{n if isinstance(n, int) else ""}</span><div><h1>{E(g["name"])}</h1><p class="lede">{E(g["line"])}</p></div></div>
 <div class="two8"><div><p>{E(g["more"])}</p><p class="k">{E(x.name(n))}{f", {l['y']}" if isinstance(n, int) else ""}. {when} {src}</p></div>{fate or "<div></div>"}</div></div>
-<div class="w">{f'<div class="chh"><h2>{len(l["eds"])} article{"s" if len(l["eds"]) != 1 else ""} changed</h2><h2>The same, in Lean</h2></div>{rows}{pf}' if rows else '<p>The Schedules are not yet in Lean, so there is nothing to run here.</p>'}
+<div class="w">{f'<div class="chh"><h2>{len(l["eds"])} article{"s" if len(l["eds"]) != 1 else ""} changed</h2><h2>The same change as code</h2></div>{rows}{pf}' if rows else '<p>The Schedules are not yet in Lean, so there is nothing to run here.</p>'}
 <nav class="pn">{f'<a href="../{slug(prev)}/"><span class="k">Before</span>{E(x.name(prev))}: {E(GIST[str(prev)]["name"])}</a>' if prev else "<span></span>"}{f'<a href="../{slug(nxt)}/"><span class="k">After</span>{E(x.name(nxt))}: {E(GIST[str(nxt)]["name"])}</a>' if nxt else ""}</nav></div>'''
         x.page(f"explore/{slug(n)}", f"{x.name(n)}: {g['name']}", body, f"{g['line']} {g['more']}", here="explore", cls="actp")
 
@@ -266,7 +266,7 @@ class Explore:
             fl = " ".join(k for k, c in (("same", n == 0), ("gone", not v["today"]), ("fault", nf[a] > 0), ("many", n >= 5), ("new", not v["adopted"])) if c)
             out += f'<a class="lr{"" if v["today"] else " off"}" href="{a}/" data-f="{fl}" data-n="{n}"><b>{a if a != "PREAMBLE" else ""}</b><span class="lt">{E(v["title"] if a != "PREAMBLE" else "We, the people of India")}</span><span class="tk">{x.track(a)}</span><span class="ct">{n or ""}</span><span class="ct">{len(s.rules.get(a, [])) or ""}</span><span class="ct">{"●" if nf[a] else ""}</span></a>'
         ax = "".join(f'<span style="left:{X(f"{y}-01-26"):.1f}%">{y}</span>' for y in range(1950, 2021, 10))
-        body = f'''<div class="w xh"><h1>Every article, every version</h1><p class="lede">{s.sum["provisions"]} provisions on one clock. A change of colour is a change of words. Open one to read it on any day, with its rules and its Lean.</p>{x.nav("art")}
+        body = f'''<div class="w xh"><h1>Every article, every version</h1><p class="lede">Each row is an article, from 1950 on the left to today on the right. The colour changes when the wording did. Click one to read any version of it.</p>{x.nav("art")}
 <div class="ctl"><div class="tabs" id="lf" role="group" aria-label="Which articles"></div><label>Find <input id="lq" type="search" placeholder="21, speech, Governor" autocomplete="off"></label></div></div>
 <div class="w led"><div class="lr lhd"><b></b><span class="lt" id="lcount"></span><span class="tk ax">{ax}</span><span class="ct">Changes</span><span class="ct">Rules</span><span class="ct">Faults</span></div><div id="ll">{out}</div><div id="lv" hidden><span></span></div></div>'''
         x.page("law", "Every article", body, "Every article of the Constitution of India on one timeline, with every version it has had.", "ledger.js", here="explore", cls="xp")
