@@ -111,15 +111,15 @@ export async function repeal() {
 }
 
 /* ------------------------------------------------------------------ the tries */
-const ABOUT = {'21B': 'A new right, numbered 21B', '16A': 'A new article 16A, next to equality in public jobs', '30A': 'A new article 30A, next to minority schools', 124: 'The Supreme Court and its judges', 16: 'Equal chances at government jobs', 15: 'Discrimination', '51A': 'The duties of citizens', 217: 'High Court judges', 130: 'Where the Supreme Court sits', 85: 'How often Parliament must meet', 324: 'The Election Commission', 75: 'Union Ministers', 72: 'The President\'s power to pardon', 164: 'State Ministers', 80: 'The Rajya Sabha', 348: 'The language of the courts', 84: 'Who can be an MP', 174: 'How often State Assemblies must meet'};
+const ABOUT = {'21B': 'A new right 21B: health, housing, water and more', '16A': 'A new article 16A: a right to work, or new job quotas', '30A': 'A new article 30A, next to minority schools', 124: 'The Supreme Court and its judges', 16: 'Equal chances at government jobs', 15: 'Discrimination', '51A': 'The duties of citizens', 217: 'High Court judges', 130: 'Where the Supreme Court sits', 85: 'How often Parliament must meet', 324: 'The Election Commission', 75: 'Union Ministers', 72: 'The President\'s power to pardon', 164: 'State Ministers', 80: 'The Rajya Sabha', 348: 'The language of the courts', 84: 'Who can be an MP', 174: 'How often State Assemblies must meet'};
 export async function tries(law) {
-  const B = (await get('attempts.json')).bills, K = {law: 'ok', passed: 'ok', negatived: 'hot', pending: 'pend'}, W = {law: 'became law', passed: 'passed', negatived: 'defeated', pending: 'recorded as pending', lapsed: 'lapsed', withdrawn: 'withdrawn'};
+  const [{bills: B}, PR] = await Promise.all([get('attempts.json'), get('proposals.json')]), K = {law: 'ok', passed: 'ok', negatived: 'hot', pending: 'pend'}, W = {law: 'became law', passed: 'passed', negatived: 'defeated', pending: 'recorded as pending', lapsed: 'lapsed', withdrawn: 'withdrawn'};
   let g = false, art = null, cur = null;
   const has = (b, a) => b.a.includes(a) || b.n.includes(a), about = a => ABOUT[a] || law.titles[a] || `A new article ${a}`;
   const top = () => { const m = {}; B.filter(b => b.g === g).forEach(b => new Set([...b.a, ...b.n]).forEach(a => { m[a] = (m[a] || 0) + 1; })); delete m[0]; return Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 12); };
   const tell = () => {
     const X = B.filter(b => b.g === g && (!art || has(b, art))), ok = X.filter(b => K[b.f] === 'ok').length, s = $('trs'), Y = X.map(b => b.y);
-    if (cur) { s.textContent = `${cur.y}: ${cur.t.replace(/\s+/g, ' ').replace(/^THE CONSTITUTION/, 'The Constitution').slice(0, 170)}. ${(W[cur.f] || 'No outcome recorded').replace(/^./, c => c.toUpperCase())}.`; return; }
+    if (cur) { const w = PR.bills[cur.k]; s.replaceChildren(el('b', '', `${cur.y}${w && !/not readable|different bill/.test(w) ? '' : `: ${cur.t.replace(/\s+/g, ' ').replace(/^THE CONSTITUTION/, 'The Constitution').slice(0, 150)}`}`), `${w && !/not readable|different bill/.test(w) ? `: ${w}` : '.'} ${(W[cur.f] || 'No outcome recorded').replace(/^./, c => c.toUpperCase())}.`); return; }
     s.textContent = art ? `${about(art)}: proposed ${X.length} times between ${Math.min(...Y)} and ${Math.max(...Y)}. ${ok || 'None'} became law.` : `${num(X.length)} bills. ${ok ? `${ok} passed or became law` : 'None became law'}.`;
   };
   const F = fig($('trf'), (s, w, h) => {
@@ -132,7 +132,8 @@ export async function tries(law) {
     for (const y in by) by[y].forEach((b, i) => { const off = art && !has(b, art), c = svg('rect', {x: X(+y) - cw / 2, y: h - 24 - (i + 1) * hh, width: cw, height: Math.max(1, hh - 1), class: (art && !off ? 'lit7 ' : '') + (K[b.f] || 'dim') + (off ? ' off7' : '')}); c.onpointerenter = c.onclick = () => { cur = b; tell(); }; s.append(c); });
     s.onpointerleave = () => { cur = null; tell(); };
   });
-  const rows = () => { const L = top(), m = L[0][1]; $('tra').parentNode.hidden = g; $('tra').closest('.trg').classList.toggle('solo', g); $('tra').replaceChildren(...L.map(([a, n]) => { const b = el('button'), i = el('i'); i.style.width = n / m * 100 + '%'; b.append(i, el('span', '', about(a)), el('em', '', n)); b.setAttribute('aria-pressed', a === art); b.onclick = () => { art = art === a ? null : a; cur = null; rows(); tell(); F.go(); }; return b; })); };
+  const about8 = () => { const p = $('trp'), t = art && PR.targets[art]; if (!t) { p.replaceChildren(); return; } const m = t.ideas[0]?.[1] || 1, e = t.eg[0]; p.replaceChildren(el('p', '', t.sum), ...t.ideas.slice(0, 5).map(([i, n]) => { const r = el('div', 'idea8'), b = el('i'); b.style.width = n / m * 100 + '%'; r.append(b, el('span', '', i), el('em', '', n)); return r; }), ...(e ? [el('h4', '', `For example, ${e.y}`), el('q', '', e.q)] : []), el('p', 'k', `From the ${t.read} of ${t.n} bills whose text we could read.`)); };
+  const rows = () => { about8(); const L = top(), m = L[0][1]; $('tra').parentNode.hidden = g; $('tra').closest('.trg').classList.toggle('solo', g); $('tra').replaceChildren(...L.map(([a, n]) => { const b = el('button'), i = el('i'); i.style.width = n / m * 100 + '%'; b.append(i, el('span', '', about(a)), el('em', '', n)); b.setAttribute('aria-pressed', a === art); b.onclick = () => { art = art === a ? null : a; cur = null; rows(); tell(); F.go(); }; return b; })); };
   tabs($('tt'), ['MPs on their own', 'The Government'], i => { g = i === 1; art = null; cur = null; rows(); tell(); F.go(); });
 }
 

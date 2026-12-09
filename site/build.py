@@ -240,6 +240,9 @@ class Site:
         w("refs.json", {"ids": ids, "titles": [s.V[a]["title"] for a in ids], "parts": parts, "good": [[r["from"], r["to"]] for r in s.refs["resolved_today"]], "bad": [r["from"] for r in s.refs["broken"] if not r["until"]]})
         w("bills.json", {k: {x: v[x] for x in ("title", "steps", "findings", "fell", "tests")} for k, v in s.agree["bills"].items()})
         w("attempts.json", s.attempts)
+        pr = J("proposals.json")                                          # what the most-proposed amendments by MPs actually ask for
+        assert {b["k"] for b in s.attempts["bills"]} >= set(pr["bills"])
+        w("proposals.json", pr)
         c = s.central
         w("central.json", {"acts": {k: [v["t"], v["y"], v["in"]] for k, v in c["acts"].items()}, "edges": c["edges"], "stale": [{x: r[x] for x in ("act", "year", "by", "by_year", "by_sec", "sections", "acts", "enacted_after")} for r in c["stale"]]})
         k = "\n".join((ROOT / "Leanvidhan" / "Kernel" / f"{n}.lean").read_text("utf8") for n in ("Text", "Syntax", "History", "Cite", "Search"))
