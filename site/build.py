@@ -1,4 +1,4 @@
-"""Build the static site into site/dist. No server, no tracking, no outside requests.
+"""Build the static site into site/dist. No server. The only outside request is Google Tag Manager, for visit counts.
 
   python site/build.py            then: python -m http.server -d site/dist
 
@@ -64,6 +64,8 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-52WGVN3X"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});</script>
 <script>try{{if(localStorage.look==="light")delete document.documentElement.dataset.theme}}catch{{}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
