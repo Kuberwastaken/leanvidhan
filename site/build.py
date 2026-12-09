@@ -77,10 +77,10 @@ addEventListener('load',()=>setTimeout(()=>{{const g=document.createElement('scr
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image">
-<meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{BASE}card.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Leanvidhan: India’s Constitution as code a computer can check"><meta name="twitter:image" content="{BASE}card.png?v=2">
-<link rel="icon" href="{up}favicon.ico?v=2" sizes="48x48">
-<link rel="icon" href="{up}icon.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{up}icon.png?v=2">
+<meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{BASE}card.png?v=3"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="The Indian Constitution Lean Formalisation Project: every word of the Constitution as coloured threads, by who wrote it"><meta name="twitter:image" content="{BASE}card.png?v=3">
+<link rel="icon" href="{up}favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="{up}icon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{up}icon.png?v=3">
 <link rel="manifest" href="{up}site.webmanifest">
 <meta name="theme-color" content="#0f1013">
 <link rel="preload" href="{up}fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
