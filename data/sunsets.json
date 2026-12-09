@@ -1,0 +1,401 @@
+{
+ "groups": [
+  [
+   "ext",
+   "Extended by amendment"
+  ],
+  [
+   "law",
+   "Kept going by an ordinary law"
+  ],
+  [
+   "late",
+   "Missed"
+  ],
+  [
+   "end",
+   "Ended on time"
+  ],
+  [
+   "cut",
+   "Ended early"
+  ]
+ ],
+ "seats": [
+  [
+   "1960-01-05",
+   8,
+   "twenty"
+  ],
+  [
+   "1970-01-23",
+   23,
+   "thirty"
+  ],
+  [
+   "1980-04-14",
+   45,
+   "forty"
+  ],
+  [
+   "1990-01-25",
+   62,
+   "fifty"
+  ],
+  [
+   "2000-01-25",
+   79,
+   "sixty"
+  ],
+  [
+   "2010-01-25",
+   95,
+   "seventy"
+  ],
+  [
+   "2020-01-25",
+   104,
+   "eighty"
+  ]
+ ],
+ "reasons": [
+  {
+   "y": "1959",
+   "n": 8,
+   "q": "Although Scheduled Castes and Scheduled Tribes [had] made [considerable] progress in the last [ten years], the reasons which weighed with the Constituent Assembly … [had] not ceased to exist.",
+   "s": "From the Lok Sabha Secretariat's account of the 1959 bill, which puts it in the past tense. We couldn't find the bill itself.",
+   "u": "https://web.archive.org/web/20131203013122/http://164.100.47.134/intranet/CAI/2.pdf"
+  },
+  {
+   "y": "1969",
+   "n": 23,
+   "q": "Although the Scheduled Castes and Scheduled Tribes have made [considerable] progress in the last [twenty years], the reasons which weighed with the Constituent Assembly … have not ceased to exist.",
+   "s": "",
+   "u": null
+  },
+  {
+   "y": "1980",
+   "n": 45,
+   "q": "Although the Scheduled Castes and the Scheduled Tribes have made [considerable] progress in the last [thirty years], the reasons which weighed with the Constituent Assembly … have not ceased to exist.",
+   "s": "This one was late. The limit passed in January 1980, and the amendment was signed in April and backdated.",
+   "u": null
+  },
+  {
+   "y": "1989",
+   "n": 62,
+   "q": "Although the Scheduled Castes and the Scheduled Tribes have made [some] progress in the last [forty years], the reasons which weighed with the Constituent Assembly … have not ceased to exist.",
+   "s": "Signed on 25 January 1990, as the forty years ran out.",
+   "u": null
+  },
+  {
+   "y": "1999",
+   "n": 79,
+   "q": "Although the Scheduled Castes and the Scheduled Tribes have made [considerable] progress in the last [fifty years], the reasons which weighed with the Constituent Assembly … have not ceased to exist.",
+   "s": "",
+   "u": "https://indiankanoon.org/doc/148430390/"
+  },
+  {
+   "y": "2009",
+   "n": 95,
+   "q": "Although the Scheduled Castes and the Scheduled Tribes have made [considerable] progress in the last [sixty years], the reasons which weighed with the Constituent Assembly … have not ceased to exist.",
+   "s": "",
+   "u": "https://prsindia.org/files/bills_acts/bills_parliament/2009/109th__Amendment.pdf"
+  },
+  {
+   "y": "2019",
+   "n": 104,
+   "q": "Although the Scheduled Castes and the Scheduled Tribes have made [considerable] progress in the last [70 years], the reasons which weighed with the Constituent Assembly … have not [yet] ceased to exist.",
+   "s": "The bill gives no reason for letting the Anglo-Indian seats end.",
+   "u": "https://prsindia.org/files/bills_acts/bills_parliament/2019/The%20Constitution%20(One%20Hundred%20and%20Twenty-Sixth%20Amendment)%20Bill,%202019.pdf"
+  }
+ ],
+ "rows": [
+  {
+   "k": "seats",
+   "a": "334",
+   "t": "Reserved seats for Scheduled Castes and Tribes",
+   "s": "Reserved seats for SC and ST",
+   "q": "shall cease to have effect on the expiration of a period of ten years from the commencement of this Constitution",
+   "y": 10,
+   "g": "ext",
+   "end": null,
+   "x": [
+    [
+     1970,
+     8
+    ],
+    [
+     1980,
+     23
+    ],
+    [
+     1990,
+     45
+    ],
+    [
+     2000,
+     62
+    ],
+    [
+     2010,
+     79
+    ],
+    [
+     2020,
+     95
+    ],
+    [
+     2030,
+     104
+    ]
+   ],
+   "p": 1,
+   "w": "In the Lok Sabha and the State Assemblies. The ten years have been extended seven times, ten years at a time, and now run to January 2030. Each extension needed an amendment to the Constitution."
+  },
+  {
+   "k": "anglo",
+   "a": "334",
+   "t": "Anglo-Indian members chosen without an election",
+   "s": "Nominated Anglo-Indian members",
+   "q": "the representation of the Anglo-Indian community in the House of the People and in the Legislative Assemblies of the States by nomination",
+   "y": 10,
+   "g": "ext",
+   "end": 2020,
+   "x": [
+    [
+     1970,
+     8
+    ],
+    [
+     1980,
+     23
+    ],
+    [
+     1990,
+     45
+    ],
+    [
+     2000,
+     62
+    ],
+    [
+     2010,
+     79
+    ],
+    [
+     2020,
+     95
+    ]
+   ],
+   "p": 1,
+   "w": "In the same article, with the same ten years. It was extended six times. In 2020 Parliament extended the reserved seats and let this end."
+  },
+  {
+   "k": "adapt",
+   "a": "372",
+   "t": "The President's power to adapt old laws",
+   "s": "Adapting old laws",
+   "q": "after the expiration of two years from the commencement of this Constitution",
+   "y": 2,
+   "g": "ext",
+   "end": 1953,
+   "x": [
+    [
+     1953,
+     1
+    ]
+   ],
+   "p": 1,
+   "w": "The President could rewrite colonial laws to fit the new Constitution. The First Amendment gave it one more year."
+  },
+  {
+   "k": "english",
+   "a": "343",
+   "t": "English for the Union's official work",
+   "s": "English for official work",
+   "q": "for a period of fifteen years from the commencement of this Constitution, the English language shall continue to be used",
+   "y": 15,
+   "g": "law",
+   "end": null,
+   "x": [],
+   "p": 1,
+   "w": "Hindi was to take over in 1965. The same article let Parliament keep English by an ordinary law, and the Official Languages Act of 1963 did. Ending it would now need resolutions from every State that hasn't adopted Hindi, then from both Houses."
+  },
+  {
+   "k": "house",
+   "a": "120",
+   "t": "English in Parliament",
+   "q": "after the expiration of a period of fifteen years from the commencement of this Constitution, have effect as if the words \"or in English\" were omitted",
+   "y": 15,
+   "g": "law",
+   "end": null,
+   "x": [],
+   "p": 1,
+   "w": "After fifteen years the words “or in English” were to be read as if they were not there, unless Parliament decided otherwise. It did, in the same 1963 law."
+  },
+  {
+   "k": "assembly",
+   "a": "210",
+   "t": "English in State Assemblies",
+   "q": "after the expiration of a period of fifteen years from the commencement of this Constitution, have effect as if the words \"or in English\" were omitted",
+   "y": 15,
+   "g": "law",
+   "end": null,
+   "x": [],
+   "p": 1,
+   "w": "The same rule for the States, where each Assembly can decide for itself. Some newer States were given 25 or 40 years instead of fifteen."
+  },
+  {
+   "k": "school",
+   "a": "45",
+   "t": "Free schooling for every child up to 14",
+   "s": "Free schooling up to 14",
+   "q": "within a period of ten years from the commencement of this Constitution, for free and compulsory education for all children until they complete the age of fourteen years",
+   "y": 10,
+   "g": "late",
+   "end": 2010,
+   "x": [],
+   "p": 0,
+   "w": "This was a target, not an end date, and no court could enforce it. It fell due in 1960. The words stayed until 2010, when free schooling from 6 to 14 became a right that courts can enforce."
+  },
+  {
+   "k": "posts",
+   "a": "336",
+   "t": "Railway, customs and postal jobs for Anglo-Indians",
+   "s": "Government jobs for Anglo-Indians",
+   "q": "at the end of ten years from the commencement of this Constitution all such reservations shall cease",
+   "y": 10,
+   "g": "end",
+   "end": 1960,
+   "x": [],
+   "p": 1,
+   "w": "Designed to shrink. The number of reserved jobs fell by a tenth every two years, then to nothing after ten."
+  },
+  {
+   "k": "grants",
+   "a": "337",
+   "t": "School grants for Anglo-Indians",
+   "q": "at the end of ten years from the commencement of this Constitution such grants, to the extent to which they are a special concession to the Anglo-Indian community, shall cease",
+   "y": 10,
+   "g": "end",
+   "end": 1960,
+   "x": [],
+   "p": 1,
+   "w": "The grants could be cut by a tenth every three years, and the special part ended after ten."
+  },
+  {
+   "k": "jute",
+   "a": "273",
+   "t": "Payments to four States for lost jute duty",
+   "s": "Jute payments to four States",
+   "q": "until the expiration of ten years from the commencement of this Constitution whichever is earlier",
+   "y": 10,
+   "g": "end",
+   "end": 1960,
+   "x": [],
+   "p": 1,
+   "w": "For Assam, Bihar, Orissa and West Bengal. It could last ten years at most. The article was still being updated in 2011, when Orissa was renamed Odisha in a rule that had ended fifty years earlier."
+  },
+  {
+   "k": "cotton",
+   "a": "369",
+   "t": "Parliament's power over cotton, food and coal",
+   "s": "Power over cotton, food and coal",
+   "q": "during a period of five years from the commencement of this Constitution, have power to make laws",
+   "y": 5,
+   "g": "end",
+   "end": 1955,
+   "x": [],
+   "p": 1,
+   "w": "These belonged to the States, but Parliament could make laws on them for five years. The power ended in January 1955. Four weeks later the Third Amendment gave Parliament a lasting power over some of the same goods."
+  },
+  {
+   "k": "bills",
+   "a": "349",
+   "t": "Permission needed for bills on court language",
+   "s": "Bills on court language",
+   "q": "During the period of fifteen years from the commencement of this Constitution, no Bill or amendment making provision for the language",
+   "y": 15,
+   "g": "end",
+   "end": 1965,
+   "x": [],
+   "p": 1,
+   "w": "For fifteen years, a bill to change the language of the higher courts or of laws needed the President's permission first."
+  },
+  {
+   "k": "detain",
+   "a": "373",
+   "t": "Detention rules made by the President",
+   "q": "until the expiration of one year from the commencement of this Constitution, whichever is earlier",
+   "y": 1,
+   "g": "end",
+   "end": 1951,
+   "x": [],
+   "p": 1,
+   "w": "Until Parliament made its own law on detention without trial, the President could set the rules, for a year at most."
+  },
+  {
+   "k": "count",
+   "a": "387",
+   "t": "Population figures for the first elections",
+   "s": "Population for first elections",
+   "q": "during a period of three years from the commencement of this Constitution, the population of India",
+   "y": 3,
+   "g": "end",
+   "end": 1953,
+   "x": [],
+   "p": 0,
+   "w": "The last census was from 1941, before Partition. For three years the President could decide how to work out the population. The article was removed in 1956."
+  },
+  {
+   "k": "certify",
+   "a": "31",
+   "t": "Protecting recent land laws from challenge",
+   "s": "Protecting recent land laws",
+   "q": "may within three months from such commencement be submitted to the President for his certification",
+   "y": 0.25,
+   "g": "end",
+   "end": 1950,
+   "x": [],
+   "p": 0,
+   "w": "States had three months to send recent property laws to the President, who could protect them from one kind of court challenge. The whole article was removed in 1979."
+  },
+  {
+   "k": "princes",
+   "a": "371",
+   "t": "Central control of the former princely States",
+   "s": "Control of princely States",
+   "q": "during a period of ten years from the commencement thereof, or during such longer or shorter period as Parliament may by law provide",
+   "y": 10,
+   "g": "cut",
+   "end": 1956,
+   "x": [],
+   "p": 0,
+   "w": "It was to last ten years. The reorganisation of the States in 1956 abolished that class of State, so it ended early."
+  },
+  {
+   "k": "deals",
+   "a": "278",
+   "t": "Money agreements with those States",
+   "q": "shall continue in force for a period not exceeding ten years from the commencement of this Constitution",
+   "y": 10,
+   "g": "cut",
+   "end": 1956,
+   "x": [],
+   "p": 0,
+   "w": "Ten years at most. Removed in 1956 with the class of State it was about."
+  },
+  {
+   "k": "border",
+   "a": "306",
+   "t": "Import taxes between States",
+   "q": "for such period not exceeding ten years from the commencement of this Constitution as may be specified in the agreement",
+   "y": 10,
+   "g": "cut",
+   "end": 1956,
+   "x": [],
+   "p": 0,
+   "w": "Some former princely States taxed goods from the rest of India, and could go on for up to ten years. Removed in 1956."
+  }
+ ]
+}

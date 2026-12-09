@@ -31,3 +31,5 @@ open Vidhan
 #print axioms Hindsight.prime_minister_beyond_courts
 #print axioms Hindsight.amendments_beyond_courts
 #print axioms Cases.CaughtEarly.no_leave_after_one_month
+#print axioms Sunsets.eighty_and_seventy
+#print axioms Sunsets.school_in_ten_years
