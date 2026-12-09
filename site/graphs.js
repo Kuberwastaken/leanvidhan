@@ -3,7 +3,7 @@ import {el, get, svg, fig, tax, inr, num, up, eraOf, ERAS} from './viz.js';
 import {ink, ms, T0, T1} from './weave.js';
 import {long, who} from './strip.js';
 const $ = i => document.getElementById(i);
-export const tabs = (box, names, pick, first = 0) => { const B = names.map((n, i) => { const b = el('button', '', n); b.onclick = () => on(i); box.append(b); return b; }), on = i => { B.forEach((b, j) => b.setAttribute('aria-pressed', i === j)); pick(i); }; on(first); };
+export const tabs = (box, names, pick, first = 0) => { const B = names.map((n, i) => { const b = el('button', '', n); b.onclick = () => on(i); box.append(b); return b; }), on = i => { B.forEach((b, j) => b.setAttribute('aria-pressed', i === j)); if (box.scrollWidth > box.clientWidth) box.scrollTo({left: B[i].offsetLeft - box.offsetLeft - 60, behavior: 'smooth'}); pick(i); }; on(first); };
 
 /* ---------------------------------------------------------------- what it means */
 export function meaning() { const M = [...document.querySelectorAll('.mean')]; tabs($('mtabs'), M.map(m => m.dataset.m), i => M.forEach((m, j) => { m.hidden = i !== j; })); }
@@ -164,7 +164,36 @@ export async function broken() {
   const G = await get('broken.json'), Y0 = 1947, Y1 = 2027, yr = d => +d.slice(0, 4) + (+d.slice(5, 7) - 1) / 12;
   let cur = null;
   const tell = (g, r) => { const s = $('bsay'), b = el('b', '', r.t); s.replaceChildren(b, `. ${r.w}${r.w.endsWith('.') ? '' : '.'} `); if (r.u) { const a = el('a', '', 'See it'); a.href = up + r.u; s.append(a); } };
+  const box = $('brk'), SP = 4.6, DOT = 11, per = w => Math.floor(w / DOT), old = r => r.s && r.s < '2025', need = w => G.reduce((h, g) => { const a = g.r.filter(old).length, b = g.r.length - a; return h + 26 + a * SP + (b ? 6 + Math.ceil(b / per(w)) * DOT : 0) + 18; }, 26);
+  const fit = () => { const w = box.clientWidth, v = w < 760 ? Math.ceil(need(w)) + 'px' : ''; if (box.style.height !== v) box.style.height = v; };
+  fit();
+  addEventListener('resize', fit);
+  const phone = (s, w, h) => {
+    const X = y => (y - Y0) / (Y1 - Y0) * w, pick = (g, r) => { if (cur === r) return; cur = r; tell(g, r); F.go(); };
+    let y = 24;
+    for (let t = 1950; t <= 2010; t += 20) s.append(svg('line', {x1: X(t), x2: X(t), y1: 20, y2: h, class: 'hair'}), svg('text', {x: X(t), y: 13, class: 'tick', 'text-anchor': t === 1950 ? 'start' : 'middle'}, t));
+    G.forEach(g => {
+      s.append(svg('text', {x: 0, y: y + 16, class: 'gh'}, g.k), svg('text', {x: w, y: y + 16, class: 'gh', 'text-anchor': 'end'}, num(g.n)));
+      y += 26;
+      const a = g.r.filter(old), b = g.r.filter(r => !old(r)), c = `fill:var(--${g.c})`, top = y;
+      a.forEach((r, i) => { const th = Math.min(SP - .9, Math.max(1.5, Math.log2(r.n + 1) * .8)); s.append(svg('rect', {x: X(yr(r.s)), y: y + i * SP, width: Math.max(2, w - X(yr(r.s))), height: th, class: 'bk' + (cur === r ? ' on' : ''), style: c})); });
+      y += a.length * SP;
+      if (a.length) { const e = svg('rect', {x: 0, y: top, width: w, height: a.length * SP, class: 'grab'}); e.onclick = v => pick(g, a[Math.max(0, Math.min(a.length - 1, Math.floor((v.clientY - s.getBoundingClientRect().top - top) / SP)))]); s.append(e); }
+      if (b.length) {
+        y += 6;
+        const t2 = y, n = per(w);
+        b.forEach((r, i) => s.append(svg('circle', {cx: (i % n) * DOT + 5, cy: y + Math.floor(i / n) * DOT + 4, r: 3.8, class: 'bk' + (cur === r ? ' on' : ''), style: c})));
+        y += Math.ceil(b.length / n) * DOT;
+        const e = svg('rect', {x: 0, y: t2 - 4, width: w, height: y - t2 + 6, class: 'grab'});
+        e.onclick = v => { const q = s.getBoundingClientRect(), i = Math.max(0, Math.min(Math.ceil(b.length / n) - 1, Math.floor((v.clientY - q.top - t2) / DOT))) * n + Math.floor((v.clientX - q.left) / DOT); pick(g, b[Math.max(0, Math.min(b.length - 1, i))]); };
+        s.append(e);
+      }
+      y += 18;
+      s.append(svg('line', {x1: 0, x2: w, y1: y - 9, y2: y - 9, class: 'hair'}));
+    });
+  };
   const F = fig($('brk'), (s, w, h) => {
+    if (w < 760) return phone(s, w, h);
     const sm = w < 760, l = sm ? 0 : 250, rr = sm ? 46 : 70, X = y => l + (y - Y0) / (Y1 - Y0) * (w - l - rr);
     let y = 30;
     const total = G.reduce((n, g) => n + g.r.length, 0), room = h - 30 - G.length * (sm ? 50 : 34), step = room / total;
