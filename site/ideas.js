@@ -135,3 +135,29 @@ export async function tries(law) {
   const rows = () => { const L = top(), m = L[0][1]; $('tra').parentNode.hidden = g; $('tra').closest('.trg').classList.toggle('solo', g); $('tra').replaceChildren(...L.map(([a, n]) => { const b = el('button'), i = el('i'); i.style.width = n / m * 100 + '%'; b.append(i, el('span', '', about(a)), el('em', '', n)); b.setAttribute('aria-pressed', a === art); b.onclick = () => { art = art === a ? null : a; cur = null; rows(); tell(); F.go(); }; return b; })); };
   tabs($('tt'), ['MPs on their own', 'The Government'], i => { g = i === 1; art = null; cur = null; rows(); tell(); F.go(); });
 }
+
+/* ------------------------------------------------------------------ how long a mistake lasts before it is fixed */
+export async function lasting(FA) {
+  const H = await get('hindsight.json'), yr = d => +d.slice(0, 4) + (+d.slice(5, 7) - 1) / 12 + (+d.slice(8, 10) - 1) / 365, span = (a, b) => { const y = yr(b) - yr(a); return y < 1 / 12 ? `${Math.max(1, Math.round(y * 365))} days` : y < 1 ? `${Math.round(y * 12)} months` : `${Math.round(y)} year${Math.round(y) === 1 ? '' : 's'}`; };
+  const R = [...FA.faults.filter(f => f.since && f.until).map(f => ({t: f.head, a: f.since, b: f.until, w: f.why, by: 'a later amendment or order', k: 'Constitution'})),
+    ...H.laws.filter(l => l.to).map(l => ({t: l.t, a: l.f, b: l.to, w: l.next, k: l.n ? 'Constitution' : 'law'}))].sort((p, q) => (yr(q.b) - yr(q.a)) - (yr(p.b) - yr(p.a)));
+  const yrs = R.map(r => yr(r.b) - yr(r.a)).sort((a, b) => a - b), med = yrs[Math.floor(yrs.length / 2)];
+  let cur = R[0];
+  const tell = () => $('fixs').replaceChildren(el('b', '', cur.t), `: ${span(cur.a, cur.b)}, from ${cur.a.slice(0, 4)} to ${cur.b.slice(0, 4)}. ${cur.w}`);
+  const box = $('fixf'), fit = () => { const v = R.length * (box.clientWidth < 760 ? 38 : 30) + 34 + 'px'; if (box.style.height !== v) box.style.height = v; };
+  fit();
+  addEventListener('resize', fit);
+  const F = fig(box, (s, w, h) => {
+    const sm = w < 760, rh = sm ? 38 : 30, l = sm ? 0 : Math.min(470, w * .34), X = y => l + (y - 1950) / 77 * (w - l - 8);
+    for (let t = 1950; t <= 2020; t += sm ? 20 : 10) s.append(svg('line', {x1: X(t), x2: X(t), y1: 20, y2: h, class: 'hair'}), svg('text', {x: X(t), y: 13, class: 'tick', 'text-anchor': t === 1950 ? 'start' : 'middle'}, t));
+    R.forEach((r, i) => {
+      const y = 26 + i * rh, by = sm ? y + 19 : y + 8, on = r === cur;
+      s.append(svg('text', {x: 0, y: sm ? y + 13 : y + 19, class: 'ptx'}, r.t), svg('rect', {x: X(yr(r.a)), y: by, width: Math.max(3, X(yr(r.b)) - X(yr(r.a))), height: 11, class: (r.k === 'law' ? 'hot' : 'sol') + (on ? ' pon' : '')}), svg('text', sm ? {x: w, y: y + 13, class: 'tick', 'text-anchor': 'end'} : {x: l - 18, y: y + 19, class: 'tick', 'text-anchor': 'end'}, span(r.a, r.b)));
+      const g = svg('rect', {x: 0, y, width: w, height: rh, class: 'grab'});
+      g.onpointerenter = g.onclick = () => { if (cur !== r) { cur = r; tell(); F.go(); } };
+      s.append(g);
+    });
+  });
+  $('fixs').dataset.med = med;
+  tell();
+}

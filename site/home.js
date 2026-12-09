@@ -183,8 +183,8 @@ if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
 
 /* ------------------------------------------------------------------ everything else */
 /* each on its own, so that one failure cannot blank the page */
-const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => G.machine(), () => G.broken(), () => F.report(), () => G.fines(), () => I.tries(law), () => I.expiry(), () => I.repeal(), () => F.tryit(law), () => F.numbers(law), () => F.past(), () => F.asking(law)];
-const near = [['brk', 'bsay'], ['life', 'lsay'], ['exp', 'exsay'], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
+const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => G.machine(), () => G.broken(), () => F.report(), () => G.fines(), () => I.tries(law), () => I.expiry(), () => I.lasting(FA), () => I.repeal(), () => F.tryit(law), () => F.numbers(law), () => F.past(), () => F.asking(law)];
+const near = [['brk', 'bsay'], ['life', 'lsay'], ['exp', 'exsay'], ['fixf', 'fixs'], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
 near.push(['pch', 'psay']);
 near.forEach(([a, b, o]) => beside($(a), $(b), o));
 if (touch) $('mac').addEventListener('click', e => { if (e.target.closest('.node')) setTimeout(() => sheet([$('msay').cloneNode(true), $('mlist').cloneNode(true)]), 30); });

@@ -320,6 +320,23 @@ svg .rp.me{fill:var(--bg);fill-opacity:1;stroke:var(--ink);stroke-width:3}
 .top8 [aria-pressed=true] i{background:none!important}
 #price .fig{height:clamp(320px,32vw,460px)}
 .verb.one{border:0;padding-top:0}
+/* ------------------------------------------------------------------ the story: parts, figures that line up */
+.part8{padding-top:clamp(90px,9vw,150px);margin-bottom:-24px}
+.part8 span{display:block;font:600 15px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--e2);margin-bottom:12px}
+.part8 h2{font-size:clamp(40px,4.6vw,68px);line-height:1.02;margin:0;border-top:3px solid var(--ink);padding-top:16px;max-width:none}
+.part8 p{font:400 clamp(19px,1.6vw,23px)/1.42 var(--serif);color:var(--mute);margin:14px 0 0;max-width:46em}
+.age8{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 44px;margin:30px 0 0;border-top:1px solid var(--hair);padding-top:20px}
+.age8 b{display:block;font:400 clamp(44px,4.4vw,64px)/1 var(--serif);color:var(--e2)}
+.age8 span{display:block;color:var(--mute);margin-top:6px;max-width:24ch}
+.fixf{height:auto}
+.code8{border-top:1px solid var(--hair);padding-top:30px}
+.code8>h3{font-size:28px;margin-bottom:.3em}
+.code8>p{font-size:18px;color:var(--mute)}
+.duo{align-items:start}
+.duo>div>h3:first-child{margin-top:0}
+.exq{min-height:0}
+#exn{min-height:0;margin-bottom:22px}
+#exs{height:170px}
 /* library */
 .lib{padding-top:clamp(20px,3vw,44px)}
 .libh p{margin:12px 0 18px;color:var(--mute);font-size:18px;max-width:74ch}
@@ -1117,6 +1134,17 @@ svg .exl{font-size:14.5px}
 .mplain p{margin-bottom:.7em}
 .fell li{font-size:16px;line-height:1.4}
 .dots i{width:13px;height:13px}
+.part8{padding-top:70px;margin-bottom:-16px}
+.part8 h2{font-size:34px}
+.part8 p{font-size:18px}
+.age8{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:20px}
+.age8>div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;align-items:baseline}
+.age8 b{font-size:38px}
+.age8 span{margin:0;font-size:15.5px}
+.code8{padding-top:20px}
+#exs{height:140px}
+.code8>h3{font-size:22px}
+.code8>p{font-size:16.5px}
 .btest{margin-bottom:18px}
 .seek:not(.sm) input{font-size:18px!important}
 .fh.side p{margin-top:.45em}

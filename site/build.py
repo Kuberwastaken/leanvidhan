@@ -178,6 +178,7 @@ class Site:
         G = [("Mentions a repealed law", "the law it refers to is no longer in force", "e2", dead), ("Mentions something missing", "a section or article that does not exist", "e2", [r for r in fam("Reference")] + mis), ("Out of date", "mentions offices, coins or kinds of State that no longer exist", "e4", fos), ("Old names", "the State has been renamed since", "e4", old),
              ("No longer valid", "struck down, expired or never in force, but still printed", "e6", fam("Status")), ("Impossible or contradictory", "cannot be followed as written", "e5", fam("Logic", "Alignment", "Grammar")), ("Printing mistakes", "in the 2026 edition of the Constitution", "e1", fam("Print", "Apparatus"))]
         s.broken = sum(r["n"] for *_, R in G for r in R)
+        s.G = G
         w("broken.json", [{"k": k, "d": d, "c": c, "n": sum(r["n"] for r in R), "r": sorted(R, key=lambda r: (r["s"] or "9", -r["n"]))} for k, d, c, R in G])
 
     # ------------------------------------------------------------ data for the scripts
@@ -453,11 +454,17 @@ class Site:
         src = [f.read_text("utf8") for f in (ROOT / "Leanvidhan").rglob("*.lean")]
         n = lambda p: sum(len(re.findall(p, x, re.M)) for x in src)
         news = "".join(f'<li><time datetime="{d}">{day(d)}</time><p>{E(t)} <a href="{u}">More</a></p></li>' for d, t, u in J("updates.json"))
-        state = [(f"{n(r'^theorem '):,}", "statements proved, each checked by Lean"), (str(n(r"\bsorry\b")), "gaps left in the proofs. Lean calls a gap <code>sorry</code>"), ("3", "basic assumptions, the standard ones in Lean"), (f"{s.sum['edits']}", "changes made to the 1949 text, all re-run"), ("2,623", "rules noted, each with a checked quote"), ("2,955 of 2,974", "deliberate mistakes caught, when we tested the checker"), (f"{len(src)}", f"files, {sum(x.count(chr(10)) for x in src):,} lines of code")]
-        assert state[1][0] == "0"
+        lines = sum(x.count(chr(10)) for x in src)
+        state = [(f"{lines:,}", f"lines of Lean in {len(src)} files, every one checked by the computer"), (f"{n(r'^theorem '):,}", "statements proved, each checked by Lean"), (str(n(r"\bsorry\b")), "gaps left in the proofs. Lean calls a gap <code>sorry</code>"), ("3", "basic assumptions, the standard ones in Lean"), (f"{s.sum['edits']}", "changes made to the 1949 text, all re-run"), ("2,623", "rules noted, each with a checked quote"), ("2,955 of 2,974", "deliberate mistakes caught, when we tested the checker")]
+        assert state[2][0] == "0"
+        age = lambda r: 2026.4 - (int(r["s"][:4]) + (int(r["s"][5:7]) - 1) / 12)
+        rows = [r for *_, R in s.G for r in R if r["s"]]
+        dated = [f for f in s.faults["faults"] if f.get("since")]
+        crim = sum(r["n"] for r in rows if r["t"] in ("Code of Criminal Procedure, 1973", "Indian Penal Code, 1860", "Indian Evidence Act, 1872"))
+        assert crim > 1000, crim
         pr = sum(f["grade"] == "proved" for f in s.faults["faults"])
         from explore import atoms
-        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{BROKEN}": f"{s.broken:,}", "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
+        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{BROKEN}": f"{s.broken:,}", "{LEANLINES}": f"{lines:,}", "{OLDN}": f"{sum(r['n'] for r in rows if age(r) > 50):,}", "{NEWN}": f"{crim:,}", "{FIXN}": str(sum(1 for f in dated if f.get("until"))), "{DATEDN}": str(len(dated)), "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
                 "{THREADS}": f"{sum(len(atoms(v)) for v in s.V.values()):,}"}
         for path, f, t, d, js, cls in (("", "home", "Leanvidhan", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
                                   ("explore/charts", "charts", "More charts", "Which parts of the Constitution change most, which laws mention which, and how the wording of laws has changed.", "charts.js", "home"),
