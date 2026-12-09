@@ -51,3 +51,14 @@ const th = document.getElementById('th');
 th.onclick = () => { const d = document.documentElement.dataset.theme !== 'dark'; if (d) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme; try { localStorage.look = d ? 'dark' : 'light'; } catch { /* private window */ } dispatchEvent(new Event('theme')); };
 if (innerWidth < 1080) document.querySelector('.dn')?.removeAttribute('open');
 addEventListener('keydown', e => { if ((e.key === '/' && !e.ctrlKey && !e.metaKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) || (e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey))) { e.preventDefault(); open(); } });
+
+/* the menu, on phones */
+{
+  const m = document.getElementById('mb'), t = m?.closest('.top');
+  if (m) {
+    const set = o => { t.classList.toggle('open', o); m.setAttribute('aria-expanded', o); m.setAttribute('aria-label', o ? 'Close the menu' : 'Menu'); };
+    m.onclick = () => set(!t.classList.contains('open'));
+    t.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => set(false)));
+    addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+  }
+}

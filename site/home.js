@@ -7,7 +7,10 @@ import * as I from './ideas.js';
 import {beside, card, away, sheet, touch} from './float.js';
 
 const $ = i => document.getElementById(i);
-const [D, S, R, B, FA, law] = await Promise.all(['data.json', 'spans.json', 'refs.json', 'bills.json', 'faults.json', 'law.json'].map(get));
+/* each file is fetched once; the hero waits for its own two only */
+const P8 = f => (P8[f] ??= get(f));
+['refs.json', 'bills.json', 'faults.json', 'law.json'].forEach(P8);
+const [D, S] = await Promise.all(['data.json', 'spans.json'].map(P8));
 const W = thread(D, S);
 let C = ink();
 const small = () => innerWidth < 760, faded = c => c.map((v, i) => v + (C.bg[i] - v) * .8);
@@ -70,7 +73,7 @@ function picture(id, build) {
     o.classList.toggle('late', time > 0);
     p.L.to(build(w, h, p), time);
   }};
-  const start = () => { if (p.L) return; p.L = new Loom(c, W); p.L.size(); p.L.to(cloth(W, p.L.w, p.L.h, T1, q => [C.era[q.era]]), 0); };
+  const start = () => { if (p.L) return; p.L = new Loom(c, W); p.L.size(); p.L.to(cloth(W, p.L.w, p.L.h, T1, q => [C.era[q.era]]), 0); box.classList.add('ready'); };
   new IntersectionObserver((e, io) => { if (!e[0].isIntersecting) return; io.disconnect(); start(); }, {rootMargin: '600px'}).observe(box);
   new IntersectionObserver((e, io) => { if (!e[0].isIntersecting) return; io.disconnect(); start(); p.on = true; p.go(id === 'refp' || id === 'piles' ? 2400 : 1400); }, {threshold: id === 'refp' || id === 'piles' ? .55 : .3}).observe(box);
   let was = 0;
@@ -90,6 +93,31 @@ const P1 = picture('piles', (w, h, {o, k}) => {
   return p.layout;
 });
 tips($('piles'), () => P1.L);
+
+/* ------------------------------------------------------------------ everything else */
+/* each figure draws when you come near it, as soon as its own data is here, and on its own, so one failure cannot blank the page */
+const io8 = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io8.unobserve(e.target); (async () => e.target._run())().catch(x => console.error(x)); }), {rootMargin: '1000px 0px'});
+const when = (id, f) => { const t = $(id); if (!t) return; t._run = f; io8.observe(t); };
+const lawP = () => P8('law.json');
+when('mtabs', () => G.meaning());
+when('p2c', async () => F.primer(await lawP()));
+when('n8t', async () => F.numbers(await lawP()));
+when('ring', () => G.rings(D));
+when('life', () => G.lives(W, D));
+when('mac', () => G.machine());
+when('brk', () => G.broken());
+when('fixf', async () => I.lasting(await P8('faults.json')));
+when('al8', () => F.report());
+when('fines', () => G.fines());
+when('voice', () => G.voice());
+when('trf', async () => I.tries(await lawP()));
+when('exp', () => I.expiry());
+when('pwf', () => I.power());
+when('rpf', () => I.repeal());
+when('ptx', async () => F.tryit(await lawP()));
+when('ptry', () => F.past());
+when('haq', async () => F.asking(await lawP()));
+const [R, B, FA, law] = await Promise.all(['refs.json', 'bills.json', 'faults.json', 'law.json'].map(P8));
 
 let arcs = null;
 const tell = a => {
@@ -180,19 +208,18 @@ tips($('billp'), () => P5.L);
 addEventListener('theme', () => { C = ink(); at(now); T.draw(); pics.forEach(p => p.go(0)); });
 /* woven once, from 1949 to today */
 if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
+$('pic').classList.add('ready');
 
-/* ------------------------------------------------------------------ everything else */
-/* each on its own, so that one failure cannot blank the page */
-const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => G.machine(), () => G.broken(), () => F.report(), () => G.fines(), () => G.voice(), () => I.tries(law), () => I.expiry(), () => I.power(), () => I.lasting(FA), () => I.repeal(), () => F.tryit(law), () => F.numbers(law), () => F.past(), () => F.asking(law)];
 const near = [['brk', 'bsay'], ['life', 'lsay'], ['exp', 'exsay'], ['fixf', 'fixs'], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
 near.push(['pch', 'psay']);
 near.forEach(([a, b, o]) => beside($(a), $(b), o));
 if (touch) $('mac').addEventListener('click', e => { if (e.target.closest('.node')) setTimeout(() => sheet([$('msay').cloneNode(true), $('mlist').cloneNode(true)]), 30); });
-for (const f of each) (async () => f())().catch(e => console.error(e));
 if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 
 /* a pointer rests on each figure until you have used it */
 const ptrs = [...document.querySelectorAll('.ptr')], place = () => ptrs.forEach(p => { const n = p.nextElementSibling, i = p.firstElementChild; i.style.left = p.dataset.x * 100 + '%'; i.style.top = p.dataset.y * n.offsetHeight + 'px'; });
 ptrs.forEach(p => ['pointerenter', 'pointerdown'].forEach(e => p.nextElementSibling.addEventListener(e, () => p.classList.add('gone'), {once: true})));
+/* and appears only once there is something under it */
+ptrs.forEach(p => { const n = p.nextElementSibling, ok = () => n.classList.contains('ready') || n.querySelector('svg *'); if (ok()) { p.classList.add('on'); return; } const m = new MutationObserver(() => { if (ok()) { m.disconnect(); p.classList.add('on'); place(); } }); m.observe(n, {subtree: true, childList: true, attributes: true, attributeFilter: ['class']}); });
 place();
 addEventListener('resize', place);
