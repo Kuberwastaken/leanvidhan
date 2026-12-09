@@ -487,7 +487,7 @@ class Site:
         from explore import atoms
         sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{BROKEN}": f"{s.broken:,}", "{LEANLINES}": f"{lines:,}", "{OLDN}": f"{sum(r['n'] for r in rows if age(r) > 50):,}", "{NEWN}": f"{crim:,}", "{FIXN}": str(sum(1 for f in dated if f.get("until"))), "{DATEDN}": str(len(dated)), "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
                 "{THREADS}": f"{sum(len(atoms(v)) for v in s.V.values()):,}"}
-        for path, f, t, d, js, cls in (("", "home", "Leanvidhan", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
+        for path, f, t, d, js, cls in (("", "home", "The Indian Constitution Lean Formalisation Project", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
                                   ("explore/charts", "charts", "More charts", "Which parts of the Constitution change most, which laws mention which, and how the wording of laws has changed.", "charts.js", "home"),
                                   ("ask", "ask", "Ask the Constitution", "Type any words and see every day since 1950 on which the Constitution of India said them.", "ask.js", "askp"),
                                   ("learn", "learn", "Learn", "Write law in six small steps, checked as you type.", "learn.js", "write"),
