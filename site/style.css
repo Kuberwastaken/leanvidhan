@@ -224,8 +224,8 @@ input[type=search]{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .seek input:focus{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
 .seek.sm{margin:0;flex:0 0 250px}
 .seek.sm input{font:400 16px/1.3 var(--sans);padding:8px 12px 7px 38px;background-size:18px;background-position:12px 50%;border-radius:8px}
-.brand{display:inline-flex;align-items:center}
-.brand svg{width:29px;height:26px;margin-right:11px;fill:none;stroke:currentColor;stroke-width:7}
+.brand{display:inline-flex;align-items:baseline;gap:0}
+.brand svg{height:1.24em;width:auto;margin-right:.42em;fill:none;stroke:currentColor;stroke-width:40;overflow:visible;align-self:baseline;transform:translateY(.06em)}
 .top nav a:first-child{background:var(--ink);color:var(--bg);border-radius:99px;padding:8px 18px 7px;line-height:1.3;text-decoration:none!important}
 .top nav{align-items:center}
 .go8{margin:0 0 18px}
@@ -344,6 +344,24 @@ svg .pwt{fill:var(--mute);font-size:14px}svg .pwt.on{fill:var(--ink);font-weight
 .pw8 button{padding-block:4px 3px}
 #pws q{font:inherit;font-style:italic}
 .pw8 i.neg{background:color-mix(in oklab,var(--e2) 30%,var(--wash))}
+/* one huge number, in four steps */
+.num8 .lede8{font:400 clamp(19px,1.6vw,23px)/1.42 var(--serif);color:var(--mute);margin:0 0 4px;max-width:46em}
+.n8st{list-style:none;margin:8px 0 0;padding:0}
+.n8st>li{display:grid;grid-template-columns:2.6em minmax(0,1fr);gap:0 26px;padding:24px 0 22px;border-top:1px solid var(--hair)}
+.n8st>li>b{display:grid;place-items:center;width:2.1em;height:2.1em;border-radius:50%;border:1.5px solid var(--ink);font:400 20px/1 var(--serif)}
+.n8st h4{font:400 clamp(20px,1.7vw,24px)/1.3 var(--serif);margin:3px 0 14px}
+.n8st h4 span{color:var(--mute)}
+.n8st .k{margin:10px 0 0}
+.big8{font-size:clamp(16px,1.5vw,22px)!important;line-height:1.5;color:var(--ink)}
+.eqs2{display:grid;grid-template-columns:1fr 1fr;gap:20px 44px}
+.eqs2>div{border-left:4px solid;padding:2px 0 2px 18px}
+.eqs2 .l{border-color:color-mix(in oklab,var(--e1) 60%,var(--bg))}.eqs2 .r{border-color:color-mix(in oklab,var(--e3) 60%,var(--bg))}
+.eqs2 q{display:block;font-size:clamp(22px,2vw,30px);line-height:1.2;quotes:none;min-height:1.2em}
+.eqs2 .eq{font:400 17px/1.4 var(--mono);margin:8px 0 2px}
+.eqs2 .l .eq{color:var(--e1)}.eqs2 .r .eq{color:var(--e3)}
+.eqs2 .dig{color:var(--mute);font-size:13px}
+.n8st .wall8{max-height:3em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 40%,#0000);mask-image:linear-gradient(#000 40%,#0000);margin:12px 0 4px;font-size:clamp(14px,1.2vw,18px)!important}
+.n8st .wall8.open{max-height:none;-webkit-mask-image:none;mask-image:none}
 /* library */
 .lib{padding-top:clamp(20px,3vw,44px)}
 .libh p{margin:12px 0 18px;color:var(--mute);font-size:18px;max-width:74ch}
@@ -1149,6 +1167,15 @@ svg .exl{font-size:14.5px}
 .age8 b{font-size:38px}
 .age8 span{margin:0;font-size:15.5px}
 .code8{padding-top:20px}
+.num8 .lede8{font-size:18px}
+.n8st>li{grid-template-columns:2em minmax(0,1fr);gap:0 12px;padding:18px 0 16px}
+.n8st>li>b{font-size:16px}
+.n8st h4{font-size:19px;margin-bottom:10px}
+.big8{font-size:14px!important}
+.eqs2{grid-template-columns:minmax(0,1fr);gap:14px}
+.eqs2 q{font-size:21px}
+.eqs2 .eq{font-size:15px}
+.n8st .tiles{margin-right:calc(var(--g)*-1)}
 #exs{height:140px}
 .pwf{height:300px}
 .pw8 button:nth-child(n+9){display:grid}
