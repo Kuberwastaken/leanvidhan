@@ -161,3 +161,28 @@ export async function lasting(FA) {
   $('fixs').dataset.med = med;
   tell();
 }
+
+/* ------------------------------------------------------------------ who gained powers, and who lost them */
+export async function power() {
+  const P = await get('powers.json'), T = P.dates.map(d => +d.slice(0, 4) + (+d.slice(5, 7) - 1) / 12), K = [['Powers', 'powers'], ['Duties', 'duties'], ['Rights and immunities', 'rights and immunities']];
+  let k = 0, sel = 'State Legislatures', hov = null;
+  const v = (g, i) => P.n[g][k][i], last = T.length - 1, order = () => [...P.groups].sort((a, b) => (v(b, last) - v(b, 0)) - (v(a, last) - v(a, 0)) || v(b, last) - v(a, last));
+  const tell = () => {
+    const g = sel, b = P.big.filter(x => x.actor === g && (k === 0 ? x.kind === 'power' : k === 1 ? x.kind === 'duty' : /right|immunity/.test(x.kind))), s = $('pws'), lo = Math.min(...P.n[g][k]), hi = Math.max(...P.n[g][k]);
+    s.replaceChildren(el('b', '', g), `: ${v(g, 0)} ${K[k][1]} in 1950, ${v(g, last)} today${hi > Math.max(v(g, 0), v(g, last)) ? `, at most ${hi}` : ''}${lo < Math.min(v(g, 0), v(g, last)) ? `, at least ${lo}` : ''}.`);
+    if (b.length) { const x = b[0]; s.append(` The biggest change: the ${x.amendment}, ${x.date.slice(0, 4)}, ${x.change > 0 ? '+' : ''}${x.change}. For example, article ${x.art}: `, el('q', '', x.q)); }
+  };
+  const F = fig($('pwf'), (s, w, h) => {
+    const sm = w < 760, rr = sm ? 6 : 150, top = Math.max(...P.groups.map(g => Math.max(...P.n[g][k]))), X = y => (y - 1950) / 77 * (w - rr), Y = n => h - 24 - n / top * (h - 40);
+    for (let t = 1950; t <= 2020; t += sm ? 20 : 10) s.append(svg('line', {x1: X(t), x2: X(t), y1: 6, y2: h - 22, class: 'hair'}), svg('text', {x: X(t), y: h - 5, class: 'tick', 'text-anchor': t === 1950 ? 'start' : 'middle'}, t));
+    const path = g => P.n[g][k].map((n, i) => `${i ? `H${X(T[i])}V` : `M${X(T[i])},`}${Y(n)}`).join('') + `H${X(2026.4)}`;
+    P.groups.filter(g => g !== sel).forEach(g => s.append(svg('path', {d: path(g), class: 'pwl'})));
+    s.append(svg('path', {d: path(sel), class: 'pwl on'}));
+    if (!sm) { const L = order().slice(0, 4).concat(sel).filter((g, i, a) => a.indexOf(g) === i).map(g => [g, Y(v(g, last)) + 5]).sort((a, b) => a[1] - b[1]); L.forEach((p, i) => { if (i && p[1] < L[i - 1][1] + 17) p[1] = L[i - 1][1] + 17; }); const over = Math.max(0, L[L.length - 1][1] - (h - 26)); L.forEach(([g, y]) => s.append(svg('text', {x: X(2026.4) + 8, y: y - over, class: g === sel ? 'pwt on' : 'pwt'}, `${g} ${v(g, last)}`))); }
+    P.big.filter(x => x.actor === sel && Math.abs(x.change) >= 5).forEach(x => { const i = P.dates.indexOf(x.date); if (i < 0) return; s.append(svg('circle', {cx: X(T[i]), cy: Y(P.n[sel][k][i]), r: 4, class: 'dot'})); });
+    s.onpointermove = s.onclick = e => { const b = s.getBoundingClientRect(), y = 1950 + (e.clientX - b.left) / (w - rr) * 77, i = Math.max(0, T.findLastIndex(t => t <= y)), q = $('pws'); if (i === hov) return; hov = i; const ch = P.groups.map(g => [g, P.n[g][k][i] - (i ? P.n[g][k][i - 1] : 0)]).filter(c => c[1]); q.replaceChildren(el('b', '', `${P.dates[i].slice(0, 4)}, ${P.acts[i]}`), ch.length ? `: ${ch.map(([g, c]) => `${g} ${c > 0 ? '+' : ''}${c}`).join(', ')}.` : ': no change here.'); };
+    s.onpointerleave = () => { hov = null; tell(); };
+  });
+  const rows = () => { const L = order(), m = Math.max(...L.map(g => Math.abs(v(g, last) - v(g, 0)))) || 1; $('pwr').replaceChildren(...L.map(g => { const b = el('button'), d = v(g, last) - v(g, 0), i = el('i'); i.style.width = Math.abs(d) / m * 50 + '%'; i.className = d < 0 ? 'neg' : ''; b.append(i, el('span', '', g), el('em', '', `${v(g, 0)} → ${v(g, last)}`)); b.setAttribute('aria-pressed', g === sel); b.onclick = () => { sel = g; rows(); tell(); F.go(); }; return b; })); };
+  tabs($('pwk'), K.map(x => x[0]), i => { k = i; rows(); tell(); F.go(); });
+}

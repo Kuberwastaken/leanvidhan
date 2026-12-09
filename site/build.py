@@ -225,6 +225,13 @@ class Site:
         ext = [[o["e"]["date"], o["e"]["act"]] for o in s.V["334"]["ops"]]
         assert ext == [x[:2] for x in sn["seats"]] and [x[1] for x in sn["rows"][0]["x"]] == [x[1] for x in ext], ext
         w("sunsets.json", sn)
+        pw = J("powers.json")                                             # who holds which kind of rule, on each date the text changed
+        K3 = [["power"], ["duty"], ["right", "immunity"]]
+        G3 = [g for g in pw["groups"] if g not in ("Others", "Citizens and everyone")]
+        assert pw["stats"]["today rules never found in their article"] == 0
+        w("powers.json", {"dates": [x["date"] for x in pw["series"]], "acts": [x["acts"] for x in pw["series"]], "groups": G3,
+                          "n": {g: [[sum(x["groups"].get(g, {}).get(k, 0) for k in ks) for x in pw["series"]] for ks in K3] for g in G3},
+                          "big": [{k: b[k] for k in ("date", "amendment", "actor", "kind", "change")} | {"q": b["example"]["q"][:160], "art": b["example"]["art"]} for b in pw["biggest"] if b["actor"] in G3]})
         ids = [a for a in s.V if a != "PREAMBLE"]
         parts = []
         for i, a in enumerate(ids):

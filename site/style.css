@@ -337,6 +337,13 @@ svg .rp.me{fill:var(--bg);fill-opacity:1;stroke:var(--ink);stroke-width:3}
 .exq{min-height:0}
 #exn{min-height:0;margin-bottom:22px}
 #exs{height:170px}
+.pwf{height:clamp(380px,36vw,520px)}
+svg .pwl{fill:none;stroke:var(--faint);stroke-width:1.5}
+svg .pwl.on{stroke:var(--e2);stroke-width:3.5}
+svg .pwt{fill:var(--mute);font-size:14px}svg .pwt.on{fill:var(--ink);font-weight:600}
+.pw8 button{padding-block:4px 3px}
+#pws q{font:inherit;font-style:italic}
+.pw8 i.neg{background:color-mix(in oklab,var(--e2) 30%,var(--wash))}
 /* library */
 .lib{padding-top:clamp(20px,3vw,44px)}
 .libh p{margin:12px 0 18px;color:var(--mute);font-size:18px;max-width:74ch}
@@ -1143,6 +1150,8 @@ svg .exl{font-size:14.5px}
 .age8 span{margin:0;font-size:15.5px}
 .code8{padding-top:20px}
 #exs{height:140px}
+.pwf{height:300px}
+.pw8 button:nth-child(n+9){display:grid}
 .code8>h3{font-size:22px}
 .code8>p{font-size:16.5px}
 .btest{margin-bottom:18px}
