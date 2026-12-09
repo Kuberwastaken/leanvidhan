@@ -9,8 +9,9 @@ import {beside, card, away, sheet, touch} from './float.js';
 const $ = i => document.getElementById(i);
 /* each file is fetched once; the hero waits for its own two only */
 const P8 = f => (P8[f] ??= get(f));
-['refs.json', 'bills.json', 'faults.json', 'law.json'].forEach(P8);
+P8('intro.json');
 const [D, S] = await Promise.all(['data.json', 'spans.json'].map(P8));
+['refs.json', 'bills.json', 'faults.json', 'law.json'].forEach(P8);   /* the rest, once the hero has what it needs */
 const W = thread(D, S);
 let C = ink();
 const small = () => innerWidth < 760, faded = c => c.map((v, i) => v + (C.bg[i] - v) * .8);
@@ -94,14 +95,18 @@ const P1 = picture('piles', (w, h, {o, k}) => {
 });
 tips($('piles'), () => P1.L);
 
+/* woven once, from 1949 to today */
+if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
+$('pic').classList.add('ready');
+
 /* ------------------------------------------------------------------ everything else */
 /* each figure draws when you come near it, as soon as its own data is here, and on its own, so one failure cannot blank the page */
 const io8 = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io8.unobserve(e.target); (async () => e.target._run())().catch(x => console.error(x)); }), {rootMargin: '1000px 0px'});
 const when = (id, f) => { const t = $(id); if (!t) return; t._run = f; io8.observe(t); };
 const lawP = () => P8('law.json');
 when('mtabs', () => G.meaning());
-when('p2c', async () => F.primer(await lawP()));
-when('n8t', async () => F.numbers(await lawP()));
+when('p2c', async () => F.primer(await P8('intro.json')));
+when('n8t', async () => F.numbers(await P8('intro.json')));
 when('ring', () => G.rings(D));
 when('life', () => G.lives(W, D));
 when('mac', () => G.machine());
@@ -206,9 +211,6 @@ G.tabs($('bt'), BN.map(b => `${b}${{131: 'st', 132: 'nd'}[b] || 'th'}`), i => {
 tips($('billp'), () => P5.L);
 
 addEventListener('theme', () => { C = ink(); at(now); T.draw(); pics.forEach(p => p.go(0)); });
-/* woven once, from 1949 to today */
-if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
-$('pic').classList.add('ready');
 
 const near = [['brk', 'bsay'], ['life', 'lsay'], ['exp', 'exsay'], ['fixf', 'fixs'], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
 near.push(['pch', 'psay']);

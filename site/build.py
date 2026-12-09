@@ -42,6 +42,11 @@ KIND = {"duty": "must", "ban": "must not", "power": "may"}  # the rest are named
 NAMED = {"right": "Right", "immunity": "Immunity", "definition": "Meaning", "creation": "Creation", "qualification": "Who qualifies", "limit": "Limit", "procedure": "Procedure", "effect": "Effect", "override": "Override", "goal": "Goal", "saving": "Saving"}
 
 
+# what a page needs at once, so the browser fetches it with the page instead of after its scripts
+PRE = {"home.js": '<link rel="preload" href="@hero.webp" as="image">' + "".join(f'\n<link rel="preload" href="@{f}" as="fetch" crossorigin>' for f in ("data.json", "spans.json", "intro.json"))
+       + "".join(f'\n<link rel="modulepreload" href="@{f}">' for f in ("home.js", "viz.js", "weave.js", "strip.js", "graphs.js", "figures.js", "ideas.js", "float.js", "engine.js", "editor.js", "play.js", "leanfile.js"))}
+
+
 def page(path, title, body, desc="", script="", cls="", here=None):
     """A page. `path` and the links in `body` may use the short names of places.py."""
     new = places.move(path)
@@ -64,8 +69,8 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-52WGVN3X"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});
+addEventListener('load',()=>setTimeout(()=>{{const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=GTM-52WGVN3X';document.head.append(g)}},1500));</script>
 <script>try{{if(localStorage.look==="light")delete document.documentElement.dataset.theme}}catch{{}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
@@ -79,6 +84,7 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 <link rel="manifest" href="{up}site.webmanifest">
 <meta name="theme-color" content="#0f1013">
 <link rel="preload" href="{up}fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>{PRE.get(script, "").replace("@", up)}
 <link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css">
 </head>
@@ -192,6 +198,7 @@ class Site:
         w = lambda n, x: (OUT / n).write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf8", newline="\n")
         w("data.json", {"acts": {n: a["y"] for n, a in s.acts.items()}, "arts": arts, "refs": {"good": len(s.refs["resolved_today"]), "broken": s.refs["broken"]}})
         w("law.json", {"law": {a: v["today"] for a, v in s.V.items()}, "titles": {a: v["title"] for a, v in s.V.items()}, "tests": s.charter})
+        w("intro.json", {"law": {"21": s.V["21"]["today"]}, "bytes": sum(len((v["today"] or "").encode()) for v in s.V.values())})   # all the explainers at the top need
         w("faults.json", s.faults)
         mach, spans = [], {}
         for a, rs in s.rules.items():
@@ -497,7 +504,7 @@ def main():
         shutil.rmtree(f) if f.is_dir() else f.unlink()
     s = Site()
     s.data()
-    for f in list(SITE.glob("*.js")) + [SITE / "style.css", SITE / "fonts.css", SITE / "icon.svg", SITE / "icon.png", SITE / "icon-192.png", SITE / "icon-512.png", SITE / "favicon.ico", SITE / "site.webmanifest"]:
+    for f in list(SITE.glob("*.js")) + [SITE / "style.css", SITE / "fonts.css", SITE / "icon.svg", SITE / "icon.png", SITE / "icon-192.png", SITE / "icon-512.png", SITE / "favicon.ico", SITE / "site.webmanifest", SITE / "hero.webp"]:
         shutil.copy(f, OUT / f.name)
     shutil.copytree(SITE / "fonts", OUT / "fonts")
     shutil.copy(SITE / "card.png", OUT / "card.png")

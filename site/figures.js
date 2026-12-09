@@ -205,7 +205,7 @@ export function numbers(law) {
   };
   $('n8').oninput = draw;
   draw();
-  const a = String(big(law.law['21'])), all = Object.values(law.law).reduce((t, x) => t + (x ? enc.encode(x).length : 0), 0) * Math.log10(256);
+  const a = String(big(law.law['21'])), all = (law.bytes ?? Object.values(law.law).reduce((t, x) => t + (x ? enc.encode(x).length : 0), 0)) * Math.log10(256);
   $('n8w').textContent = a;
   $('n8k').textContent = `Here is article 21, the right to life, as Lean sees it: ${a.length} digits. The whole Constitution would take about ${(all / 1e6).toFixed(1)} million.`;
   $('n8x').onclick = () => { const o = $('n8w').classList.toggle('open'); $('n8x').textContent = o ? 'Show less' : 'Show all the digits'; };

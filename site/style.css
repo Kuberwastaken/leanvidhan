@@ -391,6 +391,8 @@ svg .pwt{fill:var(--mute);font-size:14px}svg .pwt.on{fill:var(--ink);font-weight
 .fig:empty,.pic:not(.ready),#n8t:empty,#n8n:empty,#p2c:empty,#cmp:empty,#al8:empty,#tra:empty,#pwr:empty,#voice:empty,.mac:empty,#exr:empty{background:linear-gradient(90deg,var(--wash) 35%,var(--press) 50%,var(--wash) 65%) 0 0/200% 100%;animation:sk8 1.6s linear infinite;border-radius:6px}
 #n8t:empty{min-height:56px}#n8n:empty{min-height:2.4em}#p2c:empty{display:block;min-height:3.2em}#cmp:empty{min-height:180px}#al8:empty{min-height:420px}#tra:empty{min-height:320px}#pwr:empty{min-height:360px}#voice:empty{min-height:300px}
 .pic:not(.ready) canvas{opacity:0}
+:root[data-theme=dark] #pic:not(.ready){background:url(hero.webp) center/100% 100% no-repeat;animation:none}
+#pic canvas{transition:opacity .25s}
 .ptr:not(.on){opacity:0}
 @media(hover:none){.ptr path{display:none}.ptr svg{width:44px;height:44px}.ptr circle{stroke-width:2.5}}
 /* ------------------------------------------------------------------ the menu button, phones only */
