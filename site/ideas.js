@@ -1,6 +1,6 @@
 /* Time limits the Constitution set itself, repealing a law, and what members of Parliament keep proposing. */
 import {el, get, svg, fig, num, up} from './viz.js';
-import {tabs} from './graphs.js';
+import {tabs, auto} from './graphs.js';
 
 const $ = i => document.getElementById(i);
 const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
@@ -104,7 +104,7 @@ export async function repeal() {
     const w = T.length ? T.findIndex((r, i) => i && r.getAttribute('y') !== T[0].getAttribute('y')) : 1;
     paint(w > 0 ? w : T.length, true);
   }
-  EG.forEach(([s, k]) => { const b = el('button', '', s); b.onclick = () => go(k); $('rpe').append(b); });
+  auto($('rpe'), EG.map(([s, k]) => { const b = el('button', '', s); b.onclick = () => go(k); $('rpe').append(b); return b; }));
   $('rpq').oninput = () => { const v = $('rpq').value, k = K.find(k => A[k][0] === v); if (k) go(k); };
   $('rpq').onkeydown = e => { if (e.key !== 'Enter') return; const v = $('rpq').value.trim().toLowerCase(), k = v && K.filter(k => A[k][0].toLowerCase().includes(v)).sort((a, b) => (into[b] || []).length - (into[a] || []).length)[0]; if (k) go(k); };
   go(EG[0][1]);

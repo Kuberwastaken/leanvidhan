@@ -3,7 +3,17 @@ import {el, get, svg, fig, tax, inr, num, up, eraOf, ERAS} from './viz.js';
 import {ink, ms, T0, T1} from './weave.js';
 import {long, who} from './strip.js';
 const $ = i => document.getElementById(i);
-export const tabs = (box, names, pick, first = 0) => { const B = names.map((n, i) => { const b = el('button', '', n); b.onclick = () => on(i); box.append(b); return b; }), on = i => { B.forEach((b, j) => b.setAttribute('aria-pressed', i === j)); if (box.scrollWidth > box.clientWidth) box.scrollTo({left: B[i].offsetLeft - box.offsetLeft - 60, behavior: 'smooth'}); pick(i); }; on(first); };
+/* tabs marked data-auto="n" step through their first n choices while they are in view, until someone touches the section */
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+export function auto(box, B) {
+  const n = Math.min(B.length, +box.dataset.auto || 0), sec = box.closest('section') || box.parentNode;
+  if (!n || calm || n < 2) return;
+  let i = 0, t = 0, seen = false, done = false;
+  const stop = () => { done = true; clearInterval(t); };
+  ['pointerdown', 'keydown'].forEach(e => sec.addEventListener(e, ev => { if (ev.isTrusted) stop(); }, {passive: true}));
+  new IntersectionObserver(([e]) => { if (done) return; if (e.isIntersecting && !seen) { seen = true; t = setInterval(() => { i = (i + 1) % n; B[i].click(); if (i === 0) stop(); }, 2600); } else if (!e.isIntersecting && seen) { clearInterval(t); seen = false; } }, {rootMargin: '-25% 0px -35% 0px'}).observe(box);
+}
+export const tabs = (box, names, pick, first = 0) => { const B = names.map((n, i) => { const b = el('button', '', n); b.onclick = () => on(i); box.append(b); return b; }), on = i => { B.forEach((b, j) => b.setAttribute('aria-pressed', i === j)); if (box.scrollWidth > box.clientWidth) box.scrollTo({left: B[i].offsetLeft - box.offsetLeft - 60, behavior: 'smooth'}); pick(i); }; on(first); auto(box, B); };
 
 /* ---------------------------------------------------------------- what it means */
 export function meaning() { const M = [...document.querySelectorAll('.mean')]; tabs($('mtabs'), M.map(m => m.dataset.m), i => M.forEach((m, j) => { m.hidden = i !== j; })); }

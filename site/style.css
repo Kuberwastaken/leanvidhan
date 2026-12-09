@@ -329,7 +329,11 @@ svg .rp.me{fill:var(--bg);fill-opacity:1;stroke:var(--ink);stroke-width:3}
 .age8 b{display:block;font:400 clamp(44px,4.4vw,64px)/1 var(--serif);color:var(--e2)}
 .age8 span{display:block;color:var(--mute);margin-top:6px;max-width:24ch}
 .fixf{height:auto}
-.code8{border-top:1px solid var(--hair);padding-top:30px}
+.code8,.test8{border-top:1px solid var(--hair);padding-top:30px}
+.test8{padding-bottom:34px}
+.test8>h3{font-size:28px;margin-bottom:.3em}
+.test8>p:not(.how){font-size:18px;max-width:70ch}
+.test8 .age8{border:0;padding-top:4px;margin-top:18px}
 .code8>h3{font-size:28px;margin-bottom:.3em}
 .code8>p{font-size:18px;color:var(--mute)}
 .duo{align-items:start}
@@ -371,6 +375,17 @@ svg .pwt{fill:var(--mute);font-size:14px}svg .pwt.on{fill:var(--ink);font-weight
 .trp q{display:block;font-size:17px;line-height:1.4}
 .trg{align-items:start}
 @media(min-width:1001px){#tries .trg>div:nth-child(2){grid-column:2;grid-row:1/span 2}#tries .trg>.trp{grid-column:1;grid-row:2;margin-top:-6px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 36px;align-items:start}#tries .trp>p:first-child{grid-row:span 9}#tries .trg .fig{height:clamp(300px,24vw,380px)}}
+.found8{padding-top:clamp(80px,8vw,130px);margin-bottom:-30px}
+.found8 span{display:block;font:600 15px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--e2);margin-bottom:14px}
+.found8 p{font:400 clamp(24px,2.4vw,36px)/1.3 var(--serif);max-width:30em;margin:0}
+.go8{display:flex;flex-wrap:wrap;gap:12px;align-items:center;position:relative}
+.go8 .pill8,.go8 .more summary{background:var(--press);color:var(--ink);text-decoration:none;border-radius:99px;padding:12px 24px 11px;font-size:18px;line-height:1.3}
+.go8 .pill8:hover{background:var(--faint)}
+.sm8{display:none}
+.go8 .more{position:static}
+.go8 .more>div{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:8;background:var(--bg);box-shadow:0 0 0 1.5px var(--ink),0 18px 40px #0005;border-radius:10px;padding:20px 24px}
+.more div b{display:block;font:600 14px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--e2);padding:12px 0 4px;break-after:avoid}
+.doors svg{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;margin-bottom:10px;display:block}
 /* library */
 .lib{padding-top:clamp(20px,3vw,44px)}
 .libh p{margin:12px 0 18px;color:var(--mute);font-size:18px;max-width:74ch}
@@ -1048,7 +1063,8 @@ ol.tl{grid-template-columns:1fr}
 .dn nav{columns:1}
 .top{gap:18px}
 .top nav{gap:18px}
-.brand span{display:none}
+.brand{font-size:21px}
+.brand span{font-size:16px}
 .doors h2{font-size:44px}
 .foot a+a,.foot a+span{margin-left:16px}
 }
@@ -1208,6 +1224,16 @@ svg .exl{font-size:14.5px}
 .doors{gap:0}
 .doors a{border-top:1px solid var(--hair);padding:12px 0 10px}
 .doors h2{font-size:26px;margin:0}
+.doors a{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px;align-items:center}
+.doors svg{width:34px;height:34px;margin:0;grid-row:span 2}
+.found8{padding-top:60px;margin-bottom:-20px}
+.go8 .btn.solid,.go8 .pill8,.go8 .more summary{font-size:16px;padding:10px 18px 9px}
+.go8 .more>div{columns:1;max-height:70vh;overflow-y:auto}
+.lg8{display:none}
+.sm8{display:inline}
+.go8{gap:8px;flex-wrap:nowrap}
+.go8 .btn.solid,.go8 .pill8,.go8 .more summary{white-space:nowrap;padding:10px 15px 9px;font-size:15.5px}
+.found8 p{font-size:21px}
 .doors p{margin:0;font-size:15.5px}
 .foot{margin-top:44px;padding-block:26px 36px}
 .foot .made{font-size:19px}

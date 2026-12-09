@@ -80,7 +80,7 @@ def page(path, title, body, desc="", script="", cls="", here=None):
 </head>
 <body class="{cls} p-{top or 'home'}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top"><a class="brand" href="{up}"><svg viewBox="19 17 396 579" aria-hidden="true"><path d="M21 131H237M407 577.5H125.1L116.7 150C115.5 118 130 85 148 64C170 42 205 33.4 247.7 33.4C330.6 33.4 372.4 67 385.2 116.9C391 140 393.5 165 394 200L398.5 520M400.5 227.4A118.7 129.7 0 1 0 400.5 422.7"/></svg>Leanvidhan <span lang="hi">लीनविधान</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="ic" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg></button><button id="th" class="ic" aria-label="Switch between light and dark" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.600M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M18.700 5.300l-1.800 1.800M7.100 16.900l-1.800 1.800"/></g><path class="moon" d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></div>
+<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">(लीनविधान)</span></a><nav aria-label="Sections">{nav}</nav><button id="sb" class="ic" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg></button><button id="th" class="ic" aria-label="Switch between light and dark" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.600M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M18.700 5.300l-1.800 1.800M7.100 16.900l-1.800 1.800"/></g><path class="moon" d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></div>
 <main id="main">
 {body}
 </main>
@@ -465,7 +465,7 @@ class Site:
         n = lambda p: sum(len(re.findall(p, x, re.M)) for x in src)
         news = "".join(f'<li><time datetime="{d}">{day(d)}</time><p>{E(t)} <a href="{u}">More</a></p></li>' for d, t, u in J("updates.json"))
         lines = sum(x.count(chr(10)) for x in src)
-        state = [(f"{lines:,}", f"lines of Lean in {len(src)} files, every one checked by the computer"), (f"{n(r'^theorem '):,}", "statements proved, each checked by Lean"), (str(n(r"\bsorry\b")), "gaps left in the proofs. Lean calls a gap <code>sorry</code>"), ("3", "basic assumptions, the standard ones in Lean"), (f"{s.sum['edits']}", "changes made to the 1949 text, all re-run"), ("2,623", "rules noted, each with a checked quote"), ("2,955 of 2,974", "deliberate mistakes caught, when we tested the checker")]
+        state = [(f"{lines:,}", f"lines of Lean in {len(src)} files, every one checked by the computer"), (f"{n(r'^theorem '):,}", "statements proved, each checked by Lean"), (str(n(r"\bsorry\b")), "gaps left in the proofs. Lean calls a gap <code>sorry</code>"), ("3", "basic assumptions, the standard ones in Lean"), (f"{s.sum['edits']}", "changes made to the 1949 text, all re-run"), ("2,623", "rules noted, each with a checked quote")]
         assert state[2][0] == "0"
         age = lambda r: 2026.4 - (int(r["s"][:4]) + (int(r["s"][5:7]) - 1) / 12)
         rows = [r for *_, R in s.G for r in R if r["s"]]
