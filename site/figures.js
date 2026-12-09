@@ -199,6 +199,7 @@ export function numbers(law) {
     $('n8t').replaceChildren(...[...s].map((c, i) => { const b = el('button', i < k ? 'l' : 'r'); b.append(el('b', '', c === ' ' ? '·' : c), el('i', '', c.charCodeAt(0))); if (i === k) b.classList.add('cut'); b.title = 'Cut here'; b.setAttribute('aria-label', `Cut before ${c === ' ' ? 'the space' : c}`); b.onclick = () => { k = i; draw(); }; return b; }));
     const p = 256n ** BigInt(k), l = n % p, r = n / p, back = v => { let o = ''; while (v > 0n) { o += String.fromCharCode(Number(v % 256n)); v /= 256n; } return o; };
     $('n8n').textContent = fmt(n);
+    $('n8c').textContent = `${String(n).length} digits long`;
     $('n8a').textContent = `N mod 256${sup(k)}`; $('n8l').textContent = fmt(l); $('n8lw').textContent = back(l) || ' ';
     $('n8b').textContent = `N ÷ 256${sup(k)}`; $('n8r').textContent = fmt(r); $('n8rw').textContent = back(r) || ' ';
   };
@@ -206,7 +207,8 @@ export function numbers(law) {
   draw();
   const a = String(big(law.law['21'])), all = Object.values(law.law).reduce((t, x) => t + (x ? enc.encode(x).length : 0), 0) * Math.log10(256);
   $('n8w').textContent = a;
-  $('n8k').textContent = `${a.length} digits. The whole Constitution takes about ${(all / 1e6).toFixed(1)} million.`;
+  $('n8k').textContent = `Here is article 21, the right to life, as Lean sees it: ${a.length} digits. The whole Constitution would take about ${(all / 1e6).toFixed(1)} million.`;
+  $('n8x').onclick = () => { const o = $('n8w').classList.toggle('open'); $('n8x').textContent = o ? 'Show less' : 'Show all the digits'; };
 }
 
 /* ------------------------------------------------------------------ amendments that should have failed */
