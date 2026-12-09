@@ -403,9 +403,10 @@ svg .pwt{fill:var(--mute);font-size:14px}svg .pwt.on{fill:var(--ink);font-weight
 .net8{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 56px;align-items:center}
 .net8 h2{border-top:3px solid var(--ink);padding-top:16px}
 .net8>div>span{margin-bottom:12px}
-.net3d{margin:0;position:relative;aspect-ratio:1;max-height:460px;justify-self:end;width:100%}
-.net3d canvas{width:100%;height:100%;display:block}
-.net3d figcaption{position:absolute;right:0;bottom:0;font-size:14px;color:var(--mute)}
+.net8{align-items:stretch}
+.net3d{margin:0;position:relative;width:100%;min-height:320px}
+.net3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.net3d canvas.on8{cursor:pointer}
 @media(max-width:1000px){.net8{grid-template-columns:minmax(0,1fr)}.net3d{display:none}}
 /* doors: name on the left, icon on the right */
 .doors a{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:0 18px}

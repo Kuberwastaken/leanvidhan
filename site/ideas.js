@@ -1,6 +1,7 @@
 /* Time limits the Constitution set itself, repealing a law, and what members of Parliament keep proposing. */
 import {el, get, svg, fig, num, up} from './viz.js';
 import {tabs, auto} from './graphs.js';
+import {card, away, sheet, touch} from './float.js';
 
 const $ = i => document.getElementById(i);
 const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
@@ -188,31 +189,57 @@ export async function power() {
   tabs($('pwk'), K.map(x => x[0]), i => { k = i; rows(); tell(); F.go(); });
 }
 
-/* ------------------------------------------------------------------ the articles as a slowly turning network */
+/* ------------------------------------------------------------------ the articles as a slowly turning network you can point at */
 export async function net() {
   const R = await get('refs.json'), c = $('net3d'), x = c.getContext('2d'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const n = R.ids.length, ix = Object.fromEntries(R.ids.map((a, i) => [a, i])), deg = new Array(n).fill(0), E = [];
-  R.good.forEach(([a, b]) => { const p = ix[a], q = ix[b]; if (p == null || q == null || p === q) return; E.push([p, q]); deg[p]++; deg[q]++; });
+  const n = R.ids.length, ix = Object.fromEntries(R.ids.map((a, i) => [a, i])), deg = new Array(n).fill(0), E = [], out = R.ids.map(() => []), inn = R.ids.map(() => []);
+  R.good.forEach(([a, b]) => { const p = ix[a], q = ix[b]; if (p == null || q == null || p === q) return; E.push([p, q]); deg[p]++; deg[q]++; out[p].push(q); inn[q].push(p); });
   const part = new Array(n).fill(0);
   R.parts.forEach(([, s], k) => { for (let i = s; i < n; i++) part[i] = k; });
   /* articles spread on a sphere in their order, so each Part is a band */
   const P = R.ids.map((_, i) => { const y = 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), t = i * 2.399963; return [Math.cos(t) * r, y, Math.sin(t) * r]; });
   const probe = document.body.appendChild(el('i')), css = v => { probe.style.color = `var(${v})`; return getComputedStyle(probe).color; }, col = () => ['--e1', '--e3', '--e4', '--e5', '--e2', '--k'].map(css);
   probe.hidden = true;
-  let C = col(), ink = css('--ink'), a = 0, on = false, raf = 0, W = 0;
-  addEventListener('theme', () => { C = col(); ink = css('--ink'); draw(); });
-  const size = () => { const r = c.getBoundingClientRect(), d = devicePixelRatio || 1; W = r.width; c.width = r.width * d; c.height = r.height * d; x.setTransform(d, 0, 0, d, 0, 0); };
+  let C = col(), ink = css('--ink'), a = .6, tilt = .35, on = false, raf = 0, W = 0, H = 0, Q = [], hov = -1, drag = null, held = false;
+  const name = i => R.ids[i] === 'PREAMBLE' ? 'The Preamble' : `Article ${R.ids[i]}. ${R.titles[i]}`;
+  const size = () => { const r = c.getBoundingClientRect(), d = devicePixelRatio || 1; W = r.width; H = r.height; c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0); };
   function draw() {
     if (!W) size();
-    const h = c.height / (devicePixelRatio || 1), s = Math.min(W, h) * .44, cx = W / 2, cy = h / 2, ca = Math.cos(a), sa = Math.sin(a), tl = .35, ct = Math.cos(tl), st = Math.sin(tl);
-    const Q = P.map(([px, py, pz]) => { const X = px * ca + pz * sa, Z = -px * sa + pz * ca, Y = py * ct - Z * st, Z2 = py * st + Z * ct, k = 2.6 / (2.6 + Z2); return [cx + X * s * k, cy + Y * s * k, Z2]; });
-    x.clearRect(0, 0, W, h);
-    x.lineWidth = .7;
-    E.forEach(([p, q]) => { const z = (Q[p][2] + Q[q][2]) / 2; x.globalAlpha = .1 + .22 * (1 - (z + 1) / 2); x.strokeStyle = C[part[p] % 5]; x.beginPath(); x.moveTo(Q[p][0], Q[p][1]); x.lineTo(Q[q][0], Q[q][1]); x.stroke(); });
-    [...Q.keys()].sort((i, j) => Q[j][2] - Q[i][2]).forEach(i => { const z = Q[i][2], r = (1.1 + Math.sqrt(deg[i]) * .9) * (1.15 - z * .3); x.globalAlpha = .35 + .6 * (1 - (z + 1) / 2); x.fillStyle = deg[i] ? C[part[i] % 5] : ink; x.beginPath(); x.arc(Q[i][0], Q[i][1], r, 0, 7); x.fill(); });
+    const s = Math.min(W, H) * .46, cx = W / 2, cy = H / 2, ca = Math.cos(a), sa = Math.sin(a), ct = Math.cos(tilt), st = Math.sin(tilt), lit = hov >= 0 ? new Set([hov, ...out[hov], ...inn[hov]]) : null;
+    Q = P.map(([px, py, pz]) => { const X = px * ca + pz * sa, Z = -px * sa + pz * ca, Y = py * ct - Z * st, Z2 = py * st + Z * ct, k = 2.6 / (2.6 + Z2); return [cx + X * s * k, cy + Y * s * k, Z2]; });
+    x.clearRect(0, 0, W, H);
+    E.forEach(([p, q]) => {
+      const z = (Q[p][2] + Q[q][2]) / 2, mine = lit && (p === hov || q === hov);
+      x.globalAlpha = mine ? .95 : (lit ? .04 : .1 + .22 * (1 - (z + 1) / 2)); x.lineWidth = mine ? 1.6 : .7; x.strokeStyle = mine ? ink : C[part[p] % 5];
+      x.beginPath(); x.moveTo(Q[p][0], Q[p][1]); x.lineTo(Q[q][0], Q[q][1]); x.stroke();
+    });
+    [...Q.keys()].sort((i, j) => Q[j][2] - Q[i][2]).forEach(i => {
+      const z = Q[i][2], r = (1.1 + Math.sqrt(deg[i]) * .9) * (1.15 - z * .3) + (i === hov ? 3 : 0);
+      x.globalAlpha = lit ? (lit.has(i) ? 1 : .12) : .35 + .6 * (1 - (z + 1) / 2); x.fillStyle = i === hov ? ink : deg[i] ? C[part[i] % 5] : ink;
+      x.beginPath(); x.arc(Q[i][0], Q[i][1], r, 0, 7); x.fill();
+    });
     x.globalAlpha = 1;
   }
-  const tick = () => { a += .0022; draw(); if (on) raf = requestAnimationFrame(tick); };
+  const tick = () => { if (!held) a += .0022; draw(); if (on) raf = requestAnimationFrame(tick); };
+  const near = e => { const b = c.getBoundingClientRect(), px = e.clientX - b.left, py = e.clientY - b.top; let best = -1, d = 14 * 14; Q.forEach(([qx, qy, z], i) => { if (z > .35) return; const k = (qx - px) ** 2 + (qy - py) ** 2; if (k < d) { d = k; best = i; } }); return best; };
+  const info = i => { const l = el('a', '', 'Open this article'); l.href = `${up}law/${R.ids[i]}/`; return [el('b', '', name(i)), el('p', '', `${out[i].length ? `Mentions ${out[i].length} other article${out[i].length > 1 ? 's' : ''}` : 'Mentions no other article'}, and ${inn[i].length ? `is mentioned by ${inn[i].length}` : 'none mentions it'}.`), ...(touch ? [l] : [])]; };
+  c.addEventListener('pointerdown', e => { drag = [e.clientX, e.clientY, a, tilt, false]; if (e.pointerType === 'mouse') c.setPointerCapture(e.pointerId); });
+  c.addEventListener('pointermove', e => {
+    if (drag && (e.pointerType !== 'mouse' || e.buttons)) { const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; if (Math.abs(dx) + Math.abs(dy) > 6) drag[4] = true; a = drag[2] + dx / 120; tilt = Math.max(-1.2, Math.min(1.2, drag[3] + dy / 160)); hov = -1; away(); draw(); return; }
+    if (touch) return;
+    const i = near(e); held = i >= 0; c.classList.toggle('on8', i >= 0);
+    if (i !== hov) { hov = i; draw(); }
+    if (i >= 0) card(e, info(i)); else away();
+  });
+  c.addEventListener('pointerleave', () => { held = false; hov = -1; away(); c.classList.remove('on8'); draw(); });
+  c.addEventListener('pointerup', e => {
+    const moved = drag && drag[4]; drag = null;
+    if (moved) return;
+    const i = near(e);
+    if (touch) { hov = i; held = i >= 0; draw(); if (i >= 0) sheet(info(i)); }
+    else if (i >= 0) location.href = `${up}law/${R.ids[i]}/`;
+  });
+  addEventListener('theme', () => { C = col(); ink = css('--ink'); draw(); });
   new ResizeObserver(() => { size(); draw(); }).observe(c);
   new IntersectionObserver(([e]) => { on = e.isIntersecting && !calm; cancelAnimationFrame(raf); if (on) raf = requestAnimationFrame(tick); }).observe(c);
   document.addEventListener('visibilitychange', () => { if (document.hidden) { on = false; cancelAnimationFrame(raf); } });
