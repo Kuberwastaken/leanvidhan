@@ -1,0 +1,137 @@
+/* Time limits the Constitution set itself, repealing a law, and what members of Parliament keep proposing. */
+import {el, get, svg, fig, num, up} from './viz.js';
+import {tabs} from './graphs.js';
+
+const $ = i => document.getElementById(i);
+const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+
+/* ------------------------------------------------------------------ expiry dates */
+export async function expiry() {
+  const D = await get('sunsets.json'), NOW = 2026.4, R = D.rows;
+  let cur = null;
+  const tell = r => {
+    const s = $('exsay'), a = el('a', '', `Read article ${r.a}`), lim = r.y < 1 ? 'three months' : `${r.y} year${r.y > 1 ? 's' : ''}`;
+    a.href = `${up}law/${r.a}/`;
+    s.replaceChildren(el('b', '', r.t), `. Limit: ${lim}. ${r.w} `, a);
+  };
+  const long = r => !r.end || r.end > 1970, rowh = (r, sm) => long(r) ? (sm ? 45 : 50) : sm ? 27 : 29, head = sm => sm ? 34 : 14;
+  const tall = sm => 26 + D.groups.reduce((h, [g]) => h + head(sm) + R.filter(r => r.g === g).reduce((n, r) => n + rowh(r, sm), 0) + 10, 0);
+  const box = $('exp'), fit = () => { const h = tall(box.clientWidth < 760) + 'px'; if (box.style.height !== h) box.style.height = h; };
+  fit();
+  addEventListener('resize', fit);
+  const F = fig(box, (s, w, h) => {
+    const sm = w < 760, l = sm ? 0 : Math.min(290, w * .23), X = y => l + (y - 1950) / 81 * (w - l - 2);
+    let y = 26;
+    for (let t = 1950; t <= 2030; t += sm ? 20 : 10) s.append(svg('line', {x1: X(t), x2: X(t), y1: 20, y2: h, class: 'hair'}), svg('text', {x: X(t), y: 13, class: 'tick', 'text-anchor': t === 1950 ? 'start' : t === 2030 ? 'end' : 'middle'}, t));
+    s.append(svg('line', {x1: X(NOW), x2: X(NOW), y1: 20, y2: h, class: 'dash'}));
+    D.groups.forEach(([g, name]) => {
+      const L = R.filter(r => r.g === g);
+      if (sm) { s.append(svg('text', {x: 0, y: y + 22, class: 'gh'}, name), svg('text', {x: w, y: y + 22, class: 'gh', 'text-anchor': 'end'}, L.length)); }
+      else s.append(svg('text', {x: 0, y: y + 33, class: 'gh'}, name), svg('text', {x: l - 22, y: y + 33, class: 'gh', 'text-anchor': 'end'}, L.length));
+      y += head(sm);
+      L.forEach(r => {
+        const hh = rowh(r, sm), up2 = long(r), bh = sm ? 13 : 17, by = y + (up2 ? hh - bh - 5 : (hh - bh) / 2), first = 1950 + r.y, b = (x0, x1, c, st = '') => { const e = svg('rect', {x: X(x0), y: by, width: Math.max(2.5, X(x1) - X(x0) - 1.5), height: bh, class: 'ex ' + c + (cur === r ? ' on' : ''), style: st}); s.append(e); return e; };
+        if (r.g === 'cut') { b(1950, r.end, 'x0'); b(r.end, first, 'xc'); } else b(1950, first, 'x0');
+        let at = first;
+        r.x.forEach(([to, n]) => { b(at, to, 'x1'); if (!sm && to - at > 5) s.append(svg('text', {x: (X(at) + X(to)) / 2, y: by + bh - 4, class: 'exn', 'text-anchor': 'middle'}, nth(n))); at = to; });
+        if (r.g === 'law') b(first, NOW, 'x2');
+        if (r.g === 'late') b(first, r.end, 'x3');
+        const name2 = sm && r.s || r.t;
+        s.append(svg('text', up2 ? {x: X(1950), y: by - 6, class: 'exl'} : {x: X(Math.max(r.end, first)) + 8, y: by + bh / 2 + 5, class: 'exl'}, name2));
+        const g8 = svg('rect', {x: l, y, width: w - l, height: hh, class: 'grab'});
+        g8.onpointerenter = g8.onclick = () => { if (cur !== r) { cur = r; tell(r); F.go(); } };
+        s.append(g8);
+        y += hh;
+      });
+      y += 10;
+      s.append(svg('line', {x1: 0, x2: w, y1: y - 3, y2: y - 3, class: 'hair'}));
+    });
+  });
+  cur = R[0];
+  tell(cur);
+  F.go();
+
+  /* the reason given for each extension: the marked words are the only ones that change */
+  tabs($('exy'), D.reasons.map(r => r.y), i => {
+    const r = D.reasons[i], l = el('a', '', r.u ? 'Read it' : `Read the ${nth(r.n)} Amendment`);
+    $('exq').replaceChildren(...r.q.split(/[[\]]/).map((t, j) => j % 2 ? el('mark', '', t) : document.createTextNode(t)));
+    l.href = r.u || `${up}explore/${r.n}/`;
+    $('exn').replaceChildren(r.s ? r.s + ' ' : '', l);
+  });
+
+  /* article 336 shrinks by a tenth every two years, then stops */
+  const P = [100, 90, 81, 72.9, 65.61, 0];
+  fig($('exs'), (s, w, h) => {
+    const cw = w / 6, Y = v => h - 26 - v / 100 * (h - 56);
+    P.forEach((v, i) => { s.append(svg('rect', {x: i * cw, y: Y(v), width: cw - 4, height: Math.max(2, h - 26 - Y(v)), class: i === 5 ? 'hot' : 'sol'}), svg('text', {x: i * cw + (cw - 4) / 2, y: Y(v) - 8, class: 'num', 'text-anchor': 'middle'}, i === 5 ? '0' : `${Math.round(v)}%`), svg('text', {x: i * cw + (cw - 4) / 2, y: h - 6, class: 'tick', 'text-anchor': 'middle'}, 1950 + 2 * i)); });
+  });
+}
+
+/* ------------------------------------------------------------------ repeal a law */
+export async function repeal() {
+  const D = await get('central.json'), A = D.acts, K = Object.keys(A).sort((a, b) => A[a][1] - A[b][1] || a.localeCompare(b, 'en', {numeric: true})), ix = Object.fromEntries(K.map((k, i) => [k, i])), into = {}, secs = {};
+  D.edges.forEach(([a, b, n]) => { if (a === b) return; (into[b] ??= []).push(a); secs[b] = (secs[b] || 0) + n; });
+  const name = k => A[k][0].replace(/^The /, ''), top = Math.max(...K.map(k => (into[k] || []).length)), find = t => K.find(k => A[k][0].includes(t));
+  const EG = [['Penal Code', 'Indian Penal Code'], ['Income-tax', 'Income-Tax Act, 1961'], ['Reserve Bank', 'Reserve Bank of India Act'], ['Societies', 'Societies Registration Act'], ['Labour disputes', 'Industrial Disputes Act'], ['Contracts', 'Indian Contract Act']].map(([s, t]) => [s, find(t)]).filter(e => e[1]);
+  let cur = null, one = new Set(), two = new Set(), hov = null, T = [];
+  const list = $('rpl');
+  list.append(...K.map(k => { const o = el('option'); o.value = A[k][0]; return o; }));
+  const F = fig($('rpf'), (s, w, h) => {
+    let z = 60;
+    while (Math.ceil(K.length / Math.floor(w / z)) * z > h) z -= .25;
+    const n = Math.floor(w / z), g = w / n;
+    T = K.map((k, i) => { const r = svg('rect', {x: (i % n) * g, y: Math.floor(i / n) * z, width: g - (z > 14 ? 3 : 2), height: z - (z > 14 ? 3 : 2), rx: 1.5, class: 'rp'}); r.style.setProperty('--o', .16 + .6 * Math.sqrt((into[k] || []).length / top)); s.append(r); return r; });
+    const at = e => { const b = s.getBoundingClientRect(), x = Math.floor((e.clientX - b.left) / g), y = Math.floor((e.clientY - b.top) / z), i = y * n + x; return x >= 0 && x < n ? K[i] : null; };
+    s.onpointermove = e => { const k = at(e); if (k === hov) return; hov = k; const q = $('rph'); if (!k) { q.textContent = ''; return; } q.replaceChildren(el('b', '', A[k][0]), k === cur ? '. The law you repealed.' : one.has(k) ? `. Mentions ${name(cur)}.` : two.has(k) ? `. Mentions a law that mentions ${name(cur)}.` : `. ${(into[k] || []).length || 'No'} other laws mention it.`); };
+    s.onpointerleave = () => { hov = null; $('rph').textContent = ''; };
+    s.onclick = e => { const k = at(e); if (k) go(k); };
+    paint(n);
+  });
+  function paint(n, wave) {
+    const c = cur ? ix[cur] : 0;
+    T.forEach((r, i) => { const k = K[i], d = wave ? Math.hypot(i % n - c % n, Math.floor(i / n) - Math.floor(c / n)) * 14 : 0; r.style.transitionDelay = wave && (one.has(k) || two.has(k)) ? `${d + (two.has(k) ? 900 : 0)}ms` : '0ms'; r.setAttribute('class', 'rp' + (k === cur ? ' me' : one.has(k) ? ' a' : two.has(k) ? ' b' : '')); });
+  }
+  function go(k) {
+    cur = k;
+    one = new Set(into[k] || []);
+    two = new Set([...one].flatMap(x => into[x] || []).filter(x => x !== k && !one.has(x)));
+    $('rpq').value = '';
+    $('rpn').textContent = one.size ? num(one.size) : 'No';
+    $('rpt').textContent = `other law${one.size === 1 ? '' : 's'} mention${one.size === 1 ? 's' : ''} ${A[k][0].replace(/^The /, 'the ')}`;
+    const ex = [...one].sort((a, b) => (into[b] || []).length - (into[a] || []).length).slice(0, 3).map(name);
+    $('rpw').textContent = one.size ? `In ${num(secs[k])} section${secs[k] === 1 ? '' : 's'}${ex.length > 2 ? `, including parts of the ${ex[0]}, the ${ex[1]} and the ${ex[2]}` : ''}. ${two.size ? `${num(two.size)} more mention one of those.` : ''}` : 'Repeal it and no other law in this set would point at something missing.';
+    [...$('rpe').children].forEach((b, i) => b.setAttribute('aria-pressed', EG[i][1] === k));
+    const w = T.length ? T.findIndex((r, i) => i && r.getAttribute('y') !== T[0].getAttribute('y')) : 1;
+    paint(w > 0 ? w : T.length, true);
+  }
+  EG.forEach(([s, k]) => { const b = el('button', '', s); b.onclick = () => go(k); $('rpe').append(b); });
+  $('rpq').oninput = () => { const v = $('rpq').value, k = K.find(k => A[k][0] === v); if (k) go(k); };
+  $('rpq').onkeydown = e => { if (e.key !== 'Enter') return; const v = $('rpq').value.trim().toLowerCase(), k = v && K.filter(k => A[k][0].toLowerCase().includes(v)).sort((a, b) => (into[b] || []).length - (into[a] || []).length)[0]; if (k) go(k); };
+  go(EG[0][1]);
+}
+
+/* ------------------------------------------------------------------ the tries */
+const ABOUT = {'21B': 'A new right, numbered 21B', '16A': 'A new article 16A, next to equality in public jobs', '30A': 'A new article 30A, next to minority schools', 124: 'The Supreme Court and its judges', 16: 'Equal chances at government jobs', 15: 'Discrimination', '51A': 'The duties of citizens', 217: 'High Court judges', 130: 'Where the Supreme Court sits', 85: 'How often Parliament must meet', 324: 'The Election Commission', 75: 'Union Ministers', 72: 'The President\'s power to pardon', 164: 'State Ministers', 80: 'The Rajya Sabha', 348: 'The language of the courts', 84: 'Who can be an MP', 174: 'How often State Assemblies must meet'};
+export async function tries(law) {
+  const B = (await get('attempts.json')).bills, K = {law: 'ok', passed: 'ok', negatived: 'hot', pending: 'pend'}, W = {law: 'became law', passed: 'passed', negatived: 'defeated', pending: 'recorded as pending', lapsed: 'lapsed', withdrawn: 'withdrawn'};
+  let g = false, art = null, cur = null;
+  const has = (b, a) => b.a.includes(a) || b.n.includes(a), about = a => ABOUT[a] || law.titles[a] || `A new article ${a}`;
+  const top = () => { const m = {}; B.filter(b => b.g === g).forEach(b => new Set([...b.a, ...b.n]).forEach(a => { m[a] = (m[a] || 0) + 1; })); delete m[0]; return Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 12); };
+  const tell = () => {
+    const X = B.filter(b => b.g === g && (!art || has(b, art))), ok = X.filter(b => K[b.f] === 'ok').length, s = $('trs'), Y = X.map(b => b.y);
+    if (cur) { s.textContent = `${cur.y}: ${cur.t.replace(/\s+/g, ' ').replace(/^THE CONSTITUTION/, 'The Constitution').slice(0, 170)}. ${(W[cur.f] || 'No outcome recorded').replace(/^./, c => c.toUpperCase())}.`; return; }
+    s.textContent = art ? `${about(art)}: proposed ${X.length} times between ${Math.min(...Y)} and ${Math.max(...Y)}. ${ok || 'None'} became law.` : `${num(X.length)} bills. ${ok ? `${ok} passed or became law` : 'None became law'}.`;
+  };
+  const F = fig($('trf'), (s, w, h) => {
+    const X = y => 8 + (y - 1952) / 75 * (w - 16), by = {};
+    B.filter(b => b.g === g).sort((a, b) => (K[b.f] ? 1 : 0) - (K[a.f] ? 1 : 0)).forEach(b => (by[b.y] ??= []).push(b));
+    if (art) for (const y in by) by[y].sort((a, b) => has(b, art) - has(a, art));
+    const m = Math.max(...Object.values(by).map(v => v.length)), cw = Math.max(3, (w - 16) / 75 - 1.5), hh = Math.min(16, (h - 34) / m);
+    for (let y = 1960; y <= 2020; y += w < 700 ? 20 : 10) s.append(svg('text', {x: X(y), y: h - 4, class: 'tick', 'text-anchor': 'middle'}, y));
+    s.append(svg('line', {x1: 0, x2: w, y1: h - 22, y2: h - 22, class: 'axis'}));
+    for (const y in by) by[y].forEach((b, i) => { const off = art && !has(b, art), c = svg('rect', {x: X(+y) - cw / 2, y: h - 24 - (i + 1) * hh, width: cw, height: Math.max(1, hh - 1), class: (art && !off ? 'lit7 ' : '') + (K[b.f] || 'dim') + (off ? ' off7' : '')}); c.onpointerenter = c.onclick = () => { cur = b; tell(); }; s.append(c); });
+    s.onpointerleave = () => { cur = null; tell(); };
+  });
+  const rows = () => { const L = top(), m = L[0][1]; $('tra').parentNode.hidden = g; $('tra').closest('.trg').classList.toggle('solo', g); $('tra').replaceChildren(...L.map(([a, n]) => { const b = el('button'), i = el('i'); i.style.width = n / m * 100 + '%'; b.append(i, el('span', '', about(a)), el('em', '', n)); b.setAttribute('aria-pressed', a === art); b.onclick = () => { art = art === a ? null : a; cur = null; rows(); tell(); F.go(); }; return b; })); };
+  tabs($('tt'), ['MPs on their own', 'The Government'], i => { g = i === 1; art = null; cur = null; rows(); tell(); F.go(); });
+}

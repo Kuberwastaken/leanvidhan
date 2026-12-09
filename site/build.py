@@ -217,6 +217,13 @@ class Site:
             o = t["off"][0]
             assert win == [o[0], o[2], o[1], o[3]], (t["k"], win, o)
         w("hindsight.json", hs)
+        sn = J("sunsets.json")
+        for r in sn["rows"]:                                              # every limit is quoted from the text of 1949, and "still printed" is true
+            assert r["q"] in s.V[r["a"]]["adopted"].replace("\n", " "), r["k"]
+            assert bool(s.V[r["a"]].get("today")) or not r["p"], r["k"]
+        ext = [[o["e"]["date"], o["e"]["act"]] for o in s.V["334"]["ops"]]
+        assert ext == [x[:2] for x in sn["seats"]] and [x[1] for x in sn["rows"][0]["x"]] == [x[1] for x in ext], ext
+        w("sunsets.json", sn)
         ids = [a for a in s.V if a != "PREAMBLE"]
         parts = []
         for i, a in enumerate(ids):
@@ -453,6 +460,7 @@ class Site:
         sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{BROKEN}": f"{s.broken:,}", "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
                 "{THREADS}": f"{sum(len(atoms(v)) for v in s.V.values()):,}"}
         for path, f, t, d, js, cls in (("", "home", "Leanvidhan", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
+                                  ("explore/charts", "charts", "More charts", "Which parts of the Constitution change most, which laws mention which, and how the wording of laws has changed.", "charts.js", "home"),
                                   ("ask", "ask", "Ask the Constitution", "Type any words and see every day since 1950 on which the Constitution of India said them.", "ask.js", "askp"),
                                   ("learn", "learn", "Learn", "Write law in six small steps, checked as you type.", "learn.js", "write"),
                                   ("write", "write", "Write", "Write an amendment to the Constitution of India and see whether it fits, what it breaks and who must ratify it.", "write.js", "write")):

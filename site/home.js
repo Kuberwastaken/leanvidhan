@@ -3,6 +3,7 @@ import {thread, ink, Loom, cloth, piles, line, ms, T0, T1} from './weave.js';
 import {strip, long, who} from './strip.js';
 import * as G from './graphs.js';
 import * as F from './figures.js';
+import * as I from './ideas.js';
 import {beside, card, away, sheet, touch} from './float.js';
 
 const $ = i => document.getElementById(i);
@@ -135,7 +136,10 @@ const P4 = picture('faultp', (w, h, {o, k}) => {
   Object.entries(pos).forEach(([a, [x, y]]) => {
     const id = W.A[a].id, f = FP.find(f => f.art === id), tw = id.length * 9 + 14, lx = Math.min(w - tw, Math.max(0, x - tw / 2));
     let ly = Math.max(0, y - 26);
-    while (used.some(u => Math.abs(u[0] - lx) < (u[2] + tw) / 2 + 2 && Math.abs(u[1] - ly) < 23) && ly < h - 24) ly += 24;
+    const hit = y => used.some(u => Math.abs(u[0] - lx) < (u[2] + tw) / 2 + 2 && Math.abs(u[1] - y) < 23);
+    while (hit(ly) && ly < h - 46) ly += 24;
+    ly = Math.min(ly, h - 22);
+    while (hit(ly) && ly > 24) ly -= 24;
     used.push([lx, ly, tw]);
     const g = svg('g', {class: 'flagg', tabindex: 0, role: 'button', 'aria-label': `Article ${id}`});
     g.dataset.a = id;
@@ -179,8 +183,8 @@ if (!hero.calm && scrollY < 60) { now = T0; play(2600, T0); } else at(T1);
 
 /* ------------------------------------------------------------------ everything else */
 /* each on its own, so that one failure cannot blank the page */
-const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => F.count(D, law), () => F.heat(D), () => G.machine(), () => G.broken(), () => G.size(), () => F.report(), () => F.cites(), () => G.fines(), () => G.voice(), () => F.tries(law), () => F.tryit(law), () => F.numbers(law), () => F.past(), () => F.asking(law)];
-const near = [['brk', 'bsay'], ['life', 'lsay'], ['heat', 'hts'], ['size', 'zsay'], ['cit', 'cits', {keep: true}], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
+const each = [() => G.meaning(), () => F.primer(law), () => G.rings(D), () => G.lives(W, D), () => G.machine(), () => G.broken(), () => F.report(), () => G.fines(), () => I.tries(law), () => I.expiry(), () => I.repeal(), () => F.tryit(law), () => F.numbers(law), () => F.past(), () => F.asking(law)];
+const near = [['brk', 'bsay'], ['life', 'lsay'], ['exp', 'exsay'], ['fines', 'nsay'], ['trf', 'trs', {keep: true}], ['ring', 'rsay']];
 near.push(['pch', 'psay']);
 near.forEach(([a, b, o]) => beside($(a), $(b), o));
 if (touch) $('mac').addEventListener('click', e => { if (e.target.closest('.node')) setTimeout(() => sheet([$('msay').cloneNode(true), $('mlist').cloneNode(true)]), 30); });

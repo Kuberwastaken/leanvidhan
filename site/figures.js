@@ -85,7 +85,8 @@ export async function report() {
   const [S, R] = await Promise.all([get('statutes.json'), get('report.json')]), A = S.acts.map((a, i) => ({...a, i, p: 1000 * a.e / a.w, r: R[i] || []})), f = {};
   S.fines.forEach(([i, sec, v, q]) => (f[i] ??= []).push([v, sec, q]));
   const SORT = [['Most problems', (a, b) => b.e - a.e], ['Most for their length', (a, b) => b.p - a.p, a => a.w > 800], ['Oldest', (a, b) => a.y - b.y], ['Longest', (a, b) => b.w - a.w], ['No problems', (a, b) => b.w - a.w, a => !a.e]], KN = {dead: 'mentions a repealed law', missing: 'mentions a section that does not exist', fossil: 'mentions something that no longer exists', oldname: 'uses an old name for a State'}, short = v => v >= 1e7 ? `₹${v / 1e7} crore` : v >= 1e5 ? `₹${v / 1e5} lakh` : `₹${num(v)}`;
-  let k = 0, n = 14, cur = null;
+  const N0 = innerWidth < 760 ? 6 : 14;
+  let k = 0, n = N0, cur = null;
   const show = a => {
     cur = a;
     const box = $('ar8'), by = {};
@@ -105,8 +106,8 @@ export async function report() {
     if (L.length > n) { const b = el('button', 'more8', `Show more of ${num(L.length)}`); b.onclick = () => { n += 30; list(); }; $('al8').append(b); }
     if (L.length) show(L.includes(cur) ? cur : L[0]);
   };
-  tabs($('as'), SORT.map(s => s[0]), i => { k = i; n = 14; cur = null; list(); });
-  $('aq8').oninput = () => { n = 14; cur = null; list(); };
+  tabs($('as'), SORT.map(s => s[0]), i => { k = i; n = N0; cur = null; list(); });
+  $('aq8').oninput = () => { n = N0; cur = null; list(); };
 }
 
 /* ------------------------------------------------------------------ who cites whom */
@@ -127,25 +128,6 @@ export async function cites() {
   tabs($('cf'), T.map(t => t[0]), i => { f = i; cur = null; tell(); F.go(); });
 }
 
-/* ------------------------------------------------------------------ the tries */
-export async function tries(law) {
-  const B = (await get('attempts.json')).bills, K = {law: 'ok', passed: 'ok', negatived: 'hot', pending: 'pend'}, W = {law: 'became law', passed: 'passed', negatived: 'defeated', pending: 'recorded as pending', lapsed: 'lapsed', withdrawn: 'withdrawn'};
-  let g = false, art = null, cur = null;
-  const top = () => { const m = {}; B.filter(b => b.g === g).forEach(b => [...b.a, ...b.n].forEach(a => { m[a] = (m[a] || 0) + 1; })); return Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 16); };
-  const tell = () => { const X = B.filter(b => b.g === g && (!art || b.a.includes(art) || b.n.includes(art))), ok = X.filter(b => K[b.f] === 'ok').length, s = $('trs'); if (cur) { s.textContent = `${cur.y}: ${cur.t.replace(/\s+/g, ' ').replace(/^THE CONSTITUTION/, 'The Constitution').slice(0, 170)}. ${(W[cur.f] || 'No outcome recorded').replace(/^./, c => c.toUpperCase())}.`; return; } s.textContent = art ? `${X.length} bills name article ${art}${law.titles[art] ? `, ${law.titles[art].toLowerCase()}` : ', which does not exist'}. ${ok || 'None'} became law.` : `${num(X.length)} bills. ${ok ? `${ok} passed or became law` : 'None became law'}.`; };
-  const F = fig($('trf'), (s, w, h) => {
-    const X = y => 8 + (y - 1952) / 75 * (w - 16), by = {};
-    B.filter(b => b.g === g).sort((a, b) => (K[b.f] ? 1 : 0) - (K[a.f] ? 1 : 0)).forEach(b => (by[b.y] ??= []).push(b));
-    const m = Math.max(...Object.values(by).map(v => v.length)), cw = Math.max(3, (w - 16) / 75 - 1.5), hh = Math.min(16, (h - 34) / m);
-    for (let y = 1960; y <= 2020; y += w < 700 ? 20 : 10) s.append(svg('text', {x: X(y), y: h - 4, class: 'tick', 'text-anchor': 'middle'}, y));
-    s.append(svg('line', {x1: 0, x2: w, y1: h - 22, y2: h - 22, class: 'axis'}));
-    for (const y in by) by[y].forEach((b, i) => { const off = art && !b.a.includes(art) && !b.n.includes(art), c = svg('rect', {x: X(+y) - cw / 2, y: h - 24 - (i + 1) * hh, width: cw, height: Math.max(1, hh - 1), class: (art && !off ? 'lit7 ' : '') + (K[b.f] || 'dim') + (off ? ' off7' : '')}); c.onpointerenter = c.onclick = () => { cur = b; tell(); }; s.append(c); });
-    s.onpointerleave = () => { cur = null; tell(); };
-  });
-  const chips = () => $('tra').replaceChildren(...top().map(([a, n]) => { const b = el('button'); b.append(el('b', '', a), ` ${n}`); b.title = law.titles[a] || 'A new article'; b.setAttribute('aria-pressed', a === art); b.onclick = () => { art = art === a ? null : a; cur = null; chips(); tell(); F.go(); }; return b; }));
-  tabs($('tt'), ['Private members', 'The Government'], i => { g = i === 1; art = null; cur = null; chips(); tell(); F.go(); });
-}
-
 /* ------------------------------------------------------------------ ask, and change */
 export async function asking(law) {
   const {ask} = await import('./asking.js'), Q = await import('./ask.js'), P = await Q.load();
@@ -157,18 +139,19 @@ export async function asking(law) {
   $('haf').onsubmit = e => { e.preventDefault(); askd($('haq').value); };
 }
 
-/* on a phone, an answer opens under the button that asked for it */
+/* on a phone, the buttons are a row you swipe, and the answer opens under that row */
 function under(b, box) {
-  const home = box.home ||= box.parentNode;
+  const home = box.home ||= box.parentNode, row = b.parentNode;
   if (innerWidth > 760) { if (box.parentNode !== home) home.append(box); return; }
+  if (row.nextElementSibling === box) return;
   const was = b.getBoundingClientRect().top;
-  b.after(box);
+  row.after(box);
   if (b === document.activeElement || b.matches(':hover')) scrollBy({top: b.getBoundingClientRect().top - was, behavior: 'instant'});
 }
 
 /* ------------------------------------------------------------------ write a law, and test it */
 export async function tryit(law) {
-  const one = c => `bill MyBill "My bill" at 20270101 where\n  ${c}`, real = async b => (await fetch(`${up}src/${b}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill \w+ ")/m, '').replace(/\n#lint[\s\S]*$/, ''), ta = $('code'), draw = painter(ta, $('hl'), 300);
+  const one = c => `bill MyBill "My bill" at 20270101 where\n  ${c}`, real = async b => (await fetch(`${up}src/${b}.lean`).then(r => r.text())).replace(/^[\s\S]*?(?=^bill \w+ ")/m, '').replace(/\n#lint[\s\S]*$/, ''), ta = $('code'), draw = painter(ta, $('hl'), innerWidth < 760 ? 112 : 300);
   const TRY = [
     ['Let people vote at sixteen', '326', one('clause "2" in a326 replace "eighteen years" with "sixteen years"'), 'This failure is expected. Lowering the voting age is the whole point of the change, and nothing else is affected.'],
     ['Let Parliament sit for six years', '83', one('clause "2" in a83 replace "five years from the date appointed" with "six years from the date appointed"'), 'Parliament really did this. From 1977 to 1979 the Lok Sabha had a six-year term, until a later amendment changed it back.'],
