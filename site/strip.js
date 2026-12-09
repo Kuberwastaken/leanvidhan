@@ -20,5 +20,5 @@ export function strip(box, D, move) {
     bars.forEach(([t, e, n]) => { const k = Math.sqrt(n) / m * (base - 4); s.append(svg('rect', {x: X(t) / 100 * W - 1.25, y: base - k, width: 2.5, height: k, style: `fill:var(${ERAS[e][2]})`})); });
   };
   r.oninput = () => move(r.value * day >= T1 - day ? T1 : r.value * day);
-  return {draw, set: t => { r.value = Math.round(t / day); h.style.left = X(t) + '%'; r.setAttribute('aria-valuetext', long(t)); }};
+  return {draw, set: t => { r.value = Math.round(t / day); h.style.left = X(t) + '%'; h.dataset.y = new Date(t).getUTCFullYear(); r.setAttribute('aria-valuetext', long(t)); }};
 }

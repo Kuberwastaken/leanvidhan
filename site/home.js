@@ -55,6 +55,22 @@ const stop = () => { cancelAnimationFrame(raf); playing = false; face('Play 76 y
 function play(time, from = now >= T1 ? T0 : now) { stop(); playing = true; face('Pause'); const s = performance.now(), d = time * (T1 - from) / (T1 - T0), f = n => { const k = Math.min(1, (n - s) / d); at(from + (T1 - from) * k); if (k < 1) raf = requestAnimationFrame(f); else stop(); }; raf = requestAnimationFrame(f); }
 $('play').onclick = () => { if (playing) stop(); else play(26000); };
 tips($('pic'), () => hero);
+/* drag sideways across the cloth to move through time; a vertical swipe still scrolls the page */
+{
+  const box = $('pic');
+  let x0 = null, t0 = 0, moved = false;
+  box.addEventListener('pointerdown', e => { x0 = e.clientX; t0 = now; moved = false; if (e.pointerType === 'mouse') box.setPointerCapture(e.pointerId); });
+  box.addEventListener('pointermove', e => {
+    if (x0 == null || (e.pointerType === 'mouse' && !e.buttons)) return;
+    const dx = e.clientX - x0;
+    if (!moved && Math.abs(dx) < 8) return;
+    moved = true; box.classList.add('scrub'); away();
+    stop(); at(Math.max(T0, Math.min(T1, t0 + dx / box.clientWidth * (T1 - T0))));
+  });
+  const end = () => { x0 = null; box.classList.remove('scrub'); };
+  ['pointerup', 'pointercancel'].forEach(k => box.addEventListener(k, end));
+  box.addEventListener('click', e => { if (moved) { e.stopImmediatePropagation(); e.preventDefault(); moved = false; } }, true);
+}
 let hw = 0;
 new ResizeObserver(() => { const k = $('pic').clientWidth * 1e4 + $('pic').clientHeight; if (k !== hw) { hw = k; T.draw(); at(now); key($('keys'), ERK()); } }).observe($('pic'));
 
@@ -120,7 +136,8 @@ when('exp', () => I.expiry());
 when('pwf', () => I.power());
 when('rpf', () => I.repeal());
 when('ptx', async () => F.tryit(await lawP()));
-when('ptry', () => F.past());
+{ let done = false; const go = () => { if (done) return; done = true; return F.past(); }; when('pch', go); when('ptry', go); }
+when('net3d', () => I.net());
 when('haq', async () => F.asking(await lawP()));
 const [R, B, FA, law] = await Promise.all(['refs.json', 'bills.json', 'faults.json', 'law.json'].map(P8));
 
