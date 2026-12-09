@@ -33,7 +33,7 @@ def main():
                 (arts if x in V else new).append(x)
         s = r.get("status") or ""
         fate = "law" if s == "Assented" else "passed" if s == "Passed" else "negatived" if s == "Negatived" else "withdrawn" if s in ("Withdrawn", "Removed") else "pending" if s == "Pending" else "lapsed" if s == "Lapsed" else "unknown"
-        rows.append({"y": r["billYear"], "g": r["billType"] == "Government", "f": fate, "a": sorted(set(arts)), "n": sorted(set(new)), "t": t})
+        rows.append({"y": r["billYear"], "g": r["billType"] == "Government", "f": fate, "a": sorted(set(arts)), "n": sorted(set(new)), "t": t, "k": f"{r['billYear']}/{str(r['billNumber']).strip()}"})
     by = Counter(a for r in rows for a in r["a"])
     print(len(rows), "bills;", sum(not r["g"] for r in rows), "by private members;", Counter(r["f"] for r in rows))
     print("private members' bills that became law or passed:", [(r["y"], r["t"][:70], r["f"]) for r in rows if not r["g"] and r["f"] in ("law", "passed")][:8])
