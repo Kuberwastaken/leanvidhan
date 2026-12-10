@@ -121,7 +121,7 @@ test presidents_rule_three_years : a356.speaks now law!"but no such Proclamation
 /-! ## Courts and federation -/
 
 /-- A judge of the Supreme Court is removed only by two-thirds of each House, for proved misbehaviour or incapacity. -/
-test judges_secure : a124.speaks now law!"on the ground of proved misbehaviour or incapacity"
+test judges_secure : a124.speaks now law!"on the ground of proved misbehaviour or incapacity" && a124.speaks now law!"supported by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
 
 /-- High Courts may issue writs. -/
 test high_court_writs : a226.speaks now law!"writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them"

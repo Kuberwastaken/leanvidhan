@@ -374,9 +374,17 @@
 "d": "A judge of the Supreme Court is removed only by two-thirds of each House, for proved misbehaviour or incapacity.",
 "s": "Courts and federation",
 "e": [
+"and",
+[
 "has",
 "124",
 "on the ground of proved misbehaviour or incapacity"
+],
+[
+"has",
+"124",
+"supported by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting"
+]
 ]
 },
 {
