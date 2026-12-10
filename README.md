@@ -44,7 +44,7 @@ A law is a set of rules written in ordinary language, so its problems stay hidde
 
 ### 2,328 places where Indian law is out of date or broken
 
-Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 354 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
+Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 354 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
 
 <img src="docs/img/broken.png" alt="Each line is one problem, from the year it began to today, grouped by kind: mentions of repealed laws, missing sections, offices that no longer exist, old names, provisions no longer valid, contradictions and printing mistakes" width="100%">
 
@@ -69,7 +69,7 @@ Sixteen are proved in [`Findings.lean`](Leanvidhan/Findings.lean), with both quo
 
 ### None of the 1,129 amendments MPs proposed on their own has become law
 
-We downloaded 272 of the bills behind the most-proposed changes and read the 209 with readable text. The most common asks: a right to health care and a right to housing (11 bills each), a right to work (12), more Scheduled Caste, Scheduled Tribe and other under-represented judges in the Supreme Court (10), and a deadline for mercy petitions (7). Three ideas were later taken up by the Government: a quota for economically weaker sections (MPs 2011, law 2019), removing Ministers facing serious charges (MPs 2004, now the 130th Amendment Bill) and simultaneous elections (MPs 2016, now the 129th).
+We downloaded 272 of the bills behind the most-proposed changes and read the 206 whose text was readable and was the right bill. The most common asks: a right to health care and a right to housing (11 bills each), a right to work (12), more Scheduled Caste, Scheduled Tribe and other under-represented judges in the Supreme Court (10), and a deadline for mercy petitions (7). Three ideas were later taken up by the Government: a quota for economically weaker sections (MPs 2011, law 2019), removing Ministers facing serious charges (MPs 2004, now the 130th Amendment Bill) and simultaneous elections (MPs 2016, now the 129th).
 
 <img src="docs/img/tries.png" alt="Every proposal by year as a stack of blocks, with the topics MPs keep returning to and what their bills ask for" width="100%">
 
