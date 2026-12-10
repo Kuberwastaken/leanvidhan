@@ -142,5 +142,14 @@
   "print": "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations",
   "why": "The Gazette of the 102nd Amendment has \"of any of such recommendations\".",
   "weight": 1
+ },
+ {
+  "art": "64",
+  "page": 60,
+  "head": "\"Council of States\" became \"Council of the States\"",
+  "law": "ex officio Chairman of the Council of States and shall not hold any other office of profit",
+  "print": "ex officio Chairman of the Council of the States and shall not hold any other office of profit",
+  "why": "The Gazette of 26 November 1949 has \"Council of States\", as do the article's own heading and article 80. The article has never been amended.",
+  "weight": 1
  }
 ]

@@ -154,6 +154,31 @@ def main():
         "read", bill="130", since="2025-08-20", by="130th Amendment Bill, cl. 4", thm="Cases.ThirtyDays.stray_if", page=2)
     add("rule defeats itself", None, "The relief that does not relieve", "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 1,000 costs Rs 1,040.",
         "model", since="2026-04-01", by="Finance Act, 2026, s. 3(15)", thm="Cases.TheRaise.thousand_costs_1040")
+    # 7. misprints in the Schedules, the appendices and the footnotes, which have no history to replay
+    for kind, art, head, page, pr, law, why in (
+            ("spelling", "S9", "\"Entent\" for \"extent\" in the Ninth Schedule", 375, "to the entent of the contravention", "to the extent of the contravention",
+             "The 17th Amendment, which added the Explanation, has \"to the extent of the contravention\"."),
+            ("spelling", None, "A misspelt heading in Appendix III", 402, "DECLRATION UNDER ARTICLE 370(3) OF THE CONSTITUTION", "DECLARATION UNDER ARTICLE 370(3) OF THE CONSTITUTION",
+             "It should read \"DECLARATION\": what follows is the President's declaration under clause (3) of article 370, C.O. 273."),
+            ("spelling", "22", "\"Dehli\" in a footnote to article 22", 43, "the High Court for the Union territory of Dehli", "the High Court for the Union territory of Delhi",
+             "The footnote quotes clause (4) as the 44th Amendment would substitute it. The Act has \"Union territory of Delhi\"."),
+            ("words that do not belong", "S1", "\"The the\" in a footnote to the First Schedule", 288, "by the the Bombay Reorganisation Act", "by the Bombay Reorganisation Act",
+             "\"The\" is printed twice."),
+            ("spelling", "S4", "\"Amenement\" in a footnote to the Fourth Schedule", 306, "Constitution (Thirty-sixth Amenement) Act, 1975", "Constitution (Thirty-sixth Amendment) Act, 1975",
+             "The Act is the Constitution (Thirty-sixth Amendment) Act, 1975, as the edition names it elsewhere."),
+            ("spelling", "332", "\"Constitition\" in a footnote to article 332", 222, "Constitition (Seventy-second Amendment) Act, 1992", "Constitution (Seventy-second Amendment) Act, 1992",
+             "The Act is the Constitution (Seventy-second Amendment) Act, 1992."),
+            ("spelling", "341", "\"Constitutiton\" in a footnote to articles 341 and 342", 232, "Constitutiton (Seventh Amendment) Act, 1956", "Constitution (Seventh Amendment) Act, 1956",
+             "The Act is the Constitution (Seventh Amendment) Act, 1956. The one footnote serves both articles."),
+            ("spelling", "268A", "\"Notifed\" in a footnote to article 268A", 184, "date not notifed", "date not notified",
+             "Elsewhere the edition has \"date not notified\"."),
+            ("spelling", "S6", "\"Recognisation\" for \"Reorganisation\" in a footnote to the Sixth Schedule", 336, "North-Eastern Areas (Recognisation) Act, 1971", "North-Eastern Areas (Reorganisation) Act, 1971",
+             "The Act is the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), as the edition names it elsewhere."),
+            ("spelling", "S6", "\"Paraghaph\" in a footnote to the Sixth Schedule", 312, "for sub-paraghaph (1)", "for sub-paragraph (1)",
+             "It should read \"sub-paragraph\", as elsewhere in the Schedule."),
+            ("spelling", "S10", "\"Hollohon\" in a footnote to the Tenth Schedule", 379, "Kihoto Hollohon Vs.", "Kihoto Hollohan Vs.",
+             "The case is Kihoto Hollohan v. Zachillhu, decided by the Supreme Court in 1992.")):
+        add(kind, art, head, why, "mechanical", law=law, print=pr, page=page, since="2026-05-01", by="the 2026 edition")
     for i, f in enumerate(F):
         f["id"] = i + 1
     out = {"families": sorted(set(FAMILY.values())), "kinds": FAMILY, "faults": F, "rejected": [{"art": a, "kind": k, "why": w} for (a, k), w in REJECTED.items()]}

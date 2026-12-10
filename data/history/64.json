@@ -1,0 +1,23 @@
+{
+ "art": "64",
+ "by": "reader",
+ "base_fix": [
+  [
+   "Council of the States and shall not hold",
+   "Council of States and shall not hold"
+  ]
+ ],
+ "edits": [
+  {
+   "act": "PRINT",
+   "sec": "",
+   "date": "2026-05-01",
+   "old": "",
+   "after": "ex officio Chairman of the Council of",
+   "new": "the"
+  }
+ ],
+ "notes": [
+  "No Act amends this article. The 1949 Gazette reads \"ex officio Chairman of the Council of States\", as do the article's own heading, its proviso and article 80; the edition of 1 May 2026 prints \"Council of the States\"."
+ ]
+}

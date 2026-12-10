@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/Kuberwastaken/leanvidhan"
 url: "https://leanvidhan.kuber.studio"
 abstract: >-
-  The Constitution of India, all 106 of its amendments as 710 exact edits, and 2,623 of its rules,
+  The Constitution of India, all 106 of its amendments as 711 exact edits, and 2,623 of its rules,
   written in Lean 4 so that a computer can check every quotation and proof. Includes a language for
   writing amendments and testing what they change.
 keywords:
