@@ -144,8 +144,8 @@ def main():
         "proved", bill="132", since="2026-11-30", by="Delimitation (Second) Bill, 2026", thm="Cases.FiftyPerCent.eleven_states_cannot")
     add("cannot be parsed", "239AA", "An \"if\" without a \"then\"", "The clause the 130th Amendment Bill adds for Delhi begins \"if a Minister, who for any period...\" and never reaches its main clause. The same clause for the Union and the States has no \"if\".",
         "proved", bill="130", since="2025-08-20", by="130th Amendment Bill, cl. 4", thm="Cases.ThirtyDays.stray_if", page=2)
-    add("rule defeats itself", None, "The relief that does not relieve", "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 100 costs Rs 104.",
-        "proved", since="2026-04-01", by="Finance Act, 2026, s. 3(15)", thm="Cases.TheRaise.four_paise_poorer")
+    add("rule defeats itself", None, "The relief that does not relieve", "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 1,000 costs Rs 1,040.",
+        "proved", since="2026-04-01", by="Finance Act, 2026, s. 3(15)", thm="Cases.TheRaise.thousand_costs_1040")
     for i, f in enumerate(F):
         f["id"] = i + 1
     out = {"families": sorted(set(FAMILY.values())), "kinds": FAMILY, "faults": F, "rejected": [{"art": a, "kind": k, "why": w} for (a, k), w in REJECTED.items()]}

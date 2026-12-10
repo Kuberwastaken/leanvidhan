@@ -22,6 +22,11 @@ open Vidhan
 #print axioms Article.follows_sound
 #print axioms Days.property
 #print axioms Cases.TheRaise.four_paise_poorer
+#print axioms Cases.TheRaise.thousand_costs_1040
+#print axioms Cases.TheRaise.worse_off_rounded
+#print axioms Cases.TheRaise.near_the_line
+#print axioms Cases.TheRaise.how_many_rounded
+#print axioms Cases.TheRaise.even_rounded
 #print axioms Cases.TheRaise.nowhere_else
 #print axioms Cases.FiftyPerCent.no_lawful_allocation
 #print axioms Cases.FiftyPerCent.twelve_states_cannot

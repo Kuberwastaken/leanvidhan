@@ -23,10 +23,13 @@ export function legend(box) { ERAS.forEach(e => { const s = el('span'), i = el('
 
 /* ---- tax year 2026-27, section 202(1): the same steps as Cases/TheRaise.lean, in rupees ---- */
 const slab = y => [[4e5, 8e5, .05], [8e5, 12e5, .1], [12e5, 16e5, .15], [16e5, 20e5, .2], [20e5, 24e5, .25], [24e5, Infinity, .3]].reduce((s, [a, b, r]) => s + Math.max(0, Math.min(y, b) - a) * r, 0);
+/* section 516: paise dropped, then to the nearest ten rupees, five going up */
+export const round10 = n => { n = Math.floor(n + 1e-9); return n - n % 10 + (n % 10 >= 5 ? 10 : 0); };
+/** The tax on a total income y: the income is rounded to ten rupees first and the tax after, as section 516 requires. */
 export function tax(y) {
-  const table = slab(y), rebated = y <= 12e5 ? 0 : Math.min(table, y - 12e5), line = y > 2e7 ? [2e7, 6417000, .25] : y > 1e7 ? [1e7, 2838000, .15] : y > 5e6 ? [5e6, 1080000, .1] : null;
-  const sur = line ? Math.min(rebated * (1 + line[2]), line[1] + y - line[0]) : rebated, cess = sur * .04;
-  return {table, rebated, sur, cess, pay: sur + cess, kept: y - sur - cess};
+  const x = round10(y), table = slab(x), rebated = x <= 12e5 ? 0 : Math.min(table, x - 12e5), line = x > 2e7 ? [2e7, 6417000, .25] : x > 1e7 ? [1e7, 2838000, .15] : x > 5e6 ? [5e6, 1080000, .1] : null;
+  const sur = line ? Math.min(rebated * (1 + line[2]), line[1] + x - line[0]) : rebated, cess = sur * .04, pay = round10(sur + cess);
+  return {table, rebated, sur, cess, pay, kept: y - pay};
 }
 
 /* ---- small pictures for the case cards ---- */
@@ -35,9 +38,9 @@ const draw = {
     const a = 1194500, b = 1280500, lo = 1194800, hi = 1205200, X = y => 8 + (y - a) / (b - a) * (W - 16), Y = k => H - 26 - (k - lo) / (hi - lo) * (H - 44);
     const P = [];
     for (let y = a; y <= b; y += 250) if (tax(y).kept > lo - 30000) P.push(`${X(y).toFixed(1)},${Math.min(H + 20, Y(tax(y).kept)).toFixed(1)}`);
-    s.append(svg('rect', {x: X(12e5), y: 0, width: X(1273933) - X(12e5), height: H - 22, class: 'shade'}));
-    s.append(svg('line', {x1: X(12e5), x2: X(1273933), y1: Y(12e5), y2: Y(12e5), class: 'dash'}), svg('polyline', {points: P.join(' '), class: 'ln2'}));
-    s.append(svg('text', {x: Math.max(0, X(12e5) - 34), y: H - 5}, '₹12,00,000'), svg('text', {x: Math.min(W, X(1273933) + 34), y: H - 5, 'text-anchor': 'end'}, '₹12,73,933'), svg('text', {x: X(1237000), y: 20, 'text-anchor': 'middle'}, 'earn more, keep less'));
+    s.append(svg('rect', {x: X(12e5), y: 0, width: X(1273929) - X(12e5), height: H - 22, class: 'shade'}));
+    s.append(svg('line', {x1: X(12e5), x2: X(1273929), y1: Y(12e5), y2: Y(12e5), class: 'dash'}), svg('polyline', {points: P.join(' '), class: 'ln2'}));
+    s.append(svg('text', {x: Math.max(0, X(12e5) - 34), y: H - 5}, '₹12,00,000'), svg('text', {x: Math.min(W, X(1273929) + 34), y: H - 5, 'text-anchor': 'end'}, '₹12,73,929'), svg('text', {x: X(1237000), y: 20, 'text-anchor': 'middle'}, 'earn more, keep less'));
   },
   'half-a-seat': (s, W, H) => {
     const seats = [80, 48, 42, 40, 39, 29, 28, 26, 25, 25, 21, 20, 17, 14, 14, 13, 11, 10, 7, 5, 5, 4, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1], c = Math.ceil(Math.sqrt(36 * W / H)), g = Math.min(W / c, H / Math.ceil(36 / c));

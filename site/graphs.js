@@ -141,8 +141,8 @@ export function follow() {
     (s, W, H) => {
       const a = 1194000, b = 1284000, lo = 1193500, hi = 1208500, X = y => (y - a) / (b - a) * W, Y = q => 30 + (hi - q) / (hi - lo) * (H - 60), P = [];
       for (let y = a; y <= b; y += 200) P.push(`${X(y).toFixed(1)},${Y(tax(y).kept).toFixed(1)}`);
-      s.append(svg('path', {d: `M${X(12e5)},${Y(12e5)}L${X(1270588)},${Y(tax(1270588).kept)}L${X(1273933)},${Y(12e5)}Z`, class: 'loss'}), svg('line', {x1: X(12e5), x2: W, y1: Y(12e5), y2: Y(12e5), class: 'dash'}), svg('polyline', {points: P.join(' '), class: 'ln2'}));
-      s.append(svg('text', {x: X(12e5) + 6, y: H - 8, class: 'tick'}, 'earn ₹12,00,000'), svg('text', {x: X(1273933), y: H - 8, class: 'tick', 'text-anchor': 'end'}, '₹12,73,933'), svg('line', {x1: X(12e5), x2: X(12e5), y1: Y(12e5), y2: H - 24, class: 'hair'}), svg('line', {x1: X(1273933), x2: X(1273933), y1: Y(12e5), y2: H - 24, class: 'hair'}));
+      s.append(svg('path', {d: `M${X(12e5)},${Y(12e5)}L${X(1270588)},${Y(tax(1270588).kept)}L${X(1273929)},${Y(12e5)}Z`, class: 'loss'}), svg('line', {x1: X(12e5), x2: W, y1: Y(12e5), y2: Y(12e5), class: 'dash'}), svg('polyline', {points: P.join(' '), class: 'ln2'}));
+      s.append(svg('text', {x: X(12e5) + 6, y: H - 8, class: 'tick'}, 'earn ₹12,00,000'), svg('text', {x: X(1273929), y: H - 8, class: 'tick', 'text-anchor': 'end'}, '₹12,73,929'), svg('line', {x1: X(12e5), x2: X(12e5), y1: Y(12e5), y2: H - 24, class: 'hair'}), svg('line', {x1: X(1273929), x2: X(1273929), y1: Y(12e5), y2: H - 24, class: 'hair'}));
       const t = tax(v), d = t.kept - 12e5;
       s.append(svg('line', {x1: X(v), x2: X(v), y1: Y(12e5), y2: Y(t.kept), class: 'gapl'}), svg('circle', {cx: X(v), cy: Y(t.kept), r: 7, class: 'dot'}));
       say(`Income tax, 2026-27. Someone who earns ${inr(v)} takes home ${inr(Math.round(t.kept))}. `, v <= 12e5 ? 'Up to ₹12,00,000 there is no tax. ' : d < 0 ? `That is ${inr(Math.round(-d))} less than someone who earns ₹12,00,000. ` : `That is ${inr(Math.round(d))} more than someone who earns ₹12,00,000. `, link('Why this happens', 'docs/cases/the-raise/'));

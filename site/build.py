@@ -363,7 +363,7 @@ class Site:
     # ------------------------------------------------------------ cases
     CASES = {
         "half-a-seat": ("Half a seat in Parliament", "The 132nd Amendment Bill gives every State and Union territory fifty per cent more seats. In 19 of the 36 that is not a whole number."),
-        "the-raise": ("A pay rise that leaves you poorer", "Earn ₹100 more than ₹12 lakh and pay ₹104 more tax. Proved for every income, along with the 13,21,528 at which it happens."),
+        "the-raise": ("A pay rise that leaves you poorer", "Earn ₹1,000 more than ₹12 lakh and pay ₹1,040 more tax. Proved for every income, before and after the Act's rounding to ten rupees."),
         "five-years": ("A Parliament that never gets its five years", "One early dissolution, and on the literal words of the simultaneous elections bill every later House is cut short too."),
         "thirty-days": ("29 days in custody, still a Minister", "A Minister can spend 29 days of every 30 in custody, for ever, and never lose office under the 130th Amendment Bill."),
         "the-two-step": ("How to undo a constitution in two steps", "Gödel's way to undo a constitution was tried twice in India. A theorem says why the second answer had to be what it was."),

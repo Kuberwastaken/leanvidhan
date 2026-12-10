@@ -108,7 +108,7 @@ A drug law that pointed at the wrong paragraph for seven years. Adoption leave a
 | | |
 |---|---|
 | **Half a seat** | The 132nd Amendment Bill gives each State "an increase of fifty per cent." in its seats. In 19 of the 36 the number is odd, so no allocation obeys it. [`FiftyPerCent.lean`](Leanvidhan/Cases/FiftyPerCent.lean) |
-| **A raise that costs you money** | Above ₹12 lakh, a 4% cess added after the marginal relief means ₹100 more income can cost ₹104. Proved for every income, with the 13,21,528 whole-rupee incomes where it happens, and a repair. [`TheRaise.lean`](Leanvidhan/Cases/TheRaise.lean) |
+| **A raise that costs you money** | Above ₹12 lakh, a 4% cess added after the marginal relief means each ₹1,000 more income costs ₹1,040. Proved for every income, with the Act's rounding to ten rupees and without it, and a repair. [`TheRaise.lean`](Leanvidhan/Cases/TheRaise.lean) |
 | **A House that never gets five years again** | On the literal words of the 129th Amendment Bill, one early dissolution cuts short every later House. [`UnexpiredTerm.lean`](Leanvidhan/Cases/UnexpiredTerm.lean) |
 | **Twenty-nine days in** | Under the 130th Amendment Bill, a Minister can spend 29 days of every 30 in custody and never lose office. [`ThirtyDays.lean`](Leanvidhan/Cases/ThirtyDays.lean) |
 | **Gödel's loophole** | A doctrine protecting the Constitution's basic features survives every lawful amendment **if and only if** it protects the limit on amendment itself: why *Minerva Mills* (1980) had to follow *Kesavananda* (1973). [`Amendment.stands_iff`](Leanvidhan/Model/Amendment.lean) |

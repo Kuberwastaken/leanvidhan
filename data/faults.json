@@ -1815,11 +1815,11 @@
 "family": "Logic",
 "art": null,
 "head": "The relief that does not relieve",
-"why": "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 100 costs Rs 104.",
+"why": "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 1,000 costs Rs 1,040.",
 "grade": "proved",
 "since": "2026-04-01",
 "by": "Finance Act, 2026, s. 3(15)",
-"thm": "Cases.TheRaise.four_paise_poorer",
+"thm": "Cases.TheRaise.thousand_costs_1040",
 "id": 142
 }
 ],

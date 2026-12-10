@@ -10,10 +10,13 @@ make a raise harmless leaves you ₹4 worse off, on every ₹100, all the way to
 where the same relief is given against surcharge.
 
 This is no oversight. The Government's memorandum says in terms that no marginal relief is available on the cess. The theorems say exactly
-whom it reaches: 13,21,528 whole-rupee incomes at which one more rupee makes you poorer, and no others.
+whom it reaches: before rounding, 13,21,528 whole-rupee incomes at which one more rupee makes you poorer, and no others. After the
+rounding the Act requires, each further ₹1,000 above ₹12 lakh costs ₹1,040, and every income from ₹12,00,125 to ₹12,73,929 keeps less
+than ₹12,00,000 does.
 
 Scope: a resident individual taxed only under the table in section 202(1), so no capital gains or other special-rate income. Income is *total
-income*, after deductions. The final rounding to the nearest ten rupees (section 516) is left out, so the figures are exact to the paisa before it.
+income*, after deductions. Section 516 rounds the income and then the tax to the nearest ten rupees; the theorems up to the last section
+are exact for the formula before that rounding, and the last section applies it.
 Money is counted in millionths of a rupee, so that every percentage of a percentage is a whole number.
 -/
 namespace Vidhan.Cases.TheRaise
@@ -222,6 +225,37 @@ theorem worth_it_from {y : Nat} (h1 : 1273934 ≤ y) (h2 : y ≤ 1600000) : kept
 
 /-- The worst of it at 12 lakh: earn ₹70,588 more and keep ₹2,823.52 less. At 2 crore: earn ₹8,92,800 more and keep ₹35,712 less. -/
 theorem worst : kept 1200000 - kept 1270588 = 2823520000 ∧ kept 20000000 - kept 20892800 = 35712000000 := by decide +kernel
+
+/-! ## With the rounding of section 516
+
+Section 516 rounds the total income, and then the tax, to the nearest ten rupees, dropping paise first: a last figure of five or more
+goes up, less than five goes down. So ₹12,00,001 is taxed as ₹12,00,000 and owes nothing, and income moves in steps of ten rupees.
+The theorems above are exact for the formula before rounding. These are what a taxpayer actually pays. -/
+
+/-- To the nearest ten rupees, five going up. -/
+def round10 (n : Nat) : Nat := if 5 ≤ n % 10 then n - n % 10 + 10 else n - n % 10
+
+/-- The tax actually due, in rupees: total income rounded, tax computed, paise dropped, tax rounded. -/
+def due (y : Nat) : Nat := round10 (payable (round10 y) / 1000000)
+
+/-- What is left, in rupees. -/
+def keptRounded (y : Nat) : Nat := y - due y
+
+/-- **Each further ₹1,000 above ₹12 lakh costs ₹1,040 in tax**, exactly, all the way to ₹12,70,000. -/
+theorem thousand_costs_1040 : (List.range 70).all (fun k => due (1200000 + 1000 * (k + 1)) == 1040 * (k + 1)) = true := by decide +kernel
+
+/-- **Every income from ₹12,00,125 to ₹12,73,929 keeps less than ₹12,00,000 does.** -/
+theorem worse_off_rounded : (List.range 73805).all (fun i => keptRounded (1200125 + i) < 1200000) = true := by decide +kernel
+
+/-- Just above the line the rounding is coarse: up to ₹12,00,004 the income is taxed as ₹12,00,000, and below ₹12,00,125 some incomes keep
+up to ₹4 more than the line. -/
+theorem near_the_line : keptRounded 1200004 = 1200004 ∧ (List.range 125).all (fun i => keptRounded (1200000 + i) ≤ 1200004) = true := by decide +kernel
+
+/-- From ₹12,00,005 to ₹12,73,929, 73,865 whole-rupee incomes keep less than the line. -/
+theorem how_many_rounded : ((List.range 73925).filter (fun i => keptRounded (1200005 + i) < 1200000)).length = 73865 := by decide +kernel
+
+/-- And at ₹12,73,930 the raise has paid for itself. -/
+theorem even_rounded : keptRounded 1273929 < 1200000 ∧ keptRounded 1273930 = 1200000 := by decide +kernel
 
 /-! ## The repair
 
