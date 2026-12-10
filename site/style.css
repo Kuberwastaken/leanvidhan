@@ -191,6 +191,11 @@ svg .pon{stroke:var(--ink);stroke-width:2}
 .ic:hover{background:var(--press)}
 .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .top .ic+.ic{margin-left:-18px}
+.gh{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px 0 12px;margin-left:-12px;border:1.5px solid var(--hair);border-radius:99px;text-decoration:none;font:600 15px/1 var(--sans);white-space:nowrap;transition:background .12s,border-color .12s}
+.gh:hover{background:var(--press);border-color:var(--ink)}
+.gh svg{width:18px;height:18px;fill:currentColor}
+.gh .ghs{width:15px;height:15px;color:var(--e2)}
+.gh:hover .ghs{transform:rotate(72deg);transition:transform .3s}
 .moon,[data-theme=dark] .sun{display:inline}
 .sun,[data-theme=dark] .moon{display:none}
 .rnd{display:grid;place-items:center;width:58px;height:58px;border-radius:99px;background:var(--ink);color:var(--bg)}
@@ -1060,6 +1065,12 @@ svg .ptx{font-size:14px}
 .tabs,.seg,.chips8{gap:7px}
 .tabs button,.seg button,.chips8 button{padding:9px 15px 8px}
 .top{flex-wrap:wrap;row-gap:0}
+.top{column-gap:2px!important}.top .ic,.top .ic+.ic,.top .gh{width:36px;height:36px;margin-left:0!important}.brand{font-size:21px}.brand span{font-size:16px;margin-left:3px}
+@media(max-width:380px){.top .brand{font-size:19px}.top .brand span{font-size:14px;margin-left:2px}.top .ic,.top .ic+.ic,.top .gh{width:34px}}
+.gh{position:relative;padding:0;gap:0;justify-content:center;border:0}
+.gh span{display:none}
+.gh .ghm{width:21px;height:21px}
+.gh .ghs{position:absolute;right:3px;top:4px;width:11px;height:11px;filter:drop-shadow(0 0 1.5px var(--bg))}
 .mb{display:grid}
 .top nav{order:5;width:100%;display:none;flex-direction:column;align-items:stretch;gap:0!important;padding:8px 0 14px;border-bottom:1px solid var(--hair)}
 .top.open nav{display:flex}

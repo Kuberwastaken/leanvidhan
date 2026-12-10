@@ -38,6 +38,26 @@ bash tools/audit.sh   # no sorry, only the standard axioms</code></pre>"""
 WIDE = {"write", "docs/learn", "docs/ask", "docs/faults"}
 BASE = "https://leanvidhan.kuber.studio/"
 OPEN = os.environ.get("LEANVIDHAN_OPEN") == "true"  # is the repository public? If not, nothing links to it
+
+
+def stars():
+    """The repository's star count, read once when the site is built so visitors' browsers never ask GitHub."""
+    if not OPEN:
+        return ""
+    try:
+        import urllib.request
+        q = urllib.request.Request("https://api.github.com/repos/Kuberwastaken/leanvidhan", headers={"User-Agent": "leanvidhan-site", "Accept": "application/vnd.github+json"})
+        n = json.load(urllib.request.urlopen(q, timeout=10))["stargazers_count"]
+        return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+    except Exception:
+        return ""
+
+
+STARS = stars()
+GH = ('<a class="gh" href="https://github.com/Kuberwastaken/leanvidhan" aria-label="Leanvidhan on GitHub: star it" title="Star it on GitHub">'
+      '<svg class="ghm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>'
+      '<svg class="ghs" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.3l-4.5 2.4.9-5L.8 6.2l5-.7z"/></svg>'
+      f'<span>{"Star" if not STARS else STARS}</span></a>') if OPEN else ""
 KIND = {"duty": "must", "ban": "must not", "power": "may"}  # the rest are named, not conjugated
 NAMED = {"right": "Right", "immunity": "Immunity", "definition": "Meaning", "creation": "Creation", "qualification": "Who qualifies", "limit": "Limit", "procedure": "Procedure", "effect": "Effect", "override": "Override", "goal": "Goal", "saving": "Saving"}
 
@@ -90,7 +110,7 @@ addEventListener('load',()=>setTimeout(()=>{{const g=document.createElement('scr
 </head>
 <body class="{cls} p-{top or 'home'}" data-up="{up}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">(लीनविधान)</span></a><nav id="nav8" aria-label="Sections">{nav}</nav><button id="sb" class="ic" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg></button><button id="mb" class="ic mb" aria-label="Menu" aria-expanded="false" aria-controls="nav8"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M4 7h16"/><path class="m2" d="M4 12h16"/><path class="m3" d="M4 17h16"/></svg></button><button id="th" class="ic" aria-label="Switch between light and dark" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.600M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M18.700 5.300l-1.800 1.800M7.100 16.900l-1.800 1.800"/></g><path class="moon" d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></div>
+<div class="top"><a class="brand" href="{up}">Leanvidhan <span lang="hi">(लीनविधान)</span></a><nav id="nav8" aria-label="Sections">{nav}</nav><button id="sb" class="ic" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></svg></button><button id="mb" class="ic mb" aria-label="Menu" aria-expanded="false" aria-controls="nav8"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M4 7h16"/><path class="m2" d="M4 12h16"/><path class="m3" d="M4 17h16"/></svg></button><button id="th" class="ic" aria-label="Switch between light and dark" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.600M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M18.700 5.300l-1.800 1.800M7.100 16.900l-1.800 1.800"/></g><path class="moon" d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button>{GH}</div>
 <main id="main">
 {body}
 </main>
