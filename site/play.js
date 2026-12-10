@@ -41,7 +41,8 @@ export function pane(L, {tx, art, list, name, ta, changed}) {
   const has = i => i in L.law || i in edits, label = i => i === 'PREAMBLE' ? 'The Preamble' : `Article ${i}. ${titles[i] || L.titles[i] || 'New'}`;
   for (const i in L.law) if (L.law[i]) { const o = el('option'); o.value = i === 'PREAMBLE' ? 'Preamble' : i; o.label = L.titles[i] || ''; list.append(o); }
   const fill = () => { tx.value = (cur in edits ? edits[cur] : L.law[cur]) ?? ''; name.textContent = label(cur); };
-  const go = i => { cur = i; art.value = ''; fill(); tx.scrollTop = 0; };
+  /* words typed in the last moment are written into the bill before another article takes the box */
+  const go = i => { if (tm) { clearTimeout(tm); write(); } cur = i; art.value = ''; fill(); tx.scrollTop = 0; };
   art.onchange = art.onsearch = () => {
     const s = art.value.trim().replace(/^(article|art\.?)\s*/i, ''), i = s.toUpperCase();
     if (!s) return;
@@ -50,6 +51,7 @@ export function pane(L, {tx, art, list, name, ta, changed}) {
   };
   let tm = 0;
   const write = () => {
+    tm = 0;
     let v = tx.value;
     const was = L.law[cur];
     if (v.trim() && (was == null || was.endsWith('\n')) && !v.endsWith('\n')) v += '\n';
