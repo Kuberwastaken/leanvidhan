@@ -171,7 +171,7 @@ export async function tryit(law) {
     if (empty) { draw([]); say('', 'Nothing changed yet', 'Change some words above.'); tests(E.test(law.tests, {after: {}, steps: [], titles: {}}, law.law)); return null; }
     let bill;
     try { bill = E.parse(s); } catch (e) { draw(e.at != null ? [e.at] : []); say('no', 'Lean can\'t read that yet', `Line ${s.slice(0, e.at ?? 0).split('\n').length}: ${e.message}`); return null; }
-    const r = E.enact(bill, law.law), off = r.steps.filter(x => !x.ok);
+    const r = E.enact(bill, law.law, law.since), off = r.steps.filter(x => !x.ok);
     draw(off.map(x => x.at));
     if (off.length) { say('no', 'That doesn\'t fit the Constitution', `Clause ${off[0].sec}: ${off[0].error}`); return null; }
     const t = E.test(law.tests, r, law.law), bad = t.filter(x => !x.ok).length, ids = Object.keys(r.after), a = ids.includes(P.at) ? P.at : ids[0], was = law.law[a], d = $('wd');

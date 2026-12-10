@@ -217,7 +217,8 @@ class Site:
                  "o": [[o["e"]["act"], str(o["e"].get("sec") or ""), o["e"]["date"], o["op"], o.get("pos", 0), len(o.get("old") or ""), o.get("new") or "", o["e"].get("retro") or ""] for o in v["ops"]]} for a, v in s.V.items()]
         w = lambda n, x: (OUT / n).write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf8", newline="\n")
         w("data.json", {"acts": {n: a["y"] for n, a in s.acts.items()}, "arts": arts, "refs": {"good": len(s.refs["resolved_today"]), "broken": s.refs["broken"]}})
-        w("law.json", {"law": {a: v["today"] for a, v in s.V.items()}, "titles": {a: v["title"] for a, v in s.V.items()}, "tests": s.charter})
+        w("law.json", {"law": {a: v["today"] for a, v in s.V.items()}, "titles": {a: v["title"] for a, v in s.V.items()}, "tests": s.charter,
+                       "since": {a: int(max([o["e"]["date"] for o in v["ops"]] + ["1950-01-26"]).replace("-", "")) for a, v in s.V.items()}})   # the day each article's words began
         w("intro.json", {"law": {"21": s.V["21"]["today"]}, "bytes": sum(len((v["today"] or "").encode()) for v in s.V.values())})   # all the explainers at the top need
         w("faults.json", s.faults)
         mach, spans = [], {}

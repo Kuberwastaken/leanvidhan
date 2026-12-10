@@ -99,9 +99,12 @@ export function nearest(t, q) {
   return best < 4 ? null : t.slice(at, at + best + 50).replace(/\n/g, ' ').replace(/\s+\S*$/, '');
 }
 
-/** law: {"21": "text" | null, ...} as it stands. Returns the law as amended, and what happened at each clause. */
-export function enact(bill, law) {
-  const after = {}, steps = [], titles = {};
+/** law: {"21": "text" | null, ...} as it stands. since: {"21": yyyymmdd}, the day each article's present words began.
+    Lean reads an article as it was on the bill's day; the browser holds only today's words, so a bill dated before an
+    article last changed is refused here rather than run on the wrong words.
+    Returns the law as amended, and what happened at each clause. */
+export function enact(bill, law, since = {}) {
+  const after = {}, steps = [], titles = {}, day = +bill.day || 0;
   const get = id => id in after ? after[id] : id in law ? law[id] : undefined;
   for (const c of bill.clauses) {
     const id = c.art.replace(/^a/, '').replace(/^preamble$/, 'PREAMBLE');
@@ -109,6 +112,7 @@ export function enact(bill, law) {
     steps.push(s);
     const fail = (m, at) => { s.error = m; if (at != null) s.at = at; };
     if (!/^(a\d{1,3}[A-Z]{0,2}|preamble)$/.test(c.art)) { fail(`${c.art} is not the name of an article. Article 21 is a21.`); continue; }
+    if (!(id in after) && since[id] && day < since[id]) { const d = String(since[id]); fail(`on ${bill.day} article ${id} read differently. The site holds its words as they have been since ${d.slice(6)}-${d.slice(4, 6)}-${d.slice(0, 4)}; date the bill on or after that day, or run it in Lean`, c.atArt ?? c.atOld); continue; }
     const t = get(id);
     if (c.op === 'create') { if (t != null || id in law) { fail(`article ${id} already exists`); continue; } after[id] = c.new; titles[id] = c.title; s.ok = true; s.pos = 0; continue; }
     if (t == null) { fail(`there is no article ${id} on that day`, c.atArt ?? c.atOld); continue; }

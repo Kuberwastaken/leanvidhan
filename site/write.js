@@ -46,7 +46,7 @@ function check(typed) {
     V.append(el('b', '', 'Does not parse'), el('p', '', `Line ${s.slice(0, e.at ?? 0).split('\n').length}: ${e.message}`));
     return paint();
   }
-  const run = E.enact(bill, L.law), bad = run.steps.filter(x => !x.ok);
+  const run = E.enact(bill, L.law, L.since), bad = run.steps.filter(x => !x.ok);
   if (!bad.length && typed !== true) P.sync(run);
   if (bad.length) {
     marks = bad.map(x => x.at);

@@ -14,7 +14,7 @@ const bills = {
   B132: rd('src/B132.lean').replace(/^[\s\S]*?(?=^bill )/m, '').replace(/\n#lint[\s\S]*$/, '')};
 fs.mkdirSync(out, {recursive: true});
 for (const k in bills) {
-  const bill = E.parse(bills[k]), run = E.enact(bill, L.law);
+  const bill = E.parse(bills[k]), run = E.enact(bill, L.law, L.since);
   if (!run.ok) throw Error(k + ': ' + run.steps.find(s => !s.ok).error);
   fs.writeFileSync(path.join(out, k + '.lean'), leanFile({bill, run, t: E.test(L.tests, run, L.law)}, K, L));
 }

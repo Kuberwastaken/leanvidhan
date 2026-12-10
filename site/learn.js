@@ -26,7 +26,7 @@ function check() {
   V.textContent = O.textContent = '';
   let bill, won = false;
   try { bill = E.parse(ta.value); } catch (e) { V.className = 'no'; V.append(el('b', '', 'Not a bill yet'), el('p', '', e.message)); $('lnext').disabled = true; return paint(e.at != null && e.at < ta.value.length ? [e.at] : []); }
-  const r = E.enact(bill, L.law), bad = r.steps.filter(x => !x.ok);
+  const r = E.enact(bill, L.law, L.since), bad = r.steps.filter(x => !x.ok);
   if (bad.length) { V.className = 'no'; V.append(el('b', '', 'It does not fit'), ...bad.map(x => el('p', '', `Clause ${x.sec}: ${x.error}`))); } else {
     const f = E.lint(r, L.law), t = E.test(L.tests, r, L.law), fell = t.filter(x => !x.ok);
     won = !!st.g(r, f, t);
