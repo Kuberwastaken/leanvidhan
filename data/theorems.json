@@ -4223,6 +4223,146 @@
 "g": "Model"
 },
 {
+"n": "Sunsets.ten",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of ten years\" = lit [19500126, 19600105] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 17,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.twenty",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of twenty years\" = lit [19600105, 19700123] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 20,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.thirty",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of thirty years\" = lit [19700123, 19800414] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 23,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.forty",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of forty years\" = lit [19800414, 19900125] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 26,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.fifty",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of fifty years\" = lit [19900125, 20000125] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 29,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.sixty",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of sixty years\" = lit [20000125, 20100125] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 32,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.seventy",
+"k": "theorem",
+"d": "",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"a period of seventy years\" = lit [20100125, 20200125] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 35,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.eighty_and_seventy",
+"k": "theorem",
+"d": "Since 2020 the two halves have different limits: eighty years for reserved seats, seventy for nomination.",
+"st": "(h : 19500126 ≤ d) : a334.speaks d law!\"eighty years in respect of clause (a) and seventy years in respect of clause (b)\" = lit [20200125] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 39,
+"a": [
+"334"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.service_posts_still_printed",
+"k": "theorem",
+"d": "Article 336 has never been changed: its limit is still printed, though it ran out in 1960.",
+"st": "(h : 19500126 ≤ d) : a336.speaks d law!\"at the end of ten years from the commencement of this Constitution all such reservations shall cease\" = lit [19500126] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 44,
+"a": [
+"336"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.school_in_ten_years",
+"k": "theorem",
+"d": "The target of ten years for free and compulsory education stood until 2010.",
+"st": "(h : 19500126 ≤ d) : a45.speaks d law!\"within a period of ten years from the commencement of this Constitution\" = lit [19500126, 20100401] d := Article.follows_sound (P",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 48,
+"a": [
+"45"
+],
+"g": "Model"
+},
+{
+"n": "Sunsets.schedule",
+"k": "theorem",
+"d": "",
+"st": "(List.range 6).map posts = [10000, 9000, 8100, 7290, 6561, 0]",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 56,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Sunsets.most_at_the_end",
+"k": "theorem",
+"d": "Nearly two-thirds of the posts were still reserved just before the last day, so most of the phase-out came at once.",
+"st": "posts 0 - posts 4 < posts 4 - posts 5",
+"f": "Leanvidhan/Model/Sunsets.lean",
+"l": 59,
+"a": [],
+"g": "Model"
+},
+{
 "n": "references_land",
 "k": "theorem",
 "d": "",
