@@ -40,8 +40,6 @@ open Vidhan
 #print axioms Cases.CaughtEarly.no_leave_after_one_month
 #print axioms Sunsets.eighty_and_seventy
 #print axioms Sunsets.school_in_ten_years
-#print axioms Contradictions.art334A_two_rules
-#print axioms Contradictions.art243ZS_missing_verb
-#print axioms Contradictions.art244_double_comma
-#print axioms Contradictions.art256_trailing_colon
-#print axioms Contradictions.art308_stale_jk
+#print axioms Grammar.art243ZS_missing_verb
+#print axioms Grammar.art244_double_comma
+#print axioms Grammar.art256_trailing_colon

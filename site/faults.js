@@ -1,7 +1,7 @@
 import {el, get, fig, svg, up} from './viz.js';
 import {diff} from './engine.js';
 const $ = i => document.getElementById(i), D = await get('faults.json'), F = D.faults;
-const FAM = ['Logic', 'Print', 'Reference', 'Alignment', 'Grammar', 'Status', 'Apparatus'], G = {proved: 'Proved in Lean', mechanical: 'Found by script', official: 'The edition says so', read: 'Found by reading'};
+const FAM = ['Logic', 'Print', 'Reference', 'Alignment', 'Grammar', 'Status', 'Apparatus'], G = {proved: 'Proved in Lean', model: 'Proved of a model', mechanical: 'Found by script', official: 'The edition says so', read: 'Found by reading'};
 let fam = null, grade = null;
 
 /* each fault is one strip of its own words, stacked by family */

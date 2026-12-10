@@ -952,7 +952,7 @@ ol.tl p{margin:0;color:var(--mute)}
 .pile{display:block}
 .pile .st{display:block;height:7px;margin-top:1px;font-size:0;background:var(--gc)}
 .col.dim{opacity:.28}
-.g-proved{--gc:var(--e3)}.g-mechanical{--gc:var(--e1)}.g-official{--gc:var(--e6)}.g-read{--gc:var(--e4)}
+.g-proved{--gc:var(--e3)}.g-model{--gc:var(--e5)}.g-mechanical{--gc:var(--e1)}.g-official{--gc:var(--e6)}.g-read{--gc:var(--e4)}
 svg .pt{fill:var(--gc);cursor:pointer}
 .g{white-space:nowrap}
 .g::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gc);margin-right:6px}

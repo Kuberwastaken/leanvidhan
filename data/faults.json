@@ -1636,7 +1636,7 @@
 "other": null,
 "other_q": null,
 "page": 173,
-"thm": "Contradictions.art243ZS_missing_verb",
+"thm": "Grammar.art243ZS_missing_verb",
 "id": 128
 },
 {
@@ -1663,7 +1663,7 @@
 "other": null,
 "other_q": null,
 "page": 174,
-"thm": "Contradictions.art244_double_comma",
+"thm": "Grammar.art244_double_comma",
 "id": 130
 },
 {
@@ -1677,7 +1677,7 @@
 "other": null,
 "other_q": null,
 "page": 180,
-"thm": "Contradictions.art256_trailing_colon",
+"thm": "Grammar.art256_trailing_colon",
 "id": 131
 },
 {
@@ -1686,12 +1686,11 @@
 "art": "308",
 "head": "Part XIV excludes \"the State of Jammu and Kashmir\"",
 "why": "It has been a Union territory since 31 October 2019 (Jammu and Kashmir Reorganisation Act, 2019).",
-"grade": "proved",
+"grade": "read",
 "q": "does not include the State of Jammu and Kashmir",
 "other": null,
 "other_q": null,
 "page": 204,
-"thm": "Contradictions.art308_stale_jk",
 "id": 132
 },
 {
@@ -1700,12 +1699,11 @@
 "art": "334A",
 "head": "Women's reservation ends after fifteen years, and continues until Parliament decides",
 "why": "Clause (1) says the provisions \"shall cease to have effect\" after fifteen years. Clause (2) says the seats \"shall continue till such date as the Parliament may by law determine\". The 132nd Amendment Bill would replace both with one rule.",
-"grade": "proved",
+"grade": "read",
 "q": "shall continue till such date as the Parliament may by law determine",
 "other": "334A",
 "other_q": "shall cease to have effect on the expiration of a period of fifteen years from such commencement",
 "page": 224,
-"thm": "Contradictions.art334A_two_rules",
 "id": 133
 },
 {
@@ -1753,7 +1751,7 @@
 "art": "334A",
 "head": "Half of one seat",
 "why": "The 132nd Amendment Bill requires \"an increase of fifty per cent.\" in the seats of each State and Union territory. In 19 of the 36 the number is odd, and no whole number is half as much again.",
-"grade": "proved",
+"grade": "model",
 "bill": "132",
 "since": "2026-11-30",
 "by": "132nd Amendment Bill, cl. 9",
@@ -1767,7 +1765,7 @@
 "art": "83",
 "head": "The House that never gets five years again",
 "why": "On the literal words of the 129th Amendment Bill a mid-term House has a full term of five years too. When its shortened time runs out, that is sooner than its full term, so the next House is cut short as well, and so on for ever.",
-"grade": "proved",
+"grade": "model",
 "bill": "129",
 "since": "2024-12-17",
 "by": "129th Amendment Bill, cl. 3",
@@ -1794,7 +1792,7 @@
 "art": null,
 "head": "A multiple of the Lok Sabha seats, and half as many again",
 "why": "Sections 8 and 10 of the Delimitation (Second) Bill, 2026. In 11 of the 28 States no rounding of the halves satisfies both, and in 12 on the Government's Lok Sabha figures. Section 10 says that it prevails.",
-"grade": "proved",
+"grade": "model",
 "bill": "132",
 "since": "2026-11-30",
 "by": "Delimitation (Second) Bill, 2026",
@@ -1807,7 +1805,7 @@
 "art": "239AA",
 "head": "An \"if\" without a \"then\"",
 "why": "The clause the 130th Amendment Bill adds for Delhi begins \"if a Minister, who for any period...\" and never reaches its main clause. The same clause for the Union and the States has no \"if\".",
-"grade": "proved",
+"grade": "read",
 "bill": "130",
 "since": "2025-08-20",
 "by": "130th Amendment Bill, cl. 4",
@@ -1821,7 +1819,7 @@
 "art": null,
 "head": "The relief that does not relieve",
 "why": "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 1,000 costs Rs 1,040.",
-"grade": "proved",
+"grade": "model",
 "since": "2026-04-01",
 "by": "Finance Act, 2026, s. 3(15)",
 "thm": "Cases.TheRaise.thousand_costs_1040",

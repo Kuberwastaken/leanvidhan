@@ -3171,66 +3171,6 @@
 "g": "Model"
 },
 {
-"n": "Contradictions.art334A_two_rules",
-"k": "theorem",
-"d": "Clause (1) ends women's reservation after fifteen years, while clause (2) continues it until Parliament decides by law.",
-"st": "a334A.speaks 20260501 law!\"shall cease to have effect on the expiration of a period of fifteen years\" = true ∧ a334A.speaks 20260501 law!\"shall continue till such date as the Parliament may by law determine\" = true",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 18,
-"a": [
-"334A"
-],
-"g": "Model"
-},
-{
-"n": "Contradictions.art243ZS_missing_verb",
-"k": "theorem",
-"d": "Article 243ZS omits the verb \"have effect\" before \"as if the references\".",
-"st": "a243ZS.speaks 20260501 law!\"having no Legislative Assembly as if\" = true",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 26,
-"a": [
-"243ZS"
-],
-"g": "Model"
-},
-{
-"n": "Contradictions.art244_double_comma",
-"k": "theorem",
-"d": "Article 244 keeps a double comma \", ,\" left over from stacked amendments.",
-"st": "a244.speaks 20260501 law!\"Assam, , Meghalaya\" = true",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 31,
-"a": [
-"244"
-],
-"g": "Model"
-},
-{
-"n": "Contradictions.art256_trailing_colon",
-"k": "theorem",
-"d": "Article 256 ends with a colon, and nothing follows it.",
-"st": "a256.speaks 20260501 law!\"necessary for that purpose:\" = true",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 36,
-"a": [
-"256"
-],
-"g": "Model"
-},
-{
-"n": "Contradictions.art308_stale_jk",
-"k": "theorem",
-"d": "Article 308 still excludes \"the State of Jammu and Kashmir\" in 2026.",
-"st": "a308.speaks 20260501 law!\"the State of Jammu and Kashmir\" = true",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 41,
-"a": [
-"308"
-],
-"g": "Model"
-},
-{
 "n": "lit_congr",
 "k": "theorem",
 "d": "",
@@ -3788,6 +3728,42 @@
 "f": "Leanvidhan/Model/Federation.lean",
 "l": 76,
 "a": [],
+"g": "Model"
+},
+{
+"n": "Grammar.art243ZS_missing_verb",
+"k": "theorem",
+"d": "Article 243ZS omits the verb \"have effect\" before \"as if the references\".",
+"st": "a243ZS.speaks 20260501 law!\"having no Legislative Assembly as if\" = true",
+"f": "Leanvidhan/Model/Grammar.lean",
+"l": 15,
+"a": [
+"243ZS"
+],
+"g": "Model"
+},
+{
+"n": "Grammar.art244_double_comma",
+"k": "theorem",
+"d": "Article 244 keeps a double comma \", ,\" left over from stacked amendments.",
+"st": "a244.speaks 20260501 law!\"Assam, , Meghalaya\" = true",
+"f": "Leanvidhan/Model/Grammar.lean",
+"l": 20,
+"a": [
+"244"
+],
+"g": "Model"
+},
+{
+"n": "Grammar.art256_trailing_colon",
+"k": "theorem",
+"d": "Article 256 ends with a colon, and nothing follows it.",
+"st": "a256.speaks 20260501 law!\"necessary for that purpose:\" = true",
+"f": "Leanvidhan/Model/Grammar.lean",
+"l": 25,
+"a": [
+"256"
+],
 "g": "Model"
 },
 {

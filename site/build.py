@@ -126,7 +126,7 @@ addEventListener('load',()=>setTimeout(()=>{{const g=document.createElement('scr
 
 
 def badge(g):
-    return f'<span class="g g-{g}">{ {"proved": "Proved in Lean", "mechanical": "Found by script", "official": "The edition says so", "read": "Found by reading"}[g] }</span>'
+    return f'<span class="g g-{g}">{ {"proved": "Proved in Lean", "model": "Proved of a model", "mechanical": "Found by script", "official": "The edition says so", "read": "Found by reading"}[g] }</span>'
 
 
 class Site:
@@ -343,10 +343,11 @@ class Site:
                 meta.append(f'since {day(f["since"])}{", " + E(by) if by and by != "None" and by != "PRINT" else ""}' + (f', until {day(f["until"])}' if f.get("until") else ""))
             if f.get("thm"):
                 x = next((x for x in s.thm if x["n"] == f["thm"]), None)
-                meta.append(f'<a href="{REPO}{x["f"]}#L{x["l"]}"><code>{E(f["thm"])}</code></a>' if x else f'<code>{E(f["thm"])}</code>')
+                c = f'<a href="{REPO}{x["f"]}#L{x["l"]}"><code>{E(f["thm"])}</code></a>' if x else f'<code>{E(f["thm"])}</code>'
+                meta.append(("the words checked in " if f["grade"] == "read" else "") + c)
             return f'<article class="ft" id="f{f["id"]}" data-k="{E(f["kind"])}" data-fam="{f["family"]}" data-g="{f["grade"]}"><h3>{E(f["head"])}</h3><p class="mt"><span class="kd">{E(f["kind"])}</span>{badge(f["grade"])}{" ".join(f"<span>{m}</span>" for m in meta)}</p>{q}<p>{E(f["why"])}</p></article>'
         order = {"Logic": 0, "Print": 1, "Reference": 2, "Alignment": 3, "Grammar": 4, "Status": 5, "Apparatus": 6}
-        G = {"proved": 0, "official": 1, "read": 2, "mechanical": 3}
+        G = {"proved": 0, "model": 1, "official": 2, "read": 3, "mechanical": 4}
         items = "".join(item(f) for f in sorted(F, key=lambda f: (order[f["family"]], -f.get("w", 0), G[f["grade"]], f["id"])))
         n = Counter(f["family"] for f in F)
         what = {"Logic": "the words ask for something that cannot be done, or undo themselves", "Print": "the official edition does not say what the Acts say", "Reference": "points at something that is not there",
@@ -358,7 +359,7 @@ class Site:
 <div class="filters" id="filters"></div><p class="k" id="count" aria-live="polite"></p><div id="when-chart" class="fig short"></div></div>
 <div class="w flist" id="flist">{items}</div>
 <div class="band"><div class="w two"><div><h2>Seven families</h2><dl class="fam">{''.join(f'<dt>{k}, {n[k]}</dt><dd>{v}</dd>' for k, v in what.items())}</dl><p class="k">One entry can stand for many places. The {sum(f['kind'] == 'repealed law cited' for f in F)} repealed laws still cited are cited in {stale:,} sections.</p></div>
-<div><h2>Four ways of knowing</h2><dl class="fam"><dt>{badge('proved')}</dt><dd>A theorem says it, and the kernel has checked the theorem.</dd><dt>{badge('mechanical')}</dt><dd>A script found it in the published text, and it is there to see.</dd><dt>{badge('official')}</dt><dd>The official edition says so in a footnote.</dd><dt>{badge('read')}</dt><dd>Found by reading the page against the Act or against the rest of the Constitution. Doubts raised while reading the rules are here only if a second reading agreed. A reading can be wrong.</dd></dl><h3>Looked at and turned down</h3><ul class="plain k">{rej}</ul></div></div></div>"""
+<div><h2>Five ways of knowing</h2><dl class="fam"><dt>{badge('proved')}</dt><dd>A theorem states the fault itself, from the words of the text, and the kernel has checked it.</dd><dt>{badge('model')}</dt><dd>The rule is written as a small program about seats, days or rupees, and a theorem proves the fault for every case. The proof is checked. That the program is a fair reading of the law is ours to argue, and each case page sets it beside the words.</dd><dt>{badge('mechanical')}</dt><dd>A script found it in the published text, and it is there to see.</dd><dt>{badge('official')}</dt><dd>The official edition says so in a footnote.</dd><dt>{badge('read')}</dt><dd>Found by reading the page against the Act or against the rest of the Constitution. Doubts raised while reading the rules are here only if a second reading agreed. A reading can be wrong. Where Lean checks the quoted words, the theorem is linked, but it checks the words, not the reading.</dd></dl><h3>Looked at and turned down</h3><ul class="plain k">{rej}</ul></div></div></div>"""
         page("faults", "Faults", body, f"{len(F)} faults in the Constitution of India and around it, typed, dated and graded by how each is known.", "faults.js")
 
     # ------------------------------------------------------------ cases

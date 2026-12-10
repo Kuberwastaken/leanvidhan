@@ -1,10 +1,12 @@
 """One register of everything found wrong -> data/faults.json
 
 Grades say how a fault is known, and the site never shows a fault without its grade:
-  proved      a Lean theorem says it, from the text
+  proved      a Lean theorem states the fault itself, from the words
+  model       a Lean theorem proves it of the rule written as a model (seats, days, rupees); the model is a reading
   mechanical  a script found it in the official edition, and it is there to see
   official    the edition itself says so, in a footnote
-  read        found by reading; doubts from data/rules also needed a second reading to agree
+  read        found by reading; doubts from data/rules also needed a second reading to agree.
+              A `thm` on a reading checks only its words, never the reading
 
 `since` is the day the fault began, where the history shows it, and `by` is what brought it in.
 """
@@ -44,11 +46,9 @@ SECOND = {
     ("356", "stale"): ("spent", "A proviso for one Proclamation of 1987", "It can apply only to the Proclamation of 11 May 1987 in Punjab, which ended in 1992."),
 }
 SECOND_THM = {
-    ("243ZS", "grammar"): "Contradictions.art243ZS_missing_verb",
-    ("244", "grammar"): "Contradictions.art244_double_comma",
-    ("256", "grammar"): "Contradictions.art256_trailing_colon",
-    ("308", "stale"): "Contradictions.art308_stale_jk",
-    ("334A", "overlap"): "Contradictions.art334A_two_rules",
+    ("243ZS", "grammar"): "Grammar.art243ZS_missing_verb",
+    ("244", "grammar"): "Grammar.art244_double_comma",
+    ("256", "grammar"): "Grammar.art256_trailing_colon",
 }
 REJECTED = {("120", "stale"): "The period is over but its result is not: Parliament provided otherwise in the Official Languages Act, 1963.", ("210", "stale"): "As article 120.",
             ("159", "grammar"): "An oath set as a fraction, \"swear in the name of God\" over \"solemnly affirm\". The page reads correctly.",
@@ -144,16 +144,16 @@ def main():
                 raise SystemExit(f"doubt without a second reading: {k}")
     # 6. bills and other laws
     add("impossible rule", "334A", "Half of one seat", "The 132nd Amendment Bill requires \"an increase of fifty per cent.\" in the seats of each State and Union territory. In 19 of the 36 the number is odd, and no whole number is half as much again.",
-        "proved", bill="132", since="2026-11-30", by="132nd Amendment Bill, cl. 9", thm="Cases.FiftyPerCent.no_lawful_allocation", page=3)
+        "model", bill="132", since="2026-11-30", by="132nd Amendment Bill, cl. 9", thm="Cases.FiftyPerCent.no_lawful_allocation", page=3)
     add("rule defeats itself", "83", "The House that never gets five years again", "On the literal words of the 129th Amendment Bill a mid-term House has a full term of five years too. When its shortened time runs out, that is sooner than its full term, so the next House is cut short as well, and so on for ever.",
-        "proved", bill="129", since="2024-12-17", by="129th Amendment Bill, cl. 3", thm="Cases.UnexpiredTerm.never_five_years_again", page=2)
+        "model", bill="129", since="2024-12-17", by="129th Amendment Bill, cl. 3", thm="Cases.UnexpiredTerm.never_five_years_again", page=2)
     add("rule defeats itself", "172", "The same for every State Assembly", "Clause 4 of the 129th Amendment Bill gives Assemblies the same words, with the same result.", "read", bill="129", since="2024-12-17", by="129th Amendment Bill, cl. 4", page=3)
     add("conflicting rules", None, "A multiple of the Lok Sabha seats, and half as many again", "Sections 8 and 10 of the Delimitation (Second) Bill, 2026. In 11 of the 28 States no rounding of the halves satisfies both, and in 12 on the Government's Lok Sabha figures. Section 10 says that it prevails.",
-        "proved", bill="132", since="2026-11-30", by="Delimitation (Second) Bill, 2026", thm="Cases.FiftyPerCent.eleven_states_cannot")
+        "model", bill="132", since="2026-11-30", by="Delimitation (Second) Bill, 2026", thm="Cases.FiftyPerCent.eleven_states_cannot")
     add("cannot be parsed", "239AA", "An \"if\" without a \"then\"", "The clause the 130th Amendment Bill adds for Delhi begins \"if a Minister, who for any period...\" and never reaches its main clause. The same clause for the Union and the States has no \"if\".",
-        "proved", bill="130", since="2025-08-20", by="130th Amendment Bill, cl. 4", thm="Cases.ThirtyDays.stray_if", page=2)
+        "read", bill="130", since="2025-08-20", by="130th Amendment Bill, cl. 4", thm="Cases.ThirtyDays.stray_if", page=2)
     add("rule defeats itself", None, "The relief that does not relieve", "Marginal relief above Rs 12 lakh is meant to see that nobody loses by earning more. A 4% cess is added after it, so each further Rs 1,000 costs Rs 1,040.",
-        "proved", since="2026-04-01", by="Finance Act, 2026, s. 3(15)", thm="Cases.TheRaise.thousand_costs_1040")
+        "model", since="2026-04-01", by="Finance Act, 2026, s. 3(15)", thm="Cases.TheRaise.thousand_costs_1040")
     for i, f in enumerate(F):
         f["id"] = i + 1
     out = {"families": sorted(set(FAMILY.values())), "kinds": FAMILY, "faults": F, "rejected": [{"art": a, "kind": k, "why": w} for (a, k), w in REJECTED.items()]}
