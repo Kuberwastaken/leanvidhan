@@ -8,8 +8,8 @@
 <p align="center">
 <a href="https://leanvidhan.kuber.studio"><img alt="Site" src="https://img.shields.io/badge/site-leanvidhan.kuber.studio-e8573d?style=flat-square"></a>
 <img alt="Lean 4.36" src="https://img.shields.io/badge/Lean-4.36-5b86f0?style=flat-square">
-<img alt="16,167 lines of Lean" src="https://img.shields.io/badge/Lean-16%2C167%20lines-23a07d?style=flat-square">
-<img alt="405 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-405%2C%200%20sorry-23a07d?style=flat-square">
+<img alt="16,261 lines of Lean" src="https://img.shields.io/badge/Lean-16%2C261%20lines-23a07d?style=flat-square">
+<img alt="415 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-415%2C%200%20sorry-23a07d?style=flat-square">
 <a href="LICENSE"><img alt="Apache 2.0" src="https://img.shields.io/badge/licence-Apache%202.0-c48a16?style=flat-square"></a>
 </p>
 
@@ -23,7 +23,7 @@
 
 ---
 
-A law is a set of rules written in ordinary language, so its problems stay hidden until somebody is hurt by one. Mathematicians now write problems in Lean so that a computer can check any claimed answer. We did the same for India's Constitution: the 1949 text, all 106 amendments as 710 exact edits, and 2,623 of its rules, in 16,167 lines of Lean. Then we asked it questions.
+A law is a set of rules written in ordinary language, so its problems stay hidden until somebody is hurt by one. Mathematicians now write problems in Lean so that a computer can check any claimed answer. We did the same for India's Constitution: the 1949 text and all 106 amendments as 710 exact edits, in 16,261 lines of Lean, with 2,623 of its rules noted beside them. Then we asked it questions.
 
 <p align="center"><img src="docs/img/hero.png" alt="The whole Constitution as one cloth of threads, coloured by who wrote each word: white for 1949, blue, red for the Emergency, green for the repair, gold for village and town councils, violet since 2000" width="100%"></p>
 
@@ -130,6 +130,8 @@ theorem partIII_ok : partIII.all Article.ok = true := by decide +kernel
 **We tested that it works.** A checker that accepts everything would also accept the truth. So we broke each of the 710 edits on purpose, in up to five ways: leaving it out, cutting one letter too far, misspelling a word, or making it twice. Lean rejected 2,955 of the 2,974 results. None got through in any article still in force, and that is a theorem. The 19 that got through are all in articles since deleted, where there is no text of today to compare against. [`Mutation.lean`](Leanvidhan/Tests/Mutation.lean)
 
 **The 1949 text** is rebuilt from four witnesses that vote on every doubtful word: a transcription of the calligraphed original, the Gazette of 26 November 1949, and two early Government prints. **The history** is 710 edits: 141 provisions derived by undoing the edition's own footnotes, 170 read from the Acts by a language model. Neither route is trusted; a history counts only if it replays exactly. **The Acts**: 399 inserted passages are proved to be in the Act credited with them, letter for letter. **The rules**: every line of the 472 provisions in force is read into who must, may or must not do what, 2,623 rules in all, each quoting its article.
+
+**What the theorems are about.** Lean proves exactly what it is told, so the question is what each theorem says. 291 are about the words: what an article said on a day, that a quotation is exact, that the edits replay. 99 are about a rule written as a program, such as seats, days in custody or rupees of tax, and cover every case at once; whether the program fits the law is our reading, and each [case](Leanvidhan/Cases) sets the two side by side. 25 are about the checker itself. The 2,623 rules are not proved at all: only their quotations are. On the [list of faults](https://leanvidhan.kuber.studio/faults/), "proved in Lean" means a theorem states the fault itself; a fault proved of a model says so, and a reading stays a reading even when Lean checks its quotations.
 
 **Two engines.** The site runs bills in your browser with a second implementation of the language in JavaScript. [`tools/agree.mjs`](tools/agree.mjs) checks it gives Lean's answer on every bill, and that it refuses all 368 deliberately spoiled ones.
 
@@ -247,7 +249,7 @@ To rebuild everything from the sources, with PyMuPDF installed, run in `tools/`:
 - The rules were read by a language model. Lean checks that every quotation is exact and that no line was skipped. It does not check that a rule means what its line means.
 - The 39 tests are a choice. A bill that fails none may still be bad, and one that fails several may be doing what it set out to do.
 - The central Acts come from an open corpus that stops at 2023.
-- The proofs are about words. They do not say what a court would hold.
+- The proofs are about words, or about our programs for a rule. They do not say what a court would hold.
 - A date in the middle of a history is as good as the footnote or Act it came from.
 - The twelve Schedules are not replayed.
 - The edition prints some provisions courts have struck down, such as 368(4) and (5). They are kept as printed, with notes.

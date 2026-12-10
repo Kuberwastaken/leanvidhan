@@ -499,6 +499,14 @@ class Site:
         n = lambda p: sum(len(re.findall(p, x, re.M)) for x in src)
         news = "".join(f'<li><time datetime="{d}">{day(d)}</time><p>{E(t)} <a href="{u}">More</a></p></li>' for d, t, u in J("updates.json"))
         lines = sum(x.count(chr(10)) for x in src)
+        # what each theorem is about: a rule written as a program (Cases, and the models of Parliament, the federation,
+        # the President and amendment), the checker itself (Kernel, Lang), or else the words of the text and their history
+        about = Counter()
+        for f in (ROOT / "Leanvidhan").rglob("*.lean"):
+            r = f.relative_to(ROOT / "Leanvidhan").parts
+            k = "model" if r[0] == "Cases" or (r[0] == "Model" and f.stem in ("Amendment", "Federation", "Parliament", "President")) else "kernel" if r[0] in ("Kernel", "Lang") else "text"
+            about[k] += len(re.findall(r"^theorem ", f.read_text("utf8"), re.M))
+        assert sum(about.values()) == n(r"^theorem ") and min(about.values()) > 0, about
         state = [(f"{lines:,}", f"lines of Lean in {len(src)} files, every one checked by the computer"), (f"{n(r'^theorem '):,}", "statements proved, each checked by Lean"), (str(n(r"\bsorry\b")), "gaps left in the proofs. Lean calls a gap <code>sorry</code>"), ("3", "basic assumptions, the standard ones in Lean"), (f"{s.sum['edits']}", "changes made to the 1949 text, all re-run"), ("2,623", "rules noted, each with a checked quote")]
         assert state[2][0] == "0"
         age = lambda r: 2026.4 - (int(r["s"][:4]) + (int(r["s"][5:7]) - 1) / 12)
@@ -508,7 +516,7 @@ class Site:
         assert crim > 1000, crim
         pr = sum(f["grade"] == "proved" for f in s.faults["faults"])
         from explore import atoms
-        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{BROKEN}": f"{s.broken:,}", "{LEANLINES}": f"{lines:,}", "{NACTS}": str(len(s.ck["acts"])), "{PRESPOW}": str(s.pow_now["President"]["power"]), "{PARLPOW}": str(s.pow_now["Parliament"]["power"]), "{OLDN}": f"{sum(r['n'] for r in rows if age(r) > 50):,}", "{NEWN}": f"{crim:,}", "{FIXN}": str(sum(1 for f in dated if f.get("until"))), "{DATEDN}": str(len(dated)), "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
+        sub |= {"{NEWS}": news, "{STATE}": "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in state), "{PROVED}": str(pr), "{KTEXT}": str(about["text"]), "{KMODEL}": str(about["model"]), "{KKERNEL}": str(about["kernel"]), "{BROKEN}": f"{s.broken:,}", "{LEANLINES}": f"{lines:,}", "{NACTS}": str(len(s.ck["acts"])), "{PRESPOW}": str(s.pow_now["President"]["power"]), "{PARLPOW}": str(s.pow_now["Parliament"]["power"]), "{OLDN}": f"{sum(r['n'] for r in rows if age(r) > 50):,}", "{NEWN}": f"{crim:,}", "{FIXN}": str(sum(1 for f in dated if f.get("until"))), "{DATEDN}": str(len(dated)), "{ANY0}": s.any[0], "{ANY4}": s.any[4], "{PER0}": s.per[0], "{PER4}": s.per[4], "{STSEC}": f"{s.ck['sections']:,}", "{FINES}": f"{len(s.fin):,}", "{FACTS}": str(len({f[0] for f in s.fin})), "{LOW}": str(sum(f[2] <= 100 for f in s.fin)),
                 "{THREADS}": f"{sum(len(atoms(v)) for v in s.V.values()):,}"}
         for path, f, t, d, js, cls in (("", "home", "The Indian Constitution Lean Formalisation Project", "The Constitution of India as checked code, and a language for writing law and testing what it changes.", "home.js", "home"),
                                   ("explore/charts", "charts", "More charts", "Which parts of the Constitution change most, which laws mention which, and how the wording of laws has changed.", "charts.js", "home"),
