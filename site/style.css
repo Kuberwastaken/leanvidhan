@@ -193,6 +193,7 @@ svg .pon{stroke:var(--ink);stroke-width:2}
 .top .ic+.ic{margin-left:-18px}
 .gh{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px 0 12px;margin-left:-12px;border:1.5px solid var(--hair);border-radius:99px;text-decoration:none;font:600 15px/1 var(--sans);white-space:nowrap;transition:background .12s,border-color .12s}
 .gh:hover{background:var(--press);border-color:var(--ink)}
+.gh b{font-weight:600;padding-left:9px;margin-left:2px;border-left:1.5px solid var(--hair)}
 .gh svg{width:18px;height:18px;fill:currentColor}
 .gh .ghs{width:15px;height:15px;color:var(--e2)}
 .gh:hover .ghs{transform:rotate(72deg);transition:transform .3s}
@@ -1068,7 +1069,7 @@ svg .ptx{font-size:14px}
 .top{column-gap:2px!important}.top .ic,.top .ic+.ic,.top .gh{width:36px;height:36px;margin-left:0!important}.brand{font-size:21px}.brand span{font-size:16px;margin-left:3px}
 @media(max-width:380px){.top .brand{font-size:19px}.top .brand span{font-size:14px;margin-left:2px}.top .ic,.top .ic+.ic,.top .gh{width:34px}}
 .gh{position:relative;padding:0;gap:0;justify-content:center;border:0}
-.gh span{display:none}
+.gh span,.gh b{display:none}
 .gh .ghm{width:21px;height:21px}
 .gh .ghs{position:absolute;right:3px;top:4px;width:11px;height:11px;filter:drop-shadow(0 0 1.5px var(--bg))}
 .mb{display:grid}
