@@ -13,7 +13,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-from central import CACHE, NOT_IN_FORCE, PARTIAL, WHOLE, cites, clean, norm
+from central import CACHE, NOT_IN_FORCE, PARTIAL, REPEALED_OUTSIDE, WHOLE, cites, clean, norm
 
 # what is gone, when it went, and what made it go
 FOSSIL = {
@@ -108,7 +108,7 @@ def main():
     for r in C["stale"]:
         for a, s in r["where"]:
             dead[(a, s)].append(r)
-    gone = {a["act_id"] for a in A for r in C["stale"] if norm(re.sub(r",?\s*\d{4}.*$", "", a["title"])) == r["act"] and int(a["act_id"][1:5]) in (r["year"], r["year"] + 1)}
+    gone = {a["act_id"] for a in A for r in C["stale"] if norm(re.sub(r",?\s*\d{4}.*$", "", a["title"])) == r["act"] and int(a["act_id"][1:5]) in (r["year"], r["year"] + 1)} | set(REPEALED_OUTSIDE)
     name = {(norm(re.sub(r",?\s*\d{4}.*$", "", a["title"])), int(a["act_id"][1:5])): a["act_id"] for a in A}
     for a in A:                                                            # repealed whole by a later Act in the corpus, cited or not
         for s in a["sections"]:

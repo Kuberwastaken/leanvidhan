@@ -42,9 +42,9 @@ A law is a set of rules written in ordinary language, so its problems stay hidde
 
 ## What we found
 
-### 2,328 places where Indian law is out of date or broken
+### 2,321 places where Indian law is out of date or broken
 
-Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 354 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
+Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 353 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
 
 <img src="docs/img/broken.png" alt="Each line is one problem, from the year it began to today, grouped by kind: mentions of repealed laws, missing sections, offices that no longer exist, old names, provisions no longer valid, contradictions and printing mistakes" width="100%">
 
@@ -237,7 +237,7 @@ Key data:
 | `data/powers.json` | who held which powers on every day since 1950 |
 | `data/sunsets.json` | the 18 time limits of 1949 and what became of them |
 | `data/attempts.json`, `data/proposals.json` | every amendment bill on Parliament's site, and what MPs' bills ask for |
-| `data/checkup.json`, `data/central.json` | the check-up of 802 central Acts, and which mentions which |
+| `data/checkup.json`, `data/central.json` | the check-up of 801 central Acts, and which mentions which |
 | `data/MANIFEST.json` | the address and sha256 of every source |
 
 To rebuild everything from the sources, with PyMuPDF installed, run in `tools/`: `fetch.py`, `parse_today.py`, `collate_1949.py`, `notes.py`, `acts.py`, `solve.py`, `gen_lean.py`, `refs.py`, `findings.py`, `rules_lean.py`, `bills.py`, `central.py`, `checkup.py`, `attempts.py`, `faults.py`, `export.py`, `summary.py`. Then `python site/build.py && python -m http.server -d site/dist`.

@@ -25,6 +25,10 @@ WHOLE = re.compile(r"(?:^|\(1\) |appointed day, |in this behalf, )((?:[Tt]he [A-
 PARTIAL = re.compile(r"in so far as|section \d|Part [IVX]+ of|except as|as it applies|in force in|as extended|Schedules? to")
 # the Insolvency Code's repeal of the two insolvency Acts (s. 243) has not been brought into force
 NOT_IN_FORCE = {("provincial insolvency act", 1920), ("presidency towns insolvency act", 1909)}
+# Acts in the corpus repealed by an Act the corpus lacks, so no repeal clause in it says so. Each with its source.
+REPEALED_OUTSIDE = {
+    "A1917-1": "The Inland Vessels Act, 2021 (24 of 2021), s. 114, in force 2022",   # reported in issue #2; the 2021 Act is not in open-laws
+}
 CODES = {("indian penal code", 1860): "Ipc", ("code of criminal procedure", 1973): "Crpc", ("indian evidence act", 1872): "Evidence"}
 
 
@@ -74,7 +78,7 @@ def main():
             for k in cites(m[0]):
                 if k in where and k[1] < year(aid) and k not in NOT_IN_FORCE and (k not in repeal or year(aid) < year(repeal[k][0])):
                     repeal[k] = (aid, slug, m[0].strip())
-    dead = {byname[k] for k in repeal if k in byname}            # a repealed Act's own citations do not count
+    dead = {byname[k] for k in repeal if k in byname} | set(REPEALED_OUTSIDE)   # a repealed Act's own citations do not count
     for k in where:
         where[k] = [x for x in where[k] if x[0] not in dead]
     stale = []

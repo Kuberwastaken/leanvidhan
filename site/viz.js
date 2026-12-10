@@ -58,7 +58,7 @@ const draw = {
   'what-the-days-allowed': (s, W, H) => { const X = y => (y - 1950) / 76 * W, R = [[1950, 1979.5, 'hot'], [1975.6, 1979.5, 'hot'], [1977, 1979.5, 'hot'], [1950, 1979.5, 'sol'], [1951.5, 2026, 'ok'], [1979.5, 2026, 'ok']], h = H / R.length; R.forEach(([a, b, c], i) => s.append(svg('rect', {x: X(a), y: i * h + 3, width: X(b) - X(a), height: h - 7, class: c}))); },
   'who-holds-what': (s, W, H) => { const V = [345, 326, 199, 161, 130, 109, 74, 67, 62, 55], h = H / V.length; V.forEach((v, i) => s.append(svg('rect', {x: 0, y: i * h + 1, width: v / 345 * W, height: h - 3, class: i === 8 ? 'ok' : 'sol'}))); },
   '1129-tries': (s, W, H) => { const n = 1129, c = Math.ceil(Math.sqrt(n * W / H)), g = W / c; for (let i = 0; i < n; i++) s.append(svg('circle', {cx: (i % c) * g + g / 2, cy: Math.floor(i / c) * g + g / 2, r: g * .3, class: 'dim'})); },
-  'the-old-codes': (s, W, H) => { const V = [539, 514, 349, 118, 108, 44, 30], h = H / V.length; V.forEach((v, i) => s.append(svg('rect', {x: 0, y: i * h + 1, width: v / 539 * W, height: h - 4, class: i < 2 || i === 3 ? 'hot' : 'sol'}))); },
+  'the-old-codes': (s, W, H) => { const V = [538, 510, 348, 118, 108, 44, 30], h = H / V.length; V.forEach((v, i) => s.append(svg('rect', {x: 0, y: i * h + 1, width: v / 538 * W, height: h - 4, class: i < 2 || i === 3 ? 'hot' : 'sol'}))); },
   'verb': null,
 };
 export function minis() {
