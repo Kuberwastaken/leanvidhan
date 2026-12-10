@@ -103,9 +103,26 @@ def pairs : List Pair := [
 /-- Some rounding of "half as many again" is a whole multiple of the Lok Sabha seats. -/
 def bothRules (p : Pair) : Bool := (p.assembly + p.assembly / 2) % p.ls == 0 || (p.assembly + (p.assembly + 1) / 2) % p.ls == 0
 
-/-- **In 12 of the 28 States the two sections cannot both be obeyed, however the halves are rounded.** Section 10 says it prevails. -/
+/-- On the Government's Lok Sabha figures, in 12 of the 28 States no rounding of the Assembly obeys both sections. -/
 theorem twelve_states_cannot : (pairs.filter (fun p => !bothRules p)).map (·.name) =
     ["Andhra Pradesh", "Bihar", "Chhattisgarh", "Jharkhand", "Madhya Pradesh", "Odisha", "Punjab", "Rajasthan", "Tamil Nadu", "Telangana", "Uttar Pradesh", "Uttarakhand"] := by decide +kernel
+
+/-- Half as many again, rounded down and rounded up. -/
+def eitherWay (s : Nat) : List Nat := [s + s / 2, s + (s + 1) / 2]
+
+/-- Some rounding of the Lok Sabha seats and some rounding of the Assembly obey both sections. -/
+def anyRounding (p : Pair) : Bool :=
+  match places.find? (·.name == p.name) with
+  | some q => (eitherWay p.assembly).any fun a => (eitherWay q.now).any fun l => a % l == 0
+  | none => false
+
+/-- **In 11 of the 28 States the two sections cannot both be obeyed, however both halves are rounded.** Section 10 says it prevails.
+Uttarakhand is the one the Government's table loses: 7 Lok Sabha seats rather than 8 allow 105 in the Assembly, 15 times 7. -/
+theorem eleven_states_cannot : (pairs.filter (fun p => !anyRounding p)).map (·.name) =
+    ["Andhra Pradesh", "Bihar", "Chhattisgarh", "Jharkhand", "Madhya Pradesh", "Odisha", "Punjab", "Rajasthan", "Tamil Nadu", "Telangana", "Uttar Pradesh"] := by decide +kernel
+
+/-- The Government's figures are one of the roundings: each is half as many again as today, one way or the other. -/
+theorem table_is_a_rounding : pairs.all (fun p => match places.find? (·.name == p.name) with | some q => (eitherWay q.now).contains p.ls | none => false) = true := by decide +kernel
 
 /-! ## The votes -/
 

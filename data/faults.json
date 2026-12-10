@@ -1788,12 +1788,12 @@
 "family": "Logic",
 "art": null,
 "head": "A multiple of the Lok Sabha seats, and half as many again",
-"why": "Sections 8 and 10 of the Delimitation (Second) Bill, 2026. In 12 of the 28 States no rounding of the halves satisfies both. Section 10 says that it prevails.",
+"why": "Sections 8 and 10 of the Delimitation (Second) Bill, 2026. In 11 of the 28 States no rounding of the halves satisfies both, and in 12 on the Government's Lok Sabha figures. Section 10 says that it prevails.",
 "grade": "proved",
 "bill": "132",
 "since": "2026-11-30",
 "by": "Delimitation (Second) Bill, 2026",
-"thm": "Cases.FiftyPerCent.twelve_states_cannot",
+"thm": "Cases.FiftyPerCent.eleven_states_cannot",
 "id": 140
 },
 {
