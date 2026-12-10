@@ -115,6 +115,7 @@ addEventListener('load',()=>setTimeout(()=>{{const g=document.createElement('scr
 {body}
 </main>
 <footer class="foot"><p class="made">Made with &lt;3, coffee and AI by <a href="https://x.com/kuberwastaken">Kuber Mehta</a></p><p><a href="{up}explore/">Explore</a><a href="{up}library/">Library</a><a href="{up}docs/">Docs</a><a href="{up}docs/sources/">Sources</a>{'<a href="https://github.com/Kuberwastaken/leanvidhan">GitHub</a>' if OPEN else ''}</p>
+<p class="legal">An independent project, built largely by AI models under one person's direction. It has not been reviewed by lawyers or by peers. The findings report what the text says and what the checks show, not the author's views on any law, party or policy, and some may be wrong. {'If something here is wrong, inaccurate or harmful, please <a href="https://github.com/Kuberwastaken/leanvidhan/issues/new">open an issue on GitHub</a>.' if OPEN else ''}</p>
 <p class="legal">This is not the official text of the Constitution, and it is not legal advice. For the official text, see <a href="https://www.legislative.gov.in">legislative.gov.in</a>. Code under the Apache 2.0 licence.</p></footer>
 {''.join(f'<script type="module" src="{up}{x}"></script>' for x in script.split() + ["search.js"])}
 </body>

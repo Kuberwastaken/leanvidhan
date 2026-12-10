@@ -246,6 +246,7 @@ To rebuild everything from the sources, with PyMuPDF installed, run in `tools/`:
 
 ## Limits
 
+- This is an independent project, built largely by AI models under one person's direction, and not reviewed by lawyers or peers. The findings report what the text says and what the checks show, not the author's views on any law, party or policy. If something is wrong, inaccurate or harmful, please [open an issue](https://github.com/Kuberwastaken/leanvidhan/issues/new).
 - The rules were read by a language model. Lean checks that every quotation is exact and that no line was skipped. It does not check that a rule means what its line means.
 - The 39 tests are a choice. A bill that fails none may still be bad, and one that fails several may be doing what it set out to do.
 - The central Acts come from an open corpus that stops at 2023.
