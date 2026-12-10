@@ -10,7 +10,7 @@ import Leanvidhan.Kernel.Search
       clause "2" create a82A "Simultaneous elections" "(1) The President may ..."
 
 Each clause is applied to the text as the clauses before it left it. If its words are not there, or are there twice, the bill
-does not compile, and the error says so at the clause. `within "..."` narrows the search to what follows those words.
+does not compile, and the error says so at the clause. `within "..."` narrows the search to what follows those words: the first place after them, wherever it falls.
 
 The bill becomes a namespace. Inside `B130`, `a81` is article 81 as the bill would leave it, and any article the bill leaves alone
 keeps its ordinary meaning. So a statement about the Constitution can be put to a bill by asking it inside the bill: see `Lang.Test`.

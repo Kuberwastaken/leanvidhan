@@ -147,6 +147,18 @@ export function named(t) {
   }
   return out;
 }
+/** The clauses a text names as "clause (2) of article 118", as [article, "(2)"]. */
+export function clausesNamed(t) {
+  const w = t.replace(/\n/g, ' ').split(' '), out = [];
+  for (let i = 0; i + 4 < w.length; i++) {
+    if (w[i] !== 'clause' || w[i + 2] !== 'of' || w[i + 3] !== 'article') continue;
+    const x = w[i + 1], n = lead(w[i + 4]);
+    if (x.startsWith('(') && x.endsWith(')') && [...x].length <= 6 && n && /\d/.test(n[0])) out.push([n, x]);
+  }
+  return out;
+}
+/** Whether an article's words have a clause numbered x, a line beginning "(x)". */
+const hasClause = (t, x) => t.startsWith(x) || t.includes('\n' + x);
 export function entrenched(id) {
   const n = parseInt(id) || 0;
   if (['54', '55', '73', '162', '241', '279A'].includes(id)) return 'clause (a) names it';
@@ -161,8 +173,18 @@ export function lint(run, law) {
   const now = id => id in run.after ? run.after[id] : law[id], alive = id => now(id) != null;
   const ids = [...new Set([...Object.keys(law), ...Object.keys(run.after)])], out = [], seen = new Set();
   const add = (kind, art, text) => { const k = kind + art + text; if (!seen.has(k)) { seen.add(k); out.push({kind, art, text}); } };
-  for (const s of run.steps) for (const n of named(s.new)) if (!alive(n) && !named(s.old).includes(n)) add('dangling', s.id, `article ${s.id} points at article ${n}, which will not be there`);
-  for (const id of ids) { const t = now(id); if (t != null) for (const n of named(t)) if (law[n] != null && !alive(n)) add('dangling', id, `article ${id} points at article ${n}, which will not be there`); }
+  const dangle = (id, what) => add('dangling', id, `article ${id} points at ${what}, which will not be there`);
+  for (const s of run.steps) {
+    for (const n of named(s.new)) if (!alive(n) && !named(s.old).includes(n)) dangle(s.id, `article ${n}`);
+    const was = clausesNamed(s.old).map(String);
+    for (const [n, x] of clausesNamed(s.new)) if (alive(n) && !hasClause(now(n), x) && !was.includes(String([n, x]))) dangle(s.id, `clause ${x} of article ${n}`);
+  }
+  for (const id of ids) {
+    const t = now(id);
+    if (t == null) continue;
+    for (const n of named(t)) if (law[n] != null && !alive(n)) dangle(id, `article ${n}`);
+    for (const [n, x] of clausesNamed(t)) if (alive(n) && law[n] != null && hasClause(law[n], x) && !hasClause(now(n), x)) dangle(id, `clause ${x} of article ${n}`);
+  }
   for (const s of run.steps) if (s.old.split(' ').length >= 9 && s.new) for (const id of ids) { const t = now(id); if (t != null && t.includes(s.old)) add('left behind', id, `clause ${s.sec} replaces “${s.old.length > 90 ? s.old.slice(0, 87) + '...' : s.old}”, but article ${id} still says it`); }
   for (const s of run.steps) {
     const w = s.new.trimStart(), num = w.split(')')[0] + ')', t = run.after[s.id];

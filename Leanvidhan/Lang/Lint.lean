@@ -51,6 +51,20 @@ partial def namedArticles (s : String) : Array String := Id.run do
     else i := i + 1
   return out
 
+/-- The clauses a text names as "clause (2) of article 118", as (article, "(2)"). -/
+def namedClauses (s : String) : Array (String × String) := Id.run do
+  let ws := ((s.replace "\n" " ").splitOn " ").toArray
+  let mut out := #[]
+  for i in [0:ws.size] do
+    if i + 4 < ws.size && ws[i]! == "clause" && ws[i + 2]! == "of" && ws[i + 3]! == "article" then
+      let x := ws[i + 1]!
+      let n := digits ws[i + 4]!.toList
+      if x.startsWith "(" && x.endsWith ")" && x.length ≤ 6 && n != "" && n.front.isDigit then out := out.push (n, x)
+  return out
+
+/-- Whether an article's words have a clause numbered `x`, a line beginning "(x)". -/
+def hasClause (t x : String) : Bool := t.startsWith x || (t.splitOn ("\n" ++ x)).length > 1
+
 /-- The proviso to article 368(2), by article number. Schedules are not modelled. -/
 def entrenched (id : String) : Option String :=
   let n := (digits (id.toList.takeWhile Char.isDigit)).toNat?.getD 0
@@ -78,17 +92,22 @@ def lint (r : BillRecord) : CommandElabM (Array LintFinding) := do
   let code := old.filter (fun x => !(new.any (·.1 == x.1))) ++ new
   let alive := fun (n : String) => code.any (fun x => x.1 == n && x.2.isSome)
   let before := fun (n : String) => old.any (fun x => x.1 == n && x.2.isSome)
+  let wordsOf := fun (l : List (String × Option String)) (n : String) => ((l.find? (·.1 == n)).bind (·.2)).getD ""
   let mut out : Array LintFinding := #[]
   -- new words naming nothing
   for (_, k, o, w) in r.steps do
     let id := (k.toString.drop 1).toString
     for n in namedArticles w do
       unless alive n || (namedArticles o).contains n do out := out.push (.dangling id s!"article {n}")
+    for (n, x) in namedClauses w do
+      unless !alive n || hasClause (wordsOf code n) x || (namedClauses o).contains (n, x) do out := out.push (.dangling id s!"clause {x} of article {n}")
   -- old references the bill breaks
   for (id, t) in code do
     if let some t := t then
       for n in namedArticles t do
         if before n && !alive n then out := out.push (.dangling id s!"article {n}")
+      for (n, x) in namedClauses t do
+        if alive n && hasClause (wordsOf old n) x && !hasClause (wordsOf code n) x then out := out.push (.dangling id s!"clause {x} of article {n}")
   -- phrases replaced here and forgotten elsewhere
   for (c, _, o, w) in r.steps do
     if (o.splitOn " ").length ≥ 9 && w != "" then
