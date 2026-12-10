@@ -1517,6 +1517,86 @@
 "g": "Const"
 },
 {
+"n": "partVII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVII.lean",
+"l": 19,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVII.lean",
+"l": 22,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVIII.lean",
+"l": 134,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVIII.lean",
+"l": 137,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_150_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVI_150.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVI_150.lean",
+"l": 490,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_150_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVI_150.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVI_150.lean",
+"l": 493,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_200_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVI_200.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVI_200.lean",
+"l": 451,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_200_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVI_200.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVI_200.lean",
+"l": 454,
+"a": [],
+"g": "Const"
+},
+{
 "n": "partV_100_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1577,86 +1657,6 @@
 "g": "Const"
 },
 {
-"n": "partVI_150_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVI_150.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVI_150.lean",
-"l": 490,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_150_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVI_150.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVI_150.lean",
-"l": 493,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_200_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVI_200.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVI_200.lean",
-"l": 451,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_200_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVI_200.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVI_200.lean",
-"l": 454,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVII.lean",
-"l": 19,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVII.lean",
-"l": 22,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVIII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVIII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVIII.lean",
-"l": 134,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVIII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVIII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVIII.lean",
-"l": 137,
-"a": [],
-"g": "Const"
-},
-{
 "n": "partX_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1697,6 +1697,26 @@
 "g": "Const"
 },
 {
+"n": "partXIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXIII.lean",
+"l": 75,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXIII.lean",
+"l": 78,
+"a": [],
+"g": "Const"
+},
+{
 "n": "partXII_250_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1733,26 +1753,6 @@
 "st": "partXII_300.all Article.accounted = true",
 "f": "Leanvidhan/Const/PartXII_300.lean",
 "l": 31,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partXIII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partXIII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartXIII.lean",
-"l": 75,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partXIII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partXIII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartXIII.lean",
-"l": 78,
 "a": [],
 "g": "Const"
 },
@@ -1917,26 +1917,6 @@
 "g": "Const"
 },
 {
-"n": "partXXI_350_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partXXI_350.all Article.ok = true",
-"f": "Leanvidhan/Const/PartXXI_350.lean",
-"l": 381,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partXXI_350_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partXXI_350.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartXXI_350.lean",
-"l": 384,
-"a": [],
-"g": "Const"
-},
-{
 "n": "partXXII_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1953,6 +1933,26 @@
 "st": "partXXII.all Article.accounted = true",
 "f": "Leanvidhan/Const/PartXXII.lean",
 "l": 49,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXI_350_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXXI_350.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXXI_350.lean",
+"l": 381,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXI_350_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXXI_350.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXXI_350.lean",
+"l": 384,
 "a": [],
 "g": "Const"
 },
@@ -3098,6 +3098,113 @@
 "f": "Leanvidhan/Model/Amendment.lean",
 "l": 232,
 "a": [],
+"g": "Model"
+},
+{
+"n": "Contradictions.art334A_two_rules",
+"k": "theorem",
+"d": "Clause (1) ends women's reservation after fifteen years, while clause (2) continues it until Parliament decides by law.",
+"st": "a334A.speaks 20260501 law!\"shall cease to have effect on the expiration of a period of fifteen years\" = true ∧ a334A.speaks 20260501 law!\"shall continue till such date as the Parliament may by law determine\" = true",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 20,
+"a": [
+"334A"
+],
+"g": "Model"
+},
+{
+"n": "Contradictions.art14_not_overridden",
+"k": "theorem",
+"d": "Articles 14, 15, 16, 330, 332 and 335 state both universal equality and SC/ST reservations; in 1950 article 15 had no Scheduled Castes clause, and none of these articles mention article 14 in an override.",
+"st": "a14.speaks 20260501 law!\"The State shall not deny to any person equality before the law\" = true ∧ a15.speaks 20260501 law!\"The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them\" = true ∧ a16.speaks 20260501 law!\"There shall be equality of opportunity for all citizens\" = true ∧ a15.speaks 20260501 law!\"for the Scheduled Castes and the Schedule",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 28,
+"a": [
+"14",
+"15",
+"16",
+"330",
+"332",
+"335"
+],
+"g": "Model"
+},
+{
+"n": "Contradictions.strict_equality_contradicts_reservations",
+"k": "theorem",
+"d": "Without exceptions, a strict ban on group-based preference contradicts SC/ST reservation provisions.",
+"st": "(specialBenefit : Citizen → Bool) (hEq : StrictNoPreference specialBenefit) (hRes : HasSCSTProvision specialBenefit) : False",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 69,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Contradictions.identical_treatment_contradicts_reservations",
+"k": "theorem",
+"d": "Treating every citizen identically also contradicts SC/ST reservation provisions.",
+"st": "(specialBenefit : Citizen → Bool) (hId : StrictIdenticalTreatment specialBenefit) (hRes : HasSCSTProvision specialBenefit) : False",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 79,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Contradictions.qualified_reading_is_consistent",
+"k": "theorem",
+"d": "With explicit carve-outs (\"Nothing in this article...\") and classification, non-discrimination and SC/ST provisions are jointly satisfiable.",
+"st": "∃ specialBenefit : Citizen → Bool, QualifiedNonDiscrimination specialBenefit ∧ HasSCSTProvision specialBenefit",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 90,
+"a": [],
+"g": "Model"
+},
+{
+"n": "Contradictions.art243ZS_missing_verb",
+"k": "theorem",
+"d": "Article 243ZS omits the verb \"have effect\" before \"as if the references\".",
+"st": "a243ZS.speaks 20260501 law!\"having no Legislative Assembly as if\" = true",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 103,
+"a": [
+"243ZS"
+],
+"g": "Model"
+},
+{
+"n": "Contradictions.art244_double_comma",
+"k": "theorem",
+"d": "Article 244 keeps a double comma \", ,\" left over from stacked amendments.",
+"st": "a244.speaks 20260501 law!\"Assam, , Meghalaya\" = true",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 108,
+"a": [
+"244"
+],
+"g": "Model"
+},
+{
+"n": "Contradictions.art256_trailing_colon",
+"k": "theorem",
+"d": "Article 256 ends with a colon where the 1949 text had a full stop.",
+"st": "a256.speaks 20260501 law!\"necessary for that purpose:\" = true",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 113,
+"a": [
+"256"
+],
+"g": "Model"
+},
+{
+"n": "Contradictions.art308_stale_jk",
+"k": "theorem",
+"d": "Article 308 still excludes \"the State of Jammu and Kashmir\" in 2026.",
+"st": "a308.speaks 20260501 law!\"the State of Jammu and Kashmir\" = true",
+"f": "Leanvidhan/Model/Contradictions.lean",
+"l": 118,
+"a": [
+"308"
+],
 "g": "Model"
 },
 {
