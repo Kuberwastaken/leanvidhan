@@ -1,4 +1,4 @@
-"""Build the static site into site/dist. No server. The only outside request is Google Tag Manager, for visit counts.
+"""Build the static site into site/dist. No server. The only outside requests are Google Tag Manager, for visit counts, and GitHub's star count, at most once an hour.
 
   python site/build.py            then: python -m http.server -d site/dist
 
@@ -41,7 +41,7 @@ OPEN = os.environ.get("LEANVIDHAN_OPEN") == "true"  # is the repository public? 
 
 
 def stars():
-    """The repository's star count, read once when the site is built so visitors' browsers never ask GitHub."""
+    """The repository's star count when the site is built; search.js brings it up to date in the browser."""
     if not OPEN:
         return ""
     try:

@@ -62,3 +62,19 @@ addEventListener('keydown', e => { if ((e.key === '/' && !e.ctrlKey && !e.metaKe
     addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
   }
 }
+
+/* the star count, live: the page is built with the count of that day, and the browser asks GitHub for today's, at most once an hour */
+{
+  const g = document.querySelector('.gh');
+  if (g) {
+    const show = n => { if (!n) return; let b = g.querySelector('b'); if (!b) { b = document.createElement('b'); g.append(b); } b.textContent = n >= 1000 ? (n / 1000).toFixed(1).replace('.0', '') + 'k' : n; };
+    let c = null;
+    try { c = JSON.parse(localStorage.stars8 || 'null'); } catch { /* private window */ }
+    if (c) show(c.n);
+    if (!c || Date.now() - c.t > 36e5)
+      fetch('https://api.github.com/repos/Kuberwastaken/leanvidhan').then(r => r.ok ? r.json() : null).then(j => {
+        if (!j) return; show(j.stargazers_count);
+        try { localStorage.stars8 = JSON.stringify({n: j.stargazers_count, t: Date.now()}); } catch { /* private window */ }
+      }).catch(() => {});
+  }
+}
