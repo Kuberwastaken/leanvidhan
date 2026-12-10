@@ -5,7 +5,7 @@
   python tools/powers.py check        check the readings in CACHE/out/ against their passages
   python tools/powers.py              rebuild data/powers.json from data/powers-readings.json (no network)
 
-CACHE is X:/Bigger-Projects/leanvidhan-cache/powers, or $POWERS_CACHE. The readings live there; this script never calls a model.
+CACHE is ../leanvidhan-cache/powers beside this repository, or $POWERS_CACHE. The readings live there; this script never calls a model.
 
 Rules for today's text are data/rules/<art>.json. Rules for text that is no longer in the Constitution were read
 from "removed passages": clauses of the 1949 text or of any later version whose words are not in today's article.
@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from replay import core
 from rules import KINDS, ACTORS
 
-CACHE = Path(os.environ.get("POWERS_CACHE", "X:/Bigger-Projects/leanvidhan-cache/powers"))
+CACHE = Path(os.environ.get("POWERS_CACHE", ROOT.parent / "leanvidhan-cache" / "powers"))
 READ = ROOT / "data" / "powers-readings.json"   # passages, accepted readings and dropped ones, written by `check`
 START, END = "1950-01-26", "2026-05-01"
 # Offices that existed only in earlier texts. Allowed in historical readings only.
