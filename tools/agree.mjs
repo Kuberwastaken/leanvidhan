@@ -4,6 +4,7 @@
    2. bills: on each real bill, the browser engine and Lean accept the same clauses, report the same findings, and fail the same tests
    3. spoiled bills: for each clause of each bill, change one letter of the words it looks for. Both must refuse. Here only the engine is asked;
       Lean's refusal is the `bill` command failing to compile, shown in docs.
+   4. quoted words: the engine reads Lean's string escapes (\n \t \r \xHH \uHHHH) as Lean does
 
    node tools/agree.mjs   writes data/agree.json with the results, exits 1 on any disagreement */
 import fs from 'node:fs';
@@ -55,5 +56,17 @@ for (const [name, L] of Object.entries(lean)) {
   console.log(`${name}: ${run.steps.length} clauses, ${f.length} findings, ${fell.length} tests fall: same as Lean`);
 }
 console.log(`spoiled bills: ${out.refused} of ${out.spoiled} refused`);
+
+/* 4. quoted words: the engine reads Lean's string escapes as Lean does */
+{
+  const before = bad;
+  const words = E.parse('bill B "T" at 20270101 where clause "1" in a1 replace "a\\tb\\rc\\nd" with "\\x41\\u2014\\"\\\\"').clauses[0];
+  say(words.old === 'a\tb\rc\nd', `escapes: read ${JSON.stringify(words.old)}`);
+  say(words.new === 'A—"\\', `escapes: read ${JSON.stringify(words.new)}`);
+  let refused = false;
+  try { E.parse('bill B "T" at 20270101 where clause "1" in a1 add "\\x4"'); } catch { refused = true; }
+  say(refused, 'escapes: a short \\x escape is accepted, Lean refuses it');
+  if (bad === before) console.log('quoted words: escapes read as Lean reads them');
+}
 fs.writeFileSync(path.join(ROOT, 'data', 'agree.json'), JSON.stringify(out) + '\n');
 process.exit(bad ? 1 : 0);
