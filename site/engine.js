@@ -18,7 +18,15 @@ function tokens(src) {
       let s = '', j = i + 1;
       for (;;) {
         if (j >= src.length) throw new Bad('a quotation is never closed', i);
-        if (src[j] === '\\') { const e = src[j + 1]; s += e === 'n' ? '\n' : e; j += 2; } else if (src[j] === '"') break; else s += src[j++];
+        if (src[j] === '\\') {
+          /* Lean's escapes: \n \t \r, \xHH and \uHHHH; any other character stands for itself */
+          const e = src[j + 1], hex = {x: 2, u: 4}[e];
+          if (hex) {
+            const h = src.slice(j + 2, j + 2 + hex);
+            if (!new RegExp(`^[0-9a-fA-F]{${hex}}$`).test(h)) throw new Bad(`\\${e} needs ${hex} hexadecimal digits`, j);
+            s += String.fromCharCode(parseInt(h, 16)); j += 2 + hex;
+          } else { s += {n: '\n', t: '\t', r: '\r'}[e] ?? e; j += 2; }
+        } else if (src[j] === '"') break; else s += src[j++];
       }
       out.push({k: 'str', v: s, at: i, end: j + 1});
       i = j + 1;
