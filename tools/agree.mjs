@@ -66,6 +66,13 @@ console.log(`spoiled bills: ${out.refused} of ${out.spoiled} refused`);
   let refused = false;
   try { E.parse('bill B "T" at 20270101 where clause "1" in a1 add "\\x4"'); } catch { refused = true; }
   say(refused, 'escapes: a short \\x escape is accepted, Lean refuses it');
+  for (const q of ['\\q', '\\']) {
+    let no = false;
+    try { E.parse(`bill B "T" at 20270101 where clause "1" in a1 add "a${q}"`); } catch { no = true; }
+    say(no, `escapes: "a${q}" is accepted, Lean refuses it`);
+  }
+  const gap = E.parse('bill B "T" at 20270101 where clause "1" in a1 add "a\\\n     b"').clauses[0].new;
+  say(gap === 'ab', `escapes: a backslash at the end of a line reads ${JSON.stringify(gap)}, Lean reads "ab"`);
   if (bad === before) console.log('quoted words: escapes read as Lean reads them');
 }
 fs.writeFileSync(path.join(ROOT, 'data', 'agree.json'), JSON.stringify(out) + '\n');

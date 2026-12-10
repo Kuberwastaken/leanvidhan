@@ -19,13 +19,18 @@ function tokens(src) {
       for (;;) {
         if (j >= src.length) throw new Bad('a quotation is never closed', i);
         if (src[j] === '\\') {
-          /* Lean's escapes: \n \t \r, \xHH and \uHHHH; any other character stands for itself */
+          /* Lean's escapes: \n \t \r \\ \" \', \xHH and \uHHHH. A backslash at the end of a line skips the line break and
+             the spaces after it. Lean refuses any other escape, so the engine does too. */
           const e = src[j + 1], hex = {x: 2, u: 4}[e];
           if (hex) {
             const h = src.slice(j + 2, j + 2 + hex);
             if (!new RegExp(`^[0-9a-fA-F]{${hex}}$`).test(h)) throw new Bad(`\\${e} needs ${hex} hexadecimal digits`, j);
             s += String.fromCharCode(parseInt(h, 16)); j += 2 + hex;
-          } else { s += {n: '\n', t: '\t', r: '\r'}[e] ?? e; j += 2; }
+          } else if (e === '\n' || (e === '\r' && src[j + 2] === '\n')) {
+            j += e === '\n' ? 2 : 3;
+            while (j < src.length && ' \t\r\n'.includes(src[j])) j++;
+          } else if (e != null && 'ntr\\"\''.includes(e)) { s += {n: '\n', t: '\t', r: '\r'}[e] ?? e; j += 2; }
+          else throw new Bad(e == null ? 'a quotation is never closed' : `\\${e} is not an escape Lean knows. Write \\\\ for a backslash`, j);
         } else if (src[j] === '"') break; else s += src[j++];
       }
       out.push({k: 'str', v: s, at: i, end: j + 1});
