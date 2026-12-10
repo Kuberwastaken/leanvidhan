@@ -320,10 +320,30 @@
 {
 "n": "Cases.FiftyPerCent.twelve_states_cannot",
 "k": "theorem",
-"d": "**In 12 of the 28 States the two sections cannot both be obeyed, however the halves are rounded.** Section 10 says it prevails.",
+"d": "On the Government's Lok Sabha figures, in 12 of the 28 States no rounding of the Assembly obeys both sections.",
 "st": "(pairs.filter (fun p => !bothRules p)).map (·.name) = [\"Andhra Pradesh\", \"Bihar\", \"Chhattisgarh\", \"Jharkhand\", \"Madhya Pradesh\", \"Odisha\", \"Punjab\", \"Rajasthan\", \"Tamil Nadu\", \"Telangana\", \"Uttar Pradesh\", \"Uttarakhand\"]",
 "f": "Leanvidhan/Cases/FiftyPerCent.lean",
 "l": 107,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.eleven_states_cannot",
+"k": "theorem",
+"d": "**In 11 of the 28 States the two sections cannot both be obeyed, however both halves are rounded.** Section 10 says it prevails. Uttarakhand is the one the Government's table loses: 7 Lok Sabha seats rather than 8 allow 105 in the Assembly, 15 times 7.",
+"st": "(pairs.filter (fun p => !anyRounding p)).map (·.name) = [\"Andhra Pradesh\", \"Bihar\", \"Chhattisgarh\", \"Jharkhand\", \"Madhya Pradesh\", \"Odisha\", \"Punjab\", \"Rajasthan\", \"Tamil Nadu\", \"Telangana\", \"Uttar Pradesh\"]",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 121,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.FiftyPerCent.table_is_a_rounding",
+"k": "theorem",
+"d": "The Government's figures are one of the roundings: each is half as many again as today, one way or the other.",
+"st": "pairs.all (fun p => match places.find? (·.name == p.name) with | some q => (eitherWay q.now).contains p.ls | none => false) = true",
+"f": "Leanvidhan/Cases/FiftyPerCent.lean",
+"l": 125,
 "a": [],
 "g": "Cases"
 },
@@ -333,7 +353,7 @@
 "d": "17 April 2026: the 131st, 298 to 230 in a House of 543. A majority of the House, and not two-thirds of those voting. It needed 352.",
 "st": "carries 543 528 298 = false ∧ 543 < 2 * 298 ∧ carries 543 528 352 = true ∧ carries 543 528 351 = false",
 "f": "Leanvidhan/Cases/FiftyPerCent.lean",
-"l": 116,
+"l": 133,
 "a": [],
 "g": "Cases"
 },
@@ -343,7 +363,7 @@
 "d": "1 December 2026: the 132nd, 363 to 166. Ten votes to spare.",
 "st": "carries 543 529 363 = true ∧ carries 543 529 353 = true ∧ carries 543 529 352 = false",
 "f": "Leanvidhan/Cases/FiftyPerCent.lean",
-"l": 119,
+"l": 136,
 "a": [],
 "g": "Cases"
 },
@@ -353,7 +373,7 @@
 "d": "3 December 2026: 177 to 65 in the Rajya Sabha, as reported.",
 "st": "carries 245 242 177 = true ∧ carries 245 242 161 = false",
 "f": "Leanvidhan/Cases/FiftyPerCent.lean",
-"l": 122,
+"l": 139,
 "a": [],
 "g": "Cases"
 },
@@ -363,7 +383,7 @@
 "d": "",
 "st": "ita156 at 20260401 says \"an amount equal to the amount by which the income-tax payable on such total income is in excess of the amount by which the total income exceeds twelve lakh rupees\"",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 39,
+"l": 42,
 "a": [],
 "g": "Cases"
 },
@@ -373,7 +393,7 @@
 "d": "",
 "st": "fa2026_3_15 at 20260401 says \"calculated at the rate of 4% of such income-tax and surcharge\"",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 40,
+"l": 43,
 "a": [],
 "g": "Cases"
 },
@@ -383,7 +403,7 @@
 "d": "",
 "st": "memo2026 at 20260401 says \"No marginal relief shall be available in respect of such cess.\"",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 41,
+"l": 44,
 "a": [],
 "g": "Cases"
 },
@@ -393,7 +413,7 @@
 "d": "",
 "st": "withSurcharge 5000000 = 10800000000 ∧ withSurcharge 10000000 = 28380000000 ∧ withSurcharge 20000000 = 64170000000",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 67,
+"l": 70,
 "a": [],
 "g": "Cases"
 },
@@ -403,7 +423,7 @@
 "d": "",
 "st": "{y : Nat} (h1 : 1200000 ≤ y) (h2 : y ≤ 1600000) : slab y = 6000000 + 15 * (y - 1200000)",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 71,
+"l": 74,
 "a": [],
 "g": "Cases"
 },
@@ -413,7 +433,7 @@
 "d": "",
 "st": "{y : Nat} (h : 2400000 ≤ y) : slab y = 30000000 + 30 * (y - 2400000)",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 73,
+"l": 76,
 "a": [],
 "g": "Cases"
 },
@@ -423,7 +443,7 @@
 "d": "The table is a straight line on each 4 lakh, and no line is steeper than 30 per cent.",
 "st": "(y : Nat) : slab y ≤ slab (y + 1) ∧ slab (y + 1) ≤ slab y + 30",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 76,
+"l": 79,
 "a": [],
 "g": "Cases"
 },
@@ -433,7 +453,7 @@
 "d": "From ₹12,70,589 the relief has run out and the table applies in full.",
 "st": "{y : Nat} (h : 1270589 ≤ y) : afterRebate y = slab y",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 99,
+"l": 102,
 "a": [],
 "g": "Cases"
 },
@@ -443,7 +463,7 @@
 "d": "Up to there the tax is the excess itself.",
 "st": "{y : Nat} (h1 : 1200000 ≤ y) (h2 : y ≤ 1270588) : afterRebate y = 100 * (y - 1200000)",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 105,
+"l": 108,
 "a": [],
 "g": "Cases"
 },
@@ -453,7 +473,7 @@
 "d": "",
 "st": "{y : Nat} (h : y ≤ 1200000) : afterRebate y = 0",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 111,
+"l": 114,
 "a": [],
 "g": "Cases"
 },
@@ -463,7 +483,7 @@
 "d": "Above 24 lakh the bill before cess, in one line for each stretch.",
 "st": "{y : Nat} (h : y ≤ 5000000) : withSurcharge y = 100 * afterRebate y",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 114,
+"l": 117,
 "a": [],
 "g": "Cases"
 },
@@ -473,7 +493,7 @@
 "d": "",
 "st": "{y : Nat} (h1 : 5000000 ≤ y) (h2 : y ≤ 10000000) : withSurcharge y = min (110 * (30000000 + 30 * (y - 2400000))) (10800000000 + 10000 * (y - 5000000))",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 116,
+"l": 119,
 "a": [],
 "g": "Cases"
 },
@@ -483,7 +503,7 @@
 "d": "",
 "st": "{y : Nat} (h1 : 10000000 ≤ y) (h2 : y ≤ 20000000) : withSurcharge y = min (115 * (30000000 + 30 * (y - 2400000))) (28380000000 + 10000 * (y - 10000000))",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 124,
+"l": 127,
 "a": [],
 "g": "Cases"
 },
@@ -493,7 +513,7 @@
 "d": "",
 "st": "{y : Nat} (h1 : 20000000 ≤ y) : withSurcharge y = min (125 * (30000000 + 30 * (y - 2400000))) (64170000000 + 10000 * (y - 20000000))",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 132,
+"l": 135,
 "a": [],
 "g": "Cases"
 },
@@ -503,7 +523,7 @@
 "d": "Never more tax than income, so `kept` is a true subtraction.",
 "st": "(y : Nat) : payable y ≤ 1000000 * y",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 141,
+"l": 144,
 "a": [],
 "g": "Cases"
 },
@@ -513,7 +533,7 @@
 "d": "**In these stretches each further rupee of income costs ₹1.04 in tax**: you keep four paise less than before.",
 "st": "{y : Nat} (h : Band y) : kept (y + 1) + 40000 = kept y",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 167,
+"l": 170,
 "a": [],
 "g": "Cases"
 },
@@ -523,7 +543,7 @@
 "d": "**And nowhere else.** Outside them, one more rupee never leaves you with less.",
 "st": "{y : Nat} (h : ¬ Band y) : kept y ≤ kept (y + 1)",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 182,
+"l": 185,
 "a": [],
 "g": "Cases"
 },
@@ -533,7 +553,7 @@
 "d": "How many whole-rupee incomes that is: 70,588 and 1,61,194 and 1,96,946 and 8,92,800.",
 "st": "(1270588 - 1200000) + (5161194 - 5000000) + (10196946 - 10000000) + (20892800 - 20000000) = 1321528",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 204,
+"l": 207,
 "a": [],
 "g": "Cases"
 },
@@ -543,7 +563,7 @@
 "d": "**If your total income is between ₹12,00,001 and ₹12,73,933, you would keep more by earning exactly ₹12,00,000.**",
 "st": "{y : Nat} (h1 : 1200000 < y) (h2 : y ≤ 1273933) : kept y < kept 1200000",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 207,
+"l": 210,
 "a": [],
 "g": "Cases"
 },
@@ -553,7 +573,7 @@
 "d": "From ₹12,73,934 the raise is worth having.",
 "st": "{y : Nat} (h1 : 1273934 ≤ y) (h2 : y ≤ 1600000) : kept 1200000 < kept y",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 217,
+"l": 220,
 "a": [],
 "g": "Cases"
 },
@@ -563,7 +583,57 @@
 "d": "The worst of it at 12 lakh: earn ₹70,588 more and keep ₹2,823.52 less. At 2 crore: earn ₹8,92,800 more and keep ₹35,712 less.",
 "st": "kept 1200000 - kept 1270588 = 2823520000 ∧ kept 20000000 - kept 20892800 = 35712000000",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 224,
+"l": 227,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.thousand_costs_1040",
+"k": "theorem",
+"d": "**Each further ₹1,000 above ₹12 lakh costs ₹1,040 in tax**, exactly, all the way to ₹12,70,000.",
+"st": "(List.range 70).all (fun k => due (1200000 + 1000 * (k + 1)) == 1040 * (k + 1)) = true",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 245,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.worse_off_rounded",
+"k": "theorem",
+"d": "**Every income from ₹12,00,125 to ₹12,73,929 keeps less than ₹12,00,000 does.**",
+"st": "(List.range 73805).all (fun i => keptRounded (1200125 + i) < 1200000) = true",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 248,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.near_the_line",
+"k": "theorem",
+"d": "Just above the line the rounding is coarse: up to ₹12,00,004 the income is taxed as ₹12,00,000, and below ₹12,00,125 some incomes keep up to ₹4 more than the line.",
+"st": "keptRounded 1200004 = 1200004 ∧ (List.range 125).all (fun i => keptRounded (1200000 + i) ≤ 1200004) = true",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 252,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.how_many_rounded",
+"k": "theorem",
+"d": "From ₹12,00,005 to ₹12,73,929, 73,865 whole-rupee incomes keep less than the line.",
+"st": "((List.range 73925).filter (fun i => keptRounded (1200005 + i) < 1200000)).length = 73865",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 255,
+"a": [],
+"g": "Cases"
+},
+{
+"n": "Cases.TheRaise.even_rounded",
+"k": "theorem",
+"d": "And at ₹12,73,930 the raise has paid for itself.",
+"st": "keptRounded 1273929 < 1200000 ∧ keptRounded 1273930 = 1200000",
+"f": "Leanvidhan/Cases/TheRaise.lean",
+"l": 258,
 "a": [],
 "g": "Cases"
 },
@@ -573,7 +643,7 @@
 "d": "Up to 50 lakh, with that one change, earning more never leaves anyone with less.",
 "st": "{y : Nat} (h : y < 5000000) : payableRepaired (y + 1) ≤ payableRepaired y + 1000000",
 "f": "Leanvidhan/Cases/TheRaise.lean",
-"l": 233,
+"l": 267,
 "a": [],
 "g": "Cases"
 },
@@ -791,7 +861,7 @@
 "d": "",
 "st": "part2.all (fun c => c.words.has c.pos named) = true",
 "f": "Leanvidhan/Central/Crpc.lean",
-"l": 568,
+"l": 567,
 "a": [],
 "g": "Central"
 },
@@ -799,9 +869,9 @@
 "n": "Central.Crpc.how_many",
 "k": "theorem",
 "d": "",
-"st": "citing.length = 536",
+"st": "citing.length = 535",
 "f": "Leanvidhan/Central/Crpc.lean",
-"l": 572,
+"l": 571,
 "a": [],
 "g": "Central"
 },
@@ -851,7 +921,7 @@
 "d": "",
 "st": "part2.all (fun c => c.words.has c.pos named) = true",
 "f": "Leanvidhan/Central/Ipc.lean",
-"l": 546,
+"l": 542,
 "a": [],
 "g": "Central"
 },
@@ -859,9 +929,9 @@
 "n": "Central.Ipc.how_many",
 "k": "theorem",
 "d": "",
-"st": "citing.length = 514",
+"st": "citing.length = 510",
 "f": "Leanvidhan/Central/Ipc.lean",
-"l": 550,
+"l": 546,
 "a": [],
 "g": "Central"
 },
@@ -1517,86 +1587,6 @@
 "g": "Const"
 },
 {
-"n": "partVII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVII.lean",
-"l": 19,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVII.lean",
-"l": 22,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVIII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVIII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVIII.lean",
-"l": 134,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVIII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVIII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVIII.lean",
-"l": 137,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_150_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVI_150.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVI_150.lean",
-"l": 490,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_150_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVI_150.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVI_150.lean",
-"l": 493,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_200_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partVI_200.all Article.ok = true",
-"f": "Leanvidhan/Const/PartVI_200.lean",
-"l": 451,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partVI_200_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partVI_200.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartVI_200.lean",
-"l": 454,
-"a": [],
-"g": "Const"
-},
-{
 "n": "partV_100_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1657,6 +1647,86 @@
 "g": "Const"
 },
 {
+"n": "partVI_150_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVI_150.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVI_150.lean",
+"l": 490,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_150_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVI_150.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVI_150.lean",
+"l": 493,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_200_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVI_200.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVI_200.lean",
+"l": 451,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVI_200_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVI_200.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVI_200.lean",
+"l": 454,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVII.lean",
+"l": 19,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVII.lean",
+"l": 22,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partVIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartVIII.lean",
+"l": 134,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partVIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partVIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartVIII.lean",
+"l": 137,
+"a": [],
+"g": "Const"
+},
+{
 "n": "partX_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1697,26 +1767,6 @@
 "g": "Const"
 },
 {
-"n": "partXIII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partXIII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartXIII.lean",
-"l": 75,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partXIII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partXIII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartXIII.lean",
-"l": 78,
-"a": [],
-"g": "Const"
-},
-{
 "n": "partXII_250_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1753,6 +1803,26 @@
 "st": "partXII_300.all Article.accounted = true",
 "f": "Leanvidhan/Const/PartXII_300.lean",
 "l": 31,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXIII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXIII.lean",
+"l": 75,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXIII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXIII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXIII.lean",
+"l": 78,
 "a": [],
 "g": "Const"
 },
@@ -1917,26 +1987,6 @@
 "g": "Const"
 },
 {
-"n": "partXXII_ok",
-"k": "theorem",
-"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
-"st": "partXXII.all Article.ok = true",
-"f": "Leanvidhan/Const/PartXXII.lean",
-"l": 46,
-"a": [],
-"g": "Const"
-},
-{
-"n": "partXXII_accounted",
-"k": "theorem",
-"d": "Each word of today's text here is traced to 1949 or to a named edit.",
-"st": "partXXII.all Article.accounted = true",
-"f": "Leanvidhan/Const/PartXXII.lean",
-"l": 49,
-"a": [],
-"g": "Const"
-},
-{
 "n": "partXXI_350_ok",
 "k": "theorem",
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
@@ -1953,6 +2003,26 @@
 "st": "partXXI_350.all Article.accounted = true",
 "f": "Leanvidhan/Const/PartXXI_350.lean",
 "l": 384,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXII_ok",
+"k": "theorem",
+"d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
+"st": "partXXII.all Article.ok = true",
+"f": "Leanvidhan/Const/PartXXII.lean",
+"l": 46,
+"a": [],
+"g": "Const"
+},
+{
+"n": "partXXII_accounted",
+"k": "theorem",
+"d": "Each word of today's text here is traced to 1949 or to a named edit.",
+"st": "partXXII.all Article.accounted = true",
+"f": "Leanvidhan/Const/PartXXII.lean",
+"l": 49,
 "a": [],
 "g": "Const"
 },
@@ -3106,57 +3176,10 @@
 "d": "Clause (1) ends women's reservation after fifteen years, while clause (2) continues it until Parliament decides by law.",
 "st": "a334A.speaks 20260501 law!\"shall cease to have effect on the expiration of a period of fifteen years\" = true ∧ a334A.speaks 20260501 law!\"shall continue till such date as the Parliament may by law determine\" = true",
 "f": "Leanvidhan/Model/Contradictions.lean",
-"l": 20,
+"l": 18,
 "a": [
 "334A"
 ],
-"g": "Model"
-},
-{
-"n": "Contradictions.art14_not_overridden",
-"k": "theorem",
-"d": "Articles 14, 15, 16, 330, 332 and 335 state both universal equality and SC/ST reservations; in 1950 article 15 had no Scheduled Castes clause, and none of these articles mention article 14 in an override.",
-"st": "a14.speaks 20260501 law!\"The State shall not deny to any person equality before the law\" = true ∧ a15.speaks 20260501 law!\"The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them\" = true ∧ a16.speaks 20260501 law!\"There shall be equality of opportunity for all citizens\" = true ∧ a15.speaks 20260501 law!\"for the Scheduled Castes and the Schedule",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 28,
-"a": [
-"14",
-"15",
-"16",
-"330",
-"332",
-"335"
-],
-"g": "Model"
-},
-{
-"n": "Contradictions.strict_equality_contradicts_reservations",
-"k": "theorem",
-"d": "Without exceptions, a strict ban on group-based preference contradicts SC/ST reservation provisions.",
-"st": "(specialBenefit : Citizen → Bool) (hEq : StrictNoPreference specialBenefit) (hRes : HasSCSTProvision specialBenefit) : False",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 69,
-"a": [],
-"g": "Model"
-},
-{
-"n": "Contradictions.identical_treatment_contradicts_reservations",
-"k": "theorem",
-"d": "Treating every citizen identically also contradicts SC/ST reservation provisions.",
-"st": "(specialBenefit : Citizen → Bool) (hId : StrictIdenticalTreatment specialBenefit) (hRes : HasSCSTProvision specialBenefit) : False",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 79,
-"a": [],
-"g": "Model"
-},
-{
-"n": "Contradictions.qualified_reading_is_consistent",
-"k": "theorem",
-"d": "With explicit carve-outs (\"Nothing in this article...\") and classification, non-discrimination and SC/ST provisions are jointly satisfiable.",
-"st": "∃ specialBenefit : Citizen → Bool, QualifiedNonDiscrimination specialBenefit ∧ HasSCSTProvision specialBenefit",
-"f": "Leanvidhan/Model/Contradictions.lean",
-"l": 90,
-"a": [],
 "g": "Model"
 },
 {
@@ -3165,7 +3188,7 @@
 "d": "Article 243ZS omits the verb \"have effect\" before \"as if the references\".",
 "st": "a243ZS.speaks 20260501 law!\"having no Legislative Assembly as if\" = true",
 "f": "Leanvidhan/Model/Contradictions.lean",
-"l": 103,
+"l": 26,
 "a": [
 "243ZS"
 ],
@@ -3177,7 +3200,7 @@
 "d": "Article 244 keeps a double comma \", ,\" left over from stacked amendments.",
 "st": "a244.speaks 20260501 law!\"Assam, , Meghalaya\" = true",
 "f": "Leanvidhan/Model/Contradictions.lean",
-"l": 108,
+"l": 31,
 "a": [
 "244"
 ],
@@ -3186,10 +3209,10 @@
 {
 "n": "Contradictions.art256_trailing_colon",
 "k": "theorem",
-"d": "Article 256 ends with a colon where the 1949 text had a full stop.",
+"d": "Article 256 ends with a colon, and nothing follows it.",
 "st": "a256.speaks 20260501 law!\"necessary for that purpose:\" = true",
 "f": "Leanvidhan/Model/Contradictions.lean",
-"l": 113,
+"l": 36,
 "a": [
 "256"
 ],
@@ -3201,7 +3224,7 @@
 "d": "Article 308 still excludes \"the State of Jammu and Kashmir\" in 2026.",
 "st": "a308.speaks 20260501 law!\"the State of Jammu and Kashmir\" = true",
 "f": "Leanvidhan/Model/Contradictions.lean",
-"l": 118,
+"l": 41,
 "a": [
 "308"
 ],
