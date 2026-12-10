@@ -11,6 +11,6 @@ for f in Leanvidhan/Const/*.lean; do
 done
 out=$(lake env lean Audit.lean)
 echo "$out"
-extra=$(echo "$out" | tr '\n' ' ' | grep -oE '\[[^]]*\]' | tr -d '[] ' | tr ',' '\n' | sort -u | grep -vE '^(propext|Classical.choice|Quot.sound|)$' || true)
+extra=$(echo "$out" | tr '\n' ' ' | grep -oE '\[[^]]*\]' | tr -d '[] ' | tr ',' '\n' | sort -u | grep -vE '^(propext|Classical\.choice|Quot\.sound)?$' || true)
 [ -z "$extra" ] || { echo "unexpected axioms: $extra"; exit 1; }
 echo "audit passed"
