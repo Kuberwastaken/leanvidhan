@@ -25,9 +25,46 @@ WHOLE = re.compile(r"(?:^|\(1\) |appointed day, |in this behalf, )((?:[Tt]he [A-
 PARTIAL = re.compile(r"in so far as|section \d|Part [IVX]+ of|except as|as it applies|in force in|as extended|Schedules? to")
 # the Insolvency Code's repeal of the two insolvency Acts (s. 243) has not been brought into force
 NOT_IN_FORCE = {("provincial insolvency act", 1920), ("presidency towns insolvency act", 1909)}
+# When each repeal took effect: the appointed day, not the year the repealing Act was passed. With the source of each date.
+REPEAL_DAY = {
+    ('code of criminal procedure', 1973): ('2024-07-01', 'https://www.newsonair.gov.in/three-new-criminal-laws-come-into-force'),
+    ('indian penal code', 1860): ('2024-07-01', 'https://www.newsonair.gov.in/three-new-criminal-laws-come-into-force'),
+    ('companies act', 1956): ('2019-01-30', 'MCA notification S.O. 560(E), appointing 30 January 2019 for s. 465'),
+    ('indian evidence act', 1872): ('2024-07-01', 'https://www.newsonair.gov.in/three-new-criminal-laws-come-into-force'),
+    ('code of criminal procedure', 1898): ('1974-04-01', 'https://en.wikipedia.org/wiki/Code_of_Criminal_Procedure_(India)'),
+    ('land acquisition act', 1894): ('2014-01-01', 'https://en.wikipedia.org/wiki/Right_to_Fair_Compensation_and_Transparency_in_Land_Acquisition,_Rehabilitation_and_Resettlement_Act,_2013'),
+    ('arbitration act', 1940): ('1996-08-22', 'G.S.R. 375(E), 22 August 1996'),
+    ('indian railways act', 1890): ('1990-07-01', 'S.O. 475(E), 12 June 1990'),
+    ('foreign exchange regulation act', 1973): ('2000-06-01', 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=183&Mode=0'),
+    ('indian medical council act', 1956): ('2020-09-25', 'notification repealing the 1956 Act with effect from 25 September 2020'),
+    ('unit trust of india act', 1963): ('2003-02-01', 'https://archive.pib.gov.in/release02/lyr2003/rjan2003/15012003/r1501200312.html'),
+    ('industrial development bank of india act', 1964): ('2004-10-01', 'https://www.idbi.bank.in/idbi-bank-about-us.aspx (the appointed day)'),
+    ('cantonments act', 1924): ('2006-12-18', 'S.R.O. 15(E), 18 December 2006'),
+    ('consumer protection act', 1986): ('2020-07-20', 'notification appointing 20 July 2020 for ss. 102-107'),
+    ('bureau of indian standards act', 1986): ('2017-10-12', 'in force 12 October 2017'),
+    ('mental health act', 1987): ('2018-05-29', 'https://en.wikipedia.org/wiki/Mental_Healthcare_Act,_2017'),
+    ('industrial finance corporation act', 1948): ('1993-07-01', 'the appointed day under s. 11(1)'),
+    ('trade and merchandise marks act', 1958): ('2003-09-15', 'https://archive.pib.gov.in/release02/lyr2003/rsep2003/15092003/r150920033.html'),
+    ('monopolies and restrictive trade practices act', 1969): ('2009-09-01', 'MRTP Act repealed with effect from 1 September 2009'),
+    ('administrator general s act', 1913): ('1964-03-01', 'S.O. 588, 11 February 1964'),
+    ('indian securities act', 1920): ('2007-12-01', 'https://www.rbi.org.in/Commonperson/english/Scripts/FAQs.aspx?Id=380'),
+    ('indian medicine central council act', 1970): ('2021-06-11', 'https://prsindia.org/billtrack/prs-products/prs-bill-summary-3775'),
+    ('dangerous drugs act', 1930): ('1985-11-14', 'https://en.wikipedia.org/wiki/Narcotic_Drugs_and_Psychotropic_Substances_Act,_1985'),
+    ('delimitation act', 1972): ('2002-06-03', 'assent; the Act has no commencement clause'),
+    ('multi state co operative societies act', 1984): ('2002-08-19', 'G.S.R. 571(E), 16 August 2002'),
+    ('homoeopathy central council act', 1973): ('2021-07-05', 'https://prsindia.org/billtrack/prs-products/prs-bill-summary-3774'),
+    ('punjab agricultural university act', 1961): ('1970-02-02', 's. 1(2), deemed in force'),
+    ('emigration act', 1922): ('1983-12-30', 'notification of 30 December 1983'),
+    ('opium act', 1878): ('1985-11-14', 'https://en.wikipedia.org/wiki/Narcotic_Drugs_and_Psychotropic_Substances_Act,_1985'),
+    ('delhi administration act', 1966): ('1993-11-29', 'S.O. 910(E), 29 November 1993, for s. 56'),
+    ('national commission for backward classes act', 1993): ('2018-08-15', 'S.O. 3988(E), 14 August 2018'),
+    ('indian arms act', 1878): ('1962-10-01', 'G.S.R. 992, 13 July 1962'),
+    ('employment of children act', 1938): ('1986-12-23', 's. 1(3): in force at once, outside Part III'),
+    ('prevention of terrorism act', 2002): ('2004-09-21', 's. 1(2), deemed in force'),
+}
 # Acts in the corpus repealed by an Act the corpus lacks, so no repeal clause in it says so. Each with its source.
 REPEALED_OUTSIDE = {
-    "A1917-1": "The Inland Vessels Act, 2021 (24 of 2021), s. 114, in force 2022",   # reported in issue #2; the 2021 Act is not in open-laws
+    "A1917-1": "The Inland Vessels Act, 2021 (24 of 2021), s. 114, in force 7 June 2022 (S.O. 2604(E))",   # the 2021 Act is not in open-laws
 }
 CODES = {("indian penal code", 1860): "Ipc", ("code of criminal procedure", 1973): "Crpc", ("indian evidence act", 1872): "Evidence"}
 
@@ -86,8 +123,9 @@ def main():
         w = [x for x in where[k] if x[0] != aid]
         if not w or re.search("amend|repealing", k[0]):
             continue
-        stale.append({"act": k[0], "year": k[1], "by": T[aid], "by_year": year(aid), "by_sec": slug, "quote": quote, "sections": len(w), "acts": len({x for x, _ in w}),
-                      "enacted_after": sum(year(x) > year(aid) for x, _ in w), "where": w})
+        day = REPEAL_DAY[k][0]                                       # a new repeal fails here until its day is looked up
+        stale.append({"act": k[0], "year": k[1], "by": T[aid], "by_year": year(aid), "by_date": day, "by_sec": slug, "quote": quote, "sections": len(w), "acts": len({x for x, _ in w}),
+                      "enacted_after": sum(year(x) > int(day[:4]) for x, _ in w), "where": w})
     stale.sort(key=lambda r: -r["sections"])
     used = {x for e in edges for x in e}
     indeg = Counter()

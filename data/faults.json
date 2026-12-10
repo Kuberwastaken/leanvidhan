@@ -622,7 +622,7 @@
 "why": "Repealed by the The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 531. \"(1) The Code of Criminal Procedure, 1973 (2 of 1974) is hereby repealed\"",
 "grade": "proved",
 "count": 538,
-"since": "2023-01-01",
+"since": "2024-07-01",
 "by": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
 "thm": "Central.Crpc.how_many",
 "id": 40
@@ -635,7 +635,7 @@
 "why": "Repealed by the The Bharatiya Nyaya Sanhita, 2023, s. 358. \"(1) The Indian Penal Code (45 of 1860) is hereby repealed\"",
 "grade": "proved",
 "count": 510,
-"since": "2023-01-01",
+"since": "2024-07-01",
 "by": "The Bharatiya Nyaya Sanhita, 2023",
 "thm": "Central.Ipc.how_many",
 "id": 41
@@ -648,7 +648,7 @@
 "why": "Repealed by the The Companies Act, 2013, s. 465. \"(1) The Companies Act, 1956 (1 of 1956) and the Registration of Companies (Sikkim) Act, 1961 (Sikkim Act 8 of 1961) (hereafter in this section referred to as the repealed enactments) shall stand repealed\"",
 "grade": "mechanical",
 "count": 348,
-"since": "2013-01-01",
+"since": "2019-01-30",
 "by": "The Companies Act, 2013",
 "thm": null,
 "id": 42
@@ -661,7 +661,7 @@
 "why": "Repealed by the The Bharatiya Sakshya Adhiniyam, 2023, s. 170. \"(1) The Indian Evidence Act, 1872 (1 of 1872) is hereby repealed\"",
 "grade": "proved",
 "count": 118,
-"since": "2023-01-01",
+"since": "2024-07-01",
 "by": "The Bharatiya Sakshya Adhiniyam, 2023",
 "thm": "Central.Evidence.how_many",
 "id": 43
@@ -674,7 +674,7 @@
 "why": "Repealed by the The Code of Criminal Procedure, 1973, s. 484. \"(1) The Code of Criminal Procedure, 1898 (5 of 1898), is hereby repealed\"",
 "grade": "mechanical",
 "count": 108,
-"since": "1974-01-01",
+"since": "1974-04-01",
 "by": "The Code of Criminal Procedure, 1973",
 "thm": null,
 "id": 44
@@ -687,7 +687,7 @@
 "why": "Repealed by the The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, s. 114. \"(1) The Land Acquisition Act, 1894 (1 of 1894) is hereby repealed\"",
 "grade": "mechanical",
 "count": 48,
-"since": "2013-01-01",
+"since": "2014-01-01",
 "by": "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
 "thm": null,
 "id": 45
@@ -700,7 +700,7 @@
 "why": "Repealed by the The Arbitration and Conciliation Act, 1996, s. 85. \"(1) The Arbitration (Protocol and Convention) Act, 1937 (6 of 1937), the Arbitration Act, 1940 (10 of 1940) and the Foreign Awards (Recognition and Enforcement) Act, 1961 (45 of 1961) are hereby repealed\"",
 "grade": "mechanical",
 "count": 30,
-"since": "1996-01-01",
+"since": "1996-08-22",
 "by": "The Arbitration and Conciliation Act, 1996",
 "thm": null,
 "id": 46
@@ -713,7 +713,7 @@
 "why": "Repealed by the The Railways Act, 1989, s. 200. \"(1) The Indian Railways Act, 1890 (9 of 1890) is hereby repealed\"",
 "grade": "mechanical",
 "count": 23,
-"since": "1989-01-01",
+"since": "1990-07-01",
 "by": "The Railways Act, 1989",
 "thm": null,
 "id": 47
@@ -726,7 +726,7 @@
 "why": "Repealed by the The Foreign Exchange Management Act, 1999, s. 49. \"(1) The Foreign Exchange Regulation Act, 1973 (46 of 1973) is hereby repealed\"",
 "grade": "mechanical",
 "count": 22,
-"since": "1999-01-01",
+"since": "2000-06-01",
 "by": "The Foreign Exchange Management Act, 1999",
 "thm": null,
 "id": 48
@@ -739,7 +739,7 @@
 "why": "Repealed by the The National Medical Commission Act, 2019, s. 60. \"in this behalf, the Indian Medical Council Act, 1956 (102 of 1956) shall stand repealed\"",
 "grade": "mechanical",
 "count": 14,
-"since": "2019-01-01",
+"since": "2020-09-25",
 "by": "The National Medical Commission Act, 2019",
 "thm": null,
 "id": 49
@@ -752,7 +752,7 @@
 "why": "Repealed by the The Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002, s. 21. \"appointed day, the Unit Trust of India Act, 1963 (52 of 1963) shall stand repealed\"",
 "grade": "mechanical",
 "count": 13,
-"since": "2002-01-01",
+"since": "2003-02-01",
 "by": "The Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002",
 "thm": null,
 "id": 50
@@ -765,7 +765,7 @@
 "why": "Repealed by the The Industrial Development Bank (Transfer of Undertaking and Repeal) Act, 2003, s. 15. \"appointed day, the Industrial Development Bank of India Act, 1964, shall stand repealed\"",
 "grade": "mechanical",
 "count": 13,
-"since": "2003-01-01",
+"since": "2004-10-01",
 "by": "The Industrial Development Bank (Transfer of Undertaking and Repeal) Act, 2003",
 "thm": null,
 "id": 51
@@ -778,7 +778,7 @@
 "why": "Repealed by the The Cantonments Act, 2006, s. 360. \"(1) The Cantonments Act, 1924 (2 of 1924) is hereby repealed\"",
 "grade": "mechanical",
 "count": 9,
-"since": "2006-01-01",
+"since": "2006-12-18",
 "by": "The Cantonments Act, 2006",
 "thm": null,
 "id": 52
@@ -791,7 +791,7 @@
 "why": "Repealed by the The Consumer Protection Act, 2019, s. 107. \"(1) The Consumer Protection Act, 1986 (68 of 1986) is hereby repealed\"",
 "grade": "mechanical",
 "count": 9,
-"since": "2019-01-01",
+"since": "2020-07-20",
 "by": "The Consumer Protection Act, 2019",
 "thm": null,
 "id": 53
@@ -804,7 +804,7 @@
 "why": "Repealed by the The Bureau of Indian Standards Act, 2016, s. 43. \"(1) The Bureau of Indian Standards Act, 1986 (63 of 1986), is hereby repealed\"",
 "grade": "mechanical",
 "count": 6,
-"since": "2016-01-01",
+"since": "2017-10-12",
 "by": "The Bureau of Indian Standards Act, 2016",
 "thm": null,
 "id": 54
@@ -817,7 +817,7 @@
 "why": "Repealed by the The Mental Healthcare Act, 2017, s. 126. \"(1) The Mental Health Act, 1987 (14 of 1987) is hereby repealed\"",
 "grade": "mechanical",
 "count": 6,
-"since": "2017-01-01",
+"since": "2018-05-29",
 "by": "The Mental Healthcare Act, 2017",
 "thm": null,
 "id": 55
@@ -830,7 +830,7 @@
 "why": "Repealed by the The Industrial Finance Corporation (Transfer of Undertaking and Repeal) Act, 1993, s. 11. \"appointed day, the Industrial Finance Corporation Act, 1948 shall stand repealed\"",
 "grade": "mechanical",
 "count": 5,
-"since": "1993-01-01",
+"since": "1993-07-01",
 "by": "The Industrial Finance Corporation (Transfer of Undertaking and Repeal) Act, 1993",
 "thm": null,
 "id": 56
@@ -843,7 +843,7 @@
 "why": "Repealed by the The Trade Marks Act, 1999, s. 159. \"(1) The Trade and Merchandise Marks Act, 1958 (43 of 1958) is hereby repealed\"",
 "grade": "mechanical",
 "count": 4,
-"since": "1999-01-01",
+"since": "2003-09-15",
 "by": "The Trade Marks Act, 1999",
 "thm": null,
 "id": 57
@@ -856,7 +856,7 @@
 "why": "Repealed by the The Competition Act, 2002, s. 66. \"(1) The Monopolies and Restrictive Trade Practices Act, 1969 (54 of 1969) is hereby repealed\"",
 "grade": "mechanical",
 "count": 4,
-"since": "2003-01-01",
+"since": "2009-09-01",
 "by": "The Competition Act, 2002",
 "thm": null,
 "id": 58
@@ -869,7 +869,7 @@
 "why": "Repealed by the The Administrators-General Act, 1963, s. 64. \"(1) The Administrator-General's Act, 1913 (3 of 1913), is hereby repealed\"",
 "grade": "mechanical",
 "count": 3,
-"since": "1963-01-01",
+"since": "1964-03-01",
 "by": "The Administrators-General Act, 1963",
 "thm": null,
 "id": 59
@@ -882,7 +882,7 @@
 "why": "Repealed by the The Government Securities Act, 2006, s. 35. \"(1) The Indian Securities Act, 1920 (10 of 1920) is hereby repealed\"",
 "grade": "mechanical",
 "count": 3,
-"since": "2006-01-01",
+"since": "2007-12-01",
 "by": "The Government Securities Act, 2006",
 "thm": null,
 "id": 60
@@ -895,7 +895,7 @@
 "why": "Repealed by the The National Commission for Indian System of Medicine Act, 2020, s. 58. \"in this behalf, the Indian Medicine Central Council Act, 1970 (48 of 1970) shall stand repealed\"",
 "grade": "mechanical",
 "count": 3,
-"since": "2020-01-01",
+"since": "2021-06-11",
 "by": "The National Commission for Indian System of Medicine Act, 2020",
 "thm": null,
 "id": 61
@@ -908,7 +908,7 @@
 "why": "Repealed by the The Narcotic Drugs and Psychotropic Substances, Act, 1985, s. 82. \"(1) The Opium Act, 1857 (13 of 1857), the Opium Act, 1878 (1 of 1878) and the Dangerous Drugs Act, 1930 (2 of 1930) are hereby repealed\"",
 "grade": "mechanical",
 "count": 2,
-"since": "1985-01-01",
+"since": "1985-11-14",
 "by": "The Narcotic Drugs and Psychotropic Substances, Act, 1985",
 "thm": null,
 "id": 62
@@ -921,7 +921,7 @@
 "why": "Repealed by the The Delimitation Act, 2002, s. 12. \"The Delimitation Act, 1972 (76 of 1972), is hereby repealed\"",
 "grade": "mechanical",
 "count": 2,
-"since": "2002-01-01",
+"since": "2002-06-03",
 "by": "The Delimitation Act, 2002",
 "thm": null,
 "id": 63
@@ -934,7 +934,7 @@
 "why": "Repealed by the The Multi-State Co-Operative Societies Act, 2002, s. 126. \"(1) The Multi-State Co-operative Societies Act, 1984 (51 of 1984) is hereby repealed\"",
 "grade": "mechanical",
 "count": 2,
-"since": "2002-01-01",
+"since": "2002-08-19",
 "by": "The Multi-State Co-Operative Societies Act, 2002",
 "thm": null,
 "id": 64
@@ -947,7 +947,7 @@
 "why": "Repealed by the The National Commission for Homoeopathy Act, 2020, s. 58. \"in this behalf, the Homoeopathy Central Council Act, 1973 (59 of 1973) shall stand repealed\"",
 "grade": "mechanical",
 "count": 2,
-"since": "2020-01-01",
+"since": "2021-07-05",
 "by": "The National Commission for Homoeopathy Act, 2020",
 "thm": null,
 "id": 65
@@ -960,7 +960,7 @@
 "why": "Repealed by the The Haryana and Punjab Agricultural Universities Act, 1970, s. 45. \"(1) The Punjab Agricultural University Act, 1961 (Punjab Act 32 of 1961), is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "1970-01-01",
+"since": "1970-02-02",
 "by": "The Haryana and Punjab Agricultural Universities Act, 1970",
 "thm": null,
 "id": 66
@@ -973,7 +973,7 @@
 "why": "Repealed by the The Emigration Act, 1983, s. 45. \"The Emigration Act, 1922 is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "1983-01-01",
+"since": "1983-12-30",
 "by": "The Emigration Act, 1983",
 "thm": null,
 "id": 67
@@ -986,7 +986,7 @@
 "why": "Repealed by the The Narcotic Drugs and Psychotropic Substances, Act, 1985, s. 82. \"(1) The Opium Act, 1857 (13 of 1857), the Opium Act, 1878 (1 of 1878) and the Dangerous Drugs Act, 1930 (2 of 1930) are hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "1985-01-01",
+"since": "1985-11-14",
 "by": "The Narcotic Drugs and Psychotropic Substances, Act, 1985",
 "thm": null,
 "id": 68
@@ -999,7 +999,7 @@
 "why": "Repealed by the The Government of National Capital Territory of Delhi Act, 1991, s. 56. \"The Delhi Administration Act, 1966 is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "1992-01-01",
+"since": "1993-11-29",
 "by": "The Government of National Capital Territory of Delhi Act, 1991",
 "thm": null,
 "id": 69
@@ -1012,7 +1012,7 @@
 "why": "Repealed by the The National Commission for Backward Classes (Repeal) Act, 2018, s. 2. \"(1) The National Commission for Backward Classes Act, 1993 (27 of 1993) is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "2018-01-01",
+"since": "2018-08-15",
 "by": "The National Commission for Backward Classes (Repeal) Act, 2018",
 "thm": null,
 "id": 70
@@ -1025,7 +1025,7 @@
 "why": "Repealed by the The Arms Act, 1959, s. 46. \"(1) The Indian Arms Act, 1878 (11 of 1878), is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "1959-01-01",
+"since": "1962-10-01",
 "by": "The Arms Act, 1959",
 "thm": null,
 "id": 71
@@ -1038,7 +1038,7 @@
 "why": "Repealed by the The Child and Adolescent (Prohibition and Regulation) Act, 1986, s. 22. \"(1) The Employment of Children Act, 1938 (26 of 1938) is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "1986-01-01",
+"since": "1986-12-23",
 "by": "The Child and Adolescent (Prohibition and Regulation) Act, 1986",
 "thm": null,
 "id": 72
@@ -1051,7 +1051,7 @@
 "why": "Repealed by the The Prevention of Terrorism (Repeal) Act, 2004, s. 2. \"(1) The Prevention of Terrorism Act, 2002 (hereinafter referred to as the principal Act) is hereby repealed\"",
 "grade": "mechanical",
 "count": 1,
-"since": "2004-01-01",
+"since": "2004-09-21",
 "by": "The Prevention of Terrorism (Repeal) Act, 2004",
 "thm": null,
 "id": 73

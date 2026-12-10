@@ -200,7 +200,7 @@ class Site:
         st = lambda v: " ".join(x.capitalize() if x not in ("of", "and", "to", "in", "the", "for") else x for x in v.split())
         F = s.faults["faults"]
         row = lambda f: {"s": f.get("since") if f.get("since") and not f.get("until") else None, "n": 1, "t": f["head"], "w": f["why"], "u": f"docs/faults/#f{f['id']}"}
-        dead = [{"s": f"{r['by_year']}-06-01", "n": r["sections"], "t": f"{st(r['act'])}, {r['year']}", "w": f"Repealed in {r['by_year']}, and still mentioned in {r['sections']} section{'s' if r['sections'] > 1 else ''} of {r['acts']} Act{'s' if r['acts'] > 1 else ''}", "u": "docs/cases/the-old-codes/"} for r in s.central["stale"]]
+        dead = [{"s": r["by_date"], "n": r["sections"], "t": f"{st(r['act'])}, {r['year']}", "w": f"Repealed in {r['by_date'][:4]}, and still mentioned in {r['sections']} section{'s' if r['sections'] > 1 else ''} of {r['acts']} Act{'s' if r['acts'] > 1 else ''}", "u": "docs/cases/the-old-codes/"} for r in s.central["stale"]]
         fos = [{"s": d, "n": len(v), "t": n[0].upper() + n[1:], "w": f"Gone since {d[:4]} ({why}), but {len(v)} sections of {len({a for a, _ in v})} Acts still speak of it, such as section {v[0][1].upper()} of {T(v[0][0]).replace('The ', 'the ', 1)}", "u": "docs/checkup/"} for n, d, why, v in C["fossil"] if len(v) > 1]
         old = [{"s": d, "n": len(v), "t": n[0].upper() + n[1:], "w": f"Called {new} since {d[:4]}. {len(v)} sections of {len({a for a, _ in v})} Acts still use the old name", "u": "docs/checkup/"} for n, d, new, v in C["oldname"]]
         mis = [{"s": None, "n": 1, "t": f"{T(a)}, section {sec.upper()}", "w": why, "u": "docs/checkup/"} for a, sec, c, why, quote in C["missing"]]
@@ -277,7 +277,7 @@ class Site:
         assert {b["k"] for b in s.attempts["bills"]} >= set(pr["bills"])
         w("proposals.json", pr)
         c = s.central
-        w("central.json", {"acts": {k: [v["t"], v["y"], v["in"]] for k, v in c["acts"].items()}, "edges": c["edges"], "stale": [{x: r[x] for x in ("act", "year", "by", "by_year", "by_sec", "sections", "acts", "enacted_after")} for r in c["stale"]]})
+        w("central.json", {"acts": {k: [v["t"], v["y"], v["in"]] for k, v in c["acts"].items()}, "edges": c["edges"], "stale": [{x: r[x] for x in ("act", "year", "by", "by_year", "by_date", "by_sec", "sections", "acts", "enacted_after")} for r in c["stale"]]})
         k = "\n".join((ROOT / "Leanvidhan" / "Kernel" / f"{n}.lean").read_text("utf8") for n in ("Text", "Syntax", "History", "Cite", "Search"))
         k = re.sub(r"^import .*\n", "", k, flags=re.M)
         k = re.sub(r"/-!.*?-/\n?", "", k, flags=re.S)

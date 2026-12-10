@@ -94,7 +94,7 @@ def main():
     for r in cen["stale"]:
         nm = r["act"].title().replace(" Of ", " of ").replace(" And ", " and ").replace(" In ", " in ")
         add("repealed law cited", None, f"{r['sections']} sections of {r['acts']} Acts cite the {nm}, {r['year']}", f"Repealed by the {r['by']}, s. {r['by_sec']}. \"{r['quote'][:260]}\"",
-            "proved" if r["act"] in ("indian penal code", "indian evidence act") or (r["act"], r["year"]) == ("code of criminal procedure", 1973) else "mechanical", count=r["sections"], since=f"{r['by_year']}-01-01", by=r["by"],
+            "proved" if r["act"] in ("indian penal code", "indian evidence act") or (r["act"], r["year"]) == ("code of criminal procedure", 1973) else "mechanical", count=r["sections"], since=r["by_date"], by=r["by"],
             thm={"indian penal code": "Central.Ipc.how_many", "indian evidence act": "Central.Evidence.how_many"}.get(r["act"], "Central.Crpc.how_many" if r["year"] == 1973 and "criminal" in r["act"] else None))
     # 3. the footnotes
     seen = set()
