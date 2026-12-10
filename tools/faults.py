@@ -43,6 +43,13 @@ SECOND = {
     ("336", "stale"): ("spent", "Railway posts for Anglo-Indians, until 1960", "Every period in the article ran out ten years after the commencement."),
     ("356", "stale"): ("spent", "A proviso for one Proclamation of 1987", "It can apply only to the Proclamation of 11 May 1987 in Punjab, which ended in 1992."),
 }
+SECOND_THM = {
+    ("243ZS", "grammar"): "Contradictions.art243ZS_missing_verb",
+    ("244", "grammar"): "Contradictions.art244_double_comma",
+    ("256", "grammar"): "Contradictions.art256_trailing_colon",
+    ("308", "stale"): "Contradictions.art308_stale_jk",
+    ("334A", "overlap"): "Contradictions.art334A_two_rules",
+}
 REJECTED = {("120", "stale"): "The period is over but its result is not: Parliament provided otherwise in the Official Languages Act, 1963.", ("210", "stale"): "As article 120.",
             ("159", "grammar"): "An oath set as a fraction, \"swear in the name of God\" over \"solemnly affirm\". The page reads correctly.",
             ("371J", "grammar"): "Right, and the cause is the print: the Act has \"seats in educational\". Filed as a print fault."}
@@ -131,7 +138,8 @@ def main():
                 o = u.get("other") or {}
                 t = V[d["art"]]["today"]
                 owner = None
-                add(kind, d["art"], head, why, "read", q=u["q"], other=o.get("art"), other_q=o.get("q"), page=T[d["art"]]["pages"][0])
+                thm = SECOND_THM.get(k)
+                add(kind, d["art"], head, why, "proved" if thm else "read", q=u["q"], other=o.get("art"), other_q=o.get("q"), page=T[d["art"]]["pages"][0], **({"thm": thm} if thm else {}))
             elif k not in REJECTED:
                 raise SystemExit(f"doubt without a second reading: {k}")
     # 6. bills and other laws

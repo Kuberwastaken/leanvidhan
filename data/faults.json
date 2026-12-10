@@ -1631,11 +1631,12 @@
 "art": "243ZS",
 "head": "A sentence without its verb",
 "why": "\"...and shall, in their application to a Union territory, having no Legislative Assembly as if the references...\" Articles 243L and 243ZB have \"have effect as if\". The slip is in the 97th Amendment itself.",
-"grade": "read",
+"grade": "proved",
 "q": "in their application to a Union territory, having no Legislative Assembly as if the references to the Legislature of a State were a reference to the administrator",
 "other": null,
 "other_q": null,
 "page": 173,
+"thm": "Contradictions.art243ZS_missing_verb",
 "id": 128
 },
 {
@@ -1657,11 +1658,12 @@
 "art": "244",
 "head": "A State that is not there",
 "why": "Two commas in a row, in both clauses: \"the States of Assam, , Meghalaya, Tripura and Mizoram\". Left over from amendments placed one on another.",
-"grade": "read",
+"grade": "proved",
 "q": "any State other than the States of Assam, , Meghalaya, Tripura and Mizoram",
 "other": null,
 "other_q": null,
 "page": 174,
+"thm": "Contradictions.art244_double_comma",
 "id": 130
 },
 {
@@ -1670,11 +1672,12 @@
 "art": "256",
 "head": "A sentence that ends in a colon",
 "why": "Nothing follows \"necessary for that purpose:\". The 1949 text has a full stop.",
-"grade": "read",
+"grade": "proved",
 "q": "to be necessary for that purpose:",
 "other": null,
 "other_q": null,
 "page": 180,
+"thm": "Contradictions.art256_trailing_colon",
 "id": 131
 },
 {
@@ -1683,11 +1686,12 @@
 "art": "308",
 "head": "Part XIV excludes \"the State of Jammu and Kashmir\"",
 "why": "It has been a Union territory since 31 October 2019 (Jammu and Kashmir Reorganisation Act, 2019).",
-"grade": "read",
+"grade": "proved",
 "q": "does not include the State of Jammu and Kashmir",
 "other": null,
 "other_q": null,
 "page": 204,
+"thm": "Contradictions.art308_stale_jk",
 "id": 132
 },
 {
@@ -1696,11 +1700,12 @@
 "art": "334A",
 "head": "Women's reservation ends after fifteen years, and continues until Parliament decides",
 "why": "Clause (1) says the provisions \"shall cease to have effect\" after fifteen years. Clause (2) says the seats \"shall continue till such date as the Parliament may by law determine\". The 132nd Amendment Bill would replace both with one rule.",
-"grade": "read",
+"grade": "proved",
 "q": "shall continue till such date as the Parliament may by law determine",
 "other": "334A",
 "other_q": "shall cease to have effect on the expiration of a period of fifteen years from such commencement",
 "page": 224,
+"thm": "Contradictions.art334A_two_rules",
 "id": 133
 },
 {
