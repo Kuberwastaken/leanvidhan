@@ -1632,7 +1632,7 @@
 "d": "Each article here: the 1949 text, put through every edit in order, is today's official text.",
 "st": "partV_50.all Article.ok = true",
 "f": "Leanvidhan/Const/PartV_50.lean",
-"l": 490,
+"l": 491,
 "a": [],
 "g": "Const"
 },
@@ -1642,7 +1642,7 @@
 "d": "Each word of today's text here is traced to 1949 or to a named edit.",
 "st": "partV_50.all Article.accounted = true",
 "f": "Leanvidhan/Const/PartV_50.lean",
-"l": 493,
+"l": 494,
 "a": [],
 "g": "Const"
 },
@@ -2032,7 +2032,7 @@
 "d": "Article 320, p. 211 of the PDF. A clause has lost its verb. A line was dropped at a page break. As printed, clause (3) no longer says that the Commissions must be consulted.",
 "st": "a320 at 20260430 says \"The Union Public Service Commission or the State Public Service Commission, as the case may be shall be consulted- (a) on all matters relating to methods of recruitment\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 22,
+"l": 23,
 "a": [
 "320"
 ],
@@ -2044,7 +2044,7 @@
 "d": "",
 "st": "a320 at 20260501 says \"The Union Public Service Commission or the State Public Service\\n(a) on all matters relating to methods of recruitment\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 23,
+"l": 24,
 "a": [
 "320"
 ],
@@ -2056,7 +2056,7 @@
 "d": "",
 "st": "a320.speaks 20260501 (law!\"The Union Public Service Commission or the State Public Service Commission, as the case may be shall be consulted- (a) on all matters relating to methods of recruitment\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 24,
+"l": 25,
 "a": [
 "320"
 ],
@@ -2068,7 +2068,7 @@
 "d": "Article 217, p. 130 of the PDF. Two appointment rules spliced into one sentence. The 99th Amendment replaced the old consultation clause. The print keeps the tail of the old words after the new ones. The 99th Amendment was itself struck down in 2015, so neither version is the rule courts apply.",
 "st": "a217 at 20260430 says \"on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and shall hold office\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 27,
+"l": 28,
 "a": [
 "217"
 ],
@@ -2080,7 +2080,7 @@
 "d": "",
 "st": "a217 at 20260501 says \"on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court, shall hold office\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 28,
+"l": 29,
 "a": [
 "217"
 ],
@@ -2092,7 +2092,7 @@
 "d": "",
 "st": "a217.speaks 20260501 (law!\"on the recommendation of the National Judicial Appointments Commission referred to in article 124A, and shall hold office\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 29,
+"l": 30,
 "a": [
 "217"
 ],
@@ -2104,7 +2104,7 @@
 "d": "Article 168, p. 106 of the PDF. Two Legislative Councils that never came into force. No date was ever appointed for Madhya Pradesh under section 8(2) of the 7th Amendment, and the print's own footnote says the date for Tamil Nadu is still \"to be notified\". Both are in the list of States with two Houses.",
 "st": "a168 at 20260430 says \"Andhra Pradesh, Bihar, Maharashtra, Karnataka,\\nTelangana and Uttar Pradesh\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 32,
+"l": 33,
 "a": [
 "168"
 ],
@@ -2116,7 +2116,7 @@
 "d": "",
 "st": "a168 at 20260501 says \"Andhra Pradesh, Bihar, Madhya Pradesh, Maharashtra, Karnataka,\\nTamil Nadu, Telangana and Uttar Pradesh\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 33,
+"l": 34,
 "a": [
 "168"
 ],
@@ -2128,7 +2128,7 @@
 "d": "",
 "st": "a168.speaks 20260501 (law!\"Andhra Pradesh, Bihar, Maharashtra, Karnataka,\\nTelangana and Uttar Pradesh\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 34,
+"l": 35,
 "a": [
 "168"
 ],
@@ -2140,7 +2140,7 @@
 "d": "Article 370, p. 263 of the PDF. The old article, with a garbled proviso. The declaration of 6 August 2019 replaced the article with one paragraph. The body of the edition still prints the old clauses; the new words are only in Appendix III. The proviso, meant to swap \"Constituent Assembly\" for \"Legislative Assembly\", has come out as nonsense.",
 "st": "a370 at 20260430 says \"All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 37,
+"l": 38,
 "a": [
 "370"
 ],
@@ -2152,7 +2152,7 @@
 "d": "",
 "st": "a370 at 20260501 says \"Provided that the recommendation of the clause (2) of Legislative Assembly of the State shall be necessary before the President issues such a notification\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 38,
+"l": 39,
 "a": [
 "370"
 ],
@@ -2164,7 +2164,7 @@
 "d": "",
 "st": "a370.speaks 20260501 (law!\"All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 39,
+"l": 40,
 "a": [
 "370"
 ],
@@ -2176,7 +2176,7 @@
 "d": "Article 335, p. 225 of the PDF. \"Of\" became \"or\". The 82nd Amendment says \"in matters of promotion\".",
 "st": "a335 at 20260430 says \"for reservation in matters of promotion to any class or classes of services or posts\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 42,
+"l": 43,
 "a": [
 "335"
 ],
@@ -2188,7 +2188,7 @@
 "d": "",
 "st": "a335 at 20260501 says \"for reservation in matters or promotion to any class or classes of services or posts\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 43,
+"l": 44,
 "a": [
 "335"
 ],
@@ -2200,7 +2200,7 @@
 "d": "",
 "st": "a335.speaks 20260501 (law!\"for reservation in matters of promotion to any class or classes of services or posts\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 44,
+"l": 45,
 "a": [
 "335"
 ],
@@ -2212,7 +2212,7 @@
 "d": "Article 108, p. 80 of the PDF. Bills lapse; they do not elapse. All four early witnesses, the Gazette of 26 November 1949 among them, have \"lapsed\". The article has never been amended.",
 "st": "a108 at 20260430 says \"unless the Bill has lapsed by reason of a dissolution of the House of the People\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 47,
+"l": 48,
 "a": [
 "108"
 ],
@@ -2224,7 +2224,7 @@
 "d": "",
 "st": "a108 at 20260501 says \"unless the Bill has elapsed by reason of a dissolution of the House of the People\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 48,
+"l": 49,
 "a": [
 "108"
 ],
@@ -2236,7 +2236,7 @@
 "d": "",
 "st": "a108.speaks 20260501 (law!\"unless the Bill has lapsed by reason of a dissolution of the House of the People\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 49,
+"l": 50,
 "a": [
 "108"
 ],
@@ -2248,7 +2248,7 @@
 "d": "Article 342A, p. 233 of the PDF. A missing \"thing\". The 105th Amendment has \"anything\".",
 "st": "a342A at 20260430 says \"Notwithstanding anything contained in clauses (1) and (2)\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 52,
+"l": 53,
 "a": [
 "342A"
 ],
@@ -2260,7 +2260,7 @@
 "d": "",
 "st": "a342A at 20260501 says \"Notwithstanding any contained in clauses (1) and (2)\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 53,
+"l": 54,
 "a": [
 "342A"
 ],
@@ -2272,7 +2272,7 @@
 "d": "",
 "st": "a342A.speaks 20260501 (law!\"Notwithstanding anything contained in clauses (1) and (2)\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 54,
+"l": 55,
 "a": [
 "342A"
 ],
@@ -2284,7 +2284,7 @@
 "d": "Article 25, p. 45 of the PDF. The right freely to practise religion, misspelt. The verb has been \"practise\" since 1949 and no Act changed it.",
 "st": "a25 at 20260430 says \"the right freely to profess, practise and propagate religion\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 57,
+"l": 58,
 "a": [
 "25"
 ],
@@ -2296,7 +2296,7 @@
 "d": "",
 "st": "a25 at 20260501 says \"the right freely to profess, practice and propagate religion\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 58,
+"l": 59,
 "a": [
 "25"
 ],
@@ -2308,7 +2308,7 @@
 "d": "",
 "st": "a25.speaks 20260501 (law!\"the right freely to profess, practise and propagate religion\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 59,
+"l": 60,
 "a": [
 "25"
 ],
@@ -2320,7 +2320,7 @@
 "d": "Article 247, p. 177 of the PDF. One law became several. Never amended.",
 "st": "a247 at 20260430 says \"of any existing law with respect to a matter enumerated in the Union List\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 62,
+"l": 63,
 "a": [
 "247"
 ],
@@ -2332,7 +2332,7 @@
 "d": "",
 "st": "a247 at 20260501 says \"of any existing laws with respect to a matter enumerated in the Union List\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 63,
+"l": 64,
 "a": [
 "247"
 ],
@@ -2344,7 +2344,7 @@
 "d": "",
 "st": "a247.speaks 20260501 (law!\"of any existing law with respect to a matter enumerated in the Union List\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 64,
+"l": 65,
 "a": [
 "247"
 ],
@@ -2356,7 +2356,7 @@
 "d": "Article 284, p. 194 of the PDF. A dropped \"the\". Never amended.",
 "st": "a284 at 20260430 says \"the public account of India or the public account of the State\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 67,
+"l": 68,
 "a": [
 "284"
 ],
@@ -2368,7 +2368,7 @@
 "d": "",
 "st": "a284 at 20260501 says \"the public account of India or the public account of State\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 68,
+"l": 69,
 "a": [
 "284"
 ],
@@ -2380,7 +2380,7 @@
 "d": "",
 "st": "a284.speaks 20260501 (law!\"the public account of India or the public account of the State\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 69,
+"l": 70,
 "a": [
 "284"
 ],
@@ -2392,7 +2392,7 @@
 "d": "Article 243ZJ, p. 169 of the PDF. \"Class or category\" became \"class of category\". The Gazette of the 97th Amendment has \"class or category\".",
 "st": "a243ZJ at 20260430 says \"having members from such class or category of persons\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 72,
+"l": 73,
 "a": [
 "243ZJ"
 ],
@@ -2404,7 +2404,7 @@
 "d": "",
 "st": "a243ZJ at 20260501 says \"having members from such class of category of persons\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 73,
+"l": 74,
 "a": [
 "243ZJ"
 ],
@@ -2416,7 +2416,7 @@
 "d": "",
 "st": "a243ZJ.speaks 20260501 (law!\"having members from such class or category of persons\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 74,
+"l": 75,
 "a": [
 "243ZJ"
 ],
@@ -2428,7 +2428,7 @@
 "d": "Article 371J, p. 276 of the PDF. A lost \"in\". The Gazette of the 98th Amendment has \"seats in educational\".",
 "st": "a371J at 20260430 says \"reservation of a proportion of seats in educational and vocational training institutions\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 77,
+"l": 78,
 "a": [
 "371J"
 ],
@@ -2440,7 +2440,7 @@
 "d": "",
 "st": "a371J at 20260501 says \"reservation of a proportion of seats educational and vocational training institutions\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 78,
+"l": 79,
 "a": [
 "371J"
 ],
@@ -2452,7 +2452,7 @@
 "d": "",
 "st": "a371J.speaks 20260501 (law!\"reservation of a proportion of seats in educational and vocational training institutions\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 79,
+"l": 80,
 "a": [
 "371J"
 ],
@@ -2464,7 +2464,7 @@
 "d": "Article 33, p. 50 of the PDF. One person, or persons. The 50th Amendment has \"persons\", as the clause before it still does.",
 "st": "a33 at 20260430 says \"persons employed in, or in connection with, the telecommunication systems\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 82,
+"l": 83,
 "a": [
 "33"
 ],
@@ -2476,7 +2476,7 @@
 "d": "",
 "st": "a33 at 20260501 says \"person employed in, or in connection with, the telecommunication systems\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 83,
+"l": 84,
 "a": [
 "33"
 ],
@@ -2488,7 +2488,7 @@
 "d": "",
 "st": "a33.speaks 20260501 (law!\"persons employed in, or in connection with, the telecommunication systems\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 84,
+"l": 85,
 "a": [
 "33"
 ],
@@ -2500,7 +2500,7 @@
 "d": "Article 312A, p. 206 of the PDF. \"Service\" became \"services\". The 28th Amendment has \"conditions of service\".",
 "st": "a312A at 20260430 says \"the conditions of service as respects remuneration, leave and pension\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 87,
+"l": 88,
 "a": [
 "312A"
 ],
@@ -2512,7 +2512,7 @@
 "d": "",
 "st": "a312A at 20260501 says \"the conditions of services as respects remuneration, leave and pension\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 88,
+"l": 89,
 "a": [
 "312A"
 ],
@@ -2524,7 +2524,7 @@
 "d": "",
 "st": "a312A.speaks 20260501 (law!\"the conditions of service as respects remuneration, leave and pension\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 89,
+"l": 90,
 "a": [
 "312A"
 ],
@@ -2536,7 +2536,7 @@
 "d": "Article 338A, p. 228 of the PDF. \"Any of such\" became \"any such\". The 89th Amendment has \"of any of such recommendations\".",
 "st": "a338A at 20260430 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 92,
+"l": 93,
 "a": [
 "338A"
 ],
@@ -2548,7 +2548,7 @@
 "d": "",
 "st": "a338A at 20260501 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 93,
+"l": 94,
 "a": [
 "338A"
 ],
@@ -2560,7 +2560,7 @@
 "d": "",
 "st": "a338A.speaks 20260501 (law!\"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 94,
+"l": 95,
 "a": [
 "338A"
 ],
@@ -2572,7 +2572,7 @@
 "d": "Article 338B, p. 230 of the PDF. The same slip again. The Gazette of the 102nd Amendment has \"of any of such recommendations\".",
 "st": "a338B at 20260430 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 97,
+"l": 98,
 "a": [
 "338B"
 ],
@@ -2584,7 +2584,7 @@
 "d": "",
 "st": "a338B at 20260501 says \"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations\"",
 "f": "Leanvidhan/Findings.lean",
-"l": 98,
+"l": 99,
 "a": [
 "338B"
 ],
@@ -2596,9 +2596,45 @@
 "d": "",
 "st": "a338B.speaks 20260501 (law!\"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations\") = false",
 "f": "Leanvidhan/Findings.lean",
-"l": 99,
+"l": 100,
 "a": [
 "338B"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.law_64",
+"k": "cite",
+"d": "Article 64, p. 60 of the PDF. \"Council of States\" became \"Council of the States\". The Gazette of 26 November 1949 has \"Council of States\", as do the article's own heading and article 80. The article has never been amended.",
+"st": "a64 at 20260430 says \"ex officio Chairman of the Council of States and shall not hold any other office of profit\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 103,
+"a": [
+"64"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.print_64",
+"k": "cite",
+"d": "",
+"st": "a64 at 20260501 says \"ex officio Chairman of the Council of the States and shall not hold any other office of profit\"",
+"f": "Leanvidhan/Findings.lean",
+"l": 104,
+"a": [
+"64"
+],
+"g": "Findings"
+},
+{
+"n": "Findings.gone_64",
+"k": "theorem",
+"d": "",
+"st": "a64.speaks 20260501 (law!\"ex officio Chairman of the Council of States and shall not hold any other office of profit\") = false",
+"f": "Leanvidhan/Findings.lean",
+"l": 105,
+"a": [
+"64"
 ],
 "g": "Findings"
 },
@@ -4501,8 +4537,8 @@
 {
 "n": "Tests.how_many",
 "k": "theorem",
-"d": "2,974 mutants of 710 edits.",
-"st": "count (fun a => (mutants a).length) = 2974",
+"d": "2,978 mutants of 711 edits.",
+"st": "count (fun a => (mutants a).length) = 2978",
 "f": "Leanvidhan/Tests/Mutation.lean",
 "l": 49,
 "a": [],

@@ -232,7 +232,9 @@ class Site:
                 t, q = s.V[f["art"]]["today"], f["print"].strip("… ")
                 p = t.find(q)
                 p = p if p >= 0 else t.find(q[:40])
-                spans[f["art"]]["f"].append([max(0, p), max(0, p) + min(len(q), 400), f["id"]])
+                if p < 0:                                                 # a footnote's words, not the article's
+                    continue
+                spans[f["art"]]["f"].append([p, p + min(len(q), 400), f["id"]])
         w("spans.json", spans)
         w("machine.json", mach)
         s.statutes(w)
@@ -435,8 +437,8 @@ class Site:
         S = s.sum
         body = f"""<div class="w head"><h1>How it is checked</h1><p class="lede">We use Lean, a program that checks every step of an argument and rejects it if one step is wrong. This page says what we checked, how we tested the checker, and what you still have to trust us on.</p></div>
 <div class="w stats four"><div><b>{S['edits']}</b>edits replayed, from the 1949 text to the edition of 2026, in {S['provisions']} provisions</div><div><b>2,623</b>rules, each quoting its article, with no line skipped</div><div><b>{S['passages_proved_verbatim']}</b>inserted passages proved to be the words of the Act credited with them</div><div><b>{S['references_land']}</b>references proved to land</div></div>
-<div class="band"><div class="w"><h2>Would it notice a mistake?</h2><p class="lede">We tested it by adding mistakes on purpose. We spoiled each of the 710 changes in up to five ways and asked Lean to check the result.</p><div id="mut" class="mut"></div>
-<div class="two"><div><h3>2,955 of 2,974 rejected</h3><p>For every article in force, the kernel rejects every mutant. That is a theorem, <code>none_survive_in_force</code>.</p></div><div><h3>19 survived, and why</h3><p>All are in articles that have been omitted. There is no text of today to compare the end with, so a slip after the last cut goes unseen by the replay. Words an Act inserted are checked a second way, against the Act.</p></div></div></div></div>
+<div class="band"><div class="w"><h2>Would it notice a mistake?</h2><p class="lede">We tested it by adding mistakes on purpose. We spoiled each of the 711 changes in up to five ways and asked Lean to check the result.</p><div id="mut" class="mut"></div>
+<div class="two"><div><h3>2,959 of 2,978 rejected</h3><p>For every article in force, the kernel rejects every mutant. That is a theorem, <code>none_survive_in_force</code>.</p></div><div><h3>19 survived, and why</h3><p>All are in articles that have been omitted. There is no text of today to compare the end with, so a slip after the last cut goes unseen by the replay. Words an Act inserted are checked a second way, against the Act.</p></div></div></div></div>
 <div class="w pad two"><div><h2>We wrote it twice to be sure</h2><p>The bill language was written twice: in Lean, and in JavaScript for the <a href="../write/">workbench</a>. On all four bills here they accept the same clauses, report the same findings and fail the same tests. The JavaScript replay of all {s.agree['replayed']} edits ends at the same texts.</p><p>Then each clause was misquoted by one letter, {s.agree['spoiled']} ways in all. Every one was refused.</p></div>
 <div><h2>What is proved, and what is not</h2><p>Proved: that the edits fit and lead where they should, that quotations are exact, that the stated consequences follow.</p><p>Not proved: that a date in the middle is right (it is as good as the footnote or Act it came from), or that a rule is a fair reading of its words.</p><p>The proofs use Lean's three standard axioms at most, and many use none. There is no <code>sorry</code> and no <code>native_decide</code>.</p></div></div>
 <div class="band"><div class="w"><h2>Why it is fast</h2><div class="two"><div><p>A provision is stored as one natural number: its bytes, read in base 256. Lean's kernel does arithmetic on numbers of any size natively, so cutting a clause out of an article, or checking a quotation, is a division and a comparison.</p><p>One theorem, proved once, says that this arithmetic is text editing.</p></div><pre class="lean"><code>theorem splice_bytes (h : i + n ≤ t.len) (hn : new.Wf) :

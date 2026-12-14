@@ -4,6 +4,7 @@ import Leanvidhan.Const.PartIXB
 import Leanvidhan.Const.PartVI_150
 import Leanvidhan.Const.PartVI_200
 import Leanvidhan.Const.PartV_100
+import Leanvidhan.Const.PartV_50
 import Leanvidhan.Const.PartXI
 import Leanvidhan.Const.PartXII_250
 import Leanvidhan.Const.PartXIV
@@ -97,5 +98,10 @@ theorem gone_338A : a338A.speaks 20260501 (law!"recommendations relating to the 
 cite law_338B : a338B at 20260430 says "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations"
 cite print_338B : a338B at 20260501 says "recommendations relating to the Union and the reasons for the non-acceptance, if any, of any such recommendations"
 theorem gone_338B : a338B.speaks 20260501 (law!"recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations") = false := by decide +kernel
+
+/-- Article 64, p. 60 of the PDF. "Council of States" became "Council of the States". The Gazette of 26 November 1949 has "Council of States", as do the article's own heading and article 80. The article has never been amended. -/
+cite law_64 : a64 at 20260430 says "ex officio Chairman of the Council of States and shall not hold any other office of profit"
+cite print_64 : a64 at 20260501 says "ex officio Chairman of the Council of the States and shall not hold any other office of profit"
+theorem gone_64 : a64.speaks 20260501 (law!"ex officio Chairman of the Council of States and shall not hold any other office of profit") = false := by decide +kernel
 
 end Vidhan.Findings

@@ -8,8 +8,8 @@
 <p align="center">
 <a href="https://leanvidhan.kuber.studio"><img alt="Site" src="https://img.shields.io/badge/site-leanvidhan.kuber.studio-e8573d?style=flat-square"></a>
 <img alt="Lean 4.36" src="https://img.shields.io/badge/Lean-4.36-5b86f0?style=flat-square">
-<img alt="16,261 lines of Lean" src="https://img.shields.io/badge/Lean-16%2C261%20lines-23a07d?style=flat-square">
-<img alt="415 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-415%2C%200%20sorry-23a07d?style=flat-square">
+<img alt="16,268 lines of Lean" src="https://img.shields.io/badge/Lean-16%2C268%20lines-23a07d?style=flat-square">
+<img alt="416 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-416%2C%200%20sorry-23a07d?style=flat-square">
 <a href="LICENSE"><img alt="Apache 2.0" src="https://img.shields.io/badge/licence-Apache%202.0-c48a16?style=flat-square"></a>
 </p>
 
@@ -23,7 +23,7 @@
 
 ---
 
-A law is a set of rules written in ordinary language, so its problems stay hidden until somebody is hurt by one. Mathematicians now write problems in Lean so that a computer can check any claimed answer. We did the same for India's Constitution: the 1949 text and all 106 amendments as 710 exact edits, in 16,261 lines of Lean, with 2,623 of its rules noted beside them. Then we asked it questions.
+A law is a set of rules written in ordinary language, so its problems stay hidden until somebody is hurt by one. Mathematicians now write problems in Lean so that a computer can check any claimed answer. We did the same for India's Constitution: the 1949 text and all 106 amendments as 711 exact edits, in 16,268 lines of Lean, with 2,623 of its rules noted beside them. Then we asked it questions.
 
 <p align="center"><img src="docs/img/hero.png" alt="The whole Constitution as one cloth of threads, coloured by who wrote each word: white for 1949, blue, red for the Emergency, green for the repair, gold for village and town councils, violet since 2000" width="100%"></p>
 
@@ -42,9 +42,9 @@ A law is a set of rules written in ordinary language, so its problems stay hidde
 
 ## What we found
 
-### 2,321 places where Indian law is out of date or broken
+### 2,333 places where Indian law is out of date or broken
 
-Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 353 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
+Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 353 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 100 mistakes in the Constitution we can date, 4 have ever been fixed.
 
 <img src="docs/img/broken.png" alt="Each line is one problem, from the year it began to today, grouped by kind: mentions of repealed laws, missing sections, offices that no longer exist, old names, provisions no longer valid, contradictions and printing mistakes" width="100%">
 
@@ -54,9 +54,9 @@ Laws point at other laws. When one is repealed or a State is renamed, the laws t
 
 </details>
 
-### The Government's printed Constitution has mistakes in 23 articles
+### The Government's printed Constitution has mistakes in 24 articles
 
-Replay the 1949 text through every amendment and you should get the official edition, word for word. In 23 articles you don't, and no Act explains the difference.
+Replay the 1949 text through every amendment and you should get the official edition, word for word. In 24 articles you don't, and no Act explains the difference.
 
 | Article | The law | The 2026 edition |
 |---|---|---|
@@ -65,7 +65,7 @@ Replay the 1949 text through every amendment and you should get the official edi
 | 335 | "reservation in matters **of** promotion" | "reservation in matters **or** promotion" |
 | 108(1) | "unless the Bill has **lapsed**" | "unless the Bill has **elapsed**" |
 
-Sixteen are proved in [`Findings.lean`](Leanvidhan/Findings.lean), with both quotations checked against the page of the official PDF.
+Seventeen are proved in [`Findings.lean`](Leanvidhan/Findings.lean), with both quotations checked against the page of the official PDF.
 
 ### None of the 1,129 amendments MPs proposed on their own has become law
 
@@ -127,11 +127,11 @@ theorem partIII_ok : partIII.all Article.ok = true := by decide +kernel
 
 <img src="docs/img/number.png" alt="Four steps: each letter is a number from 0 to 255; read in base 256 the words become one number; cutting the text is division; an amendment is the same sum" width="100%">
 
-**We tested that it works.** A checker that accepts everything would also accept the truth. So we broke each of the 710 edits on purpose, in up to five ways: leaving it out, cutting one letter too far, misspelling a word, or making it twice. Lean rejected 2,955 of the 2,974 results. None got through in any article still in force, and that is a theorem. The 19 that got through are all in articles since deleted, where there is no text of today to compare against. [`Mutation.lean`](Leanvidhan/Tests/Mutation.lean)
+**We tested that it works.** A checker that accepts everything would also accept the truth. So we broke each of the 711 edits on purpose, in up to five ways: leaving it out, cutting one letter too far, misspelling a word, or making it twice. Lean rejected 2,959 of the 2,978 results. None got through in any article still in force, and that is a theorem. The 19 that got through are all in articles since deleted, where there is no text of today to compare against. [`Mutation.lean`](Leanvidhan/Tests/Mutation.lean)
 
-**The 1949 text** is rebuilt from four witnesses that vote on every doubtful word: a transcription of the calligraphed original, the Gazette of 26 November 1949, and two early Government prints. **The history** is 710 edits: 141 provisions derived by undoing the edition's own footnotes, 170 read from the Acts by a language model. Neither route is trusted; a history counts only if it replays exactly. **The Acts**: 399 inserted passages are proved to be in the Act credited with them, letter for letter. **The rules**: every line of the 472 provisions in force is read into who must, may or must not do what, 2,623 rules in all, each quoting its article.
+**The 1949 text** is rebuilt from four witnesses that vote on every doubtful word: a transcription of the calligraphed original, the Gazette of 26 November 1949, and two early Government prints. **The history** is 711 edits: 141 provisions derived by undoing the edition's own footnotes, 171 read from the Acts by a language model. Neither route is trusted; a history counts only if it replays exactly. **The Acts**: 399 inserted passages are proved to be in the Act credited with them, letter for letter. **The rules**: every line of the 472 provisions in force is read into who must, may or must not do what, 2,623 rules in all, each quoting its article.
 
-**What the theorems are about.** Lean proves exactly what it is told, so the question is what each theorem says. 291 are about the words: what an article said on a day, that a quotation is exact, that the edits replay. 99 are about a rule written as a program, such as seats, days in custody or rupees of tax, and cover every case at once; whether the program fits the law is our reading, and each [case](Leanvidhan/Cases) sets the two side by side. 25 are about the checker itself. The 2,623 rules are not proved at all: only their quotations are. On the [list of faults](https://leanvidhan.kuber.studio/faults/), "proved in Lean" means a theorem states the fault itself; a fault proved of a model says so, and a reading stays a reading even when Lean checks its quotations.
+**What the theorems are about.** Lean proves exactly what it is told, so the question is what each theorem says. 292 are about the words: what an article said on a day, that a quotation is exact, that the edits replay. 99 are about a rule written as a program, such as seats, days in custody or rupees of tax, and cover every case at once; whether the program fits the law is our reading, and each [case](Leanvidhan/Cases) sets the two side by side. 25 are about the checker itself. The 2,623 rules are not proved at all: only their quotations are. On the [list of faults](https://leanvidhan.kuber.studio/faults/), "proved in Lean" means a theorem states the fault itself; a fault proved of a model says so, and a reading stays a reading even when Lean checks its quotations.
 
 **Two engines.** The site runs bills in your browser with a second implementation of the language in JavaScript. [`tools/agree.mjs`](tools/agree.mjs) checks it gives Lean's answer on every bill, and that it refuses all 368 deliberately spoiled ones.
 
@@ -235,7 +235,7 @@ Key data:
 |---|---|
 | `data/history/` | how every article changed, edit by edit |
 | `data/rules/` | the 2,623 rules, each with its quotation |
-| `data/faults.json` | all 142 faults, by kind and by how each is known |
+| `data/faults.json` | all 154 faults, by kind and by how each is known |
 | `data/powers.json` | who held which powers on every day since 1950 |
 | `data/sunsets.json` | the 18 time limits of 1949 and what became of them |
 | `data/attempts.json`, `data/proposals.json` | every amendment bill on Parliament's site, and what MPs' bills ask for |

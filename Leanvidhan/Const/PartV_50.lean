@@ -120,8 +120,9 @@ def a64 : Article where
   id := "64"
   title := "The Vice-President to be ex officio Chairman of the Council of States"
   part := "V"
-  adopted := some law!"The Vice-President shall be ex officio Chairman of the Council of the States and shall not hold any other office of profit:\nProvided that during any period when the Vice-President acts as President or discharges the functions of the President under article 65, he shall not perform the duties of the office of Chairman of the Council of States and shall not be entitled to any salary or allowance payable to the Chairman of the Council of States under article 97.\n"
-  edits := []
+  adopted := some law!"The Vice-President shall be ex officio Chairman of the Council of States and shall not hold any other office of profit:\nProvided that during any period when the Vice-President acts as President or discharges the functions of the President under article 65, he shall not perform the duties of the office of Chairman of the Council of States and shall not be entitled to any salary or allowance payable to the Chairman of the Council of States under article 97.\n"
+  edits := [
+    ⟨.print, "", 20260501, .splice 66 law!"" law!"the "⟩]
   today := some law!"The Vice-President shall be ex officio Chairman of the Council of the States and shall not hold any other office of profit:\nProvided that during any period when the Vice-President acts as President or discharges the functions of the President under article 65, he shall not perform the duties of the office of Chairman of the Council of States and shall not be entitled to any salary or allowance payable to the Chairman of the Council of States under article 97.\n"
 
 /-- Article 65. The Vice-President to act as President or to discharge his functions during casual vacancies in the office, or during the absence, of President -/

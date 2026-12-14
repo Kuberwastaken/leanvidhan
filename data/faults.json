@@ -62,6 +62,22 @@
 "id": 2
 },
 {
+"kind": "words that do not belong",
+"family": "Print",
+"art": "64",
+"head": "\"Council of States\" became \"Council of the States\"",
+"why": "The Gazette of 26 November 1949 has \"Council of States\", as do the article's own heading and article 80. The article has never been amended.",
+"grade": "proved",
+"law": "ex officio Chairman of the Council of States and shall not hold any other office of profit",
+"print": "ex officio Chairman of the Council of the States and shall not hold any other office of profit",
+"page": 60,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"thm": "Findings.gone_64",
+"w": 1,
+"id": 3
+},
+{
 "kind": "spelling",
 "family": "Print",
 "art": "84",
@@ -75,7 +91,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 3
+"id": 4
 },
 {
 "kind": "wrong word",
@@ -91,7 +107,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_108",
 "w": 2,
-"id": 4
+"id": 5
 },
 {
 "kind": "printed, never in force",
@@ -107,7 +123,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_168",
 "w": 3,
-"id": 5
+"id": 6
 },
 {
 "kind": "printed, never in force",
@@ -123,7 +139,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 6
+"id": 7
 },
 {
 "kind": "words that do not belong",
@@ -139,7 +155,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_217",
 "w": 3,
-"id": 7
+"id": 8
 },
 {
 "kind": "wrong word",
@@ -155,7 +171,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 8
+"id": 9
 },
 {
 "kind": "words lost",
@@ -171,7 +187,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 9
+"id": 10
 },
 {
 "kind": "wrong word",
@@ -187,7 +203,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 10
+"id": 11
 },
 {
 "kind": "wrong word",
@@ -203,7 +219,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_243ZJ",
 "w": 2,
-"id": 11
+"id": 12
 },
 {
 "kind": "wrong word",
@@ -219,7 +235,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_247",
 "w": 1,
-"id": 12
+"id": 13
 },
 {
 "kind": "words lost",
@@ -235,7 +251,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_284",
 "w": 1,
-"id": 13
+"id": 14
 },
 {
 "kind": "wrong word",
@@ -251,7 +267,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_312A",
 "w": 1,
-"id": 14
+"id": 15
 },
 {
 "kind": "words lost",
@@ -267,7 +283,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_320",
 "w": 3,
-"id": 15
+"id": 16
 },
 {
 "kind": "words lost",
@@ -283,7 +299,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 16
+"id": 17
 },
 {
 "kind": "wrong word",
@@ -299,7 +315,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_335",
 "w": 2,
-"id": 17
+"id": 18
 },
 {
 "kind": "words lost",
@@ -315,7 +331,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_338A",
 "w": 1,
-"id": 18
+"id": 19
 },
 {
 "kind": "words lost",
@@ -331,7 +347,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_338B",
 "w": 1,
-"id": 19
+"id": 20
 },
 {
 "kind": "wrong word",
@@ -347,7 +363,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_342A",
 "w": 2,
-"id": 20
+"id": 21
 },
 {
 "kind": "words lost",
@@ -363,7 +379,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 21
+"id": 22
 },
 {
 "kind": "superseded text",
@@ -379,7 +395,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 22
+"id": 23
 },
 {
 "kind": "superseded text",
@@ -395,7 +411,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_370",
 "w": 3,
-"id": 23
+"id": 24
 },
 {
 "kind": "words lost",
@@ -411,7 +427,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 24
+"id": 25
 },
 {
 "kind": "words that do not belong",
@@ -427,7 +443,7 @@
 "by": "the 2026 edition",
 "thm": null,
 "w": 0,
-"id": 25
+"id": 26
 },
 {
 "kind": "words lost",
@@ -443,7 +459,7 @@
 "by": "the 2026 edition",
 "thm": "Findings.gone_371J",
 "w": 2,
-"id": 26
+"id": 27
 },
 {
 "kind": "dangling reference",
@@ -456,7 +472,7 @@
 "until": null,
 "by": "7",
 "thm": "dangling_dangle",
-"id": 27
+"id": 28
 },
 {
 "kind": "dangling reference",
@@ -469,7 +485,7 @@
 "until": null,
 "by": "7",
 "thm": "dangling_dangle",
-"id": 28
+"id": 29
 },
 {
 "kind": "dangling reference",
@@ -482,7 +498,7 @@
 "until": null,
 "by": "7",
 "thm": "dangling_dangle",
-"id": 29
+"id": 30
 },
 {
 "kind": "dangling reference",
@@ -495,7 +511,7 @@
 "until": null,
 "by": "7",
 "thm": "dangling_dangle",
-"id": 30
+"id": 31
 },
 {
 "kind": "dangling reference",
@@ -508,7 +524,7 @@
 "until": null,
 "by": "7",
 "thm": "dangling_dangle",
-"id": 31
+"id": 32
 },
 {
 "kind": "dangling reference",
@@ -521,7 +537,7 @@
 "until": null,
 "by": "7",
 "thm": "dangling_dangle",
-"id": 32
+"id": 33
 },
 {
 "kind": "dangling reference",
@@ -534,7 +550,7 @@
 "until": null,
 "by": "28",
 "thm": "dangling_dangle",
-"id": 33
+"id": 34
 },
 {
 "kind": "dangling reference",
@@ -547,7 +563,7 @@
 "until": null,
 "by": "44",
 "thm": "dangling_dangle",
-"id": 34
+"id": 35
 },
 {
 "kind": "dangling reference",
@@ -560,7 +576,7 @@
 "until": null,
 "by": "PRINT",
 "thm": "dangling_dangle",
-"id": 35
+"id": 36
 },
 {
 "kind": "dangling reference",
@@ -573,7 +589,7 @@
 "until": "1971-12-28",
 "by": "7",
 "thm": "clauseLost_lost",
-"id": 36
+"id": 37
 },
 {
 "kind": "dangling reference",
@@ -586,7 +602,7 @@
 "until": "2019-08-06",
 "by": "7",
 "thm": "dangling_dangle",
-"id": 37
+"id": 38
 },
 {
 "kind": "dangling reference",
@@ -599,7 +615,7 @@
 "until": "2016-09-16",
 "by": "101",
 "thm": "dangling_dangle",
-"id": 38
+"id": 39
 },
 {
 "kind": "dangling reference",
@@ -612,7 +628,7 @@
 "until": "2026-05-01",
 "by": "C.O. 273",
 "thm": "clauseLost_lost",
-"id": 39
+"id": 40
 },
 {
 "kind": "repealed law cited",
@@ -625,7 +641,7 @@
 "since": "2024-07-01",
 "by": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
 "thm": "Central.Crpc.how_many",
-"id": 40
+"id": 41
 },
 {
 "kind": "repealed law cited",
@@ -638,7 +654,7 @@
 "since": "2024-07-01",
 "by": "The Bharatiya Nyaya Sanhita, 2023",
 "thm": "Central.Ipc.how_many",
-"id": 41
+"id": 42
 },
 {
 "kind": "repealed law cited",
@@ -651,7 +667,7 @@
 "since": "2019-01-30",
 "by": "The Companies Act, 2013",
 "thm": null,
-"id": 42
+"id": 43
 },
 {
 "kind": "repealed law cited",
@@ -664,7 +680,7 @@
 "since": "2024-07-01",
 "by": "The Bharatiya Sakshya Adhiniyam, 2023",
 "thm": "Central.Evidence.how_many",
-"id": 43
+"id": 44
 },
 {
 "kind": "repealed law cited",
@@ -677,7 +693,7 @@
 "since": "1974-04-01",
 "by": "The Code of Criminal Procedure, 1973",
 "thm": null,
-"id": 44
+"id": 45
 },
 {
 "kind": "repealed law cited",
@@ -690,7 +706,7 @@
 "since": "2014-01-01",
 "by": "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
 "thm": null,
-"id": 45
+"id": 46
 },
 {
 "kind": "repealed law cited",
@@ -703,7 +719,7 @@
 "since": "1996-08-22",
 "by": "The Arbitration and Conciliation Act, 1996",
 "thm": null,
-"id": 46
+"id": 47
 },
 {
 "kind": "repealed law cited",
@@ -716,7 +732,7 @@
 "since": "1990-07-01",
 "by": "The Railways Act, 1989",
 "thm": null,
-"id": 47
+"id": 48
 },
 {
 "kind": "repealed law cited",
@@ -729,7 +745,7 @@
 "since": "2000-06-01",
 "by": "The Foreign Exchange Management Act, 1999",
 "thm": null,
-"id": 48
+"id": 49
 },
 {
 "kind": "repealed law cited",
@@ -742,7 +758,7 @@
 "since": "2020-09-25",
 "by": "The National Medical Commission Act, 2019",
 "thm": null,
-"id": 49
+"id": 50
 },
 {
 "kind": "repealed law cited",
@@ -755,7 +771,7 @@
 "since": "2003-02-01",
 "by": "The Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002",
 "thm": null,
-"id": 50
+"id": 51
 },
 {
 "kind": "repealed law cited",
@@ -768,7 +784,7 @@
 "since": "2004-10-01",
 "by": "The Industrial Development Bank (Transfer of Undertaking and Repeal) Act, 2003",
 "thm": null,
-"id": 51
+"id": 52
 },
 {
 "kind": "repealed law cited",
@@ -781,7 +797,7 @@
 "since": "2006-12-18",
 "by": "The Cantonments Act, 2006",
 "thm": null,
-"id": 52
+"id": 53
 },
 {
 "kind": "repealed law cited",
@@ -794,7 +810,7 @@
 "since": "2020-07-20",
 "by": "The Consumer Protection Act, 2019",
 "thm": null,
-"id": 53
+"id": 54
 },
 {
 "kind": "repealed law cited",
@@ -807,7 +823,7 @@
 "since": "2017-10-12",
 "by": "The Bureau of Indian Standards Act, 2016",
 "thm": null,
-"id": 54
+"id": 55
 },
 {
 "kind": "repealed law cited",
@@ -820,7 +836,7 @@
 "since": "2018-05-29",
 "by": "The Mental Healthcare Act, 2017",
 "thm": null,
-"id": 55
+"id": 56
 },
 {
 "kind": "repealed law cited",
@@ -833,7 +849,7 @@
 "since": "1993-07-01",
 "by": "The Industrial Finance Corporation (Transfer of Undertaking and Repeal) Act, 1993",
 "thm": null,
-"id": 56
+"id": 57
 },
 {
 "kind": "repealed law cited",
@@ -846,7 +862,7 @@
 "since": "2003-09-15",
 "by": "The Trade Marks Act, 1999",
 "thm": null,
-"id": 57
+"id": 58
 },
 {
 "kind": "repealed law cited",
@@ -859,7 +875,7 @@
 "since": "2009-09-01",
 "by": "The Competition Act, 2002",
 "thm": null,
-"id": 58
+"id": 59
 },
 {
 "kind": "repealed law cited",
@@ -872,7 +888,7 @@
 "since": "1964-03-01",
 "by": "The Administrators-General Act, 1963",
 "thm": null,
-"id": 59
+"id": 60
 },
 {
 "kind": "repealed law cited",
@@ -885,7 +901,7 @@
 "since": "2007-12-01",
 "by": "The Government Securities Act, 2006",
 "thm": null,
-"id": 60
+"id": 61
 },
 {
 "kind": "repealed law cited",
@@ -898,7 +914,7 @@
 "since": "2021-06-11",
 "by": "The National Commission for Indian System of Medicine Act, 2020",
 "thm": null,
-"id": 61
+"id": 62
 },
 {
 "kind": "repealed law cited",
@@ -911,7 +927,7 @@
 "since": "1985-11-14",
 "by": "The Narcotic Drugs and Psychotropic Substances, Act, 1985",
 "thm": null,
-"id": 62
+"id": 63
 },
 {
 "kind": "repealed law cited",
@@ -924,7 +940,7 @@
 "since": "2002-06-03",
 "by": "The Delimitation Act, 2002",
 "thm": null,
-"id": 63
+"id": 64
 },
 {
 "kind": "repealed law cited",
@@ -937,7 +953,7 @@
 "since": "2002-08-19",
 "by": "The Multi-State Co-Operative Societies Act, 2002",
 "thm": null,
-"id": 64
+"id": 65
 },
 {
 "kind": "repealed law cited",
@@ -950,7 +966,7 @@
 "since": "2021-07-05",
 "by": "The National Commission for Homoeopathy Act, 2020",
 "thm": null,
-"id": 65
+"id": 66
 },
 {
 "kind": "repealed law cited",
@@ -963,7 +979,7 @@
 "since": "1970-02-02",
 "by": "The Haryana and Punjab Agricultural Universities Act, 1970",
 "thm": null,
-"id": 66
+"id": 67
 },
 {
 "kind": "repealed law cited",
@@ -976,7 +992,7 @@
 "since": "1983-12-30",
 "by": "The Emigration Act, 1983",
 "thm": null,
-"id": 67
+"id": 68
 },
 {
 "kind": "repealed law cited",
@@ -989,7 +1005,7 @@
 "since": "1985-11-14",
 "by": "The Narcotic Drugs and Psychotropic Substances, Act, 1985",
 "thm": null,
-"id": 68
+"id": 69
 },
 {
 "kind": "repealed law cited",
@@ -1002,7 +1018,7 @@
 "since": "1993-11-29",
 "by": "The Government of National Capital Territory of Delhi Act, 1991",
 "thm": null,
-"id": 69
+"id": 70
 },
 {
 "kind": "repealed law cited",
@@ -1015,7 +1031,7 @@
 "since": "2018-08-15",
 "by": "The National Commission for Backward Classes (Repeal) Act, 2018",
 "thm": null,
-"id": 70
+"id": 71
 },
 {
 "kind": "repealed law cited",
@@ -1028,7 +1044,7 @@
 "since": "1962-10-01",
 "by": "The Arms Act, 1959",
 "thm": null,
-"id": 71
+"id": 72
 },
 {
 "kind": "repealed law cited",
@@ -1041,7 +1057,7 @@
 "since": "1986-12-23",
 "by": "The Child and Adolescent (Prohibition and Regulation) Act, 1986",
 "thm": null,
-"id": 72
+"id": 73
 },
 {
 "kind": "repealed law cited",
@@ -1054,7 +1070,7 @@
 "since": "2004-09-21",
 "by": "The Prevention of Terrorism (Repeal) Act, 2004",
 "thm": null,
-"id": 73
+"id": 74
 },
 {
 "kind": "missing footnote",
@@ -1064,7 +1080,7 @@
 "why": "The text of article 168 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 107,
-"id": 74
+"id": 75
 },
 {
 "kind": "missing footnote",
@@ -1074,7 +1090,7 @@
 "why": "The text of article 250 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 178,
-"id": 75
+"id": 76
 },
 {
 "kind": "missing footnote",
@@ -1084,7 +1100,7 @@
 "why": "The text of article 254 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 179,
-"id": 76
+"id": 77
 },
 {
 "kind": "missing footnote",
@@ -1094,7 +1110,7 @@
 "why": "The text of article 315 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 208,
-"id": 77
+"id": 78
 },
 {
 "kind": "missing footnote",
@@ -1104,7 +1120,7 @@
 "why": "The text of article 316 carries a superscript 3. There is no such note on the page.",
 "grade": "mechanical",
 "page": 209,
-"id": 78
+"id": 79
 },
 {
 "kind": "missing footnote",
@@ -1114,7 +1130,7 @@
 "why": "The text of article 317 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 210,
-"id": 79
+"id": 80
 },
 {
 "kind": "missing footnote",
@@ -1124,7 +1140,7 @@
 "why": "The text of article 320 carries a superscript 2. There is no such note on the page.",
 "grade": "mechanical",
 "page": 212,
-"id": 80
+"id": 81
 },
 {
 "kind": "missing footnote",
@@ -1134,7 +1150,7 @@
 "why": "The text of article 323 carries a superscript 2. There is no such note on the page.",
 "grade": "mechanical",
 "page": 213,
-"id": 81
+"id": 82
 },
 {
 "kind": "missing footnote",
@@ -1144,7 +1160,7 @@
 "why": "The text of Schedule 5 carries a superscript 2. There is no such note on the page.",
 "grade": "mechanical",
 "page": 309,
-"id": 82
+"id": 83
 },
 {
 "kind": "missing footnote",
@@ -1154,7 +1170,7 @@
 "why": "The text of Schedule 5 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 310,
-"id": 83
+"id": 84
 },
 {
 "kind": "missing footnote",
@@ -1164,7 +1180,7 @@
 "why": "The text of Schedule 6 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 313,
-"id": 84
+"id": 85
 },
 {
 "kind": "missing footnote",
@@ -1174,7 +1190,7 @@
 "why": "The text of Schedule 6 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 314,
-"id": 85
+"id": 86
 },
 {
 "kind": "missing footnote",
@@ -1184,7 +1200,7 @@
 "why": "The text of Schedule 7 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 344,
-"id": 86
+"id": 87
 },
 {
 "kind": "missing footnote",
@@ -1194,7 +1210,7 @@
 "why": "The text of Schedule 7 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 345,
-"id": 87
+"id": 88
 },
 {
 "kind": "missing footnote",
@@ -1204,7 +1220,7 @@
 "why": "The text of Schedule 7 carries a superscript 2. There is no such note on the page.",
 "grade": "mechanical",
 "page": 349,
-"id": 88
+"id": 89
 },
 {
 "kind": "missing footnote",
@@ -1214,7 +1230,7 @@
 "why": "The text of Schedule 7 carries a superscript 2. There is no such note on the page.",
 "grade": "mechanical",
 "page": 350,
-"id": 89
+"id": 90
 },
 {
 "kind": "missing footnote",
@@ -1224,7 +1240,7 @@
 "why": "The text of Schedule 7 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 352,
-"id": 90
+"id": 91
 },
 {
 "kind": "missing footnote",
@@ -1234,7 +1250,7 @@
 "why": "The text of Schedule 7 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 353,
-"id": 91
+"id": 92
 },
 {
 "kind": "missing footnote",
@@ -1244,7 +1260,7 @@
 "why": "The text of Schedule 9 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 369,
-"id": 92
+"id": 93
 },
 {
 "kind": "missing footnote",
@@ -1254,7 +1270,7 @@
 "why": "The text of Schedule 9 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 370,
-"id": 93
+"id": 94
 },
 {
 "kind": "missing footnote",
@@ -1264,7 +1280,7 @@
 "why": "The text of Schedule 9 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 373,
-"id": 94
+"id": 95
 },
 {
 "kind": "missing footnote",
@@ -1274,7 +1290,7 @@
 "why": "The text of Schedule 9 carries a superscript 1. There is no such note on the page.",
 "grade": "mechanical",
 "page": 374,
-"id": 95
+"id": 96
 },
 {
 "kind": "wrong footnote",
@@ -1284,7 +1300,7 @@
 "why": "Footnote 92:1 on clause (2) wrongly repeats the words 'for \"if the High Court certifies\"' from the note before it; clause (2) was simply omitted.",
 "grade": "read",
 "page": 92,
-"id": 96
+"id": 97
 },
 {
 "kind": "wrong footnote",
@@ -1294,7 +1310,7 @@
 "why": "The 2026 edition prints the words, and its footnote 105:5 dates them 1-11-1956, against the Act.",
 "grade": "read",
 "page": 106,
-"id": 97
+"id": 98
 },
 {
 "kind": "wrong footnote",
@@ -1304,7 +1320,7 @@
 "why": "Footnote 106:2 dates s. 96 to 1-6-2014.",
 "grade": "read",
 "page": 106,
-"id": 98
+"id": 99
 },
 {
 "kind": "wrong footnote",
@@ -1314,7 +1330,7 @@
 "why": "The edition's footnote gives no date.",
 "grade": "read",
 "page": 109,
-"id": 99
+"id": 100
 },
 {
 "kind": "wrong footnote",
@@ -1324,7 +1340,7 @@
 "why": "The edition's footnote gives no date.",
 "grade": "read",
 "page": 110,
-"id": 100
+"id": 101
 },
 {
 "kind": "wrong footnote",
@@ -1334,7 +1350,7 @@
 "why": "Footnote 117:1 misquotes that clause.",
 "grade": "read",
 "page": 118,
-"id": 101
+"id": 102
 },
 {
 "kind": "wrong footnote",
@@ -1344,7 +1360,7 @@
 "why": "It also dates s. 45 of the 44th Amendment to 19-6-1979, where the footnote to article 191 has 20-6-1979.",
 "grade": "read",
 "page": 118,
-"id": 102
+"id": 103
 },
 {
 "kind": "wrong footnote",
@@ -1354,7 +1370,7 @@
 "why": "The footnote gives no date.",
 "grade": "read",
 "page": 132,
-"id": 103
+"id": 104
 },
 {
 "kind": "wrong footnote",
@@ -1364,7 +1380,7 @@
 "why": "The edition's footnote to the 7th Amendment gives no date.",
 "grade": "read",
 "page": 133,
-"id": 104
+"id": 105
 },
 {
 "kind": "wrong footnote",
@@ -1374,7 +1390,7 @@
 "why": "Footnote 138:1 quotes the omitted sub-clause as \"construed as reference to the Governors\"; the Act has \"construed as a reference to the Governors\".",
 "grade": "read",
 "page": 139,
-"id": 105
+"id": 106
 },
 {
 "kind": "wrong footnote",
@@ -1384,7 +1400,7 @@
 "why": "Footnote 146:2 quotes the replaced words without \"of\" (\"clause (1) article 239A\").",
 "grade": "read",
 "page": 147,
-"id": 106
+"id": 107
 },
 {
 "kind": "wrong footnote",
@@ -1394,7 +1410,7 @@
 "why": "The edition's footnote quotes the omitted words as \"Part A or Part B\"; the 1949 text and the Seventh Amendment both say \"Part A and Part B\".",
 "grade": "read",
 "page": 231,
-"id": 107
+"id": 108
 },
 {
 "kind": "wrong footnote",
@@ -1404,7 +1420,7 @@
 "why": "The edition's footnote quotes the replaced words as \"for the purposes of the Constitution\"; the 102nd Amendment says \"this Constitution\".",
 "grade": "read",
 "page": 233,
-"id": 108
+"id": 109
 },
 {
 "kind": "wrong footnote",
@@ -1414,7 +1430,7 @@
 "why": "The edition's footnote says it \"ceased to operate on the expiry\" of the two years, which the omission had overtaken.",
 "grade": "read",
 "page": 248,
-"id": 109
+"id": 110
 },
 {
 "kind": "wrong footnote",
@@ -1424,7 +1440,7 @@
 "why": "The edition's footnote gives no date.",
 "grade": "read",
 "page": 251,
-"id": 110
+"id": 111
 },
 {
 "kind": "wrong footnote",
@@ -1434,7 +1450,7 @@
 "why": "The edition's footnote gives no date.",
 "grade": "read",
 "page": 252,
-"id": 111
+"id": 112
 },
 {
 "kind": "wrong footnote",
@@ -1444,7 +1460,7 @@
 "why": "The edition's footnote quotes the words omitted in 1956 as \"Part A and Part B\"; the 1949 text and the Seventh Amendment say \"Parts A and B\".",
 "grade": "read",
 "page": 259,
-"id": 112
+"id": 113
 },
 {
 "kind": "void but printed",
@@ -1456,7 +1472,7 @@
 "page": 49,
 "since": null,
 "by": "italics struck down by the Supreme Court in Kesavananda Bharati vs. State of Kerala,",
-"id": 113
+"id": 114
 },
 {
 "kind": "void but printed",
@@ -1468,7 +1484,7 @@
 "page": 88,
 "since": "2015-04-13",
 "by": "the States as the President may deem necessary for the purpose\" (w.e.f. 13-4-2015). This a",
-"id": 114
+"id": 115
 },
 {
 "kind": "void but printed",
@@ -1480,7 +1496,7 @@
 "page": 88,
 "since": null,
 "by": "appointment of a Judge other than the Chief Justice, the Chief Justice of India shall alwa",
-"id": 115
+"id": 116
 },
 {
 "kind": "void but printed",
@@ -1492,7 +1508,7 @@
 "page": 88,
 "since": null,
 "by": "the Supreme Court Advocates-on-Record Association and another Vs Union of India judgment d",
-"id": 116
+"id": 117
 },
 {
 "kind": "void but printed",
@@ -1504,7 +1520,7 @@
 "page": 89,
 "since": "2015-04-13",
 "by": "Supreme Court Advocates- on-Record Association and another Vs Union of India",
-"id": 117
+"id": 118
 },
 {
 "kind": "void but printed",
@@ -1516,7 +1532,7 @@
 "page": 91,
 "since": "2015-04-13",
 "by": "Supreme Court Advocates-on-Record Association and another vs. Union of India",
-"id": 118
+"id": 119
 },
 {
 "kind": "void but printed",
@@ -1528,7 +1544,7 @@
 "page": 91,
 "since": "2015-04-13",
 "by": "Supreme Court Advocates- on-Record Association and another Vs. Union of India",
-"id": 119
+"id": 120
 },
 {
 "kind": "void but printed",
@@ -1540,7 +1556,7 @@
 "page": 130,
 "since": "2015-04-13",
 "by": "appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court\" ",
-"id": 120
+"id": 121
 },
 {
 "kind": "void but printed",
@@ -1552,7 +1568,7 @@
 "page": 133,
 "since": "2015-04-13",
 "by": "Supreme Court Advocates-on- Record Association and Another Vs. Union of India",
-"id": 121
+"id": 122
 },
 {
 "kind": "void but printed",
@@ -1564,7 +1580,7 @@
 "page": 134,
 "since": "2015-04-13",
 "by": "Supreme Court Advocates-on-Record Association and Another Vs. Union of India",
-"id": 122
+"id": 123
 },
 {
 "kind": "void but printed",
@@ -1576,7 +1592,7 @@
 "page": 134,
 "since": "2015-04-13",
 "by": "Supreme Court Advocates-on-Record Association and Another Vs. Union of India",
-"id": 123
+"id": 124
 },
 {
 "kind": "void but printed",
@@ -1588,7 +1604,7 @@
 "page": 139,
 "since": "2015-04-13",
 "by": "the Supreme Court Advocates-on-Record Association and Another Vs. Union of India reported",
-"id": 124
+"id": 125
 },
 {
 "kind": "void but printed",
@@ -1599,7 +1615,7 @@
 "grade": "official",
 "page": 260,
 "by": "Minerva Mills",
-"id": 125
+"id": 126
 },
 {
 "kind": "void but printed",
@@ -1610,7 +1626,7 @@
 "grade": "official",
 "page": 272,
 "by": "P. Sambamurthy",
-"id": 126
+"id": 127
 },
 {
 "kind": "mirror broken",
@@ -1623,7 +1639,7 @@
 "other": "243E",
 "other_q": "Every Panchayat, unless sooner dissolved under any law for the time being in force, shall continue for five years from the date appointed for its first meeting and no longer",
 "page": 161,
-"id": 127
+"id": 128
 },
 {
 "kind": "cannot be parsed",
@@ -1637,7 +1653,7 @@
 "other_q": null,
 "page": 173,
 "thm": "Grammar.art243ZS_missing_verb",
-"id": 128
+"id": 129
 },
 {
 "kind": "mirror broken",
@@ -1650,7 +1666,7 @@
 "other": "243ZB",
 "other_q": "the President may, by public notification, direct that the provisions of this Part shall apply to any Union territory or part thereof subject to such exceptions and modifications as he may specify in the notification",
 "page": 173,
-"id": 129
+"id": 130
 },
 {
 "kind": "cannot be parsed",
@@ -1664,7 +1680,7 @@
 "other_q": null,
 "page": 174,
 "thm": "Grammar.art244_double_comma",
-"id": 130
+"id": 131
 },
 {
 "kind": "cannot be parsed",
@@ -1678,7 +1694,7 @@
 "other_q": null,
 "page": 180,
 "thm": "Grammar.art256_trailing_colon",
-"id": 131
+"id": 132
 },
 {
 "kind": "spent",
@@ -1691,7 +1707,7 @@
 "other": null,
 "other_q": null,
 "page": 204,
-"id": 132
+"id": 133
 },
 {
 "kind": "two rules, one case",
@@ -1704,7 +1720,7 @@
 "other": "334A",
 "other_q": "shall cease to have effect on the expiration of a period of fifteen years from such commencement",
 "page": 224,
-"id": 133
+"id": 134
 },
 {
 "kind": "spent",
@@ -1717,7 +1733,7 @@
 "other": null,
 "other_q": null,
 "page": 225,
-"id": 134
+"id": 135
 },
 {
 "kind": "spent",
@@ -1730,7 +1746,7 @@
 "other": null,
 "other_q": null,
 "page": 242,
-"id": 135
+"id": 136
 },
 {
 "kind": "mirror broken",
@@ -1743,7 +1759,7 @@
 "other": "62",
 "other_q": "in no case later than six months from, the date of occurrence of the vacancy",
 "page": 62,
-"id": 136
+"id": 137
 },
 {
 "kind": "impossible rule",
@@ -1757,7 +1773,7 @@
 "by": "132nd Amendment Bill, cl. 9",
 "thm": "Cases.FiftyPerCent.no_lawful_allocation",
 "page": 3,
-"id": 137
+"id": 138
 },
 {
 "kind": "rule defeats itself",
@@ -1771,7 +1787,7 @@
 "by": "129th Amendment Bill, cl. 3",
 "thm": "Cases.UnexpiredTerm.never_five_years_again",
 "page": 2,
-"id": 138
+"id": 139
 },
 {
 "kind": "rule defeats itself",
@@ -1784,7 +1800,7 @@
 "since": "2024-12-17",
 "by": "129th Amendment Bill, cl. 4",
 "page": 3,
-"id": 139
+"id": 140
 },
 {
 "kind": "conflicting rules",
@@ -1797,7 +1813,7 @@
 "since": "2026-11-30",
 "by": "Delimitation (Second) Bill, 2026",
 "thm": "Cases.FiftyPerCent.eleven_states_cannot",
-"id": 140
+"id": 141
 },
 {
 "kind": "cannot be parsed",
@@ -1811,7 +1827,7 @@
 "by": "130th Amendment Bill, cl. 4",
 "thm": "Cases.ThirtyDays.stray_if",
 "page": 2,
-"id": 141
+"id": 142
 },
 {
 "kind": "rule defeats itself",
@@ -1823,7 +1839,161 @@
 "since": "2026-04-01",
 "by": "Finance Act, 2026, s. 3(15)",
 "thm": "Cases.TheRaise.thousand_costs_1040",
-"id": 142
+"id": 143
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "S9",
+"head": "\"Entent\" for \"extent\" in the Ninth Schedule",
+"why": "The 17th Amendment, which added the Explanation, has \"to the extent of the contravention\".",
+"grade": "mechanical",
+"law": "to the extent of the contravention",
+"print": "to the entent of the contravention",
+"page": 375,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 144
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": null,
+"head": "A misspelt heading in Appendix III",
+"why": "It should read \"DECLARATION\": what follows is the President's declaration under clause (3) of article 370, C.O. 273.",
+"grade": "mechanical",
+"law": "DECLARATION UNDER ARTICLE 370(3) OF THE CONSTITUTION",
+"print": "DECLRATION UNDER ARTICLE 370(3) OF THE CONSTITUTION",
+"page": 402,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 145
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "22",
+"head": "\"Dehli\" in a footnote to article 22",
+"why": "The footnote quotes clause (4) as the 44th Amendment would substitute it. The Act has \"Union territory of Delhi\".",
+"grade": "mechanical",
+"law": "the High Court for the Union territory of Delhi",
+"print": "the High Court for the Union territory of Dehli",
+"page": 43,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 146
+},
+{
+"kind": "words that do not belong",
+"family": "Print",
+"art": "S1",
+"head": "\"The the\" in a footnote to the First Schedule",
+"why": "\"The\" is printed twice.",
+"grade": "mechanical",
+"law": "by the Bombay Reorganisation Act",
+"print": "by the the Bombay Reorganisation Act",
+"page": 288,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 147
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "S4",
+"head": "\"Amenement\" in a footnote to the Fourth Schedule",
+"why": "The Act is the Constitution (Thirty-sixth Amendment) Act, 1975, as the edition names it elsewhere.",
+"grade": "mechanical",
+"law": "Constitution (Thirty-sixth Amendment) Act, 1975",
+"print": "Constitution (Thirty-sixth Amenement) Act, 1975",
+"page": 306,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 148
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "332",
+"head": "\"Constitition\" in a footnote to article 332",
+"why": "The Act is the Constitution (Seventy-second Amendment) Act, 1992.",
+"grade": "mechanical",
+"law": "Constitution (Seventy-second Amendment) Act, 1992",
+"print": "Constitition (Seventy-second Amendment) Act, 1992",
+"page": 222,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 149
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "341",
+"head": "\"Constitutiton\" in a footnote to articles 341 and 342",
+"why": "The Act is the Constitution (Seventh Amendment) Act, 1956. The one footnote serves both articles.",
+"grade": "mechanical",
+"law": "Constitution (Seventh Amendment) Act, 1956",
+"print": "Constitutiton (Seventh Amendment) Act, 1956",
+"page": 232,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 150
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "268A",
+"head": "\"Notifed\" in a footnote to article 268A",
+"why": "Elsewhere the edition has \"date not notified\".",
+"grade": "mechanical",
+"law": "date not notified",
+"print": "date not notifed",
+"page": 184,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 151
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "S6",
+"head": "\"Recognisation\" for \"Reorganisation\" in a footnote to the Sixth Schedule",
+"why": "The Act is the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), as the edition names it elsewhere.",
+"grade": "mechanical",
+"law": "North-Eastern Areas (Reorganisation) Act, 1971",
+"print": "North-Eastern Areas (Recognisation) Act, 1971",
+"page": 336,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 152
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "S6",
+"head": "\"Paraghaph\" in a footnote to the Sixth Schedule",
+"why": "It should read \"sub-paragraph\", as elsewhere in the Schedule.",
+"grade": "mechanical",
+"law": "for sub-paragraph (1)",
+"print": "for sub-paraghaph (1)",
+"page": 312,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 153
+},
+{
+"kind": "spelling",
+"family": "Print",
+"art": "S10",
+"head": "\"Hollohon\" in a footnote to the Tenth Schedule",
+"why": "The case is Kihoto Hollohan v. Zachillhu, decided by the Supreme Court in 1992.",
+"grade": "mechanical",
+"law": "Kihoto Hollohan Vs.",
+"print": "Kihoto Hollohon Vs.",
+"page": 379,
+"since": "2026-05-01",
+"by": "the 2026 edition",
+"id": 154
 }
 ],
 "rejected": [
