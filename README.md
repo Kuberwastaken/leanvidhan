@@ -65,7 +65,7 @@ Replay the 1949 text through every amendment and you should get the official edi
 | 335 | "reservation in matters **of** promotion" | "reservation in matters **or** promotion" |
 | 108(1) | "unless the Bill has **lapsed**" | "unless the Bill has **elapsed**" |
 
-Sixteen are proved in [`Findings.lean`](Leanvidhan/Findings.lean), with both quotations checked against the page of the official PDF.
+Fifteen are proved in [`Findings.lean`](Leanvidhan/Findings.lean), with both quotations checked against the page of the official PDF. Article 168 is graded a reading, not a proof: section 96 of the Andhra Pradesh Reorganisation Act, 2014 substituted "Tamil Nadu, Telangana" for "Tamil Nadu", words that were never in force in the article, so its history records only the effect of that edit (the addition of Telangana) rather than the statutory words; its theorem checks the quotations, not that interpretive step.
 
 ### None of the 1,129 amendments MPs proposed on their own has become law
 

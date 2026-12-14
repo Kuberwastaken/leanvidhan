@@ -50,6 +50,12 @@ SECOND_THM = {
     ("244", "grammar"): "Grammar.art244_double_comma",
     ("256", "grammar"): "Grammar.art256_trailing_colon",
 }
+# Findings whose replay rests on an interpretive edit, so the fault is a reading even though a
+# theorem checks its quotations. The note is appended to the fault's `why`.
+INTERPRETIVE = {
+    "168": "It is graded a reading, not a proof: section 96 of the Andhra Pradesh Reorganisation Act, 2014 substituted \"Tamil Nadu, Telangana\" for \"Tamil Nadu\", words that were never in force in the article, so the history records only the effect of that edit (the addition of Telangana) rather than the statutory words. The theorem checks the quotations, not that interpretive step.",
+}
+
 REJECTED = {("120", "stale"): "The period is over but its result is not: Parliament provided otherwise in the Official Languages Act, 1963.", ("210", "stale"): "As article 120.",
             ("159", "grammar"): "An oath set as a fraction, \"swear in the name of God\" over \"solemnly affirm\". The page reads correctly.",
             ("371J", "grammar"): "Right, and the cause is the print: the Act has \"seats in educational\". Filed as a print fault."}
@@ -91,7 +97,8 @@ def main():
             g = good.get(a)
             head = g["head"] if g and not n else {"words lost": "Words dropped", "wrong word": "A changed word", "spelling": "A changed spelling", "words that do not belong": "Words added",
                                                 "printed, never in force": "Printed, never in force", "superseded text": "Old text kept"}[kind] + f" in article {a}"
-            add(kind, a, head, g["why"] if g and not n else why, "proved" if g and not n else "read", law=g["law"] if g and not n else old[:420], print=g["print"] if g and not n else new[:420],
+            add(kind, a, head, (g["why"] + " " + INTERPRETIVE[a]) if g and not n and a in INTERPRETIVE else g["why"] if g and not n else why,
+                "proved" if g and not n and a not in INTERPRETIVE else "read", law=g["law"] if g and not n else old[:420], print=g["print"] if g and not n else new[:420],
                 page=g["page"] if g and not n else T[a]["pages"][0], since="2026-05-01", by="the 2026 edition", thm=f"Findings.gone_{a}" if g and not n else None, w=g["weight"] if g and not n else 0)
             n += 1
     # 2. references
