@@ -42,7 +42,7 @@ A law is a set of rules written in ordinary language, so its problems stay hidde
 
 ## What we found
 
-### 2,321 places where Indian law is out of date or broken
+### 2,332 places where Indian law is out of date or broken
 
 Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 353 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
 
@@ -73,9 +73,9 @@ We downloaded 272 of the bills behind the most-proposed changes and read the 206
 
 <img src="docs/img/tries.png" alt="Every proposal by year as a stack of blocks, with the topics MPs keep returning to and what their bills ask for" width="100%">
 
-### 553 of 861 laws lean on the same ten
+### 555 of 861 laws lean on the same ten
 
-Ten laws, such as the Penal Code and the General Clauses Act, are mentioned by 553 of the 861 central Acts we checked. On the site you can repeal any law and watch what points at nothing.
+Ten laws, such as the Penal Code and the General Clauses Act, are mentioned by 555 of the 861 central Acts we checked. On the site you can repeal any law and watch what points at nothing.
 
 <img src="docs/img/repeal.png" alt="Every Act as a square; repealing the Penal Code lights up the 309 Acts that mention it in red, and 273 that mention one of those in yellow" width="100%">
 
