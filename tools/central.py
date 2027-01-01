@@ -23,6 +23,9 @@ CITE = re.compile(rf"(?:the |The )((?:{W})(?:[ ,]+{W})*?,? ?(?:Act|Code|Sanhita|
 # The corpus drops spaces and misprints letters: "Procedure,1973", "Code or Criminal Procedure", "oftheCodeof Criminal Procedure", "Procedure) 1973".
 PROC = re.compile(r"Code ?o[fr] ?(Criminal|Civil) [Pp]rocedure[,)]? ?(1[89]\d\d)")
 PENAL = re.compile(r"Indian? [Pp]enal Code")                         # "India Penal Code", "Indian penal Code"
+# A section that only amends another law, "In the Indian Evidence Act, 1872, after section 111, the following section shall be inserted", does not
+# rely on the laws it names. checkup.py leaves out amending Acts for the same reason.
+AMENDS = re.compile(r"(?:\(1\) )?In the [A-Z][^;:.]{3,120}?(?:Act|Code|Ordinance|Regulation),? ?\d{4}\b(?=.*shall be (?:inserted|substituted|omitted|added))")
 WHOLE = re.compile(r"(?:^|\(1\) |appointed day, |in this behalf, )((?:[Tt]he [A-Z][^;:]{6,170}?\d{4}\)?(?: ?\([^)]*\))?(?:,? and |, |,)?){1,5}) ?(?:\(here(?:in)?after[^)]*\) )?(?:is|are|shall stand|stands?) (?:hereby )?repealed")
 PARTIAL = re.compile(r"in so far as|section \d|Part [IVX]+ of|except as|as it applies|in force in|as extended|Schedules? to")
 # the Insolvency Code's repeal of the two insolvency Acts (s. 243) has not been brought into force
@@ -121,7 +124,7 @@ def main():
                     repeal[k] = (aid, slug, m[0].strip())
     dead = {byname[k] for k in repeal if k in byname} | set(REPEALED_OUTSIDE)   # a repealed Act's own citations do not count
     for k in where:
-        where[k] = [x for x in where[k] if x[0] not in dead]
+        where[k] = [x for x in where[k] if x[0] not in dead and not AMENDS.match(text[x])]
     stale = []
     for k, (aid, slug, quote) in repeal.items():
         w = [x for x in where[k] if x[0] != aid]

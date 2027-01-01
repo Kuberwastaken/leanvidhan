@@ -42,7 +42,7 @@ A law is a set of rules written in ordinary language, so its problems stay hidde
 
 ## What we found
 
-### 2,336 places where Indian law is out of date or broken
+### 2,332 places where Indian law is out of date or broken
 
 Laws point at other laws. When one is repealed or a State is renamed, the laws that mention it are rarely updated. 353 of these problems have been wrong for more than 50 years, and "the Governor-General", an office that ended in 1950, still appears in 22 sections of 9 laws. Of the 88 mistakes in the Constitution we can date, 4 have ever been fixed.
 

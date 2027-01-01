@@ -881,7 +881,7 @@
 "d": "",
 "st": "part0.all (fun c => named.any (c.words.has c.pos)) = true",
 "f": "Leanvidhan/Central/Evidence.lean",
-"l": 146,
+"l": 145,
 "a": [],
 "g": "Central"
 },
@@ -889,9 +889,9 @@
 "n": "Central.Evidence.how_many",
 "k": "theorem",
 "d": "",
-"st": "citing.length = 121",
+"st": "citing.length = 120",
 "f": "Leanvidhan/Central/Evidence.lean",
-"l": 150,
+"l": 149,
 "a": [],
 "g": "Central"
 },
@@ -921,7 +921,7 @@
 "d": "",
 "st": "part2.all (fun c => named.any (c.words.has c.pos)) = true",
 "f": "Leanvidhan/Central/Ipc.lean",
-"l": 545,
+"l": 543,
 "a": [],
 "g": "Central"
 },
@@ -929,9 +929,9 @@
 "n": "Central.Ipc.how_many",
 "k": "theorem",
 "d": "",
-"st": "citing.length = 512",
+"st": "citing.length = 510",
 "f": "Leanvidhan/Central/Ipc.lean",
-"l": 549,
+"l": 547,
 "a": [],
 "g": "Central"
 },
