@@ -373,7 +373,7 @@ class Site:
         "what-the-days-allowed": ("When rights could be suspended", "Claims about every day since 1950: when the right to life could be suspended, and when the Lok Sabha had six years."),
         "who-holds-what": ("Who holds which powers", "2,623 rules, sorted by who they bind and who they empower, and by which Parliament wrote them."),
         "1129-tries": ("1,129 failed amendments", "Private members have brought 1,129 bills to amend the Constitution. None became law."),
-        "the-old-codes": ("Laws that mention repealed laws", "1,668 sections of central Acts still point at laws that have been repealed."),
+        "the-old-codes": ("Laws that mention repealed laws", "1,673 sections of central Acts still point at laws that have been repealed."),
     }
 
     def cases(s):
